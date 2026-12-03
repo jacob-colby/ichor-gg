@@ -364,3 +364,37 @@ def test_a_one_day_window_parses_to_nothing_at_all():
     parsed = smitebrain_parser.parse_build_page(_thin_window_html())
     assert parsed == {"items": [], "aspects": [], "starters": [], "starter_sightings": [],
                       "relics": []}
+
+
+# ── The inline-JS selector (2026-11-30) ──────────────────────────────────
+#
+# SmiteBrain stopped rendering the range selector as a <select>; the patch list
+# is now SvelteKit's inline `availablePatches`, with the newest entries hoisted
+# into variables. Shape frozen from the live Achilles page.
+
+INLINE_SELECTOR = (
+    '<script>data: [null,(function(a,b){a.value="ob48";a.label="Open Beta 48";'
+    'a.startsAt="2026-11-17T11:30:00.000Z";b.value="ob47";b.label="Open Beta 47";'
+    'b.startsAt="2026-11-03T11:30:00.000Z";return {type:"data",data:{availablePatches:'
+    '[a,b,{value:"ob46",label:"Open Beta 46",startsAt:"2026-10-20T11:30:00.000Z"},'
+    '{value:"ob9",label:"Open Beta 9",startsAt:"2025-01-01T00:00:00.000Z"}],'
+    'scope:{resolvedTime:"ob48"}}}})</script>'
+)
+
+
+def test_patch_windows_reads_the_inline_js_markup_including_hoisted_ids():
+    assert smitebrain_parser.patch_windows(INLINE_SELECTOR) == ["ob48", "ob47", "ob46", "ob9"]
+
+
+def test_a_next_patch_is_picked_up_without_a_code_change():
+    """Run this against the real page on the Tuesday a patch lands: the new id
+    must lead the list in whichever form the serialiser picks for it."""
+    hoisted = INLINE_SELECTOR.replace('(function(a,b){', '(function(a,b,c){a.value="ob49";', 1)
+    assert smitebrain_parser.patch_windows(hoisted)[0] == "ob49"
+    literal = INLINE_SELECTOR.replace('availablePatches:[', 'availablePatches:[{value:"ob49",label:"x"},')
+    assert smitebrain_parser.patch_windows(literal)[0] == "ob49"
+
+
+def test_inline_markup_ignores_rolling_ranges_and_unrelated_values():
+    html = INLINE_SELECTOR + '<script>{value:"1w"},{value:"2w"},{value:"1m"},{value:"obsidian"}</script>'
+    assert not {"1w", "2w", "1m", "obsidian"} & set(smitebrain_parser.patch_windows(html))

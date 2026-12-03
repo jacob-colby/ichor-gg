@@ -198,6 +198,9 @@ def _parse_core_recommended_build(soup) -> list:
 PATCH_WINDOW_RE = re.compile(r"^ob(\d+)$")
 
 
+INLINE_PATCH_VALUE_RE = re.compile(r"""\bvalue"?\s*[:=]\s*"(ob\d+)\"""")
+
+
 def patch_windows(html: str) -> list:
     """Every PATCH window id the page offers, newest first.
 
@@ -208,13 +211,24 @@ def patch_windows(html: str) -> list:
     two balance patches into one community record would quietly break the one
     constant that depends on the window's shape.
     """
-    soup = BeautifulSoup(html, "html.parser")
     ids = []
+
+    def add(value):
+        if PATCH_WINDOW_RE.match(value) and value not in ids:
+            ids.append(value)
+
+    # Pre-2026-11 markup: a real <select> of <option value="obNN">.
+    soup = BeautifulSoup(html, "html.parser")
     for sel in soup.find_all("select"):
         for option in sel.find_all("option"):
-            value = (option.get("value") or "").strip()
-            if PATCH_WINDOW_RE.match(value) and value not in ids:
-                ids.append(value)
+            add((option.get("value") or "").strip())
+    # Current markup: the list is inline SvelteKit JS, not DOM. SvelteKit's
+    # serialiser hoists repeated shapes into variables, so the newest patches
+    # read `a.value="ob48"` while older ones read `{value:"ob46",...}`. A
+    # parser that only knew the object form would silently drop the newest
+    # patch ids, which are the ones this function exists to find.
+    for m in INLINE_PATCH_VALUE_RE.finditer(html):
+        add(m.group(1))
     return sorted(ids, key=lambda v: int(PATCH_WINDOW_RE.match(v).group(1)), reverse=True)
 
 
