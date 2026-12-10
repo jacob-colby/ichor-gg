@@ -61,23 +61,23 @@
       "name": "Phantom Shell",
       "kind": "item",
       "date": "2026-11-08"
+    },
+    {
+      "name": "Kumbhakarna",
+      "kind": "god",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Heimdallr",
+      "kind": "god",
+      "date": "2026-12-10"
     }
   ],
   "last_run": {
-    "date": "2026-11-23",
-    "status": "nothing-new",
+    "date": "2026-12-10",
+    "status": "added",
     "excluded": [],
     "skipped": [
-      {
-        "name": "Kumbhakarna",
-        "kind": "god",
-        "why": "incomplete: base stats read as zero (a placeholder page): ['health', 'attack_speed', 'attack_power', 'move_speed']"
-      },
-      {
-        "name": "Heimdallr",
-        "kind": "god",
-        "why": "no page yet (HTTP 404)"
-      },
       {
         "name": "Maman Brigitte",
         "kind": "god",
