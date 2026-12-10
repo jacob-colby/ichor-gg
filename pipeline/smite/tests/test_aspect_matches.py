@@ -396,7 +396,7 @@ def test_an_empty_store_walks_back_to_the_newest_window_and_writes_everything(tm
     am.refresh(fake, ["Tsukuyomi"], tmp_path, window_ids=["ob47", "ob46"], log=lambda *_: None)
     stored = am.load_god(tmp_path, "tsukuyomi")["ob47"]
     assert sum(r["aspect"] == "aspect-of-mangetsu" for r in stored) == 25
-    assert sum(r["aspect"] is None for r in stored) == am.NONE_PAGES * am.PAGE_SIZE
+    assert sum(r["aspect"] is None for r in stored) == am.PAGE_SIZE   # the census starts on page one
     meta = am.load_meta(tmp_path)
     assert meta["aspects"]["tsukuyomi"] == [MANGETSU]
     assert set(meta["windows"]) == {"ob46", "ob47"}
@@ -454,6 +454,196 @@ def test_a_run_past_its_budget_defers_whole_feeds_and_the_next_run_walks_them_fi
     third = am.refresh(_two_aspects(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"],
                        log=lambda *_: None)
     assert third["deferred"] == [] and _count(tmp_path, "aspect-of-mangetsu") == 25
+
+
+# -- the no-aspect census and retention ---------------------------------------
+
+def _none_urls(fake):
+    return [u for u in fake.urls if "aspect=none" in u]
+
+
+def _none_count(root, slug="tsukuyomi"):
+    return sum(r["aspect"] is None for recs in am.load_god(root, slug).values() for r in recs)
+
+
+def _census_fake(mangetsu_n=25, none_n=12):
+    return FakeFeed({"tsukuyomi": {"aspects": [MANGETSU], "feeds": {
+        "aspect-of-mangetsu": _feed(mangetsu_n, 0, "Aspect of Mangetsu", 0),
+        "none": _feed(none_n, 0, None, 1000)}}})
+
+
+def test_a_census_starts_on_the_first_page_it_already_fetched(tmp_path):
+    """No request beyond the page every run fetches anyway: from the oldest
+    match on it, the god's no-aspect matches are all stored."""
+    fake = _census_fake()
+    out = am.refresh(fake, ["Tsukuyomi"], tmp_path, window_ids=["ob47"], log=lambda *_: None)
+    assert len(_none_urls(fake)) == 1
+    assert _none_count(tmp_path) == 10                 # hours 2..11 of 0..11
+    assert am.load_meta(tmp_path)["census_from"] == {"tsukuyomi": "2026-11-05T02:00:00.000Z"}
+    assert out["census"] == {"tsukuyomi/none": 10}
+
+
+def test_a_census_start_walks_down_past_the_hold_back_line(tmp_path):
+    """Measured on the first live run (2026-12-10): ob49's `end` lagged the
+    feed, and 67 of 95 gods' first pages were ALL later than it, so a start on
+    page one alone stored nothing and claimed nothing. A start walks on to the
+    first match the run may file, and claims from there."""
+    windows = dict(META["windows"], ob47={**META["windows"]["ob47"],
+                                          "end": "2026-11-05T05:30:00.000Z"})
+    gods = {"tsukuyomi": {"aspects": [], "feeds": {"none": _feed(25, 0, None, 1000)}}}
+    fake = FakeFeed(gods, windows=windows)
+    out = am.refresh(fake, ["Tsukuyomi"], tmp_path, window_ids=["ob47"], log=lambda *_: None)
+    assert len(_none_urls(fake)) == 2                  # hours 24..15 all held; 14..5 crosses
+    assert am.load_meta(tmp_path)["census_from"] == {"tsukuyomi": "2026-11-05T05:00:00.000Z"}
+    assert _none_count(tmp_path) == 1 and out["held"] == 19
+    deferred = am.refresh(FakeFeed(gods, windows=windows), ["Tsukuyomi"], tmp_path / "tight",
+                          window_ids=["ob47"], log=lambda *_: None, budget=0)
+    assert deferred["census_deferred"] == ["tsukuyomi/none"]
+    assert "tsukuyomi" not in am.load_meta(tmp_path / "tight").get("census_from", {})
+
+
+def test_the_next_census_run_walks_whole_down_to_the_newest_census_match(tmp_path):
+    am.refresh(_census_fake(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"], log=lambda *_: None)
+    fake = _census_fake(none_n=37)                     # 25 more, hours 12..36
+    am.refresh(fake, ["Tsukuyomi"], tmp_path, window_ids=["ob47"], log=lambda *_: None)
+    assert len(_none_urls(fake)) == 3                  # page one reused, two cursor pages
+    stored = sorted(r["t"] for recs in am.load_god(tmp_path, "tsukuyomi").values()
+                    for r in recs if r["aspect"] is None)
+    assert len(stored) == 35 and stored[0] == "2026-11-05T02:00:00.000Z"
+    assert am.load_meta(tmp_path)["census_from"] == {"tsukuyomi": "2026-11-05T02:00:00.000Z"}
+
+
+def test_the_census_goes_after_every_aspect_feed_and_a_deferred_census_stores_nothing(tmp_path):
+    """The census must not starve the aspect feeds: it spends only what they
+    leave. Deferred, it stores not even its first page — that would leave a
+    gap below the newest census match — and the next run closes it whole."""
+    quiet = lambda *_: None
+    am.refresh(_census_fake(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"], log=quiet)
+    logged = []
+    out = am.refresh(_census_fake(mangetsu_n=40, none_n=37), ["Tsukuyomi"], tmp_path,
+                     window_ids=["ob47"], log=logged.append, budget=3)
+    assert out["deferred"] == [] and out["feeds"] == {"tsukuyomi/aspect-of-mangetsu": 20}
+    assert out["census_deferred"] == ["tsukuyomi/none"]
+    assert _none_count(tmp_path) == 10
+    assert any(line.startswith("::notice::no-aspect census: 1 of 1 gods deferred") for line in logged)
+    am.refresh(_census_fake(mangetsu_n=40, none_n=37), ["Tsukuyomi"], tmp_path,
+               window_ids=["ob47"], log=quiet)
+    assert _none_count(tmp_path) == 35
+
+
+def test_a_census_that_needs_no_request_is_never_deferred(tmp_path):
+    am.refresh(_census_fake(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"], log=lambda *_: None)
+    out = am.refresh(_census_fake(none_n=14), ["Tsukuyomi"], tmp_path, window_ids=["ob47"],
+                     log=lambda *_: None, budget=0)
+    assert out["census_deferred"] == [] and _none_count(tmp_path) == 12
+
+
+def test_a_god_with_no_aspect_is_stored_by_the_census_and_skipped_without_it(tmp_path):
+    """14 of 95 gods have no aspect. #129 stored nothing for them; the census
+    is about base-kit matches, and theirs are all base-kit."""
+    quiet = lambda *_: None
+    gods = {"tsukuyomi": {"aspects": [], "feeds": {"none": _feed(12, 0, None, 1000)}}}
+    am.refresh(FakeFeed(gods), ["Tsukuyomi"], tmp_path / "off", window_ids=["ob47"], log=quiet,
+               census=False)
+    assert not any((tmp_path / "off").rglob("*.jsonl"))
+    am.refresh(FakeFeed(gods), ["Tsukuyomi"], tmp_path / "on", window_ids=["ob47"], log=quiet)
+    assert _none_count(tmp_path / "on") == 10
+
+
+def test_with_the_census_off_the_no_aspect_feed_is_one_sampled_page(tmp_path):
+    """#129's behaviour, kept behind the switch: ten newest, and no claim that
+    the god's no-aspect matches are whole."""
+    am.refresh(_census_fake(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"], log=lambda *_: None,
+               census=False)
+    assert _none_count(tmp_path) == am.NONE_PAGES * am.PAGE_SIZE
+    assert "census_from" not in am.load_meta(tmp_path)
+
+
+def test_a_census_whose_gap_reaches_a_window_no_longer_served_restarts(tmp_path):
+    """The gap cannot be closed, so the claim starts over on the first page
+    rather than walking every served window whole or claiming a gap."""
+    old = _rec("2026-10-25T00:00:00.000Z", aspect=None)
+    am.save_json(tmp_path / am.META_FILE, {**copy.deepcopy(META),
+                                           "census_from": {"tsukuyomi": old["t"]}})
+    am.store_records(tmp_path, "tsukuyomi", [old], META)
+    fake = _census_fake()
+    fake.feed_windows = ["ob47"]                                    # ob46 has aged out
+    out = am.refresh(fake, ["Tsukuyomi"], tmp_path, window_ids=["ob47", "ob46"],
+                     log=lambda *_: None)
+    assert out["census_restarted"] == ["tsukuyomi"]
+    assert len(_none_urls(fake)) == 1
+    assert am.load_meta(tmp_path)["census_from"] == {"tsukuyomi": "2026-11-05T02:00:00.000Z"}
+
+
+FOUR = {"ob44": {"start": "2026-09-22T11:33:41.157Z", "end": "2026-10-06T10:55:52.910Z",
+                 "partial_from": "2026-09-24T23:09:08.323Z"},
+        "ob45": {"start": "2026-10-06T12:26:45.817Z", "end": "2026-10-20T10:57:38.887Z"},
+        **META["windows"]}
+
+
+def _four_window_store(root):
+    meta = {**copy.deepcopy(META), "windows": copy.deepcopy(FOUR),
+            "complete_from": "2026-09-24T23:09:08.323Z"}
+    recs = [_rec("2026-09-30T00:00:00.000Z"), _rec("2026-10-10T00:00:00.000Z"),
+            _rec("2026-10-25T00:00:00.000Z"), _rec("2026-11-04T00:00:00.000Z")]
+    am.store_records(root, "tsukuyomi", recs, meta)
+    am.save_json(root / am.META_FILE, meta)
+    am.save_json(root / am.AGGREGATE_FILE, {w: {"start": s["start"], "end": s["end"], "rows": []}
+                                            for w, s in FOUR.items()})
+
+
+def test_retention_keeps_the_current_patch_and_the_two_before_it():
+    """Jacob, issue 180: a rolling window of three patch windows."""
+    assert am.RETAINED_WINDOWS == 3
+    assert am.retention_drops({"windows": copy.deepcopy(FOUR)}) == ["ob44"]
+    assert am.retention_drops({"windows": copy.deepcopy(META["windows"])}) == []
+    five = {**FOUR, "ob48": {"start": "2026-11-17T11:30:00.000Z", "end": None}}
+    assert am.retention_drops({"windows": five}) == ["ob44", "ob45"]
+
+
+def test_a_new_patch_drops_the_oldest_window_and_nothing_claims_it_after(tmp_path):
+    _four_window_store(tmp_path)
+    logged = []
+    out = am.refresh(_census_fake(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"],
+                     log=logged.append)
+    assert out["dropped"] == {"ob44": 1}
+    assert not (tmp_path / "ob44").exists()
+    meta = am.load_meta(tmp_path)
+    assert set(meta["windows"]) == {"ob45", "ob46", "ob47"}
+    assert set(am.load_aggregate(tmp_path)) == {"ob45", "ob46", "ob47"}
+    assert meta["complete_from"] == FOUR["ob45"]["start"]       # the backfill floor moves up
+    assert set(am.load_god(tmp_path, "tsukuyomi")) == {"ob45", "ob46", "ob47"}
+    assert am.misfiled(tmp_path, meta) == []
+    assert any(line.startswith("::notice::aspect matches: retention dropped ob44 (1 matches)")
+               for line in logged)
+    again = am.refresh(_census_fake(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"],
+                       log=lambda *_: None)
+    assert again["dropped"] == {}
+
+
+def test_retention_moves_a_census_claim_up_to_the_oldest_window_kept(tmp_path):
+    _four_window_store(tmp_path)
+    meta, aggregate = am.load_meta(tmp_path), am.load_aggregate(tmp_path)
+    meta["census_from"] = {"a": "2026-09-30T00:00:00.000Z", "b": "2026-11-04T00:00:00.000Z"}
+    am.apply_retention(tmp_path, meta, aggregate, am.retention_drops(meta))
+    assert meta["census_from"] == {"a": FOUR["ob45"]["start"], "b": "2026-11-04T00:00:00.000Z"}
+
+
+def test_a_refused_run_drops_no_window(tmp_path):
+    _four_window_store(tmp_path)
+    before = {p: p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
+    with pytest.raises(am.FeedCollapse):
+        am.refresh(_fake(broken={("tsukuyomi", "aspect-of-mangetsu")}), ["Tsukuyomi"], tmp_path,
+                   window_ids=["ob47"], log=lambda *_: None)
+    assert {p: p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()} == before
+
+
+def test_retention_never_drops_a_window_the_run_walks(tmp_path, monkeypatch):
+    monkeypatch.setattr(am, "RETAINED_WINDOWS", 1)
+    with pytest.raises(am.FeedCollapse, match="retention would drop"):
+        am.refresh(_census_fake(), ["Tsukuyomi"], tmp_path, window_ids=["ob47", "ob46"],
+                   log=lambda *_: None)
+    assert not any(tmp_path.rglob("*.jsonl"))
 
 
 def test_a_walk_crosses_into_the_older_window_only_as_far_as_the_store():

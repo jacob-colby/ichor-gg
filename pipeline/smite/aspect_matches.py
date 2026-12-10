@@ -126,7 +126,8 @@ aspect list, and `complete_from`: the instant from which EVERY aspect feed is
 in the store whole. A window that starts before it is either absent from the
 registry or carries `partial_from` equal to it — the source's retention cut
 its start — and the note entry names it, so no window is silently short.
-`_aggregate.json` holds the split index's aspect / no-aspect rows per window.
+`census_from` is the same claim per god for the no-aspect feed (THE NO-ASPECT
+CENSUS). `_aggregate.json` holds the split index's aspect / no-aspect rows per window.
 Records are assigned to the newest window whose start is not after them, and
 none later than the newest window's end is stored (next section).
 
@@ -152,8 +153,9 @@ read the 09-08 window, at least 2h27m after ob44's first (11:33:41Z).
     for the next run. Nothing is lost: a held match is newer than every stored
     one, and each walk runs down to the newest stored match, so the next run
     fetches it again (inside retention; the walk's 800-page cap is ~76 days of
-    the busiest feed). The no-aspect SAMPLE's held matches are not fetched
-    again: the next run samples its own newest page. A newest window with no
+    the busiest feed). The no-aspect CENSUS is walked the same way, down to
+    its newest stored match, so its held matches come back too (THE NO-ASPECT
+    CENSUS; with the census off, the sample's are not fetched again). A newest window with no
     `end` vouches for nothing after its start. Refusing the run instead would
     lose the whole day to one match the index had not counted yet, and every
     day of a lag; the store would gain nothing by it.
@@ -222,14 +224,15 @@ On top of the ~100 the community refresh already sends:
   * the newest two windows' split index (start/end + aspect aggregates);
   * one `aspect=none` page per god, in the newest window: its
     `availableAspects`, the windows the feed serves (`buildLabPatches`), and
-    the 10 newest no-aspect matches as a SAMPLE — a contrast, not a census
-    (it is the 10 newest at the time of the run, so it leans to that time of
-    day);
+    the first page of the no-aspect census (until 2026-12-10 the 10 newest
+    no-aspect matches as a SAMPLE, which `NONE_CENSUS = False` restores);
   * every aspect feed walked back to the newest match already stored, or, for
     a feed with nothing stored, to the start of the newest window, through
     each window the feed still serves. A missed day costs nothing while its
     window is served: the next run walks further back. So does a held-back
-    match (A PATCH BOUNDARY above).
+    match (A PATCH BOUNDARY above);
+  * then, on what is left of the budget, every god's no-aspect feed walked
+    back to its newest census match (THE NO-ASPECT CENSUS).
 
 A RUN'S BUDGET (`MAX_REQUESTS_PER_RUN`, 2026-12-10). The 11-22 -> 12-10 gap
 is ~18 days of a population 2.2x the old one: the split index counts 29,675
@@ -244,6 +247,75 @@ and none is starved. The catch-up takes a few nights; a deferral is not a
 refusal and does not turn the run red. The one way it loses data is a feed
 still deferred when its window ages out of `buildLabPatches` (a new patch
 opens): keep the budget well above a day's volume.
+
+THE NO-ASPECT CENSUS (`NONE_CENSUS`, `meta["census_from"]`; 2026-12-10,
+lever 1 of docs/accuracy-levers-2026-11-11.md, ported from #158). Until
+2026-12-10 the no-aspect feed was stored as a SAMPLE, the ten newest matches
+per god per run, so the store was mostly aspect players and a god with no
+aspect (14 of 95) had no file at all. The builds this repo ships are
+base-kit builds, and the one question the store can answer that nothing else
+here can — does a match holding more of a build win more (`build_outcomes`) —
+needs base-kit matches whole. So every god's no-aspect feed is walked like an
+aspect feed.
+  * `census_from[slug]` is the instant from which ALL of that god's
+    no-aspect matches are stored. The stored samples below it have gaps, so
+    the walk floors on the newest stored no-aspect match AT OR AFTER it, and
+    a god without one STARTS: it walks from the top of the feed down to the
+    first match the run may file (`known_extent`), reusing the first page
+    every run fetches anyway, and claims from the oldest match it keeps.
+    #158's OB47 backfill, from the tRPC feed, never reached main, and the
+    source no longer serves OB47, so the census starts now rather than
+    backfilling: a backfill of OB49 alone would be ~7,000 requests
+    (REASONED: ~108k no-aspect matches a window at the widened population).
+  * WHY A START WALKS TO THE HOLD-BACK LINE, measured on the first live run
+    (2026-12-10, budget 400): OB49's `end` read 01:22:44Z, hours behind the
+    feed, and 831 of the 950 first-page matches were later than it; a start
+    on page one alone claimed nothing for 67 of 95 gods, and would have
+    claimed nothing on every run for any god busier than the index's lag.
+    A second run with the fix, on the 14 gods with no aspect (budget 150):
+    40 requests, 12 censuses started (24 requests past the first pages), 2
+    walked to their floor, 370 matches fetched, 299 of them still held (the
+    index's `end` had not moved), 67 stored.
+  * THE ORDER: AFTER EVERY ASPECT FEED. Aspect feeds feed a shipped entry
+    (`community_aspects`, the god page) and were 18 days behind on
+    2026-12-10; the census feeds a diagnostic. Starts first (most are one
+    free page), then the furthest-behind. A census is walked whole or not at
+    all, and a deferred one stores nothing, not even its first page: that
+    would leave a gap below the newest census match. It is a `::notice::`,
+    not the aspect feeds' `::warning::`, because it is expected while the
+    aspect feeds catch up.
+  * A RESTART: a census whose newest match lies before the oldest window the
+    source still serves cannot close its gap, so it starts over and
+    `census_from` moves up; the matches below stay stored and unclaimed.
+  * WHAT IT COSTS, REASONED, not yet measured over a day: at the 2026-12
+    population, ~7,700 feed no-aspect matches a day (2.2x #158's measured
+    3,300), so ~770 requests and ~32 minutes a day at `MIN_INTERVAL`, plus
+    re-fetching what the index's lag holds back. With the aspect feeds'
+    ~300-400 and the ~97 first pages and indexes, a steady day is near the
+    1,400 budget. If it does not fit, the census defers and restarts; it
+    never pushes an aspect feed out. `NONE_CENSUS = False` restores the
+    sample.
+  * Nothing in the notes reads it: `community_aspects` reads aspect records
+    and the aggregate, never a no-aspect record.
+
+RETENTION (`RETAINED_WINDOWS`, `retention_drops`, `apply_retention`; Jacob,
+issue 180, 2026-11-27: "a rolling window, keeping the current patch window
+plus the two before it, and dropping the oldest window when a new patch
+lands"). A run that registers a fourth window drops the oldest: its files, its
+registry entry and its aggregate rows, and moves `complete_from` and every
+`census_from` up to the oldest window kept, so nothing claims an instant the
+store no longer holds. It happens at write time, after every page validated,
+so a refused run drops nothing; and never to a window the run walks. git
+history keeps what is dropped; the source does not (THE 2026-12 SOURCE).
+  * THE FIRST DROP, on a local run 2026-12-10 (the first to register OB49):
+    OB44 9,336, OB45 11,912, OB46 10,713 matches. Shown `community_aspects`
+    entries went 80 -> 75 of ~90: lost Amaterasu, Chronos, Cupid, Da Ji and
+    Horus, which pooled back past OB47 (the reach-back measured 2026-11-09
+    under THE BUILD-NOTE ENTRY); gained Hercules on OB49's matches; Tsukuyomi
+    stays shown on 52 matches. That run deferred 62 of 90 aspect feeds, so
+    some of the five may return as OB48 and OB49 fill.
+  * WHY IT ALSO BOUNDS THE CENSUS: the census is ~5x the aspect records a
+    day, so without it the store's git cost grows without end.
 
 ALL OR NOTHING (`FeedCollapse`). Every page is validated before anything is
 written — the feed's shape, every record's hard fields, that the god, aspect
@@ -339,11 +411,11 @@ THE BUILD-NOTE ENTRY (`community_aspects:` in each Conquest note), per aspect:
     (last closed OB46, changed in OB47, both #129 reads), and Cupid, Horus
     and Jormungandr (pooled).
   * THE RULE DEPENDS ON WHAT THE STORE RETAINS. The walk has no depth limit
-    of its own: it reaches as far back as the store holds, so a retention
-    policy (undecided, Jacob's call) is also its reach-back limit. Dropping
-    OB44 today hides Da Ji and Horus; dropping OB45 too hides 8 of the 13,
-    Tsukuyomi among them. Kept forever, a thin aspect pools as many patches
-    as it needs (Geb would need about five).
+    of its own: it reaches as far back as the store holds, so the retention
+    policy is also its reach-back limit. Measured 2026-11-09: dropping OB44
+    hides Da Ji and Horus; dropping OB45 too hides 8 of the 13, Tsukuyomi
+    among them. Since 2026-12-10 the store keeps three windows (RETENTION),
+    so a pool reaches back two patches at most.
   * `MIN_MATCHES` IS `tierlist.MIN_MATCHES` (30), imported, not restated — the
     repo's existing floor below which "the interval is so wide the god is
     better described as unmeasured". The entry's claims are binomial shares
@@ -419,8 +491,16 @@ GOD_PAGE_URL = "https://smitebrain.com/gods/{slug}/"
 #: narrower bands are recoverable from `rank` (Master+ is rank >= 4400).
 DIVISION = "obsidian"
 PAGE_SIZE = 10
-#: No-aspect pages per god per run — the contrast sample, deliberately capped.
+#: No-aspect pages per god per run when the census is off — the contrast
+#: sample #129 stored, deliberately capped.
 NONE_PAGES = 1
+#: Walk every god's no-aspect feed whole, like an aspect feed, AFTER every
+#: aspect feed (THE NO-ASPECT CENSUS). `meta["census_from"][slug]` is the
+#: instant from which that god's no-aspect matches are all in the store.
+NONE_CENSUS = True
+#: Windows the store keeps: the current patch and the two before it; the
+#: oldest is dropped when a new patch lands (RETENTION; Jacob, issue 180).
+RETAINED_WINDOWS = 3
 #: The newest two windows get their split index refreshed each run: the
 #: current one is still growing, and the one before is what the fallback reads.
 WINDOWS_REFRESHED = 2
@@ -790,21 +870,38 @@ def parse_page(text: str, god_name: str, slug: str, aspect, window: str, cursor=
             "feed_windows": feed_windows}
 
 
-def walk_feed(fetch, slug, god_name, aspect, floor, windows):
-    """Every record of one aspect feed newer than `floor` (plus the page that
-    crosses it — the merge dedupes). `windows` are the windows to walk, newest
-    first: the 2026-12 cursor is scoped to ONE window, so a walk whose floor
-    lies in an older window walks the newer one to its end and goes on into
-    the next. A window ends where the source says it is exhausted."""
+def first_page_reaches(page: dict, floor, windows: list) -> bool:
+    """Whether a feed's first page of `windows[0]`, already fetched, is the
+    whole walk down to `floor`: it crosses the floor, or it ends the only
+    window to walk. Such a walk costs no request (`walk_feed`'s `first`)."""
+    records = page["records"]
+    if floor and records and records[-1]["t"] <= floor:
+        return True
+    return len(windows) == 1 and (page["exhausted"] or not page["next_cursor"])
+
+
+def walk_feed(fetch, slug, god_name, aspect, floor, windows, first=None):
+    """Every record of one feed newer than `floor` (plus the page that crosses
+    it — the merge dedupes). `aspect` is `{name, value}`, or None for the
+    no-aspect feed (THE NO-ASPECT CENSUS). `windows` are the windows to walk,
+    newest first: the 2026-12 cursor is scoped to ONE window, so a walk whose
+    floor lies in an older window walks the newer one to its end and goes on
+    into the next. A window ends where the source says it is exhausted.
+    `first` is `windows[0]`'s first page, parsed, when the caller already
+    fetched it; it is used in place of fetching it again."""
+    value = aspect["value"] if aspect else "none"
     out, seen = [], set()
-    for window in windows:
+    for i, window in enumerate(windows):
         cursor = None
-        for _ in range(MAX_PAGES_PER_FEED):
-            page = parse_page(fetch(feed_url(slug, aspect["value"], window, cursor)),
-                              god_name, slug, aspect, window, cursor)
+        for n in range(MAX_PAGES_PER_FEED):
+            if i == 0 and n == 0 and first is not None:
+                page = first
+            else:
+                page = parse_page(fetch(feed_url(slug, value, window, cursor)),
+                                  god_name, slug, aspect, window, cursor)
             records = page["records"]
             if any(r["m"] in seen for r in records):
-                raise FeedCollapse(f"{god_name} {aspect['value']} {window}: a page repeated a "
+                raise FeedCollapse(f"{god_name} {value} {window}: a page repeated a "
                                    "match — the cursor did not move")
             seen.update(r["m"] for r in records)
             out.extend(records)
@@ -814,7 +911,7 @@ def walk_feed(fetch, slug, god_name, aspect, floor, windows):
                 break
             cursor = page["next_cursor"]
         else:
-            raise FeedCollapse(f"{god_name} {aspect['value']} {window}: {MAX_PAGES_PER_FEED} "
+            raise FeedCollapse(f"{god_name} {value} {window}: {MAX_PAGES_PER_FEED} "
                                "pages without reaching the stored data or the end of the window")
     return out
 
@@ -939,6 +1036,41 @@ def apply_refile(root: Path, plan: dict) -> int:
     return sum(sum(c.values()) for c in plan["moves"].values())
 
 
+def retention_drops(meta: dict, keep: int = None) -> list:
+    """The windows RETENTION drops: every registered window older than the
+    newest `keep` (`RETAINED_WINDOWS`), oldest first. Empty until a patch
+    beyond `keep` lands."""
+    keep = RETAINED_WINDOWS if keep is None else keep
+    return ordered_windows(meta)[keep:][::-1]
+
+
+def apply_retention(root: Path, meta: dict, aggregate: dict, drop: list) -> dict:
+    """Drop `drop`'s store files, registry entries and aggregate rows, and
+    move `complete_from` and every `census_from` up to the oldest window kept,
+    so neither claims an instant the store no longer holds. Returns `{window:
+    records dropped}`."""
+    dropped = {}
+    for w in drop:
+        n = 0
+        for path in sorted((root / w).glob("*.jsonl")):
+            n += sum(1 for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
+            path.unlink()
+        if (root / w).is_dir() and not any((root / w).iterdir()):
+            (root / w).rmdir()
+        meta["windows"].pop(w, None)
+        aggregate.pop(w, None)
+        dropped[w] = n
+    kept = ordered_windows(meta)
+    if drop and kept:
+        oldest = meta["windows"][kept[-1]]["start"]
+        if meta.get("complete_from") and meta["complete_from"] < oldest:
+            meta["complete_from"] = oldest
+        for slug, since in (meta.get("census_from") or {}).items():
+            if since < oldest:
+                meta["census_from"][slug] = oldest
+    return dropped
+
+
 # -- store ---------------------------------------------------------------------
 
 def _read_json(path: Path, default):
@@ -1020,8 +1152,9 @@ def conquest_gods(builds_root: Path = BUILDS_ROOT) -> list:
 
 
 def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=print,
-            today=None, budget=MAX_REQUESTS_PER_RUN) -> dict:
+            today=None, budget=MAX_REQUESTS_PER_RUN, census=None) -> dict:
     """Fetch, validate, and only then write. See the module docstring."""
+    census = NONE_CENSUS if census is None else census
     calls = [0]
     raw_fetch = fetch
 
@@ -1054,9 +1187,11 @@ def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=pri
     newest_start = meta["windows"][ordered_windows(meta)[0]]["start"]
     extent = known_extent(meta)
 
-    # The no-aspect page of the newest window, per god: the sample, the god's
-    # aspect list, and (in its layout node) the windows the feed serves.
-    got, jobs, empty_none_pages, feed_windows = {}, [], 0, None
+    # The no-aspect page of the newest window, per god: the god's aspect list,
+    # the windows the feed serves (its layout node), and the census's first
+    # page (THE NO-ASPECT CENSUS) or, with the census off, the sample.
+    census_from = dict(meta.get("census_from") or {})
+    got, jobs, census_jobs, empty_none_pages, feed_windows = {}, [], [], 0, None
     for god in gods:
         slug = god_slug(god)
         page = parse_page(fetch(feed_url(slug, "none", window_ids[0])), god, slug, None,
@@ -1071,10 +1206,16 @@ def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=pri
         if not page["records"]:
             empty_none_pages += 1
         meta["aspects"][slug] = page["available"]
-        if not page["available"]:
+        if not page["available"] and not census:
             continue
-        got[slug] = list(page["records"][: NONE_PAGES * PAGE_SIZE])
         stored = [r for recs in load_god(root, slug).values() for r in recs]
+        got[slug] = []
+        if census:
+            since = census_from.get(slug)
+            mine = [r["t"] for r in stored if r["aspect"] is None and since and r["t"] >= since]
+            census_jobs.append((max(mine) if mine else None, slug, god, page))
+        else:
+            got[slug] = list(page["records"][: NONE_PAGES * PAGE_SIZE])
         for aspect in page["available"]:
             mine = [r["t"] for r in stored if r["aspect"] == aspect["value"]]
             jobs.append((max(mine) if mine else newest_start, slug, god, aspect))
@@ -1084,6 +1225,10 @@ def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=pri
     if gods and not walk_windows:
         raise FeedCollapse(f"the feed serves {feed_windows}, none of the windows read "
                            f"({window_ids})")
+    drop = retention_drops(meta)
+    if set(drop) & set(walk_windows):
+        raise FeedCollapse(f"retention would drop {sorted(set(drop) & set(walk_windows))}, "
+                           "a window this run walks")
 
     # A RUN'S BUDGET: each aspect feed is walked whole or not at all, the
     # furthest-behind first, so a deferred feed is first in line next run.
@@ -1095,11 +1240,54 @@ def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=pri
         fresh = walk_feed(fetch, slug, god, aspect, floor, walk_windows)
         got[slug].extend(fresh)
         summary[f"{slug}/{aspect['value']}"] = len(fresh)
+
+    # THE NO-ASPECT CENSUS, on what the aspect feeds left of the budget. A
+    # god's census starts at the top of the feed and walks down to the first
+    # match the run may file (the first page already fetched is reused, so a
+    # quiet god's start costs nothing), and restarts that way when its gap
+    # reaches back into a window the source no longer serves; otherwise it
+    # walks whole down to the newest census match. Whole or not at all, starts
+    # first, then the furthest-behind.
+    census_summary, census_deferred, started, restarted = {}, [], {}, []
+    first_walked = bool(walk_windows) and walk_windows[0] == window_ids[0]
+    oldest_served = meta["windows"][walk_windows[-1]]["start"] if walk_windows else None
+    for floor, slug, god, page in sorted(census_jobs, key=lambda j: (j[0] is not None,
+                                                                     j[0] or "", j[1])):
+        if floor is not None and floor < oldest_served:
+            restarted.append(slug)
+            floor = None
+        # A start walks down to the hold-back line (`extent`): a start whose
+        # matches were all held would claim nothing, run after run, for a
+        # god busier than the index's lag (2026-12-10: 67 of 95 gods).
+        target = extent if floor is None else floor
+        if floor is None and not first_walked:
+            started[slug] = []
+            continue
+        if calls[0] >= budget and not (first_walked
+                                       and first_page_reaches(page, target, walk_windows)):
+            census_deferred.append(f"{slug}/none")
+            if floor is None:
+                census_from.pop(slug, None)      # a restart: the old claim has a gap
+            continue
+        fresh = walk_feed(fetch, slug, god, None, target, walk_windows,
+                          first=page if first_walked else None)
+        if floor is None:
+            started[slug] = fresh
+        got[slug].extend(fresh)
+        census_summary[f"{slug}/none"] = len(fresh)
+
     pending, held = {}, 0
     for slug, records in got.items():
         kept = [r for r in records if r["t"] <= extent]
         held += len(records) - len(kept)
         pending[slug] = kept
+    for slug, fresh in started.items():
+        # From the oldest match kept on, every no-aspect match of this god up
+        # to the hold-back line is stored: the walk is the feed's newest, whole.
+        census_from.pop(slug, None)
+        kept = [r["t"] for r in fresh if r["t"] <= extent]
+        if kept:
+            census_from[slug] = min(kept)
 
     moved = apply_refile(root, refile)
     for (frm, to), kinds in sorted(refile["moves"].items()):
@@ -1117,6 +1305,9 @@ def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=pri
     for slug, records in pending.items():
         for w, n in store_records(root, slug, records, meta).items():
             added[w] = added.get(w, 0) + n
+    if census:
+        meta["census_from"] = census_from
+    dropped = apply_retention(root, meta, aggregate, drop)
     save_json(root / META_FILE, meta)
     save_json(root / AGGREGATE_FILE, aggregate)
     log(f"  aspect matches: {sum(added.values())} new across {len(pending)} gods "
@@ -1126,13 +1317,29 @@ def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=pri
     log(f"  aspect feed: walked {len(summary)} of {len(jobs)} aspect feeds over "
         f"{', '.join(walk_windows) or 'no window'} (the source serves {feed_windows}); "
         f"{calls[0]} requests")
+    if census:
+        log(f"  no-aspect census: {len(census_summary)} of {len(census_jobs)} gods, "
+            f"{sum(census_summary.values())} matches fetched; {len(started)} started (walked from the top "
+            f"to the hold-back line)" + (f" ({len(restarted)} restarted: their gap reached a window no "
+                             f"longer served)" if restarted else ""))
     if deferred:
         log(f"::warning::aspect feed: {len(deferred)} of {len(jobs)} aspect feeds deferred to "
             f"the next run — this run reached its {budget}-request budget. Nothing is lost "
             f"while a deferred feed's window is still served ({', '.join(walk_windows)}); "
             f"the furthest-behind are walked first next run. First deferred: {deferred[0]}")
+    if census_deferred:
+        log(f"::notice::no-aspect census: {len(census_deferred)} of {len(census_jobs)} gods "
+            f"deferred to the next run — the aspect feeds go first and took the budget. A "
+            f"deferred census loses nothing while its window is served, and restarts if it "
+            f"is not. First deferred: {census_deferred[0]}")
+    if dropped:
+        log("::notice::aspect matches: retention dropped "
+            + ", ".join(f"{w} ({n} matches)" for w, n in dropped.items())
+            + f"; the store keeps {', '.join(ordered_windows(meta))} (RETENTION)")
     return {"added": added, "feeds": summary, "held": held, "refiled": moved,
-            "deferred": deferred, "requests": calls[0]}
+            "deferred": deferred, "requests": calls[0], "census": census_summary,
+            "census_deferred": census_deferred, "census_restarted": restarted,
+            "dropped": dropped}
 
 
 # -- the build-note entry ------------------------------------------------------
