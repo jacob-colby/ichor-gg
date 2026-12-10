@@ -81,7 +81,43 @@ describe("verdictSentence", () => {
   it("says the aspect isn't simulated when the community plays one", () => {
     const v = verdictSentence(input(file({ verdict: "aspect not simulated" })));
     expect(v.kind).toBe("withheld");
-    expect(verdictText(v)).toMatch(/Most Ra players run Aspect of Thermotherapy.*can't simulate that aspect/);
+    expect(verdictText(v)).toMatch(/4% of Ra players run Aspect of Thermotherapy.*can't simulate that aspect/);
+  });
+
+  it("names the unpriced items under a withheld call, by side, most gold first", () => {
+    const u = (item: string, gold: number, status: "not simulated" | "partial" = "not simulated") =>
+      ({ item, gold, status, missing: "" });
+    const v = verdictSentence(input(file({
+      verdict: "not enough simulated",
+      coverage: { ichor: 0.79, community: 0.6, gap: 0.19, ok: false, reason: "x",
+        unpriced: { ichor: [u("Toxic Blade", 2600, "partial"), u("Tekko-Kagi", 2400)],
+          community: [u("Stampede", 2700), u("Circe's Hexstone", 2500), u("Tekko-Kagi", 2400)] } },
+    })));
+    expect(v.kind).toBe("withheld");
+    expect(v.tail).toBe("The community's Stampede and Circe's Hexstone aren't simulated yet; "
+      + "Ichor's Toxic Blade is only partly simulated; both builds' Tekko-Kagi isn't simulated yet.");
+  });
+
+  it("states an item per side when its status differs between the sixes", () => {
+    const v = verdictSentence(input(file({
+      verdict: "not enough simulated",
+      coverage: { ichor: 0.8, community: 0.6, gap: 0.2, ok: false, reason: "x",
+        unpriced: { ichor: [{ item: "Toxic Blade", gold: 2600, status: "partial", missing: "" }],
+          community: [{ item: "Toxic Blade", gold: 2600, status: "not simulated", missing: "" }] } },
+    })));
+    expect(v.tail).toBe("The community's Toxic Blade isn't simulated yet; Ichor's Toxic Blade is only partly simulated.");
+  });
+
+  it("keeps the old withheld sentence for a file with no unpriced list", () => {
+    const v = verdictSentence(input(file({
+      verdict: "not enough simulated", coverage: { ichor: 0.5, community: 1, gap: 0.5, ok: false, reason: "x" } })));
+    expect(v.tail).toBeUndefined();
+  });
+
+  it("gives the aspect's share of games when the community plays one", () => {
+    const v = verdictSentence(input(file({ verdict: "aspect not simulated",
+      kit: { kit: "Aspect of Heartbreak", aspect: "Aspect of Heartbreak", pick_rate: 0.79, win_rate: 0.5, simulated: false } })));
+    expect(verdictText(v)).toMatch(/^79% of Ra players run Aspect of Heartbreak, and/);
   });
 
   it("does not quote a file that measured a different six", () => {
