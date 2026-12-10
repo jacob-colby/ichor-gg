@@ -20,8 +20,8 @@ builds:
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -39,19 +39,19 @@ builds:
       fit: 0.65
     Magi's Cloak:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.59
     Freya's Tears:
       total: 0.55
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.49
     Mantle Of Discord:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -63,7 +63,7 @@ builds:
       fit: 0.8
     Erosion:
       total: 0.53
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -183,8 +183,8 @@ builds:
       pick: 0.0
       fit: 0.63
     Magi's Cloak:
-      total: 0.53
-      efficiency: 0.53
+      total: 0.52
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -195,8 +195,8 @@ builds:
       pick: 0.0
       fit: 0.77
     Hussar's Wings:
-      total: 0.56
-      efficiency: 0.39
+      total: 0.57
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -208,7 +208,7 @@ builds:
       fit: 0.83
     Erosion:
       total: 0.52
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -228,8 +228,8 @@ builds:
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -316,7 +316,7 @@ builds:
       fit: 0.49
     Magi's Cloak:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -360,8 +360,8 @@ builds:
   - Lotus Sickle
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -387,20 +387,20 @@ builds:
       pick: 0.0
       fit: 0.38
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.46
     Shield of the Phoenix:
-      total: 0.65
+      total: 0.66
       efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.74
     Freya's Tears:
       total: 0.56
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -448,7 +448,7 @@ builds:
       fit: 0.68
     Toxic Blade:
       total: 0.59
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -466,7 +466,7 @@ builds:
       fit: 0.51
     Tyrfing:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -514,7 +514,7 @@ builds:
       fit: 0.62
     Toxic Blade:
       total: 0.58
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -532,7 +532,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -561,8 +561,8 @@ builds:
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -580,19 +580,19 @@ builds:
       fit: 0.65
     Magi's Cloak:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.59
     Freya's Tears:
       total: 0.55
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.49
     Mantle Of Discord:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -604,7 +604,7 @@ builds:
       fit: 0.8
     Erosion:
       total: 0.53
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -627,8 +627,8 @@ builds:
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -646,25 +646,25 @@ builds:
       fit: 0.65
     Magi's Cloak:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.59
     Shell of Rebuke:
       total: 0.4
-      efficiency: 0.41
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.39
     Freya's Tears:
       total: 0.55
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.49
     Mantle Of Discord:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.59

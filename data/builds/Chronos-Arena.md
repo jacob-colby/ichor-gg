@@ -189,7 +189,7 @@ builds:
       pick: 0.0
       fit: 0.56
     Obsidian Shard:
-      total: 0.52
+      total: 0.51
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -224,8 +224,8 @@ builds:
   - Amanita Charm
   - Soul Gem
   flex_slots:
-  - Magi's Cloak
   - Mantle Of Discord
+  - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -250,13 +250,13 @@ builds:
       fit: 0.49
     Magi's Cloak:
       total: 0.48
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.44
     Mantle Of Discord:
       total: 0.48
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -459,7 +459,7 @@ builds:
       pick: 0.0
       fit: 0.45
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -526,7 +526,7 @@ builds:
       fit: 0.59
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -573,7 +573,7 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
+      total: 0.58
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -592,7 +592,7 @@ builds:
       fit: 0.47
     Tyrfing:
       total: 0.62
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -730,7 +730,7 @@ builds:
       fit: 0.69
     Eros' Bow:
       total: 0.64
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -791,7 +791,7 @@ builds:
       fit: 0.75
     Eros' Bow:
       total: 0.61
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -803,7 +803,7 @@ builds:
       fit: 1.0
     Triton's Conch:
       total: 0.59
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -813,15 +813,15 @@ builds:
 - source: suggested
   archetype: burst
   slot_order:
-  - Book of Thoth
   - Spear of Desolation
   - Rod of Tahuti
   - Lotus Sickle
   - Eros' Bow
   - Soul Gem
+  - Triton's Conch
   flex_slots:
+  - Triton's Conch
   - Spear of Desolation
-  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -838,12 +838,6 @@ builds:
   rationale: Ability / burst skew (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Book of Thoth:
-      total: 0.31
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.14
     Spear of Desolation:
       total: 0.55
       efficiency: 0.6
@@ -864,7 +858,7 @@ builds:
       fit: 0.68
     Eros' Bow:
       total: 0.59
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -874,6 +868,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+    Triton's Conch:
+      total: 0.55
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
   starter: *id001
   relic: *id002
   aspect: Aspect of Relativity
@@ -913,7 +913,7 @@ builds:
       fit: 0.61
     Eros' Bow:
       total: 0.62
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -924,8 +924,8 @@ builds:
       pick: 0.0
       fit: 0.99
     Erosion:
-      total: 0.6
-      efficiency: 0.51
+      total: 0.61
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -997,8 +997,8 @@ builds:
       pick: 0.0
       fit: 0.63
     Eros' Bow:
-      total: 0.59
-      efficiency: 0.5
+      total: 0.6
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -1040,7 +1040,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Nimble Ring:
-      total: 0.47
+      total: 0.48
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -1065,7 +1065,7 @@ builds:
       fit: 0.61
     Eros' Bow:
       total: 0.59
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -1132,7 +1132,7 @@ builds:
       fit: 0.79
     Eros' Bow:
       total: 0.58
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -1187,7 +1187,7 @@ builds:
       fit: 0.57
     Tyrfing:
       total: 0.58
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -1204,8 +1204,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Triton's Conch:
-      total: 0.59
-      efficiency: 0.45
+      total: 0.6
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -1248,7 +1248,7 @@ builds:
       fit: 0.66
     Toxic Blade:
       total: 0.6
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -1266,7 +1266,7 @@ builds:
       fit: 0.69
     Eros' Bow:
       total: 0.62
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -1333,7 +1333,7 @@ builds:
       fit: 0.69
     Eros' Bow:
       total: 0.64
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.78

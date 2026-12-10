@@ -13,7 +13,7 @@ builds:
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Mantle Of Discord
+  - Magi's Cloak
   - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
@@ -39,19 +39,19 @@ builds:
       fit: 0.67
     Magi's Cloak:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
     Freya's Tears:
       total: 0.58
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.56
     Mantle Of Discord:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -63,7 +63,7 @@ builds:
       fit: 0.82
     Erosion:
       total: 0.54
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -86,18 +86,18 @@ builds:
   archetype: bruiser
   slot_order:
   - Kinetic Cuirass
-  - Magi's Cloak
   - Freya's Tears
+  - Hussar's Wings
   - Amanita Charm
   - Erosion
   - Soul Gem
   flex_slots:
+  - Freya's Tears
   - Erosion
-  - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -116,18 +116,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.65
-    Magi's Cloak:
-      total: 0.53
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
     Freya's Tears:
       total: 0.55
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.5
+    Hussar's Wings:
+      total: 0.58
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.75
     Amanita Charm:
       total: 0.77
       efficiency: 0.68
@@ -135,8 +135,8 @@ builds:
       pick: 0.0
       fit: 0.85
     Erosion:
-      total: 0.53
-      efficiency: 0.51
+      total: 0.54
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -243,14 +243,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.44
     Magi's Cloak:
       total: 0.48
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -261,14 +261,14 @@ builds:
       pick: 0.0
       fit: 0.32
     Bragi's Harp:
-      total: 0.47
+      total: 0.46
       efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.46
     Eros' Bow:
       total: 0.43
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.36
@@ -294,8 +294,8 @@ builds:
   - Breastplate of Valor
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -334,7 +334,7 @@ builds:
       fit: 0.67
     Freya's Tears:
       total: 0.6
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -351,17 +351,17 @@ builds:
   slot_order:
   - Golden Blade
   - Toxic Blade
+  - Berserker's Shield
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - Shield Splitter
   - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
-  - Shield Splitter
+  - Jotunn's Revenge
+  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -382,10 +382,16 @@ builds:
       fit: 0.6
     Toxic Blade:
       total: 0.55
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.64
+    Berserker's Shield:
+      total: 0.52
+      efficiency: 0.72
+      win: 0.5
+      pick: 0.0
+      fit: 0.31
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.65
@@ -398,12 +404,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.46
-    Shield Splitter:
-      total: 0.52
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.45
     Soul Gem:
       total: 0.65
       efficiency: 0.58
@@ -454,12 +454,12 @@ builds:
       fit: 0.48
     Magi's Cloak:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.47
     Shield Splitter:
-      total: 0.51
+      total: 0.5
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -488,7 +488,7 @@ builds:
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Mantle Of Discord
+  - Magi's Cloak
   - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
@@ -514,19 +514,19 @@ builds:
       fit: 0.67
     Magi's Cloak:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
     Freya's Tears:
       total: 0.58
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.56
     Mantle Of Discord:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -538,7 +538,7 @@ builds:
       fit: 0.82
     Erosion:
       total: 0.54
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.57

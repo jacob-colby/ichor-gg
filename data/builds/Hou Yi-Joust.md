@@ -39,13 +39,13 @@ builds:
       fit: 0.67
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -56,8 +56,8 @@ builds:
       pick: 0.0
       fit: 0.81
     Demon Blade:
-      total: 0.55
-      efficiency: 0.36
+      total: 0.57
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -183,26 +183,26 @@ builds:
       pick: 0.0
       fit: 0.64
     Rage:
-      total: 0.48
-      efficiency: 0.46
+      total: 0.49
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.49
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.64
     Death Metal:
-      total: 0.59
-      efficiency: 0.63
+      total: 0.58
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.55
     Demon Blade:
-      total: 0.56
-      efficiency: 0.36
+      total: 0.57
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -249,11 +249,11 @@ builds:
       pick: 0.0
       fit: 0.51
     Toxic Blade:
-      total: 0.55
-      efficiency: 0.46
+      total: 0.56
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.64
+      fit: 0.65
     Berserker's Shield:
       total: 0.57
       efficiency: 0.72
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -322,7 +322,7 @@ builds:
       fit: 0.47
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -349,15 +349,15 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
+  - Golden Blade
   - Toxic Blade
   - Tyrfing
   - Death Metal
-  - Qin's Blade
   - Riptalon
   - Soul Gem
   flex_slots:
   - Death Metal
-  - Qin's Blade
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -374,30 +374,30 @@ builds:
   rationale: Basic-attack DPS skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Golden Blade:
+      total: 0.51
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
     Toxic Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.69
+      fit: 0.7
     Tyrfing:
       total: 0.6
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.67
     Death Metal:
-      total: 0.52
-      efficiency: 0.63
+      total: 0.51
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.41
-    Qin's Blade:
-      total: 0.51
-      efficiency: 0.39
-      win: 0.5
-      pick: 0.0
-      fit: 0.63
     Riptalon:
       total: 0.63
       efficiency: 0.45
@@ -422,8 +422,8 @@ builds:
   - Spear of Desolation
   - Soul Gem
   flex_slots:
-  - Death Metal
   - Tyrfing
+  - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -448,7 +448,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -460,7 +460,7 @@ builds:
       fit: 0.5
     Death Metal:
       total: 0.5
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.38
@@ -507,14 +507,14 @@ builds:
     Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.52
+      total: 0.53
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.61
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -577,16 +577,16 @@ builds:
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.64
+      fit: 0.65
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Death Metal:
       total: 0.59
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -646,13 +646,13 @@ builds:
       fit: 0.67
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -663,8 +663,8 @@ builds:
       pick: 0.0
       fit: 0.81
     Demon Blade:
-      total: 0.55
-      efficiency: 0.36
+      total: 0.57
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.74

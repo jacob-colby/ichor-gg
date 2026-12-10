@@ -206,13 +206,13 @@ builds:
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Rod of Tahuti, Breastplate of Valor, Amanita Charm, Kinetic Cuirass,
     Gluttonous Grimoire, Jotunn''s Revenge, Soul Gem, Berserker''s Shield, Shield
-    Splitter, Spear of Desolation, The Reaper, Shield of the Phoenix, Draconic Scale,
-    Runeforged Hammer, Oni Hunter''s Garb, Blood-Bound Book, Helm of Radiance, Obsidian
-    Shard, Hydra''s Lament, Helm of Darkness, Death Metal, Erosion, Eye of Providence,
-    Spear of the Magus, The Crusher, Ancient Signet, Midgardian Mail, Shifter''s Shield,
-    Screeching Gargoyle, Heartseeker, Stone of Binding, Polynomicon, Dreamer''s Idol,
-    Chronos'' Pendant, Leviathan''s Hide, Magi''s Cloak, Mantle Of Discord, Hide of
-    the Nemean Lion, Jade Scepter.'
+    Splitter, Spear of Desolation, The Reaper, Shield of the Phoenix, Runeforged Hammer,
+    Draconic Scale, Oni Hunter''s Garb, Blood-Bound Book, Helm of Radiance, Hydra''s
+    Lament, Obsidian Shard, Erosion, Helm of Darkness, Eye of Providence, Death Metal,
+    The Crusher, Ancient Signet, Spear of the Magus, Midgardian Mail, Shifter''s Shield,
+    Heartseeker, Screeching Gargoyle, Leviathan''s Hide, Stone of Binding, Phoenix
+    Feather, Polynomicon, Chronos'' Pendant, Dreamer''s Idol, Hide of the Nemean Lion,
+    Jade Scepter, Mantle Of Discord.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -239,8 +239,8 @@ builds:
       pick: 0.0
       fit: 0.51
     Freya's Tears:
-      total: 0.57
-      efficiency: 0.61
+      total: 0.56
+      efficiency: 0.6
       win: 0.63
       pick: 0.27
       fit: 0.37
@@ -296,11 +296,11 @@ builds:
     of Tahuti, Breastplate of Valor, Jotunn''s Revenge, Amanita Charm, Soul Gem, Gluttonous
     Grimoire, Kinetic Cuirass, Spear of Desolation, Shield Splitter, Berserker''s
     Shield, Hydra''s Lament, The Reaper, Ancient Signet, Oni Hunter''s Garb, Blood-Bound
-    Book, Death Metal, Helm of Radiance, Runeforged Hammer, Shield of the Phoenix,
-    Polynomicon, Obsidian Shard, Heartseeker, Helm of Darkness, Spear of the Magus,
-    Draconic Scale, Chronos'' Pendant, The Crusher, Bancroft''s Talon, Screeching
-    Gargoyle, Erosion, Dreamer''s Idol, Doom Orb, Eye of Providence, Jade Scepter,
-    Midgardian Mail, Soul Reaver, Heartwood Charm, Stone of Binding, Shifter''s Shield.'
+    Book, Runeforged Hammer, Death Metal, Helm of Radiance, Shield of the Phoenix,
+    Polynomicon, Obsidian Shard, Heartseeker, Draconic Scale, Helm of Darkness, Spear
+    of the Magus, Chronos'' Pendant, The Crusher, Bancroft''s Talon, Erosion, Jade
+    Scepter, Doom Orb, Dreamer''s Idol, Eye of Providence, Screeching Gargoyle, Midgardian
+    Mail, Triton''s Conch, Heartwood Charm, Soul Reaver, Shifter''s Shield.'
   slot_scores:
     Book of Thoth:
       total: 0.44
@@ -328,7 +328,7 @@ builds:
       fit: 0.23
     Freya's Tears:
       total: 0.56
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.63
       pick: 0.27
       fit: 0.33
@@ -373,11 +373,12 @@ builds:
     god: Rod of Tahuti, Breastplate of Valor, Soul Gem, Jotunn''s Revenge, Amanita
     Charm, Gluttonous Grimoire, Kinetic Cuirass, Spear of Desolation, Berserker''s
     Shield, Shield Splitter, The Reaper, Shield of the Phoenix, Obsidian Shard, Hydra''s
-    Lament, Spear of the Magus, Blood-Bound Book, Oni Hunter''s Garb, Helm of Radiance,
-    Runeforged Hammer, The Crusher, Draconic Scale, Screeching Gargoyle, Heartseeker,
-    Dreamer''s Idol, Death Metal, Chronos'' Pendant, Helm of Darkness, Ancient Signet,
-    Erosion, Eye of Providence, Titan''s Bane, Polynomicon, Midgardian Mail, Doom
-    Orb, Stone of Binding, Shifter''s Shield, Leviathan''s Hide, Arondight, Jade Scepter.'
+    Lament, Runeforged Hammer, Blood-Bound Book, Spear of the Magus, Oni Hunter''s
+    Garb, Draconic Scale, Helm of Radiance, The Crusher, Screeching Gargoyle, Heartseeker,
+    Dreamer''s Idol, Chronos'' Pendant, Ancient Signet, Erosion, Death Metal, Helm
+    of Darkness, Eye of Providence, Midgardian Mail, Titan''s Bane, Polynomicon, Doom
+    Orb, Leviathan''s Hide, Phoenix Feather, Shifter''s Shield, Stone of Binding,
+    Jade Scepter.'
   slot_scores:
     Book of Thoth:
       total: 0.42
@@ -405,7 +406,7 @@ builds:
       fit: 0.45
     Freya's Tears:
       total: 0.57
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.63
       pick: 0.27
       fit: 0.38
@@ -449,12 +450,12 @@ builds:
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Soul Gem, Rod of Tahuti, Breastplate of Valor, The Reaper,
     Shield of the Phoenix, Gluttonous Grimoire, Blood-Bound Book, Kinetic Cuirass,
-    Jotunn''s Revenge, Berserker''s Shield, Ethereal Staff, Bancroft''s Talon, Spear
-    of Desolation, Phoenix Feather, Yogi''s Necklace, Shield Splitter, Runeforged
-    Hammer, Chandra''s Grace, Oni Hunter''s Garb, Draconic Scale, Obsidian Shard,
-    Hydra''s Lament, Helm of Radiance, Death Metal, Sphere of Negation, Bloodforge,
-    Erosion, The Crusher, Spear of the Magus, Regrowth Striders, Ancient Signet, Eye
-    of Providence, Helm of Darkness, Midgardian Mail, Heartseeker, Jade Scepter, Lifebinder,
+    Jotunn''s Revenge, Phoenix Feather, Ethereal Staff, Berserker''s Shield, Bancroft''s
+    Talon, Spear of Desolation, Yogi''s Necklace, Shield Splitter, Runeforged Hammer,
+    Chandra''s Grace, Oni Hunter''s Garb, Draconic Scale, Hydra''s Lament, Obsidian
+    Shard, Helm of Radiance, Bloodforge, Death Metal, Sphere of Negation, Erosion,
+    The Crusher, Regrowth Striders, Eye of Providence, Spear of the Magus, Ancient
+    Signet, Midgardian Mail, Helm of Darkness, Jade Scepter, Heartseeker, Lifebinder,
     Shifter''s Shield.'
   slot_scores:
     Genji's Guard:
@@ -477,7 +478,7 @@ builds:
       fit: 0.49
     Freya's Tears:
       total: 0.56
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.63
       pick: 0.27
       fit: 0.32
@@ -527,13 +528,12 @@ builds:
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Rod of Tahuti, Breastplate of Valor, Gluttonous Grimoire, Jotunn''s
     Revenge, Soul Gem, Amanita Charm, Kinetic Cuirass, Spear of Desolation, Screeching
-    Gargoyle, Stone of Binding, The Reaper, Berserker''s Shield, Shield Splitter,
-    Avenging Blade, Void Stone, Obsidian Shard, Void Shield, Spear of the Magus, The
-    Crusher, Heartseeker, Dreamer''s Idol, Shield of the Phoenix, Runeforged Hammer,
-    Blood-Bound Book, Oni Hunter''s Garb, Titan''s Bane, Helm of Radiance, Draconic
-    Scale, Hydra''s Lament, Death Metal, Doom Orb, Ancient Signet, Helm of Darkness,
-    Erosion, Eye of Providence, The World Stone, Midgardian Mail, Polynomicon, Shifter''s
-    Shield.'
+    Gargoyle, Stone of Binding, The Reaper, Berserker''s Shield, Avenging Blade, Shield
+    Splitter, Void Stone, Obsidian Shard, Void Shield, The Crusher, Spear of the Magus,
+    Heartseeker, Shield of the Phoenix, Dreamer''s Idol, Runeforged Hammer, Blood-Bound
+    Book, Oni Hunter''s Garb, Draconic Scale, Titan''s Bane, Helm of Radiance, Hydra''s
+    Lament, Doom Orb, Death Metal, Erosion, Ancient Signet, Helm of Darkness, Eye
+    of Providence, Midgardian Mail, The World Stone, Polynomicon, Shifter''s Shield.'
   slot_scores:
     Genji's Guard:
       total: 0.53
@@ -561,7 +561,7 @@ builds:
       fit: 0.46
     Freya's Tears:
       total: 0.56
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.63
       pick: 0.27
       fit: 0.32
@@ -606,11 +606,12 @@ builds:
     this god: Rod of Tahuti, Berserker''s Shield, Breastplate of Valor, Amanita Charm,
     Kinetic Cuirass, Gluttonous Grimoire, Soul Gem, Jotunn''s Revenge, Tyrfing, Spear
     of Desolation, Shield Splitter, Nimble Ring, Golden Blade, Shield of the Phoenix,
-    Blood-Bound Book, Oni Hunter''s Garb, The Reaper, Helm of Radiance, Bragi''s Harp,
-    Obsidian Shard, Runeforged Hammer, Draconic Scale, Toxic Blade, Ancient Signet,
-    Hydra''s Lament, Silverbranch Bow, Spear of the Magus, Death Metal, Helm of Darkness,
-    Erosion, Polynomicon, Shogun''s Ofuda, Screeching Gargoyle, Pharaoh''s Curse,
-    Tekko-Kagi, Eye of Providence, Bracer of The Abyss, Midgardian Mail, The Crusher.'
+    Blood-Bound Book, Oni Hunter''s Garb, The Reaper, Helm of Radiance, Runeforged
+    Hammer, Bragi''s Harp, Draconic Scale, Toxic Blade, Obsidian Shard, Ancient Signet,
+    Hydra''s Lament, Silverbranch Bow, Erosion, Pharaoh''s Curse, Spear of the Magus,
+    Shogun''s Ofuda, Helm of Darkness, Tekko-Kagi, Midgardian Mail, Polynomicon, Eye
+    of Providence, Death Metal, Bracer of The Abyss, Screeching Gargoyle, Leviathan''s
+    Hide.'
   slot_scores:
     Genji's Guard:
       total: 0.53
@@ -632,13 +633,13 @@ builds:
       fit: 0.17
     Tyrfing:
       total: 0.49
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.52
       pick: 0.0
       fit: 0.47
     Freya's Tears:
       total: 0.55
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.63
       pick: 0.27
       fit: 0.28
@@ -668,8 +669,8 @@ builds:
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -682,13 +683,13 @@ builds:
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Breastplate of Valor, Rod of Tahuti,
     Soul Gem, Jotunn''s Revenge, Amanita Charm, Kinetic Cuirass, Spear of Desolation,
-    Shield of the Phoenix, Gluttonous Grimoire, Berserker''s Shield, Screeching Gargoyle,
-    Hydra''s Lament, Shield Splitter, Chronos'' Pendant, Oni Hunter''s Garb, Draconic
-    Scale, The Reaper, Arondight, Blood-Bound Book, Erosion, Helm of Radiance, Runeforged
-    Hammer, Eye of Providence, Obsidian Shard, Midgardian Mail, Heartwood Charm, Helm
-    of Darkness, Stone of Binding, Shifter''s Shield, Ancient Signet, Chandra''s Grace,
-    Spear of the Magus, Leviathan''s Hide, Gem of Focus, Magi''s Cloak, Mantle Of
-    Discord, Hide of the Nemean Lion, Gladiator''s Shield.'
+    Shield of the Phoenix, Gluttonous Grimoire, Berserker''s Shield, Hydra''s Lament,
+    Screeching Gargoyle, Shield Splitter, Chronos'' Pendant, Draconic Scale, Oni Hunter''s
+    Garb, The Reaper, Arondight, Erosion, Runeforged Hammer, Blood-Bound Book, Helm
+    of Radiance, Eye of Providence, Obsidian Shard, Midgardian Mail, Heartwood Charm,
+    Helm of Darkness, Chandra''s Grace, Leviathan''s Hide, Shifter''s Shield, Ancient
+    Signet, Phoenix Feather, Stone of Binding, Gem of Focus, Spear of the Magus, Hide
+    of the Nemean Lion, The Crusher, Gladiator''s Shield.'
   slot_scores:
     Genji's Guard:
       total: 0.56
@@ -716,12 +717,12 @@ builds:
       fit: 0.48
     Freya's Tears:
       total: 0.59
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.63
       pick: 0.27
       fit: 0.54
     Soul Gem:
-      total: 0.53
+      total: 0.54
       efficiency: 0.58
       win: 0.52
       pick: 0.0
@@ -760,13 +761,13 @@ builds:
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Rod of Tahuti, Amanita Charm, Kinetic Cuirass, Gluttonous
     Grimoire, Jotunn''s Revenge, Soul Gem, Berserker''s Shield, Shield Splitter, Spear
-    of Desolation, Breastplate of Valor, The Reaper, Shield of the Phoenix, Draconic
-    Scale, Runeforged Hammer, Oni Hunter''s Garb, Blood-Bound Book, Helm of Radiance,
-    Obsidian Shard, Hydra''s Lament, Helm of Darkness, Death Metal, Erosion, Eye of
-    Providence, Spear of the Magus, The Crusher, Shifter''s Shield, Ancient Signet,
-    Midgardian Mail, Screeching Gargoyle, Heartseeker, Stone of Binding, Polynomicon,
-    Dreamer''s Idol, Chronos'' Pendant, Leviathan''s Hide, Magi''s Cloak, Mantle Of
-    Discord, Hide of the Nemean Lion, Jade Scepter.'
+    of Desolation, Breastplate of Valor, The Reaper, Shield of the Phoenix, Runeforged
+    Hammer, Draconic Scale, Oni Hunter''s Garb, Blood-Bound Book, Helm of Radiance,
+    Hydra''s Lament, Obsidian Shard, Erosion, Helm of Darkness, Eye of Providence,
+    Death Metal, The Crusher, Ancient Signet, Spear of the Magus, Shifter''s Shield,
+    Midgardian Mail, Heartseeker, Screeching Gargoyle, Leviathan''s Hide, Stone of
+    Binding, Phoenix Feather, Polynomicon, Chronos'' Pendant, Dreamer''s Idol, Hide
+    of the Nemean Lion, Jade Scepter, Mantle Of Discord.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -824,86 +825,83 @@ community_aspects:
   - aspect: Aspect of Fulmination
     status: shown
     windows:
-    - ob47
-    patches: OB47
-    window_rule: last closed
-    window_start: '2026-11-03'
-    window_end: '2026-11-17'
-    matches: 38
-    wins: 16
-    win_share: 0.42
+    - ob49
+    patches: OB49
+    window_rule: newest
+    window_start: '2026-12-01'
+    window_end: '2026-12-10'
+    matches: 63
+    wins: 34
+    win_share: 0.54
     aggregate:
-      aspect_matches: 44
-      aspect_win_rate: 0.432
-      no_aspect_matches: 139
-      no_aspect_win_rate: 0.518
+      aspect_matches: 70
+      aspect_win_rate: 0.529
+      no_aspect_matches: 149
+      no_aspect_win_rate: 0.463
     roles:
     - role: Solo
-      matches: 31
-      share: 0.82
+      matches: 53
+      share: 0.84
     - role: Jungle
-      matches: 3
+      matches: 5
       share: 0.08
     - role: Mid
-      matches: 2
-      share: 0.05
+      matches: 4
+      share: 0.06
     - role: Support
-      matches: 2
-      share: 0.05
+      matches: 1
+      share: 0.02
     base_role: Solo
-    base_role_share: 0.82
+    base_role_share: 0.84
     role_shift: null
     items:
-    - name: Genji's Guard
-      share: 0.42
-    - name: Shifter's Shield
-      share: 0.34
-    - name: Breastplate of Valor
-      share: 0.29
-    - name: Devourer's Gauntlet
-      share: 0.29
     - name: Freya's Tears
+      share: 0.33
+    - name: Shifter's Shield
+      share: 0.33
+    - name: Devourer's Gauntlet
+      share: 0.3
+    - name: Prophetic Cloak
+      share: 0.29
+    - name: Genji's Guard
       share: 0.24
-    - name: Heartseeker
-      share: 0.24
-    - name: Sundering Echo
+    - name: Brawler’s Beat Stick
+      share: 0.22
+    - name: Breastplate of Valor
       share: 0.21
-    - name: brawlers-ruin
-      share: 0.16
+    - name: Shield of the Phoenix
+      share: 0.21
     starters:
     - name: Bluestone Brooch
-      share: 0.37
+      share: 0.62
     - name: Bluestone Pendant
-      share: 0.24
-    - name: Archmage's Gem
-      share: 0.08
+      share: 0.19
     - name: Blood-soaked Shroud
-      share: 0.05
-    - name: Leather Cowl
-      share: 0.05
-    - name: Pendulum of the Ages
-      share: 0.05
-    - name: Sundering Axe
-      share: 0.05
-    - name: War Flag
-      share: 0.05
+      share: 0.08
+    - name: Bumba's Hammer
+      share: 0.03
+    - name: Archmage's Gem
+      share: 0.02
     - name: Bumba's Cudgel
-      share: 0.03
-    - name: Hunter's Cowl
-      share: 0.03
+      share: 0.02
+    - name: Leather Cowl
+      share: 0.02
+    - name: Pendulum of the Ages
+      share: 0.02
+    - name: Sundering Axe
+      share: 0.02
     relics:
-    - name: Blink Rune
-      share: 0.39
     - name: Sundering Arc
-      share: 0.34
-    - name: Purification Beads
-      share: 0.16
+      share: 0.37
+    - name: Aegis of Acceleration
+      share: 0.25
+    - name: Blink Rune
+      share: 0.19
     matches_by_window:
-      ob48: 10
+      ob49: 63
+      ob48: 98
       ob47: 38
       ob46: 44
       ob45: 74
       ob44: 87
-    unmapped_slugs:
-    - brawlers-ruin
 ---

@@ -7,14 +7,14 @@ builds:
   archetype: core
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
   - Tyrfing
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Heartseeker
   flex_slots:
+  - Pendulum Blade
   - Tyrfing
-  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -37,15 +37,9 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.84
-    Transcendence:
-      total: 0.44
-      efficiency: 0.5
-      win: 0.5
-      pick: 0.0
-      fit: 0.38
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -55,6 +49,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.92
+    Pendulum Blade:
+      total: 0.64
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.84
     The Crusher:
       total: 0.64
       efficiency: 0.51
@@ -124,7 +124,7 @@ builds:
       fit: 0.36
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -158,7 +158,7 @@ builds:
   - The Crusher
   - Heartseeker
   flex_slots:
-  - Pendulum Blade
+  - The Crusher
   - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -195,8 +195,8 @@ builds:
       pick: 0.0
       fit: 0.76
     Pendulum Blade:
-      total: 0.55
-      efficiency: 0.39
+      total: 0.57
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -250,7 +250,7 @@ builds:
       fit: 0.61
     Toxic Blade:
       total: 0.57
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -283,19 +283,19 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
+  - Toxic Blade
   - Jotunn's Revenge
   - The Reaper
   - The Crusher
   - Titan's Bane
   - Heartseeker
-  - Avatar's Parashu
   flex_slots:
-  - The Crusher
   - Titan's Bane
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Resolute Mantle — CC-immunity / cleanse
-    swap_item: Resolute Mantle
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Screeching Gargoyle — magical protection
     swap_item: Screeching Gargoyle
@@ -303,11 +303,17 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Full-penetration anti-tank skew (efficiency + fit). Arena — math + mode
     profile (no meta win/pick data).
   slot_scores:
+    Toxic Blade:
+      total: 0.66
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.89
     Jotunn's Revenge:
       total: 0.77
       efficiency: 0.65
@@ -335,12 +341,6 @@ builds:
     Heartseeker:
       total: 0.71
       efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.97
-    Avatar's Parashu:
-      total: 0.71
-      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.97
@@ -382,19 +382,19 @@ builds:
       fit: 0.72
     Lernaean Bow:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.63
     Toxic Blade:
-      total: 0.63
+      total: 0.64
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.83
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.49
     Pendulum Blade:
-      total: 0.58
-      efficiency: 0.39
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -482,14 +482,14 @@ builds:
   archetype: model
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
   - Tyrfing
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Heartseeker
   flex_slots:
+  - Pendulum Blade
   - Tyrfing
-  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -512,15 +512,9 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.84
-    Transcendence:
-      total: 0.44
-      efficiency: 0.5
-      win: 0.5
-      pick: 0.0
-      fit: 0.38
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -530,6 +524,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.92
+    Pendulum Blade:
+      total: 0.64
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.84
     The Crusher:
       total: 0.64
       efficiency: 0.51

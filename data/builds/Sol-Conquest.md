@@ -209,8 +209,8 @@ builds:
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Nimble Ring, Gluttonous Grimoire, Blood-Bound Book, Bracer of The Abyss,
     Spear of the Magus, Dreamer''s Idol, Chronos'' Pendant, Doom Orb, Polynomicon,
-    The World Stone, Bancroft''s Talon, Gem of Focus, Heartwood Charm, The Cosmic
-    Horror, Bragi''s Harp, Typhon’s Heart, Totem of Death, Jade Scepter, Divine Ruin,
+    The World Stone, Bancroft''s Talon, Heartwood Charm, Gem of Focus, The Cosmic
+    Horror, Typhon’s Heart, Bragi''s Harp, Totem of Death, Jade Scepter, Divine Ruin,
     Genji''s Guard, Ethereal Staff, Helm of Radiance.'
   slot_scores:
     Bracer of The Abyss:
@@ -278,7 +278,7 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Ancient Signet
+  - Bragi's Harp
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -371,8 +371,8 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Gluttonous Grimoire, Nimble Ring, Bragi''s Harp, Spear of the Magus, Blood-Bound
-    Book, Dreamer''s Idol, Death Metal, Chronos'' Pendant, Bracer of The Abyss, Doom
-    Orb, Polynomicon, The World Stone, Gem of Focus, Heartwood Charm, Bancroft''s
+    Book, Dreamer''s Idol, Chronos'' Pendant, Death Metal, Doom Orb, Bracer of The
+    Abyss, Polynomicon, The World Stone, Heartwood Charm, Gem of Focus, Bancroft''s
     Talon, The Cosmic Horror, Totem of Death, Damaru, Genji''s Guard, Typhon’s Heart,
     Jade Scepter, Divine Ruin.'
   slot_scores:
@@ -446,11 +446,11 @@ builds:
     swap_item: Stygian Anchor
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield of the Phoenix, Gluttonous Grimoire, Blood-Bound
-    Book, Kinetic Cuirass, Genji''s Guard, Ethereal Staff, Phoenix Feather, Yogi''s
+    Book, Kinetic Cuirass, Genji''s Guard, Phoenix Feather, Ethereal Staff, Yogi''s
     Necklace, Bancroft''s Talon, Nimble Ring, Freya''s Tears, Breastplate of Valor,
     Chandra''s Grace, Oni Hunter''s Garb, Draconic Scale, Helm of Radiance, Sphere
-    of Negation, Spear of the Magus, Regrowth Striders, Erosion, Eye of Providence,
-    Helm of Darkness, Bracer of The Abyss.'
+    of Negation, Erosion, Spear of the Magus, Regrowth Striders, Eye of Providence,
+    Midgardian Mail, Jade Scepter.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -522,9 +522,9 @@ builds:
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Gluttonous Grimoire, Spear of the Magus, Nimble Ring, Dreamer''s
     Idol, Doom Orb, The World Stone, Blood-Bound Book, Bracer of The Abyss, The Cosmic
-    Horror, Chronos'' Pendant, Polynomicon, Bancroft''s Talon, Gem of Focus, Heartwood
-    Charm, Typhon’s Heart, Totem of Death, Bragi''s Harp, Screeching Gargoyle, Genji''s
-    Guard, Jade Scepter, Divine Ruin, Ethereal Staff.'
+    Horror, Chronos'' Pendant, Polynomicon, Bancroft''s Talon, Heartwood Charm, Gem
+    of Focus, Typhon’s Heart, Totem of Death, Bragi''s Harp, Screeching Gargoyle,
+    Jade Scepter, Genji''s Guard, Divine Ruin, Ethereal Staff.'
   slot_scores:
     Book of Thoth:
       total: 0.48
@@ -533,7 +533,7 @@ builds:
       pick: 0.17
       fit: 0.19
     Spear of Desolation:
-      total: 0.61
+      total: 0.6
       efficiency: 0.6
       win: 0.61
       pick: 0.4
@@ -597,10 +597,10 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Nimble Ring, Gluttonous Grimoire, Bragi''s Harp, Blood-Bound Book, Bracer
-    of The Abyss, Spear of the Magus, Death Metal, Dreamer''s Idol, Polynomicon, Chronos''
-    Pendant, Doom Orb, The World Stone, Bancroft''s Talon, Gem of Focus, Heartwood
-    Charm, The Cosmic Horror, Typhon’s Heart, Totem of Death, Damaru, Genji''s Guard,
-    Jade Scepter, Divine Ruin.'
+    of The Abyss, Spear of the Magus, Death Metal, Dreamer''s Idol, Chronos'' Pendant,
+    Polynomicon, Doom Orb, The World Stone, Bancroft''s Talon, Heartwood Charm, Gem
+    of Focus, The Cosmic Horror, Typhon’s Heart, Totem of Death, Damaru, Genji''s
+    Guard, Jade Scepter, Divine Ruin.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.5
@@ -615,7 +615,7 @@ builds:
       pick: 0.0
       fit: 0.48
     Spear of Desolation:
-      total: 0.57
+      total: 0.56
       efficiency: 0.6
       win: 0.61
       pick: 0.4
@@ -671,9 +671,9 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Chronos'' Pendant, Nimble Ring, Gluttonous
-    Grimoire, Bragi''s Harp, Gem of Focus, Heartwood Charm, Blood-Bound Book, Spear
-    of the Magus, Bracer of The Abyss, Damaru, Genji''s Guard, Death Metal, Dreamer''s
-    Idol, Polynomicon, Totem of Death, Doom Orb, The World Stone, Bancroft''s Talon,
+    Grimoire, Heartwood Charm, Bragi''s Harp, Gem of Focus, Blood-Bound Book, Spear
+    of the Magus, Bracer of The Abyss, Damaru, Genji''s Guard, Dreamer''s Idol, Death
+    Metal, Polynomicon, Totem of Death, Doom Orb, The World Stone, Bancroft''s Talon,
     Breastplate of Valor, Chandra''s Grace, The Cosmic Horror, Typhon’s Heart, Screeching
     Gargoyle.'
   slot_scores:
@@ -690,7 +690,7 @@ builds:
       pick: 0.0
       fit: 0.44
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.6
       win: 0.61
       pick: 0.4
@@ -748,12 +748,12 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Off-type Strength build — this kit scales on it (efficiency + fit +
     win/pick). Underrated for this god: Jotunn''s Revenge, Tyrfing, The Reaper, Gluttonous
-    Grimoire, Bragi''s Harp, Death Metal, Hydra''s Lament, The Crusher, Heartseeker,
-    Tekko-Kagi, Nimble Ring, Blood-Bound Book, Titan''s Bane, Spear of the Magus,
-    Dreamer''s Idol, Golden Blade, Arondight, Lernaean Bow, Riptalon, Silverbranch
-    Bow, Dominance, Chronos'' Pendant, Polynomicon, Doom Orb, Avatar''s Parashu, The
-    World Stone, Bracer of The Abyss, Bancroft''s Talon, Pendulum Blade, Toxic Blade,
-    Gem of Focus, Heartwood Charm, Bloodforge, Transcendence, Barbed Carver.'
+    Grimoire, Bragi''s Harp, Death Metal, Hydra''s Lament, The Crusher, Tekko-Kagi,
+    Heartseeker, Nimble Ring, Blood-Bound Book, Titan''s Bane, Spear of the Magus,
+    Dreamer''s Idol, Golden Blade, Arondight, Lernaean Bow, Riptalon, Dominance, Silverbranch
+    Bow, Chronos'' Pendant, Polynomicon, Pendulum Blade, Doom Orb, Avatar''s Parashu,
+    The World Stone, Bracer of The Abyss, Bancroft''s Talon, Toxic Blade, Heartwood
+    Charm, Gem of Focus, Bloodforge, Transcendence, Barbed Carver.'
   slot_scores:
     Book of Thoth:
       total: 0.48
@@ -824,13 +824,14 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Hybrid Strength + Intelligence — this kit scales on both (efficiency
-    + fit + win/pick). Underrated for this god: Jotunn''s Revenge, Tyrfing, Bragi''s
-    Harp, Nimble Ring, Gluttonous Grimoire, The Reaper, Tekko-Kagi, Death Metal, Blood-Bound
-    Book, Silverbranch Bow, Spear of the Magus, Hydra''s Lament, Riptalon, The Crusher,
-    Bracer of The Abyss, Lernaean Bow, Dominance, Heartseeker, Dreamer''s Idol, Golden
-    Blade, Chronos'' Pendant, Polynomicon, Titan''s Bane, Doom Orb, Toxic Blade, The
-    World Stone, Arondight, Bancroft''s Talon, Qin''s Blade, Gem of Focus, Heartwood
-    Charm, Avatar''s Parashu, The Cosmic Horror, Pendulum Blade, Typhon’s Heart.'
+    + fit + win/pick). Underrated for this god: Jotunn''s Revenge, Tyrfing, Nimble
+    Ring, Bragi''s Harp, Gluttonous Grimoire, The Reaper, Tekko-Kagi, Death Metal,
+    Blood-Bound Book, Silverbranch Bow, Hydra''s Lament, Spear of the Magus, Riptalon,
+    The Crusher, Bracer of The Abyss, Golden Blade, Lernaean Bow, Dominance, Heartseeker,
+    Dreamer''s Idol, Chronos'' Pendant, Polynomicon, Titan''s Bane, Doom Orb, Toxic
+    Blade, The World Stone, Arondight, Bancroft''s Talon, Qin''s Blade, Heartwood
+    Charm, Gem of Focus, Pendulum Blade, Avatar''s Parashu, The Cosmic Horror, Typhon’s
+    Heart.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.56
@@ -840,7 +841,7 @@ builds:
       fit: 0.48
     Tyrfing:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.58
       pick: 0.0
       fit: 0.69
@@ -902,8 +903,8 @@ builds:
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Nimble Ring, Gluttonous Grimoire, Blood-Bound Book, Bracer
     of The Abyss, Spear of the Magus, Dreamer''s Idol, Chronos'' Pendant, Doom Orb,
-    Polynomicon, The World Stone, Bancroft''s Talon, Gem of Focus, Heartwood Charm,
-    The Cosmic Horror, Bragi''s Harp, Typhon’s Heart, Totem of Death, Jade Scepter,
+    Polynomicon, The World Stone, Bancroft''s Talon, Heartwood Charm, Gem of Focus,
+    The Cosmic Horror, Typhon’s Heart, Bragi''s Harp, Totem of Death, Jade Scepter,
     Divine Ruin, Genji''s Guard, Ethereal Staff, Helm of Radiance.'
   slot_scores:
     Bracer of The Abyss:
@@ -966,17 +967,17 @@ community_aspects:
     windows:
     - ob48
     patches: OB48
-    window_rule: newest
+    window_rule: last closed
     window_start: '2026-11-17'
-    window_end: '2026-11-22'
+    window_end: '2026-12-01'
     matches: 235
     wins: 137
     win_share: 0.58
     aggregate:
-      aspect_matches: 314
-      aspect_win_rate: 0.573
-      no_aspect_matches: 61
-      no_aspect_win_rate: 0.525
+      aspect_matches: 2487
+      aspect_win_rate: 0.55
+      no_aspect_matches: 627
+      no_aspect_win_rate: 0.493
     roles:
     - role: Mid
       matches: 184

@@ -13,8 +13,8 @@ builds:
   - Bragi's Harp
   - Riptalon
   flex_slots:
-  - Death Metal
   - Bragi's Harp
+  - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -45,13 +45,13 @@ builds:
       fit: 0.49
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73
     Death Metal:
-      total: 0.57
-      efficiency: 0.63
+      total: 0.56
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -124,7 +124,7 @@ builds:
       fit: 0.28
     Death Metal:
       total: 0.58
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -183,11 +183,11 @@ builds:
       pick: 0.0
       fit: 0.53
     Toxic Blade:
-      total: 0.59
-      efficiency: 0.46
+      total: 0.6
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.72
+      fit: 0.73
     Berserker's Shield:
       total: 0.57
       efficiency: 0.72
@@ -201,7 +201,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield of the Phoenix:
-      total: 0.58
+      total: 0.59
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -283,15 +283,15 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
+  - Golden Blade
   - Toxic Blade
   - Tyrfing
-  - Qin's Blade
   - Riptalon
   - Silverbranch Bow
   - Soul Gem
   flex_slots:
   - Silverbranch Bow
-  - Qin's Blade
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -308,24 +308,24 @@ builds:
   rationale: Basic-attack DPS skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Golden Blade:
+      total: 0.51
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
     Toxic Blade:
       total: 0.61
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.78
+      fit: 0.79
     Tyrfing:
       total: 0.6
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.67
-    Qin's Blade:
-      total: 0.51
-      efficiency: 0.39
-      win: 0.5
-      pick: 0.0
-      fit: 0.63
     Riptalon:
       total: 0.67
       efficiency: 0.45
@@ -379,7 +379,7 @@ builds:
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.62
+      fit: 0.63
     Chronos' Pendant:
       total: 0.51
       efficiency: 0.56
@@ -399,7 +399,7 @@ builds:
       pick: 0.0
       fit: 0.55
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -422,8 +422,8 @@ builds:
   - Bragi's Harp
   - Riptalon
   flex_slots:
-  - Death Metal
   - Bragi's Harp
+  - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -454,13 +454,13 @@ builds:
       fit: 0.49
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73
     Death Metal:
-      total: 0.57
-      efficiency: 0.63
+      total: 0.56
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51

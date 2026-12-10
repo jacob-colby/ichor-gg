@@ -39,19 +39,19 @@ builds:
       fit: 0.78
     Lernaean Bow:
       total: 0.62
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.76
     Tyrfing:
       total: 0.66
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.78
     Dominance:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -62,8 +62,8 @@ builds:
       pick: 0.0
       fit: 0.82
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -112,7 +112,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.5
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -130,7 +130,7 @@ builds:
       fit: 0.25
     Tyrfing:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -177,32 +177,32 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
+      total: 0.59
       efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.72
     Lernaean Bow:
       total: 0.59
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.7
     Rage:
-      total: 0.52
-      efficiency: 0.46
+      total: 0.53
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.57
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.72
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.88
@@ -218,24 +218,24 @@ builds:
   archetype: bruiser
   slot_order:
   - Golden Blade
+  - Phoenix Feather
   - Berserker's Shield
   - Kinetic Cuirass
-  - Shield of the Phoenix
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Shield of the Phoenix
+  - Kinetic Cuirass
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Mantle Of Discord — magical protection
+    swap_item: Mantle Of Discord
   - vs_tag: physical_heavy
-    swap: Magi's Cloak — physical protection
-    swap_item: Magi's Cloak
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -243,11 +243,17 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
+      total: 0.59
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.66
+    Phoenix Feather:
+      total: 0.56
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
     Berserker's Shield:
       total: 0.59
       efficiency: 0.72
@@ -260,15 +266,9 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.51
-    Shield of the Phoenix:
-      total: 0.55
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -316,7 +316,7 @@ builds:
       fit: 0.84
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -351,13 +351,13 @@ builds:
   slot_order:
   - Golden Blade
   - Lernaean Bow
-  - Toxic Blade
   - Tyrfing
   - Qin's Blade
   - Riptalon
+  - Demon Blade
   flex_slots:
   - Qin's Blade
-  - Toxic Blade
+  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -369,8 +369,8 @@ builds:
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
   - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: Basic-attack DPS skew (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
@@ -382,19 +382,13 @@ builds:
       fit: 0.77
     Lernaean Bow:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
-    Toxic Blade:
-      total: 0.53
-      efficiency: 0.35
-      win: 0.5
-      pick: 0.0
-      fit: 0.71
     Tyrfing:
       total: 0.65
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -410,6 +404,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.85
+    Demon Blade:
+      total: 0.55
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.7
   starter: *id001
   relic: *id002
 - source: suggested
@@ -448,7 +448,7 @@ builds:
       fit: 0.47
     Lernaean Bow:
       total: 0.49
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -466,7 +466,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -514,19 +514,19 @@ builds:
       fit: 0.78
     Lernaean Bow:
       total: 0.62
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.76
     Tyrfing:
       total: 0.66
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.78
     Dominance:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.82
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.87

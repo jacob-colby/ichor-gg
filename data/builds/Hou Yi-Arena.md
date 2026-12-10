@@ -32,26 +32,26 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.68
     Lernaean Bow:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -178,25 +178,25 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.63
     Rage:
-      total: 0.48
-      efficiency: 0.46
+      total: 0.49
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.49
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.64
     Death Metal:
-      total: 0.59
-      efficiency: 0.63
+      total: 0.58
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.78
     Demon Blade:
-      total: 0.56
-      efficiency: 0.36
+      total: 0.57
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -234,8 +234,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Magi's Cloak — physical protection
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — physical protection
+    swap_item: Mantle Of Discord
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -250,7 +250,7 @@ builds:
       fit: 0.61
     Toxic Blade:
       total: 0.55
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -322,7 +322,7 @@ builds:
       fit: 0.47
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -382,7 +382,7 @@ builds:
       fit: 0.67
     Lernaean Bow:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -394,7 +394,7 @@ builds:
       fit: 0.68
     Tyrfing:
       total: 0.6
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -422,8 +422,8 @@ builds:
   - Spear of Desolation
   - Soul Gem
   flex_slots:
-  - Death Metal
   - Tyrfing
+  - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -448,7 +448,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -460,7 +460,7 @@ builds:
       fit: 0.5
     Death Metal:
       total: 0.5
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.38
@@ -514,7 +514,7 @@ builds:
       fit: 0.21
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -573,20 +573,20 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
+      total: 0.54
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.63
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Death Metal:
       total: 0.59
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -639,26 +639,26 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.68
     Lernaean Bow:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.52

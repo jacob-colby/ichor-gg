@@ -14,14 +14,14 @@ builds:
   - Amanita Charm
   flex_slots:
   - Mantle Of Discord
-  - Jotunn's Revenge
+  - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -45,7 +45,7 @@ builds:
       fit: 0.59
     Magi's Cloak:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -57,7 +57,7 @@ builds:
       fit: 0.54
     Mantle Of Discord:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -96,11 +96,11 @@ builds:
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -117,7 +117,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -129,7 +129,7 @@ builds:
       pick: 0.0
       fit: 0.41
     Transcendence:
-      total: 0.36
+      total: 0.37
       efficiency: 0.5
       win: 0.5
       pick: 0.0
@@ -153,13 +153,13 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - Magi's Cloak
   - Shield Splitter
   - Shield of the Phoenix
+  - Runeforged Hammer
   - Amanita Charm
   flex_slots:
   - Shield Splitter
-  - Magi's Cloak
+  - Runeforged Hammer
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -188,12 +188,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
-    Magi's Cloak:
-      total: 0.51
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
     Shield Splitter:
       total: 0.53
       efficiency: 0.58
@@ -206,6 +200,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.72
+    Runeforged Hammer:
+      total: 0.51
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.0
+      fit: 0.48
     Amanita Charm:
       total: 0.73
       efficiency: 0.68
@@ -221,18 +221,18 @@ builds:
   - Stone of Binding
   - Avenging Blade
   - Jotunn's Revenge
-  - Void Stone
+  - Kinetic Cuirass
   - Amanita Charm
   flex_slots:
-  - Avenging Blade
-  - Void Stone
+  - Screeching Gargoyle
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Void Stone — magical protection
+    swap_item: Void Stone
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -256,7 +256,7 @@ builds:
       fit: 0.69
     Avenging Blade:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -266,12 +266,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.52
-    Void Stone:
+    Kinetic Cuirass:
       total: 0.56
-      efficiency: 0.47
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
-      fit: 0.66
+      fit: 0.5
     Amanita Charm:
       total: 0.67
       efficiency: 0.68
@@ -294,8 +294,8 @@ builds:
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -316,7 +316,7 @@ builds:
       fit: 0.62
     Toxic Blade:
       total: 0.6
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -360,8 +360,8 @@ builds:
   - Gladiator's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -399,14 +399,14 @@ builds:
       pick: 0.0
       fit: 0.77
     Gladiator's Shield:
-      total: 0.52
+      total: 0.53
       efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.62
     Freya's Tears:
       total: 0.58
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -423,14 +423,14 @@ builds:
   - Amanita Charm
   flex_slots:
   - Mantle Of Discord
-  - Jotunn's Revenge
+  - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -454,7 +454,7 @@ builds:
       fit: 0.59
     Magi's Cloak:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -466,7 +466,7 @@ builds:
       fit: 0.54
     Mantle Of Discord:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55

@@ -39,19 +39,19 @@ builds:
       fit: 0.65
     Lernaean Bow:
       total: 0.56
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.64
     Toxic Blade:
-      total: 0.58
+      total: 0.59
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.73
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -112,7 +112,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.51
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -130,12 +130,12 @@ builds:
       fit: 0.24
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
     The Reaper:
-      total: 0.58
+      total: 0.59
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -183,14 +183,14 @@ builds:
       pick: 0.0
       fit: 0.72
     Rage:
-      total: 0.46
-      efficiency: 0.46
+      total: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.46
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -201,8 +201,8 @@ builds:
       pick: 0.0
       fit: 0.86
     Demon Blade:
-      total: 0.53
-      efficiency: 0.36
+      total: 0.55
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.49
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -262,7 +262,7 @@ builds:
       fit: 0.46
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -294,8 +294,8 @@ builds:
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -315,8 +315,8 @@ builds:
       pick: 0.0
       fit: 0.59
     Toxic Blade:
-      total: 0.57
-      efficiency: 0.46
+      total: 0.58
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -388,7 +388,7 @@ builds:
       fit: 0.5
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -448,19 +448,19 @@ builds:
       fit: 0.64
     Lernaean Bow:
       total: 0.53
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.58
     Toxic Blade:
-      total: 0.59
+      total: 0.6
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.75
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -508,7 +508,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.47
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -532,7 +532,7 @@ builds:
       fit: 0.48
     Tyrfing:
       total: 0.49
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -580,19 +580,19 @@ builds:
       fit: 0.65
     Lernaean Bow:
       total: 0.56
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.64
     Toxic Blade:
-      total: 0.58
+      total: 0.59
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.73
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65

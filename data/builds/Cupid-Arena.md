@@ -13,7 +13,7 @@ builds:
   - The Reaper
   - Soul Gem
   flex_slots:
-  - Toxic Blade
+  - Bragi's Harp
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
@@ -45,7 +45,7 @@ builds:
       fit: 0.38
     Death Metal:
       total: 0.55
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -177,8 +177,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Rage:
-      total: 0.4
-      efficiency: 0.46
+      total: 0.42
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.35
@@ -190,7 +190,7 @@ builds:
       fit: 0.37
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -201,8 +201,8 @@ builds:
       pick: 0.0
       fit: 0.55
     Demon Blade:
-      total: 0.45
-      efficiency: 0.36
+      total: 0.46
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -256,7 +256,7 @@ builds:
       fit: 0.46
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -290,8 +290,8 @@ builds:
   - Amanita Charm
   - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
   - Golden Blade
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -309,14 +309,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.49
+      total: 0.5
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.48
     Toxic Blade:
-      total: 0.53
-      efficiency: 0.46
+      total: 0.54
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -448,13 +448,13 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
     Death Metal:
       total: 0.51
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.4
@@ -519,7 +519,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Hydra's Lament:
-      total: 0.5
+      total: 0.51
       efficiency: 0.55
       win: 0.5
       pick: 0.0
@@ -580,7 +580,7 @@ builds:
       fit: 0.21
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -640,7 +640,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.51
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -652,13 +652,13 @@ builds:
       fit: 0.41
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -686,7 +686,7 @@ builds:
   - The Reaper
   - Soul Gem
   flex_slots:
-  - Toxic Blade
+  - Bragi's Harp
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
@@ -718,7 +718,7 @@ builds:
       fit: 0.38
     Death Metal:
       total: 0.55
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.47

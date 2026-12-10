@@ -214,11 +214,11 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Golden Blade, Hydra''s Lament, Amanita Charm, Genji''s Guard, Tyrfing,
-    The Reaper, Shield Splitter, Runeforged Hammer, Tekko-Kagi, Oni Hunter''s Garb,
+    The Reaper, Runeforged Hammer, Shield Splitter, Tekko-Kagi, Oni Hunter''s Garb,
     Breastplate of Valor, Toxic Blade, Shield of the Phoenix, Lernaean Bow, Dominance,
     Draconic Scale, Avenging Blade, Pharaoh''s Curse, Midgardian Mail, Silverbranch
-    Bow, Erosion, Riptalon, Kinetic Cuirass, Shogun''s Ofuda, Titan''s Bane, Freya''s
-    Tears.'
+    Bow, Erosion, Leviathan''s Hide, Kinetic Cuirass, Shogun''s Ofuda, Titan''s Bane,
+    Freya''s Tears.'
   slot_scores:
     Golden Blade:
       total: 0.57
@@ -288,8 +288,8 @@ builds:
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -302,12 +302,12 @@ builds:
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Golden
     Blade, Hydra''s Lament, Genji''s Guard, Amanita Charm, Breastplate of Valor, Tyrfing,
     The Reaper, Runeforged Hammer, Shield Splitter, Oni Hunter''s Garb, Shield of
-    the Phoenix, Dominance, Tekko-Kagi, Lernaean Bow, Screeching Gargoyle, Arondight,
-    Yogi''s Necklace, Avenging Blade, Draconic Scale, Midgardian Mail, Eye of Providence,
+    the Phoenix, Dominance, Tekko-Kagi, Lernaean Bow, Arondight, Avenging Blade, Screeching
+    Gargoyle, Yogi''s Necklace, Draconic Scale, Midgardian Mail, Eye of Providence,
     Toxic Blade, Leviathan''s Hide, Kinetic Cuirass, Titan''s Bane, Freya''s Tears.'
   slot_scores:
     Golden Blade:
-      total: 0.54
+      total: 0.55
       efficiency: 0.51
       win: 0.67
       pick: 0.11
@@ -364,11 +364,11 @@ builds:
   - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -377,10 +377,10 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Golden Blade, The Reaper, Shield of the Phoenix, Hydra''s
-    Lament, Genji''s Guard, Phoenix Feather, Yogi''s Necklace, Shield Splitter, Riptalon,
-    Tyrfing, Runeforged Hammer, Oni Hunter''s Garb, Breastplate of Valor, Draconic
-    Scale, Bloodforge, Chandra''s Grace, Erosion, Kinetic Cuirass, Tekko-Kagi, Eye
-    of Providence, Midgardian Mail, Toxic Blade, Shifter''s Shield, Pharaoh''s Curse,
+    Lament, Phoenix Feather, Genji''s Guard, Yogi''s Necklace, Shield Splitter, Riptalon,
+    Tyrfing, Runeforged Hammer, Oni Hunter''s Garb, Draconic Scale, Breastplate of
+    Valor, Bloodforge, Chandra''s Grace, Erosion, Kinetic Cuirass, Eye of Providence,
+    Tekko-Kagi, Midgardian Mail, Toxic Blade, Pharaoh''s Curse, Leviathan''s Hide,
     Shogun''s Ofuda, Freya''s Tears.'
   slot_scores:
     Golden Blade:
@@ -454,7 +454,7 @@ builds:
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Golden Blade, Hydra''s Lament, Amanita Charm, The Reaper, Avenging
     Blade, Genji''s Guard, Screeching Gargoyle, Tekko-Kagi, Tyrfing, Stone of Binding,
-    Void Stone, Void Shield, Toxic Blade, Runeforged Hammer, Shield Splitter, Silverbranch
+    Void Stone, Toxic Blade, Void Shield, Runeforged Hammer, Shield Splitter, Silverbranch
     Bow, Riptalon, Breastplate of Valor, Oni Hunter''s Garb, Shield of the Phoenix,
     Titan''s Bane, Lernaean Bow, Dominance, Avatar''s Parashu, Kinetic Cuirass, Freya''s
     Tears.'
@@ -530,10 +530,10 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Golden Blade, Amanita Charm, Hydra''s Lament, Tyrfing, Genji''s Guard,
-    Toxic Blade, The Reaper, Shield Splitter, Runeforged Hammer, Silverbranch Bow,
+    Toxic Blade, The Reaper, Runeforged Hammer, Shield Splitter, Silverbranch Bow,
     Breastplate of Valor, Tekko-Kagi, Oni Hunter''s Garb, Riptalon, Shield of the
-    Phoenix, Lernaean Bow, Dominance, Pharaoh''s Curse, Shogun''s Ofuda, Draconic
-    Scale, Midgardian Mail, Qin''s Blade, Leviathan''s Hide, Erosion, Kinetic Cuirass,
+    Phoenix, Pharaoh''s Curse, Lernaean Bow, Dominance, Draconic Scale, Shogun''s
+    Ofuda, Midgardian Mail, Qin''s Blade, Leviathan''s Hide, Erosion, Kinetic Cuirass,
     Freya''s Tears.'
   slot_scores:
     Golden Blade:
@@ -556,7 +556,7 @@ builds:
       fit: 0.24
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.52
       pick: 0.0
       fit: 0.55
@@ -593,8 +593,8 @@ builds:
   - Amanita Charm
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Screeching Gargoyle — magical protection
     swap_item: Screeching Gargoyle
@@ -607,10 +607,10 @@ builds:
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Golden Blade, Hydra''s Lament, Genji''s
     Guard, Amanita Charm, Breastplate of Valor, Shield of the Phoenix, Screeching
-    Gargoyle, Tyrfing, The Reaper, Arondight, Runeforged Hammer, Shield Splitter,
-    Oni Hunter''s Garb, Gladiator''s Shield, Chandra''s Grace, Draconic Scale, Midgardian
-    Mail, Toxic Blade, Freya''s Tears, Eye of Providence, Tekko-Kagi, Eye of Erebus,
-    Damaru, Leviathan''s Hide, Kinetic Cuirass, Shogun''s Ofuda.'
+    Gargoyle, Tyrfing, The Reaper, Runeforged Hammer, Arondight, Shield Splitter,
+    Oni Hunter''s Garb, Gladiator''s Shield, Chandra''s Grace, Draconic Scale, Toxic
+    Blade, Midgardian Mail, Eye of Erebus, Freya''s Tears, Eye of Providence, Tekko-Kagi,
+    Leviathan''s Hide, Damaru, Phoenix Feather, Kinetic Cuirass.'
   slot_scores:
     Golden Blade:
       total: 0.54
@@ -682,11 +682,11 @@ builds:
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Amanita Charm, Kinetic Cuirass, Genji''s Guard, Tyrfing,
-    The Reaper, Golden Blade, Shield Splitter, Runeforged Hammer, Tekko-Kagi, Freya''s
+    Golden Blade, The Reaper, Runeforged Hammer, Shield Splitter, Tekko-Kagi, Freya''s
     Tears, Hydra''s Lament, Oni Hunter''s Garb, Breastplate of Valor, Toxic Blade,
-    Shield of the Phoenix, Lernaean Bow, Dominance, Draconic Scale, Titan''s Bane,
-    Avenging Blade, Shogun''s Ofuda, Pharaoh''s Curse, Midgardian Mail, Silverbranch
-    Bow, Erosion, Riptalon.'
+    Shield of the Phoenix, Lernaean Bow, Dominance, Draconic Scale, Avenging Blade,
+    Titan''s Bane, Pharaoh''s Curse, Midgardian Mail, Shogun''s Ofuda, Silverbranch
+    Bow, Erosion, Leviathan''s Hide.'
   slot_scores:
     Genji's Guard:
       total: 0.5
@@ -714,7 +714,7 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.52
       pick: 0.0
       fit: 0.51
@@ -746,85 +746,87 @@ community_aspects:
   - aspect: Aspect of Shamash
     status: shown
     windows:
-    - ob48
-    patches: OB48
+    - ob49
+    patches: OB49
     window_rule: newest
-    window_start: '2026-11-17'
-    window_end: '2026-11-22'
-    matches: 43
-    wins: 26
-    win_share: 0.6
+    window_start: '2026-12-01'
+    window_end: '2026-12-10'
+    matches: 206
+    wins: 118
+    win_share: 0.57
     aggregate:
-      aspect_matches: 54
-      aspect_win_rate: 0.611
-      no_aspect_matches: 43
-      no_aspect_win_rate: 0.465
+      aspect_matches: 249
+      aspect_win_rate: 0.566
+      no_aspect_matches: 158
+      no_aspect_win_rate: 0.544
     roles:
     - role: Jungle
-      matches: 32
-      share: 0.74
+      matches: 133
+      share: 0.65
     - role: Solo
-      matches: 10
-      share: 0.23
+      matches: 65
+      share: 0.32
     - role: Support
-      matches: 1
+      matches: 5
       share: 0.02
+    - role: Mid
+      matches: 3
+      share: 0.01
     base_role: Solo Jungle
-    base_role_share: 0.98
+    base_role_share: 0.96
     role_shift: null
     items:
     - name: Jotunn's Revenge
-      share: 0.65
+      share: 0.64
     - name: Heartseeker
-      share: 0.63
+      share: 0.62
     - name: Barbed Carver
-      share: 0.6
-    - name: Transcendence
-      share: 0.4
+      share: 0.54
     - name: The Crusher
-      share: 0.35
-    - name: The Reaper
-      share: 0.35
-    - name: Titan's Bane
-      share: 0.28
-    - name: Devourer's Gauntlet
-      share: 0.23
+      share: 0.42
+    - name: Transcendence
+      share: 0.37
+    - name: Hydra's Lament
+      share: 0.27
+    - name: Berserker's Shield
+      share: 0.24
+    - name: Shifter's Shield
+      share: 0.19
     starters:
     - name: Bluestone Brooch
-      share: 0.42
+      share: 0.36
     - name: Hunter's Cowl
-      share: 0.19
-    - name: Leather Cowl
-      share: 0.09
-    - name: Bluestone Pendant
-      share: 0.07
-    - name: Bumba's Cudgel
-      share: 0.05
+      share: 0.18
     - name: Bumba's Hammer
-      share: 0.05
-    - name: Bumba's Spear
-      share: 0.05
+      share: 0.17
+    - name: Bluestone Pendant
+      share: 0.13
+    - name: Bumba's Cudgel
+      share: 0.04
+    - name: Leather Cowl
+      share: 0.04
     - name: Archmage's Gem
-      share: 0.02
-    - name: Conduit Gem
       share: 0.02
     - name: Death's Embrace
       share: 0.02
-    - name: Warrior's Axe
+    - name: Sundering Axe
       share: 0.02
+    - name: Warrior's Axe
+      share: 0.01
+    - name: Conduit Gem
+      share: 0.0
     relics:
-    - name: Blink Rune
-      share: 0.44
     - name: Purification Beads
-      share: 0.37
+      share: 0.32
+    - name: Blink Rune
+      share: 0.29
     - name: Aegis of Acceleration
-      share: 0.12
+      share: 0.17
     matches_by_window:
-      ob48: 43
+      ob49: 206
+      ob48: 190
       ob47: 243
       ob46: 247
       ob45: 383
       ob44: 284
-    unmapped_slugs:
-    - brawlers-ruin
 ---

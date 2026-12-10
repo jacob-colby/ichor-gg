@@ -55,14 +55,16 @@ abilities:
 - slot: Passive
   name: Resolute
   details:
-  - 'Protections: 2 Per Stack'
-  - 'Crowd Control Reduction: 1.5% Per Stack'
-  - 'Heal: 3 Per Stack'
+  - 'Protections Per Stack: 2'
+  - 'Crowd Control Reduction Per Stack: 1.5%'
+  - 'Heal Per Stack: 3'
+  - 'Heal Scaling: 0.8 Per Level'
   - 'Buff Duration: 3 seconds'
   - 'Max Buff Stacks: 10'
   detail_kinds:
   - buff
   - buff
+  - heal
   - heal
   - buff
   - buff
@@ -138,7 +140,7 @@ abilities:
   - You are Slowed during the cleave
   - 'Dash Damage: 70 | 95 | 120 | 145 | 170'
   - 'Dash Damage Scaling: 30% Strength'
-  - 'Cleave Damage: 45 | 80 | 115 | 150 | 185'
+  - 'Cleave Damage: 40 | 70 | 100 | 130 | 160'
   - 'Cleave Damage Scaling: 40% Strength'
   - 'Stun Duration: 1.25 seconds'
   - 'Protections Reduction: 3 | 6 | 9 | 12 | 15'
@@ -242,7 +244,7 @@ aspects:
     sprite or targeting a enemy dealing damage and granting a gust attack. To The
     Skies! no longer teleports allies but deals bonus damage in the center.
 source_url: https://wiki.smite2.com/w/Horus
-last_verified: '2026-11-02'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Horus Basic Attack

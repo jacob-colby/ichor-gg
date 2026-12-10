@@ -76,6 +76,8 @@ abilities:
   details:
   - This ability passes through and damages non-god enemies, and passes through walls,
     but stops on enemy gods
+  - With Hel's maximum +20% Dark Stance Attunement, Decay deals 108 / 180 / 228 /
+    288 / 348 (+72% Intelligence) Magical Damage across ranks 1–5
   - 'Damage: 90 | 150 | 190 | 240 | 290'
   - 'Damage Scaling: 60% Intelligence'
   - 'Range: 8.8 meters'
@@ -84,6 +86,7 @@ abilities:
   - 'Cost: 45 | 50 | 55 | 60 | 65 mana'
   detail_kinds:
   - null
+  - null
   - magical
   - magical
   - mechanic
@@ -91,8 +94,10 @@ abilities:
   - mechanic
   - mechanic
   damage_type: magical
-  description: Fire an orb that deals Magical Damage . The orb explodes when it hits
-    an enemy god or reaches maximum range
+  description: With Hel's maximum +20% Dark Stance Attunement, deals 108 / 180 / 228
+    / 288 / 348 (+72% Intelligence) Magical Damage across ranks 1–5 Fire an orb that
+    deals Magical Damage . The orb explodes when it hits an enemy god or reaches maximum
+    range
   stance: Light
 - slot: 2nd Ability
   name: Hinder
@@ -132,20 +137,24 @@ abilities:
   - 75.0
   - 80.0
   details:
+  - With Hel's maximum +20% Dark Stance Attunement, Repulse deals 84 / 144 / 204 /
+    264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5.
   - 'Damage: 70 | 120 | 170 | 220 | 270'
   - 'Damage Scaling: 110% Intelligence'
   - 'Radius: 4.8 meters'
   - 'Cooldown: 12 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
   detail_kinds:
+  - null
   - magical
   - magical
   - mechanic
   - mechanic
   - mechanic
   damage_type: magical
-  description: Area Damage Conjure a burst around you that deals Magical Damage to
-    nearby enemies
+  description: With Hel's maximum +20% Dark Stance Attunement, deals 84 / 144 / 204
+    / 264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5. Conjure a burst
+    around you that deals Magical Damage to nearby enemies
   stance: Light
 - slot: Ultimate
   name: Switch Stances
@@ -245,6 +254,9 @@ abilities:
   - 80.0
   details:
   - Allies Heal 6 times over 5 seconds
+  - Allies receive half of the Movement Speed buff (10%)
+  - Across all 6 ticks, Hel's Inspire heals allies for a total of 66 / 78 / 90 / 102
+    / 114 (+30% Intelligence)
   - 'Self Heal: 45 | 60 | 75 | 90 | 105'
   - 'Self Heal Scaling: 10% Intelligence'
   - 'Ally Heal Per Tick: 11 | 13 | 15 | 17 | 19'
@@ -257,6 +269,8 @@ abilities:
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
   detail_kinds:
   - heal
+  - null
+  - null
   - heal
   - heal
   - heal
@@ -267,8 +281,10 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
-  description: You and nearby allies become buffed. Heal yourself instantly and nearby
-    allies over time. You both gain Movement Speed and Attack Speed
+  description: Across all 6 ticks, Hel's heals allies for a total of 66 / 78 / 90
+    / 102 / 114 (+30% Intelligence) You and nearby allies become buffed. Heal yourself
+    instantly and nearby allies over time. You both gain Movement Speed and Attack
+    Speed
   stance: Dark
 - slot: Ultimate
   name: Switch Stances
@@ -291,11 +307,11 @@ abilities:
   stance: Dark
 aspects:
 - name: Aspect of Divergence
-  kit_changes: Deal damage or heal allies to fully attune to your Dark or Light stance,
-    locking yourself to that form for the remainder of the match. While attuned, gain
-    enhanced abilities and an new ultimate.
+  kit_changes: Deal damage to enemy gods or heal allied gods while in combat to fully
+    attune to your Dark or Light stance, locking yourself to that form for the remainder
+    of the match. While attuned, gain enhanced abilities and an new ultimate.
 source_url: https://wiki.smite2.com/w/Hel
-last_verified: '2026-11-03'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Hel Basic Attack

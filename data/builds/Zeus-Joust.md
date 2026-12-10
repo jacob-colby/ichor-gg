@@ -50,7 +50,7 @@ builds:
       pick: 0.0
       fit: 0.5
     Obsidian Shard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -195,7 +195,7 @@ builds:
       pick: 0.0
       fit: 0.42
     Obsidian Shard:
-      total: 0.53
+      total: 0.52
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -268,7 +268,7 @@ builds:
       fit: 0.72
     Erosion:
       total: 0.47
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -416,14 +416,14 @@ builds:
   archetype: cooldown
   slot_order:
   - Chronos' Pendant
-  - Bragi's Harp
   - Heartwood Charm
   - Spear of Desolation
+  - Totem of Death
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
+  - Totem of Death
   - Heartwood Charm
-  - Bragi's Harp
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -446,12 +446,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.46
-    Bragi's Harp:
-      total: 0.48
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
     Heartwood Charm:
       total: 0.48
       efficiency: 0.51
@@ -464,6 +458,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.63
+    Totem of Death:
+      total: 0.48
+      efficiency: 0.41
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
     Rod of Tahuti:
       total: 0.54
       efficiency: 0.82
@@ -525,7 +525,7 @@ builds:
       pick: 0.0
       fit: 0.5
     Obsidian Shard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
       win: 0.5
       pick: 0.0

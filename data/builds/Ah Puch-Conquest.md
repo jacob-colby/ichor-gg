@@ -190,10 +190,10 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Soul Gem, Spear of Desolation, Spear of the Magus, Dreamer''s Idol,
-    Gluttonous Grimoire, Doom Orb, Ancient Signet, Polynomicon, Gem of Focus, Heartwood
-    Charm, Totem of Death, Blood-Bound Book, The Cosmic Horror, Bancroft''s Talon,
-    Jade Scepter, Divine Ruin, Ethereal Staff, Helm of Radiance, Bracer of The Abyss,
-    Death Metal, Staff of Myrddin, Genji''s Guard, Alchemist Coat, The World Stone.'
+    Gluttonous Grimoire, Doom Orb, Ancient Signet, Polynomicon, Heartwood Charm, Gem
+    of Focus, Totem of Death, Blood-Bound Book, The Cosmic Horror, Jade Scepter, Bancroft''s
+    Talon, Divine Ruin, Ethereal Staff, Helm of Radiance, Bracer of The Abyss, Death
+    Metal, Staff of Myrddin, Genji''s Guard, Alchemist Coat, The World Stone.'
   slot_scores:
     Book of Thoth:
       total: 0.51
@@ -259,7 +259,7 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Ancient Signet
+  - Obsidian Shard
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -350,13 +350,13 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Soul Gem, Spear of Desolation, Spear of the Magus, Dreamer''s Idol, Gluttonous
-    Grimoire, Death Metal, Doom Orb, Ancient Signet, Gem of Focus, Heartwood Charm,
+    Grimoire, Death Metal, Doom Orb, Ancient Signet, Heartwood Charm, Gem of Focus,
     Totem of Death, Polynomicon, Bragi''s Harp, Blood-Bound Book, The Cosmic Horror,
-    Damaru, Genji''s Guard, Triton''s Conch, Bancroft''s Talon, Jade Scepter, Divine
-    Ruin, Breastplate of Valor, Ethereal Staff, The World Stone.'
+    Damaru, Genji''s Guard, Triton''s Conch, Jade Scepter, Bancroft''s Talon, Divine
+    Ruin, Ethereal Staff, Breastplate of Valor, The World Stone.'
   slot_scores:
     Death Metal:
-      total: 0.52
+      total: 0.51
       efficiency: 0.56
       win: 0.56
       pick: 0.0
@@ -423,12 +423,12 @@ builds:
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Soul Gem, Shield of the Phoenix, Kinetic Cuirass, Genji''s
-    Guard, Ethereal Staff, Gluttonous Grimoire, Phoenix Feather, Freya''s Tears, Blood-Bound
-    Book, Yogi''s Necklace, Draconic Scale, Breastplate of Valor, Chandra''s Grace,
-    Oni Hunter''s Garb, Helm of Radiance, Sphere of Negation, Erosion, Helm of Darkness,
-    Spear of Desolation, Eye of Providence, Spear of the Magus, Shifter''s Shield,
-    Jade Scepter, Lifebinder, Dreamer''s Idol, Midgardian Mail.'
+    this god: Amanita Charm, Soul Gem, Shield of the Phoenix, Kinetic Cuirass, Ethereal
+    Staff, Phoenix Feather, Genji''s Guard, Gluttonous Grimoire, Freya''s Tears, Blood-Bound
+    Book, Yogi''s Necklace, Draconic Scale, Chandra''s Grace, Breastplate of Valor,
+    Oni Hunter''s Garb, Helm of Radiance, Erosion, Sphere of Negation, Eye of Providence,
+    Spear of Desolation, Helm of Darkness, Spear of the Magus, Shifter''s Shield,
+    Jade Scepter, Lifebinder, Midgardian Mail, Regrowth Striders.'
   slot_scores:
     Book of Thoth:
       total: 0.47
@@ -499,8 +499,8 @@ builds:
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Soul Gem, Spear of Desolation, Spear of the Magus, Dreamer''s Idol,
     Gluttonous Grimoire, Doom Orb, The Cosmic Horror, Ancient Signet, Polynomicon,
-    Gem of Focus, Heartwood Charm, Totem of Death, Blood-Bound Book, The World Stone,
-    Bancroft''s Talon, Jade Scepter, Divine Ruin, Screeching Gargoyle, Ethereal Staff,
+    Heartwood Charm, Gem of Focus, Totem of Death, Blood-Bound Book, The World Stone,
+    Jade Scepter, Bancroft''s Talon, Divine Ruin, Ethereal Staff, Screeching Gargoyle,
     Genji''s Guard, Helm of Radiance, Bracer of The Abyss, Death Metal, Alchemist
     Coat.'
   slot_scores:
@@ -517,7 +517,7 @@ builds:
       pick: 0.0
       fit: 0.85
     Spear of the Magus:
-      total: 0.58
+      total: 0.57
       efficiency: 0.56
       win: 0.56
       pick: 0.0
@@ -573,10 +573,10 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Soul Gem, Nimble Ring, Gluttonous Grimoire, Bragi''s Harp, Blood-Bound
-    Book, Bracer of The Abyss, Spear of the Magus, Death Metal, Spear of Desolation,
-    Ancient Signet, Dreamer''s Idol, Polynomicon, Doom Orb, Bancroft''s Talon, Gem
-    of Focus, Heartwood Charm, Totem of Death, Typhon’s Heart, Damaru, Genji''s Guard,
-    Jade Scepter, Divine Ruin, The Cosmic Horror, The World Stone.'
+    Book, Bracer of The Abyss, Spear of the Magus, Ancient Signet, Spear of Desolation,
+    Death Metal, Dreamer''s Idol, Polynomicon, Doom Orb, Bancroft''s Talon, Heartwood
+    Charm, Gem of Focus, Totem of Death, Typhon’s Heart, Damaru, Jade Scepter, Genji''s
+    Guard, Divine Ruin, The Cosmic Horror, The World Stone.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.5
@@ -622,15 +622,15 @@ builds:
 - source: suggested
   archetype: cooldown
   slot_order:
-  - Book of Thoth
   - Gem of Focus
   - Heartwood Charm
   - Spear of Desolation
+  - Totem of Death
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Heartwood Charm
-  - Book of Thoth
+  - Gem of Focus
+  - Totem of Death
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -645,19 +645,13 @@ builds:
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
-    + fit + win/pick). Underrated for this god: Soul Gem, Spear of Desolation, Gem
-    of Focus, Heartwood Charm, Totem of Death, Spear of the Magus, Damaru, Genji''s
-    Guard, Dreamer''s Idol, Death Metal, Gluttonous Grimoire, Ancient Signet, Doom
-    Orb, Polynomicon, Breastplate of Valor, Chandra''s Grace, Blood-Bound Book, Bragi''s
-    Harp, Staff of Myrddin, Screeching Gargoyle, Freya''s Tears, Eye of Erebus, Shield
-    of the Phoenix, The Cosmic Horror, The World Stone.'
+    + fit + win/pick). Underrated for this god: Soul Gem, Spear of Desolation, Heartwood
+    Charm, Gem of Focus, Totem of Death, Damaru, Spear of the Magus, Genji''s Guard,
+    Dreamer''s Idol, Gluttonous Grimoire, Death Metal, Ancient Signet, Doom Orb, Polynomicon,
+    Breastplate of Valor, Chandra''s Grace, Blood-Bound Book, Bragi''s Harp, Staff
+    of Myrddin, Screeching Gargoyle, Eye of Erebus, Freya''s Tears, Shield of the
+    Phoenix, The Cosmic Horror, The World Stone.'
   slot_scores:
-    Book of Thoth:
-      total: 0.46
-      efficiency: 0.48
-      win: 0.59
-      pick: 0.19
-      fit: 0.14
     Gem of Focus:
       total: 0.52
       efficiency: 0.51
@@ -676,8 +670,14 @@ builds:
       win: 0.48
       pick: 0.11
       fit: 0.86
+    Totem of Death:
+      total: 0.52
+      efficiency: 0.41
+      win: 0.59
+      pick: 0.11
+      fit: 0.73
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.82
       win: 0.56
       pick: 0.23
@@ -689,8 +689,8 @@ builds:
       pick: 0.0
       fit: 0.96
   community_ordered:
-  - Book of Thoth
   - Spear of Desolation
+  - Totem of Death
   - Rod of Tahuti
   starter: *id001
   relic: *id002
@@ -721,13 +721,13 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Off-type Strength build — this kit scales on it (efficiency + fit +
     win/pick). Underrated for this god: Jotunn''s Revenge, Tyrfing, Soul Gem, Bragi''s
-    Harp, Death Metal, The Crusher, Hydra''s Lament, Tekko-Kagi, Heartseeker, Spear
-    of Desolation, Titan''s Bane, Spear of the Magus, The Reaper, Dreamer''s Idol,
-    Golden Blade, Gluttonous Grimoire, Arondight, Ancient Signet, Silverbranch Bow,
-    Lernaean Bow, Dominance, Doom Orb, Polynomicon, Avatar''s Parashu, Bracer of The
-    Abyss, Pendulum Blade, Nimble Ring, Toxic Blade, Blood-Bound Book, Gem of Focus,
-    Heartwood Charm, Transcendence, Runeforged Hammer, Triton''s Conch, Riptalon,
-    The Cosmic Horror, The World Stone.'
+    Harp, Death Metal, Hydra''s Lament, The Crusher, Tekko-Kagi, Heartseeker, Spear
+    of Desolation, Titan''s Bane, The Reaper, Spear of the Magus, Dreamer''s Idol,
+    Golden Blade, Arondight, Gluttonous Grimoire, Ancient Signet, Lernaean Bow, Silverbranch
+    Bow, Dominance, Pendulum Blade, Doom Orb, Polynomicon, Avatar''s Parashu, Bracer
+    of The Abyss, Nimble Ring, Toxic Blade, Blood-Bound Book, Heartwood Charm, Gem
+    of Focus, Transcendence, Runeforged Hammer, Triton''s Conch, Riptalon, The Cosmic
+    Horror, The World Stone.'
   slot_scores:
     Book of Thoth:
       total: 0.48
@@ -749,7 +749,7 @@ builds:
       fit: 0.32
     Tyrfing:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.56
       pick: 0.0
       fit: 0.73
@@ -799,10 +799,10 @@ builds:
     + fit + win/pick). Underrated for this god: Jotunn''s Revenge, Soul Gem, Death
     Metal, Spear of Desolation, Spear of the Magus, The Crusher, Hydra''s Lament,
     Heartseeker, Dreamer''s Idol, Tyrfing, Gluttonous Grimoire, Titan''s Bane, The
-    Reaper, Doom Orb, Ancient Signet, Bragi''s Harp, Polynomicon, Arondight, Avatar''s
-    Parashu, Gem of Focus, Heartwood Charm, Totem of Death, Pendulum Blade, Blood-Bound
-    Book, Tekko-Kagi, Triton''s Conch, The Cosmic Horror, Transcendence, Runeforged
-    Hammer, Golden Blade, Dominance, Bancroft''s Talon, Jade Scepter, Divine Ruin,
+    Reaper, Doom Orb, Ancient Signet, Bragi''s Harp, Polynomicon, Pendulum Blade,
+    Arondight, Avatar''s Parashu, Heartwood Charm, Gem of Focus, Totem of Death, Blood-Bound
+    Book, Tekko-Kagi, Triton''s Conch, Transcendence, The Cosmic Horror, Runeforged
+    Hammer, Golden Blade, Dominance, Jade Scepter, Bancroft''s Talon, Divine Ruin,
     Silverbranch Bow, The World Stone.'
   slot_scores:
     Book of Thoth:
@@ -812,7 +812,7 @@ builds:
       pick: 0.19
       fit: 0.31
     Jotunn's Revenge:
-      total: 0.58
+      total: 0.59
       efficiency: 0.65
       win: 0.56
       pick: 0.0
@@ -874,8 +874,8 @@ builds:
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Spear of Desolation, Soul Gem, Spear of the Magus, Dreamer''s
     Idol, Gluttonous Grimoire, Doom Orb, The World Stone, Ancient Signet, The Cosmic
-    Horror, Polynomicon, Gem of Focus, Heartwood Charm, Blood-Bound Book, Totem of
-    Death, Bancroft''s Talon, Jade Scepter, Divine Ruin, Ethereal Staff, Helm of Radiance,
+    Horror, Polynomicon, Heartwood Charm, Gem of Focus, Blood-Bound Book, Totem of
+    Death, Jade Scepter, Bancroft''s Talon, Divine Ruin, Ethereal Staff, Helm of Radiance,
     Bracer of The Abyss, Death Metal, Staff of Myrddin, Genji''s Guard, Alchemist
     Coat.'
   slot_scores:
@@ -937,85 +937,84 @@ community_aspects:
   - aspect: Aspect of the Death March
     status: shown
     windows:
-    - ob47
-    patches: OB47
-    window_rule: last closed
-    window_start: '2026-11-03'
-    window_end: '2026-11-17'
-    matches: 72
-    wins: 44
-    win_share: 0.61
+    - ob49
+    patches: OB49
+    window_rule: newest
+    window_start: '2026-12-01'
+    window_end: '2026-12-10'
+    matches: 79
+    wins: 36
+    win_share: 0.46
     aggregate:
-      aspect_matches: 88
-      aspect_win_rate: 0.557
-      no_aspect_matches: 203
-      no_aspect_win_rate: 0.542
+      aspect_matches: 97
+      aspect_win_rate: 0.443
+      no_aspect_matches: 256
+      no_aspect_win_rate: 0.512
     roles:
     - role: Solo
-      matches: 63
-      share: 0.88
-    - role: Support
-      matches: 5
-      share: 0.07
+      matches: 70
+      share: 0.89
     - role: Mid
-      matches: 2
-      share: 0.03
-    - role: Carry
-      matches: 1
-      share: 0.01
-    - role: Jungle
-      matches: 1
-      share: 0.01
+      matches: 6
+      share: 0.08
+    - role: Support
+      matches: 3
+      share: 0.04
     base_role: Mid
-    base_role_share: 0.03
+    base_role_share: 0.08
     role_shift:
       role: Solo
-      share: 0.88
-      says: 'most Aspect of the Death March players do not play Mid: Solo 88%, Mid
-        3%'
+      share: 0.89
+      says: 'most Aspect of the Death March players do not play Mid: Solo 89%, Mid
+        8%'
     items:
     - name: Shield of the Phoenix
-      share: 0.74
-    - name: Gem of Isolation
-      share: 0.57
+      share: 0.52
     - name: Freya's Tears
-      share: 0.49
+      share: 0.39
     - name: Genji's Guard
-      share: 0.47
+      share: 0.39
+    - name: Gem of Isolation
+      share: 0.38
     - name: Breastplate of Valor
-      share: 0.24
-    - name: Shifter's Shield
-      share: 0.21
-    - name: Ancile
+      share: 0.37
+    - name: Soul Reaver
+      share: 0.29
+    - name: Ethereal Staff
       share: 0.18
-    - name: Gladiator's Shield
+    - name: Prophetic Cloak
       share: 0.18
     starters:
     - name: Bluestone Brooch
-      share: 0.62
+      share: 0.49
     - name: Bluestone Pendant
-      share: 0.26
-    - name: Blood-soaked Shroud
-      share: 0.04
-    - name: Bumba's Cudgel
-      share: 0.03
+      share: 0.2
     - name: Vampiric Shroud
+      share: 0.1
+    - name: Blood-soaked Shroud
+      share: 0.05
+    - name: Pendulum of the Ages
+      share: 0.05
+    - name: Bumba's Cudgel
+      share: 0.04
+    - name: Bumba's Hammer
       share: 0.03
     - name: Sands Of Time
+      share: 0.03
+    - name: Archmage's Gem
       share: 0.01
     relics:
     - name: Aegis of Acceleration
-      share: 0.4
-    - name: Phantom Shell
-      share: 0.32
+      share: 0.35
     - name: Purification Beads
-      share: 0.22
+      share: 0.27
+    - name: Phantom Shell
+      share: 0.23
     matches_by_window:
-      ob48: 15
+      ob49: 79
+      ob48: 173
       ob47: 72
       ob46: 144
       ob45: 60
       ob44: 95
-    unmapped_slugs:
-    - brawlers-ruin
 ---

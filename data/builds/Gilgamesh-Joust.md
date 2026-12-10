@@ -13,7 +13,7 @@ builds:
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Golden Blade
+  - Tyrfing
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -32,14 +32,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.52
+      total: 0.53
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.54
     Toxic Blade:
-      total: 0.58
-      efficiency: 0.46
+      total: 0.59
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -57,7 +57,7 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -99,8 +99,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -112,7 +112,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.52
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -184,7 +184,7 @@ builds:
       fit: 0.51
     Toxic Blade:
       total: 0.57
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -244,13 +244,13 @@ builds:
   slot_scores:
     Avenging Blade:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
     Toxic Blade:
       total: 0.63
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -297,8 +297,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -316,10 +316,10 @@ builds:
       fit: 0.56
     Toxic Blade:
       total: 0.62
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.77
+      fit: 0.78
     Berserker's Shield:
       total: 0.55
       efficiency: 0.72
@@ -328,7 +328,7 @@ builds:
       fit: 0.38
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -354,14 +354,14 @@ builds:
   - Berserker's Shield
   - Jotunn's Revenge
   - Shield of the Phoenix
-  - Freya's Tears
+  - Hydra's Lament
   flex_slots:
   - Berserker's Shield
-  - Freya's Tears
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -376,10 +376,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.53
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.59
+      fit: 0.6
     Genji's Guard:
       total: 0.51
       efficiency: 0.71
@@ -404,12 +404,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.66
-    Freya's Tears:
+    Hydra's Lament:
       total: 0.49
-      efficiency: 0.61
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
-      fit: 0.37
+      fit: 0.42
   starter: *id001
   relic: *id002
 - source: suggested
@@ -422,7 +422,7 @@ builds:
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Golden Blade
+  - Tyrfing
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -441,14 +441,14 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.52
+      total: 0.53
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.54
     Toxic Blade:
-      total: 0.58
-      efficiency: 0.46
+      total: 0.59
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -466,7 +466,7 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51

@@ -6,37 +6,31 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
-  - Brawler’s Beat Stick
   - Kinetic Cuirass
   - Shield Splitter
   - Freya's Tears
+  - Draconic Scale
   - Amanita Charm
   - Erosion
   flex_slots:
   - Erosion
-  - Brawler’s Beat Stick
+  - Draconic Scale
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Brawler’s Beat Stick:
-      total: 0.52
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
     Kinetic Cuirass:
       total: 0.61
       efficiency: 0.61
@@ -51,10 +45,16 @@ builds:
       fit: 0.55
     Freya's Tears:
       total: 0.54
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.48
+    Draconic Scale:
+      total: 0.52
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.51
     Amanita Charm:
       total: 0.74
       efficiency: 0.68
@@ -63,7 +63,7 @@ builds:
       fit: 0.79
     Erosion:
       total: 0.53
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -142,7 +142,7 @@ builds:
       fit: 0.82
     Erosion:
       total: 0.52
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -158,7 +158,7 @@ builds:
   - Void Stone
   - Soul Gem
   flex_slots:
-  - Void Stone
+  - Screeching Gargoyle
   - Void Shield
   situational_swaps:
   - vs_tag: heavy_cc
@@ -178,12 +178,12 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.62
     Stone of Binding:
-      total: 0.59
+      total: 0.58
       efficiency: 0.49
       win: 0.5
       pick: 0.0
@@ -228,8 +228,8 @@ builds:
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.57
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -262,7 +262,7 @@ builds:
       fit: 0.46
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -294,8 +294,8 @@ builds:
   - Breastplate of Valor
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -334,7 +334,7 @@ builds:
       fit: 0.66
     Freya's Tears:
       total: 0.6
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -481,37 +481,31 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Brawler’s Beat Stick
   - Kinetic Cuirass
   - Shield Splitter
   - Freya's Tears
+  - Draconic Scale
   - Amanita Charm
   - Erosion
   flex_slots:
   - Erosion
-  - Brawler’s Beat Stick
+  - Draconic Scale
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
-    Brawler’s Beat Stick:
-      total: 0.52
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
     Kinetic Cuirass:
       total: 0.61
       efficiency: 0.61
@@ -526,10 +520,16 @@ builds:
       fit: 0.55
     Freya's Tears:
       total: 0.54
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.48
+    Draconic Scale:
+      total: 0.52
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.51
     Amanita Charm:
       total: 0.74
       efficiency: 0.68
@@ -538,7 +538,7 @@ builds:
       fit: 0.79
     Erosion:
       total: 0.53
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54

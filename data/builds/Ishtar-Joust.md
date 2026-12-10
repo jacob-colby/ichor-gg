@@ -39,19 +39,19 @@ builds:
       fit: 0.68
     Lernaean Bow:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
     Tyrfing:
       total: 0.66
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.78
     Dominance:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -62,8 +62,8 @@ builds:
       pick: 0.0
       fit: 0.82
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -124,7 +124,7 @@ builds:
       fit: 0.25
     Tyrfing:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -178,31 +178,31 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.6
     Rage:
-      total: 0.52
-      efficiency: 0.46
+      total: 0.53
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.57
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.72
     Riptalon:
-      total: 0.57
+      total: 0.58
       efficiency: 0.36
       win: 0.5
       pick: 0.0
       fit: 0.79
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.88
@@ -218,9 +218,9 @@ builds:
   archetype: bruiser
   slot_order:
   - Golden Blade
+  - Phoenix Feather
   - Berserker's Shield
   - Kinetic Cuirass
-  - Shield of the Phoenix
   - Tyrfing
   - Amanita Charm
   flex_slots:
@@ -231,11 +231,11 @@ builds:
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Pharaoh's Curse — magical protection
+    swap_item: Pharaoh's Curse
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -243,11 +243,17 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.53
+      total: 0.54
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.56
+    Phoenix Feather:
+      total: 0.56
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
     Berserker's Shield:
       total: 0.59
       efficiency: 0.72
@@ -260,15 +266,9 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.51
-    Shield of the Phoenix:
-      total: 0.55
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -309,11 +309,11 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.64
+      total: 0.65
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.85
+      fit: 0.86
     Tekko-Kagi:
       total: 0.55
       efficiency: 0.49
@@ -356,8 +356,8 @@ builds:
   - Riptalon
   - Demon Blade
   flex_slots:
-  - Toxic Blade
   - Demon Blade
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -382,13 +382,13 @@ builds:
       fit: 0.67
     Toxic Blade:
       total: 0.54
-      efficiency: 0.35
+      efficiency: 0.36
       win: 0.5
       pick: 0.0
-      fit: 0.72
+      fit: 0.73
     Tyrfing:
       total: 0.65
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -405,8 +405,8 @@ builds:
       pick: 0.0
       fit: 0.85
     Demon Blade:
-      total: 0.53
-      efficiency: 0.36
+      total: 0.55
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -420,10 +420,10 @@ builds:
   - Jotunn's Revenge
   - Tyrfing
   - Hydra's Lament
-  - Dominance
+  - Demon Blade
   flex_slots:
+  - Demon Blade
   - Lernaean Bow
-  - Dominance
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Talisman of Purification — CC-immunity / cleanse
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.44
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.4
@@ -460,7 +460,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -470,12 +470,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.53
-    Dominance:
+    Demon Blade:
       total: 0.44
-      efficiency: 0.47
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
-      fit: 0.4
+      fit: 0.49
   starter: *id001
   relic: *id002
 - source: suggested
@@ -514,19 +514,19 @@ builds:
       fit: 0.68
     Lernaean Bow:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
     Tyrfing:
       total: 0.66
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.78
     Dominance:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.82
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.87

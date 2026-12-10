@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.52
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -45,7 +45,7 @@ builds:
       fit: 0.74
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -62,8 +62,8 @@ builds:
       pick: 0.0
       fit: 0.88
     Demon Blade:
-      total: 0.54
-      efficiency: 0.36
+      total: 0.55
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -124,7 +124,7 @@ builds:
       fit: 0.25
     Tyrfing:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -181,16 +181,16 @@ builds:
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.71
+      fit: 0.72
     Rage:
-      total: 0.47
-      efficiency: 0.46
+      total: 0.49
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.48
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -201,8 +201,8 @@ builds:
       pick: 0.0
       fit: 0.85
     Demon Blade:
-      total: 0.55
-      efficiency: 0.36
+      total: 0.56
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -256,7 +256,7 @@ builds:
       fit: 0.48
     Tyrfing:
       total: 0.49
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -316,7 +316,7 @@ builds:
       fit: 0.49
     Toxic Blade:
       total: 0.58
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -441,7 +441,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.51
+      total: 0.52
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -454,7 +454,7 @@ builds:
       fit: 0.8
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -511,7 +511,7 @@ builds:
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.56
+      fit: 0.57
     Chandra's Grace:
       total: 0.5
       efficiency: 0.45
@@ -526,7 +526,7 @@ builds:
       fit: 0.5
     Tyrfing:
       total: 0.47
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.48
     Pendulum Blade:
-      total: 0.45
-      efficiency: 0.39
+      total: 0.46
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -574,7 +574,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.52
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -586,7 +586,7 @@ builds:
       fit: 0.74
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -603,8 +603,8 @@ builds:
       pick: 0.0
       fit: 0.88
     Demon Blade:
-      total: 0.54
-      efficiency: 0.36
+      total: 0.55
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.71

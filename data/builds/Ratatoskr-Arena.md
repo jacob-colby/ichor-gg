@@ -7,14 +7,14 @@ builds:
   archetype: core
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Titan's Bane
   - Heartseeker
   flex_slots:
   - Heartseeker
-  - Transcendence
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -37,15 +37,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Transcendence:
-      total: 0.51
-      efficiency: 0.5
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
     The Reaper:
       total: 0.76
       efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Pendulum Blade:
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -85,14 +85,14 @@ builds:
 - source: suggested
   archetype: mana-stack
   slot_order:
-  - Briskberry Acorn
   - Jotunn's Revenge
   - Transcendence
   - Hydra's Lament
   - The Reaper
+  - The Crusher
   - Heartseeker
   flex_slots:
-  - Briskberry Acorn
+  - The Crusher
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -110,12 +110,6 @@ builds:
   rationale: mana-stack (efficiency + fit). Arena — math + mode profile (no meta win/pick
     data).
   slot_scores:
-    Briskberry Acorn:
-      total: 0.51
-      efficiency: 0.73
-      win: 0.5
-      pick: 0.0
-      fit: 0.29
     Jotunn's Revenge:
       total: 0.68
       efficiency: 0.65
@@ -140,6 +134,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.72
+    The Crusher:
+      total: 0.54
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
     Heartseeker:
       total: 0.61
       efficiency: 0.45
@@ -189,8 +189,8 @@ builds:
       pick: 0.0
       fit: 0.81
     Pendulum Blade:
-      total: 0.59
-      efficiency: 0.39
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -243,25 +243,25 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Ashwhorl Acorn:
-      total: 0.62
-      efficiency: 0.79
+      total: 0.61
+      efficiency: 0.78
       win: 0.5
       pick: 0.0
       fit: 0.44
     Briskberry Acorn:
-      total: 0.64
-      efficiency: 0.84
+      total: 0.63
+      efficiency: 0.83
       win: 0.5
       pick: 0.0
       fit: 0.44
     Thistlethorn Acorn:
-      total: 0.65
-      efficiency: 0.81
+      total: 0.64
+      efficiency: 0.8
       win: 0.5
       pick: 0.0
       fit: 0.48
     Kinetic Cuirass:
-      total: 0.63
+      total: 0.64
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -321,8 +321,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Pendulum Blade:
-      total: 0.7
-      efficiency: 0.39
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -387,14 +387,14 @@ builds:
       pick: 0.0
       fit: 0.9
     Ashwhorl Acorn:
-      total: 0.61
-      efficiency: 0.73
+      total: 0.6
+      efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.48
     Tyrfing:
       total: 0.66
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -441,7 +441,7 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Thistlethorn Acorn:
-      total: 0.68
+      total: 0.67
       efficiency: 0.7
       win: 0.5
       pick: 0.0
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.55
     Pendulum Blade:
-      total: 0.62
-      efficiency: 0.39
+      total: 0.64
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -482,14 +482,14 @@ builds:
   archetype: model
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Titan's Bane
   - Heartseeker
   flex_slots:
   - Heartseeker
-  - Transcendence
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -512,15 +512,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Transcendence:
-      total: 0.51
-      efficiency: 0.5
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
     The Reaper:
       total: 0.76
       efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Pendulum Blade:
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0

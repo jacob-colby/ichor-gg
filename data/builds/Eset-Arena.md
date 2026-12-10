@@ -243,14 +243,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Magi's Cloak:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -321,7 +321,7 @@ builds:
       pick: 0.0
       fit: 0.84
     Obsidian Shard:
-      total: 0.74
+      total: 0.73
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -393,7 +393,7 @@ builds:
       pick: 0.0
       fit: 0.62
     Spear of Desolation:
-      total: 0.51
+      total: 0.5
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -481,15 +481,15 @@ builds:
 - source: suggested
   archetype: strength
   slot_order:
+  - Golden Blade
   - Jotunn's Revenge
   - Tyrfing
   - Bragi's Harp
   - Spear of Desolation
-  - Heartseeker
   - Soul Gem
   flex_slots:
-  - Heartseeker
   - Spear of Desolation
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -506,6 +506,12 @@ builds:
   rationale: Off-type Strength build — this kit scales on it (efficiency + fit). Arena
     — math + mode profile (no meta win/pick data).
   slot_scores:
+    Golden Blade:
+      total: 0.57
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.68
     Jotunn's Revenge:
       total: 0.65
       efficiency: 0.65
@@ -514,7 +520,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -530,12 +536,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.56
-    Heartseeker:
-      total: 0.59
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.73
     Soul Gem:
       total: 0.72
       efficiency: 0.53

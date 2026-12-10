@@ -129,7 +129,7 @@ abilities:
   - 70.0
   details:
   - 'Damage: 75 | 130 | 185 | 240 | 295'
-  - 'Damage Scaling: 65% Strength'
+  - 'Damage Scaling: 75% Strength'
   - 'Range: 7.2 meters'
   - 'Radius: 1.12 meters'
   - 'Cooldown: 13 seconds'
@@ -153,7 +153,7 @@ abilities:
   details:
   - 'Initial Heal: 50 | 65 | 80 | 95 | 110'
   - 'Delayed Heal: 25 | 26.25 | 27.5 | 28.75 | 30% of Recent Damage Taken'
-  - 'Attack Speed: 15 | 17.5 | 20 | 22.5 | 25%'
+  - 'Attack Speed: 20 | 22.5 | 25 | 27.5 | 30%'
   - 'Protections: 10 | 15 | 20 | 25 | 30'
   - 'Protections Scaling: 30% of Protections from Items'
   - 'Buff Duration: 4 seconds'
@@ -216,7 +216,7 @@ aspects:
     from Attacks and when the ability ends, stacks are expended to Heal nearby allied
     gods.
 source_url: https://wiki.smite2.com/w/Hercules
-last_verified: '2026-11-02'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Hercules Basic Attack

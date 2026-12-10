@@ -13,7 +13,7 @@ builds:
   - Mantle Of Discord
   - Amanita Charm
   flex_slots:
-  - Mantle Of Discord
+  - Magi's Cloak
   - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
@@ -32,14 +32,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Magi's Cloak:
-      total: 0.54
-      efficiency: 0.53
+      total: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -51,13 +51,13 @@ builds:
       fit: 0.55
     Freya's Tears:
       total: 0.53
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.45
     Mantle Of Discord:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -111,14 +111,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Magi's Cloak:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -177,20 +177,20 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Screeching Gargoyle:
-      total: 0.57
-      efficiency: 0.53
+      total: 0.56
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
     Stone of Binding:
-      total: 0.58
+      total: 0.57
       efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.66
     Avenging Blade:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -207,7 +207,7 @@ builds:
       pick: 0.0
       fit: 0.64
     Soul Gem:
-      total: 0.7
+      total: 0.71
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -228,8 +228,8 @@ builds:
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Kinetic Cuirass — magical protection
     swap_item: Kinetic Cuirass
@@ -249,8 +249,8 @@ builds:
       pick: 0.0
       fit: 0.65
     Toxic Blade:
-      total: 0.57
-      efficiency: 0.46
+      total: 0.58
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -262,7 +262,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -294,8 +294,8 @@ builds:
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -334,7 +334,7 @@ builds:
       fit: 0.66
     Freya's Tears:
       total: 0.59
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -350,36 +350,42 @@ builds:
   archetype: strength
   slot_order:
   - Golden Blade
+  - Toxic Blade
   - Berserker's Shield
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Toxic Blade
   - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Off-type Strength build — this kit scales on it (efficiency + fit). Arena
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.53
+      total: 0.54
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.56
+    Toxic Blade:
+      total: 0.53
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.6
     Berserker's Shield:
       total: 0.52
       efficiency: 0.72
@@ -395,12 +401,6 @@ builds:
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.47
-    Shield Splitter:
-      total: 0.52
-      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -435,8 +435,8 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
@@ -454,7 +454,7 @@ builds:
       fit: 0.47
     Magi's Cloak:
       total: 0.49
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.46
@@ -488,7 +488,7 @@ builds:
   - Mantle Of Discord
   - Amanita Charm
   flex_slots:
-  - Mantle Of Discord
+  - Magi's Cloak
   - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
@@ -507,14 +507,14 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Magi's Cloak:
-      total: 0.54
-      efficiency: 0.53
+      total: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -526,13 +526,13 @@ builds:
       fit: 0.55
     Freya's Tears:
       total: 0.53
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.45
     Mantle Of Discord:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55

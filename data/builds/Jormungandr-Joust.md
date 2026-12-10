@@ -17,8 +17,8 @@ builds:
   - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -33,10 +33,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.52
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.57
+      fit: 0.58
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -57,7 +57,7 @@ builds:
       fit: 0.48
     Freya's Tears:
       total: 0.5
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.4
@@ -118,7 +118,7 @@ builds:
       fit: 0.53
     Toxic Blade:
       total: 0.54
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -129,7 +129,7 @@ builds:
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.57
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -158,8 +158,8 @@ builds:
   - Void Stone
   - Soul Gem
   flex_slots:
-  - Screeching Gargoyle
   - Void Shield
+  - Screeching Gargoyle
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -190,10 +190,10 @@ builds:
       fit: 0.65
     Toxic Blade:
       total: 0.59
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.71
+      fit: 0.72
     Void Shield:
       total: 0.56
       efficiency: 0.46
@@ -207,7 +207,7 @@ builds:
       pick: 0.0
       fit: 0.65
     Soul Gem:
-      total: 0.68
+      total: 0.69
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -228,8 +228,8 @@ builds:
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -243,11 +243,11 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.57
-      efficiency: 0.46
+      total: 0.58
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.68
+      fit: 0.69
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -262,7 +262,7 @@ builds:
       fit: 0.47
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -285,17 +285,17 @@ builds:
   slot_order:
   - Genji's Guard
   - Berserker's Shield
-  - Breastplate of Valor
   - Kinetic Cuirass
+  - Gladiator's Shield
   - Freya's Tears
   - Soul Gem
   flex_slots:
   - Kinetic Cuirass
-  - Breastplate of Valor
+  - Gladiator's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -320,21 +320,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.36
-    Breastplate of Valor:
-      total: 0.51
-      efficiency: 0.63
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.46
+    Gladiator's Shield:
+      total: 0.51
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.59
     Freya's Tears:
       total: 0.56
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -356,8 +356,8 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Berserker's Shield
   - Toxic Blade
+  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -375,11 +375,11 @@ builds:
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.52
-      efficiency: 0.46
+      total: 0.53
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.58
+      fit: 0.59
     Berserker's Shield:
       total: 0.53
       efficiency: 0.72
@@ -422,8 +422,8 @@ builds:
   - Bragi's Harp
   - Soul Gem
   flex_slots:
-  - Bragi's Harp
   - Jotunn's Revenge
+  - Bragi's Harp
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.53
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -459,7 +459,7 @@ builds:
       pick: 0.0
       fit: 0.33
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -492,8 +492,8 @@ builds:
   - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -508,10 +508,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.52
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.57
+      fit: 0.58
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -532,7 +532,7 @@ builds:
       fit: 0.48
     Freya's Tears:
       total: 0.5
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.4

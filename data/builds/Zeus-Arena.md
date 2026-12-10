@@ -44,7 +44,7 @@ builds:
       pick: 0.0
       fit: 0.63
     Obsidian Shard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -189,7 +189,7 @@ builds:
       pick: 0.0
       fit: 0.58
     Obsidian Shard:
-      total: 0.53
+      total: 0.52
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -250,7 +250,7 @@ builds:
       fit: 0.49
     Magi's Cloak:
       total: 0.48
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -519,7 +519,7 @@ builds:
       pick: 0.0
       fit: 0.63
     Obsidian Shard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
       win: 0.5
       pick: 0.0

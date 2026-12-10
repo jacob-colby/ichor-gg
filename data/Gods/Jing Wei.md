@@ -12,9 +12,15 @@ base_stats:
   health:
     base: 569.48
     per_level: 86.48
+  health_regen:
+    base: 1.7
+    per_level: 0.2
   mana:
     base: 296.0
     per_level: 42.0
+  mana_regen:
+    base: 1.33
+    per_level: 0.11
   physical_prot:
     base: 18.76
     per_level: 2.76
@@ -24,18 +30,12 @@ base_stats:
   attack_speed:
     base: 1.0
     per_level: 1.51
-  move_speed:
-    base: 375.0
-    per_level: 0.0
   attack_power:
     base: 50.89
     per_level: 2.59
-  health_regen:
-    base: 1.7
-    per_level: 0.2
-  mana_regen:
-    base: 1.33
-    per_level: 0.11
+  move_speed:
+    base: 375.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Jing Wei Basic Attack
@@ -44,13 +44,13 @@ abilities:
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 8.8 meters'
   - 'Radius: 0.48 meters'
-  description: Fire a projectile that deals Physical Damage to the first enemy hit
-  damage_type: physical
   detail_kinds:
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Fire a projectile that deals Physical Damage to the first enemy hit
 - slot: Passive
   name: Rapid Reincarnation
   details:
@@ -59,13 +59,13 @@ abilities:
   - You will not ascend if firing Attacks when leaving the fountain
   - Jing Wei is CC Immune during buildup, ascent, flight, and decent
   - 'Max Flight Duration: 5 seconds'
-  description: When exiting the fountain, Fly into the sky and soar over obstacles
   detail_kinds:
   - null
   - null
   - null
   - mechanic
   - null
+  description: When exiting the fountain, Fly into the sky and soar over obstacles
 - slot: 1st Ability
   name: Persistent Gust
   cooldown:
@@ -93,9 +93,6 @@ abilities:
   - 'Outer Radius: 3.2 meters'
   - 'Cooldown: 13 seconds'
   - 'Cost: 40 | 50 | 60 | 70 | 80 mana'
-  description: Create a Gust of Wind that deals Physical Damage and Knocks Up enemy
-    gods and yourself
-  damage_type: physical
   detail_kinds:
   - physical
   - physical
@@ -112,6 +109,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Create a Gust of Wind that deals Physical Damage and Knocks Up enemy
+    gods and yourself
 - slot: 2nd Ability
   name: Explosive Bolts
   cooldown:
@@ -122,7 +122,7 @@ abilities:
   - You gain increased Critical Strike Chance while this ability is active
   - This ability can gain multiple charges
   - This ability goes on cooldown immediately on use
-  - 'Damage Scaling: 102 | 104 | 106 | 108 | 110%'
+  - 'Damage Scaling: 102 | 105 | 108 | 111 | 114%'
   - 'Crit Chance: 3 | 6 | 9 | 12 | 15%'
   - 'Ability Charges: 1 | 1 | 2 | 2 | 3'
   - 'Range: 8.8 meters'
@@ -130,8 +130,6 @@ abilities:
   - 'Explode Radius: 1.28 meters'
   - 'Cooldown: 14 seconds'
   - 'Cost: 50 mana'
-  description: Your next 3 Attacks are wider and explode on the first enemy hit
-  damage_type: physical
   detail_kinds:
   - buff
   - null
@@ -144,6 +142,8 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Your next 3 Attacks are wider and explode on the first enemy hit
 - slot: 3rd Ability
   name: Agility
   cooldown:
@@ -172,7 +172,6 @@ abilities:
   - 'Bonus Range: 8.62 meters'
   - 'Cooldown: 16 | 16 | 15 | 15 | 14 seconds'
   - 'Cost: 40 | 50 | 60 | 70 | 80 mana'
-  description: Dash forward and gain increased Strength
   detail_kinds:
   - stun
   - stun
@@ -186,6 +185,7 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Dash forward and gain increased Strength
 - slot: Ultimate
   name: Air Strike
   cooldown:
@@ -202,10 +202,6 @@ abilities:
   - 'Radius: 2.4 meters'
   - 'Cooldown: 90 seconds'
   - 'Cost: 100 mana'
-  description: Select a landing location, or wait to Dash backwards , dealing Physical
-    Damage to enemies again before landing Dash forward and fly into the sky , dropping
-    explosives and dealing Physical Damage to enemies beneath you
-  damage_type: physical
   detail_kinds:
   - null
   - mechanic
@@ -215,9 +211,13 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Select a landing location, or wait to Dash backwards , dealing Physical
+    Damage to enemies again before landing Dash forward and fly into the sky , dropping
+    explosives and dealing Physical Damage to enemies beneath you
 aspects: []
 source_url: https://wiki.smite2.com/w/Jing_Wei
-last_verified: '2026-08-01'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Jing Wei Basic Attack

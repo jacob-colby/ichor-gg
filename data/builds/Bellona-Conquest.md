@@ -183,8 +183,8 @@ builds:
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Freya's Tears — magical protection
     swap_item: Freya's Tears
@@ -197,10 +197,10 @@ builds:
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Genji''s Guard, Shield Splitter, Jotunn''s Revenge, Draconic
     Scale, Shield of the Phoenix, Breastplate of Valor, Runeforged Hammer, Erosion,
-    Oni Hunter''s Garb, Eye of Providence, Shifter''s Shield, Hydra''s Lament, The
-    Reaper, Midgardian Mail, Stone of Binding, Screeching Gargoyle, Leviathan''s Hide,
-    Magi''s Cloak, Mantle Of Discord, Hide of the Nemean Lion, Wyrmskin Hide, Tyrfing,
-    Avenging Blade, Ancile, Arondight, The Crusher.'
+    Oni Hunter''s Garb, Eye of Providence, Hydra''s Lament, Shifter''s Shield, The
+    Reaper, Midgardian Mail, Stone of Binding, Leviathan''s Hide, Phoenix Feather,
+    Screeching Gargoyle, Mantle Of Discord, Hide of the Nemean Lion, Magi''s Cloak,
+    Wyrmskin Hide, Avenging Blade, Tyrfing, Ancile, Gladiator''s Shield.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -264,28 +264,28 @@ builds:
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
+  - Genji's Guard
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Shield of the Phoenix, The Reaper, Genji''s Guard, Jotunn''s
-    Revenge, Shield Splitter, Phoenix Feather, Yogi''s Necklace, Runeforged Hammer,
-    Draconic Scale, Breastplate of Valor, Chandra''s Grace, Oni Hunter''s Garb, Erosion,
+    this god: Amanita Charm, Shield of the Phoenix, The Reaper, Phoenix Feather, Genji''s
+    Guard, Jotunn''s Revenge, Shield Splitter, Runeforged Hammer, Yogi''s Necklace,
+    Draconic Scale, Chandra''s Grace, Breastplate of Valor, Oni Hunter''s Garb, Erosion,
     Hydra''s Lament, Eye of Providence, Bloodforge, Shifter''s Shield, Midgardian
-    Mail, Regrowth Striders, Leviathan''s Hide, Avenging Blade, Glorious Pridwen,
-    Wyrmskin Hide, Hide of the Nemean Lion, Screeching Gargoyle, Tyrfing.'
+    Mail, Regrowth Striders, Avenging Blade, Leviathan''s Hide, Wyrmskin Hide, Hide
+    of the Nemean Lion, Glorious Pridwen, Screeching Gargoyle, Tyrfing.'
   slot_scores:
     Genji's Guard:
       total: 0.53
@@ -354,16 +354,16 @@ builds:
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: Jotunn''s Revenge, Amanita Charm, Genji''s Guard, Screeching Gargoyle,
-    The Reaper, Stone of Binding, Shield Splitter, Avenging Blade, Void Stone, The
-    Crusher, Void Shield, Heartseeker, Breastplate of Valor, Titan''s Bane, Shield
-    of the Phoenix, Runeforged Hammer, Draconic Scale, Oni Hunter''s Garb, Hydra''s
+    for this god: Jotunn''s Revenge, Amanita Charm, Genji''s Guard, The Reaper, Screeching
+    Gargoyle, Stone of Binding, Shield Splitter, Avenging Blade, Void Stone, Void
+    Shield, The Crusher, Heartseeker, Breastplate of Valor, Shield of the Phoenix,
+    Runeforged Hammer, Titan''s Bane, Draconic Scale, Oni Hunter''s Garb, Hydra''s
     Lament, Erosion, Eye of Providence, Shifter''s Shield, Midgardian Mail, Leviathan''s
-    Hide, Avatar''s Parashu, Magi''s Cloak, Mantle Of Discord.'
+    Hide, Phoenix Feather, Pendulum Blade, Avatar''s Parashu.'
   slot_scores:
     Screeching Gargoyle:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.55
       pick: 0.0
       fit: 0.62
@@ -415,8 +415,8 @@ builds:
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Shogun's Ofuda — magical protection
     swap_item: Shogun's Ofuda
@@ -428,14 +428,14 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Genji''s Guard, Tyrfing, Jotunn''s Revenge, Shield Splitter,
-    Breastplate of Valor, Shield of the Phoenix, Oni Hunter''s Garb, Draconic Scale,
-    Runeforged Hammer, Pharaoh''s Curse, Erosion, Eye of Providence, Hydra''s Lament,
-    Toxic Blade, Shifter''s Shield, Screeching Gargoyle, Midgardian Mail, The Reaper,
-    Stone of Binding, Lernaean Bow, Dominance, Leviathan''s Hide, Silverbranch Bow,
-    Magi''s Cloak, Golden Blade.'
+    Breastplate of Valor, Shield of the Phoenix, Draconic Scale, Oni Hunter''s Garb,
+    Runeforged Hammer, Pharaoh''s Curse, Erosion, Eye of Providence, Toxic Blade,
+    Hydra''s Lament, Midgardian Mail, Shifter''s Shield, The Reaper, Screeching Gargoyle,
+    Leviathan''s Hide, Lernaean Bow, Dominance, Phoenix Feather, Stone of Binding,
+    Silverbranch Bow, Golden Blade.'
   slot_scores:
     Genji's Guard:
-      total: 0.53
+      total: 0.52
       efficiency: 0.71
       win: 0.55
       pick: 0.0
@@ -454,7 +454,7 @@ builds:
       fit: 0.48
     Tyrfing:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.55
       pick: 0.0
       fit: 0.55
@@ -486,12 +486,12 @@ builds:
   - Freya's Tears
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
+  - Freya's Tears
   - Breastplate of Valor
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Kinetic Cuirass — magical protection
     swap_item: Kinetic Cuirass
@@ -503,12 +503,12 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Genji''s Guard, Amanita Charm, Jotunn''s
-    Revenge, Breastplate of Valor, Shield of the Phoenix, Screeching Gargoyle, Hydra''s
-    Lament, Shield Splitter, Gladiator''s Shield, Draconic Scale, Oni Hunter''s Garb,
-    Prophetic Cloak, Arondight, Erosion, Eye of Providence, Runeforged Hammer, Shifter''s
-    Shield, Midgardian Mail, Stone of Binding, Chandra''s Grace, Leviathan''s Hide,
-    Regrowth Striders, The Reaper, Magi''s Cloak, Mantle Of Discord, Hide of the Nemean
-    Lion, Eye of Erebus.'
+    Revenge, Breastplate of Valor, Shield of the Phoenix, Hydra''s Lament, Screeching
+    Gargoyle, Shield Splitter, Gladiator''s Shield, Draconic Scale, Oni Hunter''s
+    Garb, Prophetic Cloak, Erosion, Arondight, Eye of Providence, Runeforged Hammer,
+    Shifter''s Shield, Midgardian Mail, Chandra''s Grace, Leviathan''s Hide, Stone
+    of Binding, Phoenix Feather, The Reaper, Regrowth Striders, Hide of the Nemean
+    Lion, Eye of Erebus, Mantle Of Discord.'
   slot_scores:
     Genji's Guard:
       total: 0.56
@@ -536,7 +536,7 @@ builds:
       fit: 0.42
     Freya's Tears:
       total: 0.54
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.22
       fit: 0.59
@@ -565,8 +565,8 @@ builds:
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Draconic Scale — magical protection
     swap_item: Draconic Scale
@@ -579,10 +579,10 @@ builds:
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Amanita Charm, Genji''s Guard, Shield Splitter, Jotunn''s
     Revenge, Draconic Scale, Shield of the Phoenix, Breastplate of Valor, Runeforged
-    Hammer, Erosion, Oni Hunter''s Garb, Eye of Providence, Shifter''s Shield, Hydra''s
-    Lament, The Reaper, Midgardian Mail, Stone of Binding, Screeching Gargoyle, Leviathan''s
-    Hide, Magi''s Cloak, Mantle Of Discord, Hide of the Nemean Lion, Wyrmskin Hide,
-    Tyrfing, Avenging Blade, Ancile, Arondight, The Crusher.'
+    Hammer, Erosion, Oni Hunter''s Garb, Eye of Providence, Hydra''s Lament, Shifter''s
+    Shield, The Reaper, Midgardian Mail, Stone of Binding, Leviathan''s Hide, Phoenix
+    Feather, Screeching Gargoyle, Mantle Of Discord, Hide of the Nemean Lion, Magi''s
+    Cloak, Wyrmskin Hide, Avenging Blade, Tyrfing, Ancile, Gladiator''s Shield.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -610,7 +610,7 @@ builds:
       fit: 0.6
     Freya's Tears:
       total: 0.52
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.22
       fit: 0.48
@@ -639,8 +639,8 @@ builds:
   - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Draconic Scale — magical protection
     swap_item: Draconic Scale
@@ -653,10 +653,11 @@ builds:
   rationale: 'The model''s core, corrected where the community is clearly right (efficiency
     + fit + win/pick). Underrated for this god: Amanita Charm, Genji''s Guard, Shield
     Splitter, Jotunn''s Revenge, Draconic Scale, Shield of the Phoenix, Breastplate
-    of Valor, Runeforged Hammer, Erosion, Oni Hunter''s Garb, Eye of Providence, Shifter''s
-    Shield, Hydra''s Lament, The Reaper, Midgardian Mail, Stone of Binding, Screeching
-    Gargoyle, Leviathan''s Hide, Magi''s Cloak, Mantle Of Discord, Hide of the Nemean
-    Lion, Wyrmskin Hide, Tyrfing, Avenging Blade, Ancile, Arondight, The Crusher.'
+    of Valor, Runeforged Hammer, Erosion, Oni Hunter''s Garb, Eye of Providence, Hydra''s
+    Lament, Shifter''s Shield, The Reaper, Midgardian Mail, Stone of Binding, Leviathan''s
+    Hide, Phoenix Feather, Screeching Gargoyle, Mantle Of Discord, Hide of the Nemean
+    Lion, Magi''s Cloak, Wyrmskin Hide, Avenging Blade, Tyrfing, Ancile, Gladiator''s
+    Shield.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -684,7 +685,7 @@ builds:
       fit: 0.6
     Freya's Tears:
       total: 0.52
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.22
       fit: 0.48
@@ -721,92 +722,75 @@ community_aspects:
   - aspect: Aspect of Vindication
     status: shown
     windows:
-    - ob46
-    - ob47
-    - ob48
-    patches: OB46–OB48
-    window_rule: pooled back
-    window_start: '2026-10-20'
-    window_end: '2026-11-22'
-    matches: 58
-    wins: 33
-    win_share: 0.57
+    - ob49
+    patches: OB49
+    window_rule: newest
+    window_start: '2026-12-01'
+    window_end: '2026-12-10'
+    matches: 39
+    wins: 23
+    win_share: 0.59
     aggregate:
-      aspect_matches: 67
-      aspect_win_rate: 0.552
-      no_aspect_matches: 1434
-      no_aspect_win_rate: 0.545
+      aspect_matches: 46
+      aspect_win_rate: 0.522
+      no_aspect_matches: 594
+      no_aspect_win_rate: 0.502
     roles:
     - role: Solo
-      matches: 46
-      share: 0.79
+      matches: 30
+      share: 0.77
     - role: Support
-      matches: 10
-      share: 0.17
-    - role: Carry
-      matches: 1
-      share: 0.02
-    - role: Jungle
-      matches: 1
-      share: 0.02
+      matches: 9
+      share: 0.23
     base_role: Solo
-    base_role_share: 0.79
+    base_role_share: 0.77
     role_shift: null
     items:
     - name: Berserker's Shield
-      share: 0.84
+      share: 0.9
     - name: Shogun's Ofuda
-      share: 0.66
-    - name: Devourer's Gauntlet
-      share: 0.47
+      share: 0.77
     - name: Kinetic Cuirass
-      share: 0.34
+      share: 0.51
+    - name: Golden Blade
+      share: 0.36
+    - name: Devourer's Gauntlet
+      share: 0.33
     - name: Vital Amplifier
-      share: 0.26
-    - name: Sanguine Lash
-      share: 0.22
-    - name: Shifter's Shield
-      share: 0.22
+      share: 0.28
     - name: Hussar's Wings
-      share: 0.21
+      share: 0.15
+    - name: Freya's Tears
+      share: 0.13
     starters:
     - name: Death's Embrace
-      share: 0.29
+      share: 0.38
     - name: Hunter's Cowl
-      share: 0.22
-    - name: Death's Toll
-      share: 0.17
+      share: 0.15
     - name: Leather Cowl
-      share: 0.16
-    - name: War Flag
-      share: 0.07
-      changed:
-        patch: OB47
-        exact: true
-        older_matches: 1
-        matches: 4
-        says: changed in OB47; 1 of the 4 matches that bought it are older
+      share: 0.15
+    - name: Death's Toll
+      share: 0.13
     - name: War Banner
+      share: 0.1
+    - name: Bumba's Golden Dagger
       share: 0.03
-    - name: Gilded Arrow
-      share: 0.02
     - name: Sundering Axe
-      share: 0.02
-    - name: Warrior's Axe
-      share: 0.02
+      share: 0.03
+    - name: War Flag
+      share: 0.03
     relics:
     - name: Agility Relic
-      share: 0.48
+      share: 0.36
     - name: Phantom Shell
-      share: 0.29
-    - name: Purification Beads
-      share: 0.12
+      share: 0.23
+    - name: Sundering Arc
+      share: 0.18
     matches_by_window:
-      ob48: 4
+      ob49: 39
+      ob48: 72
       ob47: 13
       ob46: 41
       ob45: 79
       ob44: 79
-    unmapped_slugs:
-    - brawlers-ruin
 ---

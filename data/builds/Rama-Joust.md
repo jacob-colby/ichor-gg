@@ -36,7 +36,7 @@ builds:
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.74
+      fit: 0.75
     Jotunn's Revenge:
       total: 0.52
       efficiency: 0.65
@@ -45,7 +45,7 @@ builds:
       fit: 0.38
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -62,8 +62,8 @@ builds:
       pick: 0.0
       fit: 0.87
     Demon Blade:
-      total: 0.53
-      efficiency: 0.36
+      total: 0.55
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -130,12 +130,12 @@ builds:
       fit: 0.24
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
     The Reaper:
-      total: 0.58
+      total: 0.59
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -183,14 +183,14 @@ builds:
       pick: 0.0
       fit: 0.73
     Rage:
-      total: 0.46
-      efficiency: 0.46
+      total: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.46
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -201,8 +201,8 @@ builds:
       pick: 0.0
       fit: 0.86
     Demon Blade:
-      total: 0.53
-      efficiency: 0.36
+      total: 0.55
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -256,7 +256,7 @@ builds:
       fit: 0.46
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -294,8 +294,8 @@ builds:
   - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -316,7 +316,7 @@ builds:
       fit: 0.49
     Toxic Blade:
       total: 0.58
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -388,7 +388,7 @@ builds:
       fit: 0.5
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -448,7 +448,7 @@ builds:
       fit: 0.76
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -526,7 +526,7 @@ builds:
       fit: 0.48
     Tyrfing:
       total: 0.49
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.47
     Pendulum Blade:
-      total: 0.44
-      efficiency: 0.39
+      total: 0.45
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -577,7 +577,7 @@ builds:
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.74
+      fit: 0.75
     Jotunn's Revenge:
       total: 0.52
       efficiency: 0.65
@@ -586,7 +586,7 @@ builds:
       fit: 0.38
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -603,8 +603,8 @@ builds:
       pick: 0.0
       fit: 0.87
     Demon Blade:
-      total: 0.53
-      efficiency: 0.36
+      total: 0.55
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.7

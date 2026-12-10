@@ -8,13 +8,13 @@ builds:
   slot_order:
   - Lernaean Bow
   - Toxic Blade
+  - Jotunn's Revenge
   - Tyrfing
-  - Death Metal
   - Riptalon
   - Soul Gem
   flex_slots:
   - Lernaean Bow
-  - Death Metal
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.53
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -43,18 +43,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.66
+    Jotunn's Revenge:
+      total: 0.52
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
     Tyrfing:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.56
-    Death Metal:
-      total: 0.53
-      efficiency: 0.63
-      win: 0.5
-      pick: 0.0
-      fit: 0.43
     Riptalon:
       total: 0.62
       efficiency: 0.45
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -183,26 +183,26 @@ builds:
       pick: 0.0
       fit: 0.64
     Rage:
-      total: 0.44
-      efficiency: 0.46
+      total: 0.45
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.41
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
     Death Metal:
       total: 0.54
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.46
     Demon Blade:
-      total: 0.49
-      efficiency: 0.36
+      total: 0.51
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -256,7 +256,7 @@ builds:
       fit: 0.46
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -294,8 +294,8 @@ builds:
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -316,7 +316,7 @@ builds:
       fit: 0.53
     Toxic Blade:
       total: 0.55
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -327,7 +327,7 @@ builds:
       pick: 0.0
       fit: 0.38
     Kinetic Cuirass:
-      total: 0.51
+      total: 0.52
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -388,7 +388,7 @@ builds:
       fit: 0.5
     Tyrfing:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -448,7 +448,7 @@ builds:
       fit: 0.59
     Lernaean Bow:
       total: 0.51
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -460,7 +460,7 @@ builds:
       fit: 0.7
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -526,7 +526,7 @@ builds:
       fit: 0.47
     Death Metal:
       total: 0.49
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.35
@@ -580,7 +580,7 @@ builds:
       fit: 0.21
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -646,13 +646,13 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
     Death Metal:
-      total: 0.58
-      efficiency: 0.63
+      total: 0.57
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -681,13 +681,13 @@ builds:
   slot_order:
   - Lernaean Bow
   - Toxic Blade
+  - Jotunn's Revenge
   - Tyrfing
-  - Death Metal
   - Riptalon
   - Soul Gem
   flex_slots:
   - Lernaean Bow
-  - Death Metal
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -706,7 +706,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.53
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -716,18 +716,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.66
+    Jotunn's Revenge:
+      total: 0.52
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
     Tyrfing:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.56
-    Death Metal:
-      total: 0.53
-      efficiency: 0.63
-      win: 0.5
-      pick: 0.0
-      fit: 0.43
     Riptalon:
       total: 0.62
       efficiency: 0.45

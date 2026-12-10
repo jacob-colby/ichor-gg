@@ -6,15 +6,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
+  - Toxic Blade
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - Shield Splitter
   - Runeforged Hammer
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Runeforged Hammer
-  - Shield Splitter
+  - Heartseeker
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -26,13 +26,19 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Toxic Blade:
+      total: 0.53
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.66
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -43,12 +49,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.51
-    Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.48
     Runeforged Hammer:
       total: 0.54
       efficiency: 0.55
@@ -99,8 +99,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -158,8 +158,8 @@ builds:
   - The Reaper
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
   - Runeforged Hammer
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Avenging Blade:
       total: 0.61
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -297,8 +297,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -309,17 +309,17 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.62
     Toxic Blade:
-      total: 0.65
-      efficiency: 0.46
+      total: 0.66
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.84
+      fit: 0.85
     Berserker's Shield:
       total: 0.57
       efficiency: 0.72
@@ -328,7 +328,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -360,8 +360,8 @@ builds:
   - Gladiator's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -406,7 +406,7 @@ builds:
       fit: 0.51
     Freya's Tears:
       total: 0.54
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
+  - Toxic Blade
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - Shield Splitter
   - Runeforged Hammer
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Runeforged Hammer
-  - Shield Splitter
+  - Heartseeker
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -435,13 +435,19 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
+    Toxic Blade:
+      total: 0.53
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.66
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -452,12 +458,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.51
-    Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.48
     Runeforged Hammer:
       total: 0.54
       efficiency: 0.55
