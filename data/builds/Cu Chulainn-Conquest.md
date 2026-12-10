@@ -5,160 +5,178 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Warped
-  aspect_pick_rate: 0.13
-  aspect_win_rate: 0.59
+  aspect_pick_rate: 0.18
+  aspect_win_rate: 0.45
   slot_order:
   - name: Shifter's Shield
-    pick_rate: 0.59
-    win_rate: 0.53
+    pick_rate: 0.53
+    win_rate: 0.48
     alternates:
     - name: Mystical Mail
       pick_rate: 0.11
-      win_rate: 0.69
+      win_rate: 0.48
     - name: Devourer's Gauntlet
-      pick_rate: 0.1
-      win_rate: 0.54
-  - name: Freya's Tears
-    pick_rate: 0.16
-    win_rate: 0.57
-    alternates:
-    - name: Kinetic Cuirass
-      pick_rate: 0.13
-      win_rate: 0.66
-    - name: Shifter's Shield
-      pick_rate: 0.1
-      win_rate: 0.54
-  - name: Kinetic Cuirass
-    pick_rate: 0.08
-    win_rate: 0.61
-    alternates:
-    - name: Freya's Tears
-      pick_rate: 0.29
-      win_rate: 0.52
-    - name: Brawler’s Beat Stick
       pick_rate: 0.08
-      win_rate: 0.41
-  - name: Sundering Echo
+      win_rate: 0.51
+  - name: Freya's Tears
     pick_rate: 0.16
     win_rate: 0.46
     alternates:
-    - name: Freya's Tears
+    - name: Shifter's Shield
       pick_rate: 0.16
-      win_rate: 0.68
-    - name: Shell of Rebuke
-      pick_rate: 0.11
-      win_rate: 0.38
-  - name: Hide of the Nemean Lion
-    pick_rate: 0.12
-    win_rate: 0.61
+      win_rate: 0.54
+    - name: Brawler’s Beat Stick
+      pick_rate: 0.14
+      win_rate: 0.45
+  - name: Brawler’s Beat Stick
+    pick_rate: 0.15
+    win_rate: 0.51
     alternates:
-    - name: Kinetic Cuirass
-      pick_rate: 0.12
-      win_rate: 0.65
     - name: Freya's Tears
+      pick_rate: 0.27
+      win_rate: 0.44
+    - name: Gladiator's Shield
       pick_rate: 0.07
-      win_rate: 0.64
+      win_rate: 0.49
+  - name: Sundering Echo
+    pick_rate: 0.2
+    win_rate: 0.49
+    alternates:
+    - name: Freya's Tears
+      pick_rate: 0.15
+      win_rate: 0.51
+    - name: Brawler’s Beat Stick
+      pick_rate: 0.06
+      win_rate: 0.62
+  - name: Hide of the Nemean Lion
+    pick_rate: 0.09
+    win_rate: 0.53
+    alternates:
+    - name: Freya's Tears
+      pick_rate: 0.08
+      win_rate: 0.68
+    - name: Sundering Echo
+      pick_rate: 0.07
+      win_rate: 0.59
   - name: Medal of Defense
-    pick_rate: 0.1
-    win_rate: 0.43
+    pick_rate: 0.05
+    win_rate: 0.52
     alternates:
     - name: Hide of the Nemean Lion
-      pick_rate: 0.07
-      win_rate: 0.7
-    - name: Kinetic Cuirass
-      pick_rate: 0.05
-      win_rate: 0.71
+      pick_rate: 0.06
+      win_rate: 0.61
+    - name: Sundering Echo
+      pick_rate: 0.03
+      win_rate: 0.56
   community_starters:
   - name: Bluestone Brooch
-    pick_rate: 0.61
-    win_rate: 0.58
+    pick_rate: 0.53
+    win_rate: 0.56
   - name: Bluestone Pendant
-    pick_rate: 0.3
-    win_rate: 0.48
-  - name: Hunter's Cowl
-    pick_rate: 0.03
-    win_rate: 0.33
+    pick_rate: 0.35
+    win_rate: 0.36
+  - name: Sundering Axe
+    pick_rate: 0.04
+    win_rate: 0.58
   community_relics:
-  - name: Blink Rune
-    pick_rate: 0.34
-    win_rate: 0.53
   - name: Sundering Arc
-    pick_rate: 0.27
-    win_rate: 0.54
+    pick_rate: 0.39
+    win_rate: 0.46
+  - name: Blink Rune
+    pick_rate: 0.28
+    win_rate: 0.49
   - name: Phantom Shell
-    pick_rate: 0.18
-    win_rate: 0.55
+    pick_rate: 0.16
+    win_rate: 0.47
   starter_sightings:
   - name: Bluestone Brooch
-    pick_rate: 0.61
-    win_rate: 0.58
+    pick_rate: 0.53
+    win_rate: 0.56
   - name: Bluestone Pendant
-    pick_rate: 0.3
-    win_rate: 0.48
+    pick_rate: 0.35
+    win_rate: 0.36
+  - name: Sundering Axe
+    pick_rate: 0.04
+    win_rate: 0.58
   - name: Hunter's Cowl
     pick_rate: 0.03
-    win_rate: 0.33
-  - name: Heroism
-    pick_rate: 0.01
-    win_rate: 0.33
+    win_rate: 0.58
+  - name: Warrior's Axe
+    pick_rate: 0.02
+    win_rate: 0.28
   - name: Leather Cowl
     pick_rate: 0.01
-    win_rate: 0.33
-  - name: Sundering Axe
-    pick_rate: 0.01
-    win_rate: 0.67
-  - name: Warrior's Axe
-    pick_rate: 0.01
-    win_rate: 0.0
+    win_rate: 0.29
   - name: Bumba's Cudgel
-    pick_rate: 0.004
+    pick_rate: 0.007
     win_rate: 0.0
-  - name: Selflessness
-    pick_rate: 0.004
-    win_rate: 1.0
+  - name: Bumba's Hammer
+    pick_rate: 0.007
+    win_rate: 0.5
   - name: War Banner
-    pick_rate: 0.004
+    pick_rate: 0.003
+    win_rate: 0.75
+  - name: Vampiric Shroud
+    pick_rate: 0.002
+    win_rate: 0.0
+  - name: Blood-soaked Shroud
+    pick_rate: 0.001
+    win_rate: 0.0
+  - name: Bumba's Golden Dagger
+    pick_rate: 0.001
+    win_rate: 0.0
+  - name: Bumba's Spear
+    pick_rate: 0.001
     win_rate: 1.0
+  - name: Heroism
+    pick_rate: 0.001
+    win_rate: 1.0
+  - name: Pendulum of the Ages
+    pick_rate: 0.001
+    win_rate: 1.0
+  - name: Selflessness
+    pick_rate: 0.001
+    win_rate: 0.0
   relic_sightings:
-  - name: Blink Rune
-    pick_rate: 0.34
-    win_rate: 0.53
   - name: Sundering Arc
-    pick_rate: 0.27
-    win_rate: 0.54
+    pick_rate: 0.39
+    win_rate: 0.46
+  - name: Blink Rune
+    pick_rate: 0.28
+    win_rate: 0.49
   - name: Phantom Shell
-    pick_rate: 0.18
-    win_rate: 0.55
-  - name: Aegis of Acceleration
-    pick_rate: 0.1
-    win_rate: 0.57
+    pick_rate: 0.16
+    win_rate: 0.47
   - name: Purification Beads
     pick_rate: 0.09
-    win_rate: 0.43
+    win_rate: 0.54
+  - name: Aegis of Acceleration
+    pick_rate: 0.07
+    win_rate: 0.44
   - name: Agility Relic
-    pick_rate: 0.02
-    win_rate: 0.5
+    pick_rate: 0.008
+    win_rate: 0.33
   source_url: https://smitebrain.com/gods/cu-chulainn/
-  last_verified: '2026-11-23'
-  god_win_rate: 0.5283842794759825
-  god_matches_won: 121
-  god_matches_played: 229
+  last_verified: '2026-12-10'
+  god_win_rate: 0.4762308998302207
+  god_matches_won: 561
+  god_matches_played: 1178
   god_division: obsidian
-  god_window_start: '2026-11-17'
-  god_window_end: '2026-11-23'
-  god_matches_analyzed: 5251
+  god_window_start: '2026-12-01'
+  god_window_end: '2026-12-10'
+  god_matches_analyzed: 13207
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.91
-    win_rate: 0.547
-    matches: 208
+    pick_rate: 0.88
+    win_rate: 0.4805
+    matches: 1037
     basis: community
   relic:
-    name: Blink Rune
-    pick_rate: 0.34
-    win_rate: 0.53
-    matches: 78
+    name: Sundering Arc
+    pick_rate: 0.39
+    win_rate: 0.46
+    matches: 459
     basis: community
 - source: suggested
   archetype: core
@@ -166,12 +184,12 @@ builds:
   - Genji's Guard
   - Berserker's Shield
   - Jotunn's Revenge
-  - Freya's Tears
   - Kinetic Cuirass
+  - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
   - Genji's Guard
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Magi's Cloak — CC-immunity / cleanse
@@ -186,7 +204,7 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Kinetic Cuirass, Berserker''s Shield, Amanita Charm, Jotunn''s Revenge,
+    this god: Berserker''s Shield, Amanita Charm, Kinetic Cuirass, Jotunn''s Revenge,
     Genji''s Guard, Tyrfing, Shield Splitter, Golden Blade, Runeforged Hammer, The
     Reaper, Hydra''s Lament, Breastplate of Valor, Oni Hunter''s Garb, Lernaean Bow,
     Dominance, Shield of the Phoenix, Tekko-Kagi, Draconic Scale, Shogun''s Ofuda,
@@ -194,144 +212,137 @@ builds:
     Eye of Providence, Leviathan''s Hide.'
   slot_scores:
     Genji's Guard:
-      total: 0.51
+      total: 0.49
       efficiency: 0.71
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.12
     Berserker's Shield:
-      total: 0.55
+      total: 0.53
       efficiency: 0.72
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.39
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.49
       efficiency: 0.65
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.28
-    Freya's Tears:
-      total: 0.51
-      efficiency: 0.61
-      win: 0.57
-      pick: 0.22
-      fit: 0.21
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.49
       efficiency: 0.61
-      win: 0.61
-      pick: 0.12
+      win: 0.49
+      pick: 0.0
       fit: 0.41
+    Tyrfing:
+      total: 0.49
+      efficiency: 0.53
+      win: 0.49
+      pick: 0.0
+      fit: 0.52
     Amanita Charm:
-      total: 0.52
+      total: 0.5
       efficiency: 0.68
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.31
-  community_ordered:
-  - Freya's Tears
-  - Kinetic Cuirass
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.91
-    win_rate: 0.547
-    matches: 208
+    pick_rate: 0.88
+    win_rate: 0.4805
+    matches: 1037
     basis: community
   relic: &id002
-    name: Blink Rune
-    pick_rate: 0.34
-    win_rate: 0.53
-    matches: 78
+    name: Sundering Arc
+    pick_rate: 0.39
+    win_rate: 0.46
+    matches: 459
     basis: community
 - source: suggested
   archetype: bruiser
   slot_order:
+  - Genji's Guard
   - Berserker's Shield
-  - Shield of the Phoenix
-  - Freya's Tears
   - Kinetic Cuirass
-  - Hide of the Nemean Lion
+  - Shield Splitter
+  - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
-  - Freya's Tears
-  - Hide of the Nemean Lion
+  - Genji's Guard
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Magi's Cloak — CC-immunity / cleanse
     swap_item: Magi's Cloak
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Mystical Mail — physical protection
-    swap_item: Mystical Mail
+    swap: Hide of the Nemean Lion — physical protection
+    swap_item: Hide of the Nemean Lion
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Kinetic Cuirass, Berserker''s Shield, Shield of the Phoenix,
+    this god: Amanita Charm, Berserker''s Shield, Shield of the Phoenix, Kinetic Cuirass,
     The Reaper, Genji''s Guard, Shield Splitter, Phoenix Feather, Jotunn''s Revenge,
     Yogi''s Necklace, Tyrfing, Runeforged Hammer, Golden Blade, Oni Hunter''s Garb,
     Draconic Scale, Riptalon, Breastplate of Valor, Bloodforge, Chandra''s Grace,
     Erosion, Eye of Providence, Hydra''s Lament, Midgardian Mail, Shogun''s Ofuda,
     Pharaoh''s Curse, Leviathan''s Hide, Regrowth Striders, Lernaean Bow.'
   slot_scores:
+    Genji's Guard:
+      total: 0.49
+      efficiency: 0.71
+      win: 0.49
+      pick: 0.0
+      fit: 0.15
     Berserker's Shield:
-      total: 0.56
+      total: 0.54
       efficiency: 0.72
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.43
+    Kinetic Cuirass:
+      total: 0.51
+      efficiency: 0.61
+      win: 0.49
+      pick: 0.0
+      fit: 0.5
+    Shield Splitter:
+      total: 0.49
+      efficiency: 0.58
+      win: 0.49
+      pick: 0.0
+      fit: 0.42
     Shield of the Phoenix:
-      total: 0.53
+      total: 0.51
       efficiency: 0.57
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.61
-    Freya's Tears:
-      total: 0.52
-      efficiency: 0.61
-      win: 0.57
-      pick: 0.22
-      fit: 0.28
-    Kinetic Cuirass:
-      total: 0.57
-      efficiency: 0.61
-      win: 0.61
-      pick: 0.12
-      fit: 0.5
-    Hide of the Nemean Lion:
-      total: 0.52
-      efficiency: 0.54
-      win: 0.61
-      pick: 0.26
-      fit: 0.28
     Amanita Charm:
-      total: 0.58
+      total: 0.56
       efficiency: 0.68
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.7
-  community_ordered:
-  - Freya's Tears
-  - Kinetic Cuirass
-  - Hide of the Nemean Lion
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: anti-tank
   slot_order:
+  - Avenging Blade
   - Genji's Guard
   - Berserker's Shield
   - Jotunn's Revenge
-  - Freya's Tears
   - Kinetic Cuirass
   - The Reaper
   flex_slots:
-  - Freya's Tears
-  - Genji's Guard
+  - Kinetic Cuirass
+  - Avenging Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -340,79 +351,76 @@ builds:
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Hide of the Nemean Lion — physical protection
-    swap_item: Hide of the Nemean Lion
+    swap: Stone of Binding — physical protection
+    swap_item: Stone of Binding
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: Kinetic Cuirass, Berserker''s Shield, Jotunn''s Revenge, The Reaper,
-    Amanita Charm, Genji''s Guard, Avenging Blade, Screeching Gargoyle, The Crusher,
+    for this god: Berserker''s Shield, Jotunn''s Revenge, The Reaper, Amanita Charm,
+    Genji''s Guard, Kinetic Cuirass, Avenging Blade, Screeching Gargoyle, The Crusher,
     Tekko-Kagi, Stone of Binding, Heartseeker, Tyrfing, Void Stone, Titan''s Bane,
     Shield Splitter, Void Shield, Runeforged Hammer, Toxic Blade, Golden Blade, Breastplate
     of Valor, Silverbranch Bow, Hydra''s Lament, Riptalon, Oni Hunter''s Garb, Shield
     of the Phoenix, Lernaean Bow, Avatar''s Parashu, Dominance.'
   slot_scores:
+    Avenging Blade:
+      total: 0.48
+      efficiency: 0.47
+      win: 0.49
+      pick: 0.0
+      fit: 0.65
     Genji's Guard:
-      total: 0.5
+      total: 0.48
       efficiency: 0.71
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.09
     Berserker's Shield:
-      total: 0.54
+      total: 0.52
       efficiency: 0.72
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.3
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.52
       efficiency: 0.65
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.45
-    Freya's Tears:
-      total: 0.5
-      efficiency: 0.61
-      win: 0.57
-      pick: 0.22
-      fit: 0.16
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.48
       efficiency: 0.61
-      win: 0.61
-      pick: 0.12
+      win: 0.49
+      pick: 0.0
       fit: 0.33
     The Reaper:
-      total: 0.51
+      total: 0.49
       efficiency: 0.57
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.5
-  community_ordered:
-  - Freya's Tears
-  - Kinetic Cuirass
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: attack-speed
   slot_order:
   - Golden Blade
+  - Genji's Guard
   - Berserker's Shield
-  - Freya's Tears
   - Kinetic Cuirass
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Golden Blade
-  - Freya's Tears
+  - Kinetic Cuirass
+  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Magi's Cloak — CC-immunity / cleanse
     swap_item: Magi's Cloak
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Hide of the Nemean Lion — physical protection
     swap_item: Hide of the Nemean Lion
@@ -420,52 +428,49 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Berserker''s Shield, Kinetic Cuirass, Amanita Charm, Tyrfing, Golden
-    Blade, Genji''s Guard, Jotunn''s Revenge, Shield Splitter, Runeforged Hammer,
-    Toxic Blade, Breastplate of Valor, Oni Hunter''s Garb, The Reaper, Lernaean Bow,
-    Dominance, Silverbranch Bow, Shogun''s Ofuda, Pharaoh''s Curse, Shield of the
-    Phoenix, Hydra''s Lament, Riptalon, Tekko-Kagi, Draconic Scale, Qin''s Blade,
-    Midgardian Mail, Erosion, Leviathan''s Hide, The Crusher, Eye of Providence.'
+    this god: Berserker''s Shield, Amanita Charm, Tyrfing, Golden Blade, Kinetic Cuirass,
+    Genji''s Guard, Jotunn''s Revenge, Shield Splitter, Runeforged Hammer, Toxic Blade,
+    Breastplate of Valor, Oni Hunter''s Garb, The Reaper, Lernaean Bow, Dominance,
+    Silverbranch Bow, Shogun''s Ofuda, Pharaoh''s Curse, Shield of the Phoenix, Hydra''s
+    Lament, Riptalon, Tekko-Kagi, Draconic Scale, Qin''s Blade, Midgardian Mail, Erosion,
+    Leviathan''s Hide, The Crusher, Eye of Providence.'
   slot_scores:
     Golden Blade:
-      total: 0.51
+      total: 0.49
       efficiency: 0.51
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.6
+    Genji's Guard:
+      total: 0.48
+      efficiency: 0.71
+      win: 0.49
+      pick: 0.0
+      fit: 0.1
     Berserker's Shield:
-      total: 0.55
+      total: 0.53
       efficiency: 0.72
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.4
-    Freya's Tears:
-      total: 0.51
-      efficiency: 0.61
-      win: 0.57
-      pick: 0.22
-      fit: 0.18
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.49
       efficiency: 0.61
-      win: 0.61
-      pick: 0.12
+      win: 0.49
+      pick: 0.0
       fit: 0.35
     Tyrfing:
-      total: 0.52
+      total: 0.5
       efficiency: 0.53
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.59
     Amanita Charm:
-      total: 0.52
+      total: 0.5
       efficiency: 0.68
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.25
-  community_ordered:
-  - Freya's Tears
-  - Kinetic Cuirass
   starter: *id001
   relic: *id002
 - source: suggested
@@ -473,74 +478,73 @@ builds:
   slot_order:
   - Genji's Guard
   - Berserker's Shield
-  - Jotunn's Revenge
+  - Breastplate of Valor
   - Freya's Tears
-  - Kinetic Cuirass
+  - Jotunn's Revenge
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
-  - Amanita Charm
+  - Breastplate of Valor
+  - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Magi's Cloak — CC-immunity / cleanse
     swap_item: Magi's Cloak
   - vs_tag: magic_heavy
-    swap: Screeching Gargoyle — magical protection
-    swap_item: Screeching Gargoyle
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
-    + fit + win/pick). Underrated for this god: Kinetic Cuirass, Genji''s Guard, Berserker''s
-    Shield, Jotunn''s Revenge, Amanita Charm, Breastplate of Valor, Shield of the
-    Phoenix, Hydra''s Lament, Screeching Gargoyle, Tyrfing, Arondight, Shield Splitter,
-    Runeforged Hammer, Oni Hunter''s Garb, Gladiator''s Shield, Golden Blade, The
-    Reaper, Chandra''s Grace, Draconic Scale, Damaru, Midgardian Mail, Eye of Erebus,
-    Prophetic Cloak, Eye of Providence, Shogun''s Ofuda, Pharaoh''s Curse, Leviathan''s
-    Hide, Erosion, Lernaean Bow.'
+    + fit + win/pick). Underrated for this god: Genji''s Guard, Berserker''s Shield,
+    Jotunn''s Revenge, Amanita Charm, Breastplate of Valor, Shield of the Phoenix,
+    Kinetic Cuirass, Hydra''s Lament, Screeching Gargoyle, Tyrfing, Arondight, Gladiator''s
+    Shield, Shield Splitter, Runeforged Hammer, Oni Hunter''s Garb, Golden Blade,
+    The Reaper, Chandra''s Grace, Draconic Scale, Damaru, Midgardian Mail, Eye of
+    Erebus, Prophetic Cloak, Eye of Providence, Shogun''s Ofuda, Pharaoh''s Curse,
+    Leviathan''s Hide, Erosion, Lernaean Bow.'
   slot_scores:
     Genji's Guard:
-      total: 0.54
+      total: 0.52
       efficiency: 0.71
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.34
     Berserker's Shield:
-      total: 0.54
+      total: 0.52
       efficiency: 0.72
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.29
-    Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
-      win: 0.54
+    Breastplate of Valor:
+      total: 0.49
+      efficiency: 0.63
+      win: 0.49
       pick: 0.0
-      fit: 0.38
+      fit: 0.34
     Freya's Tears:
-      total: 0.54
+      total: 0.49
       efficiency: 0.61
-      win: 0.57
+      win: 0.46
       pick: 0.22
       fit: 0.4
-    Kinetic Cuirass:
-      total: 0.54
-      efficiency: 0.61
-      win: 0.61
-      pick: 0.12
-      fit: 0.33
-    Amanita Charm:
+    Jotunn's Revenge:
       total: 0.51
+      efficiency: 0.65
+      win: 0.49
+      pick: 0.0
+      fit: 0.38
+    Amanita Charm:
+      total: 0.49
       efficiency: 0.68
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.23
   community_ordered:
   - Freya's Tears
-  - Kinetic Cuirass
   starter: *id001
   relic: *id002
 - source: suggested
@@ -577,43 +581,41 @@ builds:
     Erosion, Eye of Providence, Leviathan''s Hide.'
   slot_scores:
     Genji's Guard:
-      total: 0.51
+      total: 0.49
       efficiency: 0.71
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.12
     Berserker's Shield:
-      total: 0.55
+      total: 0.53
       efficiency: 0.72
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.39
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.49
       efficiency: 0.65
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.28
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.49
       efficiency: 0.61
-      win: 0.61
-      pick: 0.12
+      win: 0.49
+      pick: 0.0
       fit: 0.41
     Tyrfing:
-      total: 0.51
+      total: 0.49
       efficiency: 0.53
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.52
     Amanita Charm:
-      total: 0.52
+      total: 0.5
       efficiency: 0.68
-      win: 0.54
+      win: 0.49
       pick: 0.0
       fit: 0.31
-  community_ordered:
-  - Kinetic Cuirass
   starter: *id001
   relic: *id002
 community_aspects:
@@ -632,97 +634,92 @@ community_aspects:
   - aspect: Aspect of the Warped
     status: shown
     windows:
-    - ob47
-    patches: OB47
-    window_rule: last closed
-    window_start: '2026-11-03'
-    window_end: '2026-11-17'
-    matches: 106
-    wins: 50
+    - ob49
+    patches: OB49
+    window_rule: newest
+    window_start: '2026-12-01'
+    window_end: '2026-12-10'
+    matches: 176
+    wins: 83
     win_share: 0.47
     aggregate:
-      aspect_matches: 151
-      aspect_win_rate: 0.457
-      no_aspect_matches: 674
-      no_aspect_win_rate: 0.533
+      aspect_matches: 212
+      aspect_win_rate: 0.448
+      no_aspect_matches: 966
+      no_aspect_win_rate: 0.482
     roles:
     - role: Solo
-      matches: 76
-      share: 0.72
+      matches: 144
+      share: 0.82
+    - role: Support
+      matches: 19
+      share: 0.11
     - role: Jungle
       matches: 13
-      share: 0.12
-    - role: Carry
-      matches: 7
       share: 0.07
-    - role: Support
-      matches: 6
-      share: 0.06
-    - role: Mid
-      matches: 4
-      share: 0.04
     base_role: Solo
-    base_role_share: 0.72
+    base_role_share: 0.82
     role_shift: null
     items:
-    - name: Devourer's Gauntlet
-      share: 0.55
-    - name: Kinetic Cuirass
-      share: 0.49
-    - name: Berserker's Shield
-      share: 0.41
     - name: Freya's Tears
-      share: 0.35
-    - name: Riptalon
-      share: 0.28
+      share: 0.61
     - name: Shifter's Shield
-      share: 0.26
-    - name: Mystical Mail
-      share: 0.17
-    - name: Sanguine Lash
-      share: 0.16
+      share: 0.4
+    - name: Brawler’s Beat Stick
+      share: 0.34
+    - name: Sundering Echo
+      share: 0.32
+    - name: Prophetic Cloak
+      share: 0.29
+    - name: Gladiator's Shield
+      share: 0.28
+    - name: Berserker's Shield
+      share: 0.24
+    - name: Hide of the Nemean Lion
+      share: 0.24
     starters:
     - name: Bluestone Brooch
-      share: 0.25
+      share: 0.42
     - name: Hunter's Cowl
-      share: 0.25
+      share: 0.18
     - name: Bluestone Pendant
       share: 0.13
-    - name: Leather Cowl
-      share: 0.08
-    - name: Death's Embrace
-      share: 0.08
-    - name: Heroism
-      share: 0.05
-    - name: Death's Toll
-      share: 0.03
-    - name: Selflessness
-      share: 0.03
-    - name: Blood-soaked Shroud
-      share: 0.02
-    - name: Bumba's Hammer
-      share: 0.02
     - name: Sundering Axe
+      share: 0.08
+    - name: Leather Cowl
+      share: 0.05
+    - name: Bumba's Hammer
+      share: 0.04
+    - name: Bumba's Cudgel
+      share: 0.02
+    - name: Warrior's Axe
       share: 0.02
     - name: War Banner
       share: 0.02
-    - name: Archmage's Gem
+    - name: Vampiric Shroud
       share: 0.01
-    - name: Sands Of Time
+    - name: Blood-soaked Shroud
+      share: 0.01
+    - name: Bumba's Golden Dagger
+      share: 0.01
+    - name: Bumba's Spear
+      share: 0.01
+    - name: Heroism
+      share: 0.01
+    - name: Selflessness
       share: 0.01
     relics:
-    - name: Agility Relic
-      share: 0.24
-    - name: Purification Beads
-      share: 0.24
     - name: Sundering Arc
-      share: 0.23
+      share: 0.38
+    - name: Blink Rune
+      share: 0.26
+    - name: Purification Beads
+      share: 0.18
     matches_by_window:
-      ob48: 21
+      ob49: 176
+      ob48: 168
       ob47: 106
       ob46: 112
       ob45: 55
       ob44: 90
-    unmapped_slugs:
-    - brawlers-ruin
 ---

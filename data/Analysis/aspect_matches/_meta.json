@@ -21,7 +21,7 @@
   "aladdin": [],
   "amaterasu": [
    {
-    "name": "Aspect Of Valor",
+    "name": "Aspect of Valor",
     "value": "aspect-of-valor"
    }
   ],
@@ -461,36 +461,24 @@
     "value": "aspect-of-agony"
    },
    {
-    "name": "Aspect of Heartbreak",
-    "value": "aspect-of-heartbreak"
+    "name": "Aspect of Grover's Wrath",
+    "value": "aspect-of-grovers-wrath"
    },
    {
-    "name": "Aspect of Laceration",
-    "value": "aspect-of-laceration"
+    "name": "Aspect of Hysteria",
+    "value": "aspect-of-hysteria"
    },
    {
     "name": "Aspect of Mischief",
     "value": "aspect-of-mischief"
    },
    {
+    "name": "Aspect of Pride",
+    "value": "aspect-of-pride"
+   },
+   {
     "name": "Aspect of Revelry",
     "value": "aspect-of-revelry"
-   },
-   {
-    "name": "Aspect of Spirits",
-    "value": "aspect-of-spirits"
-   },
-   {
-    "name": "Aspect of the Sickle",
-    "value": "aspect-of-the-sickle"
-   },
-   {
-    "name": "Aspect of the Thickbark",
-    "value": "aspect-of-the-thickbark"
-   },
-   {
-    "name": "Aspect of Thunderstruck",
-    "value": "aspect-of-thunderstruck"
    },
    {
     "name": "Aspect of Transformation",
@@ -501,8 +489,12 @@
     "value": "aspect-of-victorious-conquest"
    },
    {
-    "name": "Aspect of War",
-    "value": "aspect-of-war"
+    "name": "Aspect of the Sickle",
+    "value": "aspect-of-the-sickle"
+   },
+   {
+    "name": "Aspect of the Thickbark",
+    "value": "aspect-of-the-thickbark"
    }
   ],
   "thor": [
@@ -584,8 +576,12 @@
    "start": "2026-11-03T11:30:13.083Z"
   },
   "ob48": {
-   "end": "2026-11-22T16:39:05.713Z",
-   "start": "2026-11-17T11:32:50.007Z"
+   "end": "2026-12-01T11:30:00.000Z",
+   "start": "2026-11-17T11:30:00.000Z"
+  },
+  "ob49": {
+   "end": "2026-12-10T01:22:44.000Z",
+   "start": "2026-12-01T11:30:00.000Z"
   }
  }
 }
