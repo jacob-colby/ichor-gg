@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.73
-    win_rate: 0.5555
-    matches: 260
+    pick_rate: 0.75
+    win_rate: 0.5292
+    matches: 688
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.51
-    win_rate: 0.54
-    matches: 182
+    pick_rate: 0.5
+    win_rate: 0.48
+    matches: 459
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Spear of Desolation
+  - Obsidian Shard
+  - Soul Reaver
+  - Rod of Tahuti
+  - Dreamer's Idol
+  - Soul Gem
+  flex_slots:
+  - Obsidian Shard
+  - Soul Reaver
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Talisman of Purification — CC-immunity / cleanse
+    swap_item: Talisman of Purification
+  - vs_tag: magic_heavy
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
+  - vs_tag: physical_heavy
+    swap: Helm of Radiance — physical protection
+    swap_item: Helm of Radiance
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Spear of Desolation:
+      total: 0.8
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Obsidian Shard:
+      total: 0.71
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.89
+    Soul Reaver:
+      total: 0.54
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.62
+    Rod of Tahuti:
+      total: 0.8
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
+    Dreamer's Idol:
+      total: 0.76
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.99
+    Soul Gem:
+      total: 0.77
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+  swaps:
+  - added: Soul Reaver
+    removed: Doom Orb
+    reason: Conquest community 66% win over 83 matches (vs 52% on this god), taking
+      the model's weakest slot from Doom Orb
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

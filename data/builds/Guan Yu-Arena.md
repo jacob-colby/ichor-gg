@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.67
   starter: &id001
-    base: Sands Of Time
-    upgrade: Pendulum of the Ages
-    pick_rate: 0.3
-    win_rate: 0.75
-    matches: 24
+    base: Leather Cowl
+    upgrade: Hunter's Cowl
+    pick_rate: 0.48
+    win_rate: 0.5725
+    matches: 195
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.44
-    win_rate: 0.46
-    matches: 35
+    pick_rate: 0.42
+    win_rate: 0.52
+    matches: 171
     basis: community
     borrowed_from: Conquest
 - source: suggested

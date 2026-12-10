@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 1.0
   starter: &id001
-    base: Bluestone Pendant
-    upgrade: Bluestone Brooch
-    pick_rate: 0.34
-    win_rate: 0.5347
-    matches: 74
+    base: Conduit Gem
+    upgrade: Archmage's Gem
+    pick_rate: 0.49
+    win_rate: 0.5386
+    matches: 415
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
+    name: Purification Beads
     pick_rate: 0.52
-    win_rate: 0.52
-    matches: 114
+    win_rate: 0.53
+    matches: 440
     basis: community
     borrowed_from: Conquest
 - source: suggested
