@@ -108,11 +108,15 @@ jobs:
 
       # What aspect PLAYERS buy, per match, into data/Analysis/aspect_matches
       # and each Conquest note's `community_aspects`, at a 2.5s floor: the
-      # newest two windows' split index, one no-aspect page per god, and every
-      # aspect feed walked back to the newest match already stored, capped at
-      # `MAX_REQUESTS_PER_RUN` (~58 min); feeds past the cap are deferred whole
-      # to the next run with a ::warning::, not a red run (2026-12-10, see
-      # smite/aspect_matches.py, A RUN'S BUDGET). All or nothing: a page it does not
+      # newest two windows' split index, one no-aspect page per god, every
+      # aspect feed walked back to the newest match already stored, and then
+      # every god's no-aspect feed (the census) on what the aspect feeds left,
+      # all inside one cap, `MAX_REQUESTS_PER_RUN` (~58 min); feeds past the
+      # cap are deferred whole to the next run with a ::warning:: (aspect) or
+      # ::notice:: (census), not a red run (2026-12-10, see
+      # smite/aspect_matches.py, A RUN'S BUDGET and THE NO-ASPECT CENSUS). The
+      # store keeps three patch windows and drops the oldest when a patch
+      # lands; `git add data` stages the deletion (RETENTION). All or nothing: a page it does not
       # trust writes nothing, and the walk recovers the day on the next run, so
       # a refusal must not cost the rest of the day's data. It sets `rejected`
       # and the last step turns the run red. Exit 2 is the one refusal that
