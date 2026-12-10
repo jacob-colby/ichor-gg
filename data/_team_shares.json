@@ -46,6 +46,7 @@
     "Hachiman": 0.278931,
     "Hades": 0.986145,
     "Hecate": null,
+    "Heimdallr": 0.596863,
     "Hel": 0.894104,
     "Hercules": 0.754089,
     "Hercules @ Aspect of Preservation": null,
@@ -62,6 +63,7 @@
     "Kali": 0.397583,
     "Khepri": 0.76947,
     "Kukulkan": null,
+    "Kumbhakarna": 0.807983,
     "Kuzenbo": 0.807983,
     "Loki": null,
     "Medusa": 0.411438,
@@ -105,10 +107,10 @@
     "Ymir": 0.784363,
     "Zeus": 0.826782
    },
-   "holding": 34,
-   "seats": 102,
+   "holding": 35,
+   "seats": 104,
    "share": 0.73114,
-   "target": 34,
+   "target": 35,
    "team_size": 3
   }
  }

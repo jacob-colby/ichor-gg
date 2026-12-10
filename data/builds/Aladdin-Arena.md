@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.72
-    win_rate: 0.5381
-    matches: 192
+    pick_rate: 0.75
+    win_rate: 0.5301
+    matches: 490
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.76
-    win_rate: 0.53
-    matches: 202
+    pick_rate: 0.68
+    win_rate: 0.52
+    matches: 445
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,6 +674,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.97
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Jotunn's Revenge
+  - Pendulum Blade
+  - The Crusher
+  - Heartseeker
+  - Dreamer's Idol
+  - Soul Gem
+  flex_slots:
+  - Pendulum Blade
+  - Dreamer's Idol
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Jotunn's Revenge:
+      total: 0.77
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.9
+    Pendulum Blade:
+      total: 0.64
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.9
+    The Crusher:
+      total: 0.65
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
+    Heartseeker:
+      total: 0.67
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.89
+    Dreamer's Idol:
+      total: 0.58
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.62
+    Soul Gem:
+      total: 0.75
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.97
+  swaps:
+  - added: Dreamer's Idol
+    removed: Transcendence
+    reason: Conquest community 72% win over 33 matches (vs 52% on this god), taking
+      the model's weakest slot from Transcendence
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

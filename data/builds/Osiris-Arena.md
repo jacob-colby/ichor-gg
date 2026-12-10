@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.37
-    win_rate: 0.257
-    matches: 27
+    pick_rate: 0.51
+    win_rate: 0.4955
+    matches: 135
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
-    pick_rate: 0.3
-    win_rate: 0.55
-    matches: 22
+    name: Sundering Arc
+    pick_rate: 0.31
+    win_rate: 0.53
+    matches: 82
     basis: community
     borrowed_from: Conquest
 - source: suggested

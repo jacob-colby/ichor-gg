@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.48
-    win_rate: 0.58
-    matches: 116
+    pick_rate: 0.5
+    win_rate: 0.5058
+    matches: 320
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Agility Relic
-    pick_rate: 0.49
-    win_rate: 0.57
-    matches: 118
+    pick_rate: 0.47
+    win_rate: 0.56
+    matches: 301
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,6 +410,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.79
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Berserker's Shield
+  - Kinetic Cuirass
+  - Magi's Cloak
+  - Shield Splitter
+  - Mantle Of Discord
+  - Amanita Charm
+  flex_slots:
+  - Mantle Of Discord
+  - Berserker's Shield
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Glorious Pridwen — magical protection
+    swap_item: Glorious Pridwen
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Berserker's Shield:
+      total: 0.5
+      efficiency: 0.66
+      win: 0.5
+      pick: 0.0
+      fit: 0.34
+    Kinetic Cuirass:
+      total: 0.62
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
+    Magi's Cloak:
+      total: 0.55
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
+    Shield Splitter:
+      total: 0.59
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 0.6
+    Mantle Of Discord:
+      total: 0.55
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
+    Amanita Charm:
+      total: 0.73
+      efficiency: 0.68
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
+  swaps:
+  - added: Berserker's Shield
+    removed: Freya's Tears
+    reason: Conquest community 56% win over 320 matches (vs 50% on this god), taking
+      the model's weakest slot from Freya's Tears
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
