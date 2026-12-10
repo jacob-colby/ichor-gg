@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.76
-    win_rate: 0.5286
-    matches: 122
+    pick_rate: 0.71
+    win_rate: 0.4879
+    matches: 342
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.31
-    win_rate: 0.45
-    matches: 50
+    pick_rate: 0.37
+    win_rate: 0.46
+    matches: 178
     basis: community
     borrowed_from: Conquest
 - source: suggested

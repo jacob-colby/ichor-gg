@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.5
-    win_rate: 0.59
-    matches: 99
+    pick_rate: 0.49
+    win_rate: 0.5549
+    matches: 238
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.64
-    win_rate: 0.53
-    matches: 127
+    pick_rate: 0.6
+    win_rate: 0.58
+    matches: 292
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,6 +608,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.83
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Tyrfing
+  - Death Metal
+  - Bragi's Harp
+  - Riptalon
+  - Rod of Tahuti
+  - Soul Gem
+  flex_slots:
+  - Bragi's Harp
+  - Tyrfing
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Tyrfing:
+      total: 0.52
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.51
+    Death Metal:
+      total: 0.56
+      efficiency: 0.63
+      win: 0.5
+      pick: 0.0
+      fit: 0.5
+    Bragi's Harp:
+      total: 0.54
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.6
+    Riptalon:
+      total: 0.59
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.73
+    Rod of Tahuti:
+      total: 0.55
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.29
+    Soul Gem:
+      total: 0.71
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 0.83
+  swaps:
+  - added: Riptalon
+    removed: Toxic Blade
+    reason: Conquest community 70% win over 63 matches (vs 55% on this god), taking
+      the model's weakest slot from Toxic Blade
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 - source: suggested
@@ -1210,6 +1282,79 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.8
+  starter: *id001
+  relic: *id002
+  aspect: Aspect of Strife
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Toxic Blade
+  - Death Metal
+  - Bragi's Harp
+  - Riptalon
+  - Rod of Tahuti
+  - Soul Gem
+  flex_slots:
+  - Riptalon
+  - Bragi's Harp
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Toxic Blade:
+      total: 0.54
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.61
+    Death Metal:
+      total: 0.55
+      efficiency: 0.63
+      win: 0.5
+      pick: 0.0
+      fit: 0.47
+    Bragi's Harp:
+      total: 0.48
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.5
+    Riptalon:
+      total: 0.53
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.62
+    Rod of Tahuti:
+      total: 0.54
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.27
+    Soul Gem:
+      total: 0.69
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 0.8
+  swaps:
+  - added: Riptalon
+    removed: Jotunn's Revenge
+    reason: Conquest community 70% win over 63 matches (vs 55% on this god), taking
+      the model's weakest slot from Jotunn's Revenge
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
   aspect: Aspect of Strife

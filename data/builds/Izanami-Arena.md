@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.73
   starter: &id001
-    base: Sands Of Time
-    upgrade: Pendulum of the Ages
-    pick_rate: 0.28
-    win_rate: 0.5425
-    matches: 106
+    base: Gilded Arrow
+    upgrade: Sharpshooter's Arrow
+    pick_rate: 0.49
+    win_rate: 0.5667
+    matches: 552
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.6
-    win_rate: 0.54
-    matches: 227
+    pick_rate: 0.66
+    win_rate: 0.53
+    matches: 744
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,6 +608,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.73
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Lernaean Bow
+  - Toxic Blade
+  - Tyrfing
+  - Dagger of Frenzy
+  - Riptalon
+  - Soul Gem
+  flex_slots:
+  - Lernaean Bow
+  - Dagger of Frenzy
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Lernaean Bow:
+      total: 0.53
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.59
+    Toxic Blade:
+      total: 0.54
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
+    Tyrfing:
+      total: 0.54
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
+    Dagger of Frenzy:
+      total: 0.36
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.0
+      fit: 0.3
+    Riptalon:
+      total: 0.61
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.78
+    Soul Gem:
+      total: 0.66
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 0.73
+  swaps:
+  - added: Dagger of Frenzy
+    removed: Death Metal
+    reason: Conquest community 59% win over 383 matches (vs 54% on this god), taking
+      the model's weakest slot from Death Metal
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
