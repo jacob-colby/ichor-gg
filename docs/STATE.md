@@ -2635,6 +2635,23 @@ few nights; a deferral is a `::warning::`, not a red run. Evidence and
 numbers: `aspect_matches`' docstring, "THE 2026-12 SOURCE" and "A RUN'S
 BUDGET".
 
+**The store keeps three patch windows, and the no-aspect feed is a census
+(2026-12-10, issue 180; lever 1, ported from #158).** Retention is Jacob's
+rolling window: the current patch and the two before it, the oldest dropped
+when a new patch lands. The first run to register OB49 drops OB44-OB46, and
+on a local run of it the shown aspect entries went 80 -> 75 (Amaterasu,
+Chronos, Cupid, Da Ji, Horus lost their pooled reach; Hercules gained;
+Tsukuyomi still shown on 52). Every god's no-aspect feed is now walked whole,
+after every aspect feed and inside the same request budget, so it never
+pushes one out; `census_from` per god says from when. #158's OB47 census was
+built from the dead tRPC feed and was not carried over; the census starts on
+the first nightly run, and `python -m smite.build_outcomes` (does a match
+holding more of a build win more? a diagnostic nothing imports) has nothing
+to read on OB49's base kit until it has run some nights. Its readings on the
+old store, and the first on this one: its docstring. Costs and the hold-back
+lag that shaped the census start: `aspect_matches`' docstring, "THE
+NO-ASPECT CENSUS" and "RETENTION".
+
 **The window rule reaches back (2026-11-09).** #129's rule read the newest
 window, else the last closed one, and left 21 of 86 aspects below the floor,
 Tsukuyomi's Mangetsu among them (OB47 6, OB46 21; OB45 alone holds 30). Now,
@@ -2653,8 +2670,8 @@ Tsukuyomi's listed items do, two of which the wiki dates to OB44, before his
 pool); and a snapshot holds no passive text, so a passive change is never
 flagged. A god's own balance change is not guarded at all (5 of the 78 read a
 window older than one). **The walk has no depth limit: it reaches as far back
-as the store holds, so the undecided retention policy is also its reach-back
-limit** — dropping OB44 and OB45 would hide 8 of the 13 it adds, Tsukuyomi
+as the store holds, so the retention policy (three windows since 2026-12-10) is also its reach-back
+limit** — measured 2026-11-09, dropping OB44 and OB45 would hide 8 of the 13 it adds, Tsukuyomi
 among them. Options measured, the wiki cross-check and the numbers:
 `aspect_matches`' docstring; the Tsukuyomi read is pinned on a frozen copy of
 his store (`tests/fixtures/aspect_store_tsukuyomi`).
@@ -3597,6 +3614,7 @@ python -m smite.build_quality --role Carry    # one role's verdict on its own ob
 python -m smite.build_quality --ward-economy  # the `ward-economy` carriers against a core built without them (~20s)
 python -m smite.side_by_side             # criterion 2: ours vs community, passives SIMULATED (~40s)
 python -m smite.aspect_agreement         # the aspect toggle's build vs what aspect players hold (~5s)
+python -m smite.build_outcomes           # do matches holding more of a build win more? diagnostic (~10s)
 python -m smite.side_by_side --god Medusa    # one god's side-by-side, item diffs and verdict
 python -m smite.order_agreement          # does our buy ORDER contradict the community's? (~40s)
 python -m smite.order_agreement --sweep  # community_weight 0.00 -> 1.00, with the held-out split
@@ -3830,8 +3848,10 @@ session that wrote `patch_feed` could not reach Steam; its fixture is
 constructed. Gods are still not snapshotted. The rules and reasons are in the
 `snapshots.py` and `patch_feed.py` docstrings.
 
-**The per-aspect match store is append-only and lives in git**
-(`data/Analysis/aspect_matches/`, 2026-11-08). `python -m smite.aspect_matches
+**The per-aspect match store is append-only within a window and lives in git**
+(`data/Analysis/aspect_matches/`, 2026-11-08); since 2026-12-10 it keeps
+three patch windows and a run that registers a fourth drops the oldest
+(RETENTION in the module docstring). `python -m smite.aspect_matches
 refresh` is the daily job's step: it validates every page before writing
 anything (`FeedCollapse`), and a refusal sets the step's `rejected` output and
 turns the run red at the end, without costing the day's other data — the next
