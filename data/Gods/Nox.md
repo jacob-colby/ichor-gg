@@ -79,7 +79,7 @@ abilities:
   - Stay in range to keep the lock. Crowd Control does not break the lock
   - The Root and Cripple ignore Crowd Control Reduction. Cleansing removes them, but
     the damage continues
-  - This ability ticks 4 times over 2 seconds
+  - This ability ticks 5 times over 2 seconds
   - This ability passes through and damages non-god enemies, and passes through walls,
     but stops on enemy gods
   - 'Damage Per Tick: 45 | 60 | 75 | 90 | 105'
@@ -125,7 +125,7 @@ abilities:
   details:
   - Cancels the channeled abilities of enemy gods on cast
   - 'Damage: 90 | 160 | 230 | 300 | 370'
-  - 'Damage Scaling: 100% Intelligence'
+  - 'Damage Scaling: 110% Intelligence'
   - 'Exit Damage: 50% of the Explosion Damage'
   - 'Silence Duration: 2 seconds'
   - 'Slow: 30 | 32.5 | 35 | 37.5 | 40%'
@@ -231,7 +231,7 @@ aspects:
     fears when exiting an ally, but does no damage. Night Terror does less damage
     but spawns a dome of darkness on hit which Weakens and Slows enemies inside.
 source_url: https://wiki.smite2.com/w/Nox
-last_verified: '2026-11-17'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Nox Basic Attack

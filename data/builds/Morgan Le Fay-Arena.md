@@ -88,16 +88,16 @@ builds:
   - Bancroft's Talon
   - Book of Thoth
   - Death Metal
+  - Bragi's Harp
   - Spear of Desolation
   - Rod of Tahuti
-  - Dreamer's Idol
   flex_slots:
   - Bancroft's Talon
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Talisman of Purification — CC-immunity / cleanse
-    swap_item: Talisman of Purification
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -128,6 +128,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
+    Bragi's Harp:
+      total: 0.56
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Spear of Desolation:
       total: 0.61
       efficiency: 0.6
@@ -140,12 +146,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
-    Dreamer's Idol:
-      total: 0.6
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
   starter: *id001
   relic: *id002
 - source: suggested
@@ -250,7 +250,7 @@ builds:
       fit: 0.61
     Magi's Cloak:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -520,7 +520,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -705,8 +705,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Gluttonous Grimoire:
-      total: 0.68
-      efficiency: 0.52
+      total: 0.69
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -723,7 +723,7 @@ builds:
       pick: 0.0
       fit: 0.47
     Rod of Tahuti:
-      total: 0.64
+      total: 0.65
       efficiency: 0.82
       win: 0.5
       pick: 0.0
@@ -803,7 +803,7 @@ builds:
       fit: 0.57
     Triton's Conch:
       total: 0.53
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -870,7 +870,7 @@ builds:
       fit: 0.89
     Triton's Conch:
       total: 0.48
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -882,13 +882,13 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Magi's Cloak
-  - Spear of Desolation
   - Hussar's Wings
   - Amanita Charm
+  - Erosion
   - Soul Gem
   flex_slots:
-  - Spear of Desolation
   - Magi's Cloak
+  - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -913,19 +913,13 @@ builds:
       fit: 0.63
     Magi's Cloak:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
-    Spear of Desolation:
-      total: 0.54
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.47
     Hussar's Wings:
-      total: 0.56
-      efficiency: 0.39
+      total: 0.57
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -935,6 +929,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.83
+    Erosion:
+      total: 0.53
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.53
     Soul Gem:
       total: 0.7
       efficiency: 0.53
@@ -997,7 +997,7 @@ builds:
       pick: 0.0
       fit: 0.59
     Dreamer's Idol:
-      total: 0.67
+      total: 0.66
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -1108,7 +1108,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -1181,7 +1181,7 @@ builds:
       fit: 0.75
     Toxic Blade:
       total: 0.62
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -1193,7 +1193,7 @@ builds:
       fit: 0.52
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -1241,8 +1241,8 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.54
-      efficiency: 0.44
+      total: 0.55
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -1272,7 +1272,7 @@ builds:
       fit: 0.81
     Triton's Conch:
       total: 0.55
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -1308,8 +1308,8 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Gluttonous Grimoire:
-      total: 0.68
-      efficiency: 0.52
+      total: 0.69
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -1326,7 +1326,7 @@ builds:
       pick: 0.0
       fit: 0.47
     Rod of Tahuti:
-      total: 0.64
+      total: 0.65
       efficiency: 0.82
       win: 0.5
       pick: 0.0

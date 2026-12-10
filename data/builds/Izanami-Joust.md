@@ -45,13 +45,13 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -183,26 +183,26 @@ builds:
       pick: 0.0
       fit: 0.64
     Rage:
-      total: 0.44
-      efficiency: 0.46
+      total: 0.45
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.41
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
     Death Metal:
       total: 0.54
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.46
     Demon Blade:
-      total: 0.5
-      efficiency: 0.36
+      total: 0.51
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -243,11 +243,11 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
+      total: 0.54
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.63
+      fit: 0.64
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.65
@@ -256,7 +256,7 @@ builds:
       fit: 0.46
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -273,7 +273,7 @@ builds:
       pick: 0.0
       fit: 0.33
     Soul Gem:
-      total: 0.74
+      total: 0.75
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -294,8 +294,8 @@ builds:
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -309,11 +309,11 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.55
-      efficiency: 0.46
+      total: 0.56
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.64
+      fit: 0.65
     Berserker's Shield:
       total: 0.55
       efficiency: 0.72
@@ -321,14 +321,14 @@ builds:
       pick: 0.0
       fit: 0.38
     Kinetic Cuirass:
-      total: 0.51
+      total: 0.52
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.42
     Tyrfing:
       total: 0.47
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -339,7 +339,7 @@ builds:
       pick: 0.0
       fit: 0.65
     Soul Gem:
-      total: 0.63
+      total: 0.64
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -416,14 +416,14 @@ builds:
   archetype: attack-speed
   slot_order:
   - Toxic Blade
+  - Jotunn's Revenge
   - Tyrfing
-  - Death Metal
   - Riptalon
   - Silverbranch Bow
   - Soul Gem
   flex_slots:
   - Silverbranch Bow
-  - Death Metal
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -441,23 +441,23 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.57
+      total: 0.58
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.71
+      fit: 0.72
+    Jotunn's Revenge:
+      total: 0.49
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.32
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.59
-    Death Metal:
-      total: 0.49
-      efficiency: 0.63
-      win: 0.5
-      pick: 0.0
-      fit: 0.35
     Riptalon:
       total: 0.63
       efficiency: 0.45
@@ -511,7 +511,7 @@ builds:
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.56
+      fit: 0.57
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
@@ -526,7 +526,7 @@ builds:
       fit: 0.47
     Death Metal:
       total: 0.49
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.35
@@ -586,13 +586,13 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -646,7 +646,7 @@ builds:
       fit: 0.66
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -658,7 +658,7 @@ builds:
       fit: 0.3
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43

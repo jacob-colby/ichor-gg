@@ -9,12 +9,12 @@ builds:
   - Jotunn's Revenge
   - Tyrfing
   - The Reaper
+  - Pendulum Blade
   - The Crusher
-  - Titan's Bane
   - Heartseeker
   flex_slots:
+  - Pendulum Blade
   - Tyrfing
-  - Titan's Bane
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -39,7 +39,7 @@ builds:
       fit: 0.84
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -49,15 +49,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.92
+    Pendulum Blade:
+      total: 0.64
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.84
     The Crusher:
       total: 0.64
       efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.77
-    Titan's Bane:
-      total: 0.62
-      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -124,7 +124,7 @@ builds:
       fit: 0.36
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -158,8 +158,8 @@ builds:
   - The Crusher
   - Heartseeker
   flex_slots:
+  - The Crusher
   - Toxic Blade
-  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -195,8 +195,8 @@ builds:
       pick: 0.0
       fit: 0.76
     Pendulum Blade:
-      total: 0.55
-      efficiency: 0.39
+      total: 0.57
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.57
-      efficiency: 0.46
+      total: 0.58
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -388,7 +388,7 @@ builds:
       fit: 0.84
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.49
     Pendulum Blade:
-      total: 0.58
-      efficiency: 0.39
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -484,12 +484,12 @@ builds:
   - Jotunn's Revenge
   - Tyrfing
   - The Reaper
+  - Pendulum Blade
   - The Crusher
-  - Titan's Bane
   - Heartseeker
   flex_slots:
+  - Pendulum Blade
   - Tyrfing
-  - Titan's Bane
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -514,7 +514,7 @@ builds:
       fit: 0.84
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -524,15 +524,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.92
+    Pendulum Blade:
+      total: 0.64
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.84
     The Crusher:
       total: 0.64
       efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.77
-    Titan's Bane:
-      total: 0.62
-      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.77

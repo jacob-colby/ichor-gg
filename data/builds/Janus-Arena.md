@@ -6,15 +6,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
+  - Book of Thoth
   - Spear of Desolation
-  - Obsidian Shard
   - Rod of Tahuti
   - Dreamer's Idol
   - Lotus Sickle
   - Soul Gem
   flex_slots:
-  - Obsidian Shard
   - Lotus Sickle
+  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Talisman of Purification — CC-immunity / cleanse
@@ -31,18 +31,18 @@ builds:
   rationale: Top weighted-score core (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Book of Thoth:
+      total: 0.46
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.44
     Spear of Desolation:
       total: 0.8
       efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Obsidian Shard:
-      total: 0.71
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.88
     Rod of Tahuti:
       total: 0.8
       efficiency: 0.82
@@ -250,7 +250,7 @@ builds:
       fit: 0.62
     Magi's Cloak:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -393,7 +393,7 @@ builds:
       pick: 0.0
       fit: 0.64
     Spear of Desolation:
-      total: 0.5
+      total: 0.49
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -481,6 +481,72 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
+  - Book of Thoth
+  - Spear of Desolation
+  - Rod of Tahuti
+  - Dreamer's Idol
+  - Lotus Sickle
+  - Soul Gem
+  flex_slots:
+  - Lotus Sickle
+  - Book of Thoth
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Talisman of Purification — CC-immunity / cleanse
+    swap_item: Talisman of Purification
+  - vs_tag: magic_heavy
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
+  - vs_tag: physical_heavy
+    swap: Helm of Radiance — physical protection
+    swap_item: Helm of Radiance
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's own answer — no meta signal (efficiency + fit). Arena — math
+    + mode profile (no meta win/pick data).
+  slot_scores:
+    Book of Thoth:
+      total: 0.46
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.44
+    Spear of Desolation:
+      total: 0.8
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Rod of Tahuti:
+      total: 0.8
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.78
+    Dreamer's Idol:
+      total: 0.76
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.98
+    Lotus Sickle:
+      total: 0.67
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.77
+    Soul Gem:
+      total: 0.77
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
   - Spear of Desolation
   - Obsidian Shard
   - Rod of Tahuti
@@ -503,8 +569,8 @@ builds:
   - vs_tag: sustain
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
-  rationale: The model's own answer — no meta signal (efficiency + fit). Arena — math
-    + mode profile (no meta win/pick data).
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Spear of Desolation:
       total: 0.8
@@ -513,7 +579,7 @@ builds:
       pick: 0.0
       fit: 1.0
     Obsidian Shard:
-      total: 0.71
+      total: 0.7
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -542,6 +608,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  swaps:
+  - added: Obsidian Shard
+    removed: Book of Thoth
+    reason: Conquest community 57% win over 372 matches (vs 49% on this god), taking
+      the model's weakest slot from Book of Thoth
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

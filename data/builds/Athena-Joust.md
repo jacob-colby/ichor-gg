@@ -20,8 +20,8 @@ builds:
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -32,7 +32,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Brawler’s Beat Stick:
-      total: 0.55
+      total: 0.56
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -45,13 +45,13 @@ builds:
       fit: 0.71
     Freya's Tears:
       total: 0.58
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.55
     Draconic Scale:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -63,7 +63,7 @@ builds:
       fit: 0.89
     Erosion:
       total: 0.58
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -124,13 +124,13 @@ builds:
       fit: 0.83
     Freya's Tears:
       total: 0.55
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.49
     Draconic Scale:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -142,7 +142,7 @@ builds:
       fit: 0.92
     Erosion:
       total: 0.57
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -158,7 +158,7 @@ builds:
   - Void Stone
   - Soul Gem
   flex_slots:
-  - Toxic Blade
+  - Void Shield
   - Screeching Gargoyle
   situational_swaps:
   - vs_tag: heavy_cc
@@ -178,12 +178,12 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.58
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.64
     Stone of Binding:
-      total: 0.61
+      total: 0.6
       efficiency: 0.49
       win: 0.5
       pick: 0.0
@@ -193,7 +193,7 @@ builds:
       efficiency: 0.4
       win: 0.5
       pick: 0.0
-      fit: 0.77
+      fit: 0.78
     Void Shield:
       total: 0.59
       efficiency: 0.46
@@ -228,8 +228,8 @@ builds:
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.57
-      efficiency: 0.46
+      total: 0.58
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -262,7 +262,7 @@ builds:
       fit: 0.47
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -294,8 +294,8 @@ builds:
   - Lotus Sickle
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -328,7 +328,7 @@ builds:
       fit: 0.67
     Freya's Tears:
       total: 0.6
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -376,7 +376,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.56
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -495,8 +495,8 @@ builds:
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -507,7 +507,7 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Brawler’s Beat Stick:
-      total: 0.55
+      total: 0.56
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -520,13 +520,13 @@ builds:
       fit: 0.71
     Freya's Tears:
       total: 0.58
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.55
     Draconic Scale:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -538,7 +538,7 @@ builds:
       fit: 0.89
     Erosion:
       total: 0.58
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.64

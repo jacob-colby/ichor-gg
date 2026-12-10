@@ -13,8 +13,8 @@ builds:
   - Runeforged Hammer
   - The Reaper
   flex_slots:
-  - Shield Splitter
   - Golden Blade
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -33,12 +33,12 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.53
-      efficiency: 0.44
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.61
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -135,7 +135,7 @@ builds:
       pick: 0.0
       fit: 0.46
     The Reaper:
-      total: 0.6
+      total: 0.61
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -158,8 +158,8 @@ builds:
   - The Reaper
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
   - Runeforged Hammer
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Avenging Blade:
       total: 0.61
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -297,8 +297,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -309,14 +309,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.61
+      total: 0.62
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.72
     Toxic Blade:
       total: 0.65
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -328,7 +328,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -360,8 +360,8 @@ builds:
   - Gladiator's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -406,7 +406,7 @@ builds:
       fit: 0.51
     Freya's Tears:
       total: 0.54
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -422,8 +422,8 @@ builds:
   - Runeforged Hammer
   - The Reaper
   flex_slots:
-  - Shield Splitter
   - Golden Blade
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -442,12 +442,12 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.53
-      efficiency: 0.44
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.61
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0

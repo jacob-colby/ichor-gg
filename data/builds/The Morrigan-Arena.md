@@ -88,16 +88,16 @@ builds:
   - Bancroft's Talon
   - Book of Thoth
   - Death Metal
+  - Bragi's Harp
   - Spear of Desolation
   - Rod of Tahuti
-  - Dreamer's Idol
   flex_slots:
   - Bancroft's Talon
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Talisman of Purification — CC-immunity / cleanse
-    swap_item: Talisman of Purification
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -128,6 +128,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
+    Bragi's Harp:
+      total: 0.56
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Spear of Desolation:
       total: 0.61
       efficiency: 0.6
@@ -140,12 +146,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
-    Dreamer's Idol:
-      total: 0.6
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
   starter: *id001
   relic: *id002
 - source: suggested
@@ -250,7 +250,7 @@ builds:
       fit: 0.61
     Magi's Cloak:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -321,7 +321,7 @@ builds:
       pick: 0.0
       fit: 0.86
     Obsidian Shard:
-      total: 0.75
+      total: 0.74
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -405,7 +405,7 @@ builds:
       pick: 0.0
       fit: 0.32
     Soul Gem:
-      total: 0.7
+      total: 0.71
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -520,7 +520,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69

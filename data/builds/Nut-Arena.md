@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -51,7 +51,7 @@ builds:
       fit: 0.45
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -124,7 +124,7 @@ builds:
       fit: 0.28
     Tyrfing:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -190,7 +190,7 @@ builds:
       fit: 0.56
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -250,7 +250,7 @@ builds:
       fit: 0.57
     Toxic Blade:
       total: 0.58
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -366,8 +366,8 @@ builds:
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
@@ -388,7 +388,7 @@ builds:
       fit: 0.76
     Tyrfing:
       total: 0.58
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -454,7 +454,7 @@ builds:
       fit: 0.6
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -481,7 +481,7 @@ builds:
 - source: suggested
   archetype: strength
   slot_order:
-  - Book of Thoth
+  - Lernaean Bow
   - Jotunn's Revenge
   - Tyrfing
   - Bragi's Harp
@@ -489,7 +489,7 @@ builds:
   - Soul Gem
   flex_slots:
   - Tyrfing
-  - Book of Thoth
+  - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -506,12 +506,12 @@ builds:
   rationale: Off-type Strength build — this kit scales on it (efficiency + fit). Arena
     — math + mode profile (no meta win/pick data).
   slot_scores:
-    Book of Thoth:
-      total: 0.34
+    Lernaean Bow:
+      total: 0.54
       efficiency: 0.48
       win: 0.5
       pick: 0.0
-      fit: 0.19
+      fit: 0.61
     Jotunn's Revenge:
       total: 0.62
       efficiency: 0.65
@@ -520,7 +520,7 @@ builds:
       fit: 0.59
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -574,7 +574,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.56
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -585,14 +585,14 @@ builds:
       pick: 0.0
       fit: 0.69
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Tyrfing:
       total: 0.58
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -640,7 +640,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -658,7 +658,7 @@ builds:
       fit: 0.45
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.61

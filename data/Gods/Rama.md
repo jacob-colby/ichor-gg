@@ -13,9 +13,15 @@ base_stats:
   health:
     base: 569.48
     per_level: 86.48
+  health_regen:
+    base: 1.7
+    per_level: 0.2
   mana:
     base: 296.0
     per_level: 42.0
+  mana_regen:
+    base: 1.33
+    per_level: 0.11
   physical_prot:
     base: 18.76
     per_level: 2.76
@@ -25,18 +31,12 @@ base_stats:
   attack_speed:
     base: 1.0
     per_level: 1.61
-  move_speed:
-    base: 370.0
-    per_level: 0.0
   attack_power:
     base: 47.95
     per_level: 2.59
-  health_regen:
-    base: 1.7
-    per_level: 0.2
-  mana_regen:
-    base: 1.33
-    per_level: 0.11
+  move_speed:
+    base: 370.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Rama Basic Attack
@@ -45,13 +45,13 @@ abilities:
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 8.8 meters'
   - 'Radius: 0.48 meters'
-  description: Fire a projectile that deals Physical Damage to the first enemy hit
-  damage_type: physical
   detail_kinds:
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Fire a projectile that deals Physical Damage to the first enemy hit
 - slot: Passive
   name: Astral Quiver
   details:
@@ -63,9 +63,7 @@ abilities:
   - You can hold up to 5 Astral Arrows
   - You always respawn with a full Astral Quiver
   - 'Mana Restore: 10'
-  - 'Drop Chance: 30% + 1% Per Level'
-  description: You always respawn with a full Your generates an Astral Arrow every
-    12 seconds
+  - 'Drop Chance: 31% + 1% Per Level'
   detail_kinds:
   - null
   - null
@@ -74,14 +72,16 @@ abilities:
   - null
   - buff
   - mechanic
+  description: You always respawn with a full Your generates an Astral Arrow every
+    12 seconds
 - slot: 1st Ability
   name: Astral Strike
   cost:
   - 15.0
   - 1.0
   details:
-  - While this ability is active, each Attack consumes 1 Astral Arrow and Mana
-  - This ability's bonus damage is reduced by 20% to each target hit after the first
+  - While this ability is active, each Attack consumes Mana and 1 Astral Arrow
+  - Damage is reduced by 20% to each target hit after the first
   - You cannot toggle this ability if you have no Astral Arrows
   - This ability passes through and damages all enemies, and passes through walls
   - 'Bonus Damage: 10 | 20 | 30 | 40 | 50'
@@ -90,13 +90,11 @@ abilities:
   - 'Max Slow Stacks: 3'
   - 'Slow Duration: 1.5 seconds'
   - 'Range: 8.8 meters'
-  - 'Radius: 0.48 meters'
+  - 'Radius: 0.64 meters'
   - 'Cost: 15 mana + 1 Astral Arrow Per Shot'
-  description: Switch to a more powerful arrow that deals bonus Physical Damage ,
-    pierces, and Slows enemies
   detail_kinds:
   - null
-  - debuff
+  - null
   - null
   - null
   - physical
@@ -107,6 +105,8 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Switch to a more powerful arrow that deals bonus Physical Damage ,
+    pierces, and Slows enemies
 - slot: 2nd Ability
   name: Infinite Arrows
   cooldown:
@@ -130,7 +130,6 @@ abilities:
   - 'Buff Duration: 6 seconds'
   - 'Cooldown: 15 | 14 | 13 | 12 | 11 seconds'
   - 'Cost: 40 | 45 | 50 | 55 | 60 mana'
-  description: Focus your mind and gain increased Attack Speed
   detail_kinds:
   - null
   - null
@@ -138,6 +137,7 @@ abilities:
   - buff
   - mechanic
   - mechanic
+  description: Focus your mind and gain increased Attack Speed
 - slot: 3rd Ability
   name: Rolling Assault
   cooldown:
@@ -154,13 +154,10 @@ abilities:
   - 'Bonus Damage: 50 | 70 | 90 | 110 | 130'
   - 'Bonus Damage Scaling: 55% Strength'
   - 'Cripple Duration: 1 | 1.25 | 1.5 | 1.75 | 2 seconds'
-  - 'Range: 7.2 meters'
+  - 'Dash Distance: 7.2 meters'
   - 'Radius: 0.48 meters'
   - 'Cooldown: 11 seconds'
   - 'Cost: 50 | 55 | 60 | 65 | 70 mana'
-  description: For the next 5 seconds after Rolling , your next Attack will have Haste
-    and consume an Astral Arrow, Crippling all enemies hit and dealing bonus Physical
-    Damage Roll in the direction you are currently traveling
   detail_kinds:
   - null
   - physical
@@ -170,6 +167,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: For the next 5 seconds after Rolling , your next Attack will have Haste
+    and consume an Astral Arrow, Crippling all enemies hit and dealing bonus Physical
+    Damage Roll in the direction you are currently traveling
 - slot: Ultimate
   name: Astral Barrage
   cooldown:
@@ -177,8 +177,8 @@ abilities:
   cost:
   - 80.0
   details:
-  - Each time you pick up an Astral Arrow, the cooldown of this ability is reduced
-    by 0.4 seconds
+  - Each time you gain an Astral Arrow, the cooldown of this ability is reduced by
+    0.4 seconds
   - 'Damage: 250 | 330 | 410 | 490 | 570'
   - 'Damage Scaling: 75% Strength'
   - 'Damage Per Shot: 70 | 85 | 100%'
@@ -186,10 +186,6 @@ abilities:
   - 'Radius: 2.4 | 1.6 | 1.2 meters'
   - 'Cooldown: 90 seconds'
   - 'Cost: 80 mana'
-  description: Launch yourself into the air for up to 5 seconds and shoot 3 powerful
-    arrows at the ground, with each successive shot dealing increasing Physical Damage
-    while decreasing in size
-  damage_type: physical
   detail_kinds:
   - buff
   - physical
@@ -199,13 +195,17 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Launch yourself into the air for up to 5 seconds and shoot 3 powerful
+    arrows at the ground, with each successive shot dealing increasing Physical Damage
+    while decreasing in size
 aspects:
 - name: Aspect of Precision
   kit_changes: Astral Strike is always active, but Rama has severely decreased Attack
     Speed and no longer regen Astral Arrows. When out of Astral Arrows, reload. While
     Infinite Arrows is active, Astral Arrows are not consumed.
 source_url: https://wiki.smite2.com/w/Rama
-last_verified: '2026-08-01'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Rama Basic Attack

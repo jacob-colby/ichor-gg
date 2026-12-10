@@ -13,9 +13,15 @@ base_stats:
   health:
     base: 661.0
     per_level: 94.0
+  health_regen:
+    base: 1.82
+    per_level: 0.2
   mana:
     base: 296.0
     per_level: 42.0
+  mana_regen:
+    base: 1.45
+    per_level: 0.12
   physical_prot:
     base: 21.64
     per_level: 3.24
@@ -25,18 +31,12 @@ base_stats:
   attack_speed:
     base: 0.98
     per_level: 1.4
-  move_speed:
-    base: 375.0
-    per_level: 0.0
   attack_power:
     base: 47.76
     per_level: 2.4
-  health_regen:
-    base: 1.82
-    per_level: 0.2
-  mana_regen:
-    base: 1.45
-    per_level: 0.12
+  move_speed:
+    base: 375.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Gilgamesh Basic Attack
@@ -44,15 +44,15 @@ abilities:
   - If multiple enemies are in the area, the enemy closest to the center of the area
     will be hit
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
-  - 'Range: 2.56 meters'
+  - 'Range: 1.92 meters'
   - 'Radius: 120 degrees'
-  description: Deal Physical Damage to an enemy in front of you
-  damage_type: physical
   detail_kinds:
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Deal Physical Damage to an enemy in front of you
 - slot: Passive
   name: Epic of Gilgamesh
   details:
@@ -61,13 +61,13 @@ abilities:
   - 'Hero''s Advance: Kill or Assist 3 gods affected by Hero''s Advance damage bonus'
   - 'Winds of Shamash: Knockback a target off the wall 5 times'
   - 'Each Quest: 100 gold + upgrade'
-  description: You wield artifacts that demand quests to unlock their true potential
   detail_kinds:
   - mechanic
   - mechanic
   - mechanic
   - mechanic
   - mechanic
+  description: You wield artifacts that demand quests to unlock their true potential
 - slot: 1st Ability
   name: Sun-forged Scimitar
   cooldown:
@@ -99,9 +99,6 @@ abilities:
   - 'Radius: 3.2 meters'
   - 'Cooldown: 12 | 11.5 | 11 | 10.5 | 10 seconds'
   - 'Cost: 50 | 55 | 60 | 65 | 70 mana'
-  description: Ignite your sword for 3 seconds. Enemies around the ignition take Physical
-    Damage and are Slowed
-  damage_type: physical
   detail_kinds:
   - null
   - physical
@@ -118,6 +115,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Ignite your sword for 3 seconds. Enemies around the ignition take Physical
+    Damage and are Slowed
 - slot: 2nd Ability
   name: Drop Kick
   cooldown:
@@ -142,14 +142,9 @@ abilities:
   - 'Intoxicate Duration: 2 seconds'
   - 'Range: 4 meters'
   - 'Knockback Distance: 9.6 meters'
-  - 'Radius: 1.92 meters'
+  - 'Width: 1.92 meters'
   - 'Cooldown: 14 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
-  description: Drop kick an area in front of you, dealing Physical Damage to enemies.
-    The closest enemy is Knocked Forward , taking bonus Physical Damage when hitting
-    a minion or burst Physical Damage and being Stunned when hitting a god or wall.
-    Launched enemies hitting Winds of Shamash are Knocked Back towards the center
-    of the ring
   detail_kinds:
   - stun
   - mechanic
@@ -167,6 +162,11 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Drop kick an area in front of you, dealing Physical Damage to enemies.
+    The closest enemy is Knocked Forward , taking bonus Physical Damage when hitting
+    a minion or burst Physical Damage and being Stunned when hitting a god or wall.
+    Launched enemies hitting Winds of Shamash are Knocked Back towards the center
+    of the ring
 - slot: 3rd Ability
   name: Hero's Advance
   cooldown:
@@ -187,10 +187,6 @@ abilities:
   - 'Radius: 4.8 meters'
   - 'Cooldown: 16 seconds'
   - 'Cost: 70 mana'
-  description: Allies moving toward the beacon gain Movement Speed , halved once inside
-    Leap to a target location, dealing Physical Damage on impact. Create a beacon
-    for 5 seconds
-  damage_type: physical
   detail_kinds:
   - debuff
   - buff
@@ -205,6 +201,10 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Allies moving toward the beacon gain Movement Speed , halved once inside
+    Leap to a target location, dealing Physical Damage on impact. Create a beacon
+    for 5 seconds
 - slot: Ultimate
   name: Winds of Shamash
   cooldown:
@@ -227,16 +227,11 @@ abilities:
   - 'Inner Slow: 20%'
   - 'Wall Slow: 40%'
   - 'Slow Duration: 2 seconds'
+  - 'Root Duration: 1.5 seconds'
   - 'Range: 7.2 meters'
   - 'Radius: 5.44 meters'
   - 'Cooldown: 90 seconds'
   - 'Cost: 80 | 85 | 90 | 95 | 100 mana'
-  description: Call the winds of Shamash at a target location for 6 seconds. Enemies
-    inside at start take Physical Damage and are Slowed . Enemies in the ring take
-    Physical Damage every 0.5 seconds. Outer wall heavily Slows ; your damage Knocks
-    Back enemies towards the center. At 6 seconds, wind becomes thread, dealing bonus
-    Physical Damage and Rooting enemies inside
-  damage_type: physical
   detail_kinds:
   - mechanic
   - physical
@@ -248,10 +243,17 @@ abilities:
   - slow
   - slow
   - slow
+  - debuff
   - mechanic
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Call the winds of Shamash at a target location for 6 seconds. Enemies
+    inside at start take Physical Damage and are Slowed . Enemies in the ring take
+    Physical Damage every 0.5 seconds. Outer wall heavily Slows ; your damage Pulls
+    enemies towards the center. At 6 seconds, wind becomes thread, dealing additional
+    Physical Damage and Rooting enemies inside
 aspects:
 - name: Aspect of Shamash
   kit_changes: 'Winds of Shamash is no longer an ultimate. Place a wind wall that
@@ -259,7 +261,7 @@ aspects:
     from Drop Kick, or launches allies from Hero''s Advance. It can only transform
     once, granting you Attack Speed, Tenacity, or Pathfinding until its next transform.'
 source_url: https://wiki.smite2.com/w/Gilgamesh
-last_verified: '2026-08-01'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Gilgamesh Basic Attack

@@ -142,7 +142,7 @@ builds:
       fit: 0.5
     Triton's Conch:
       total: 0.49
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.58
+      total: 0.59
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -268,7 +268,7 @@ builds:
       fit: 0.79
     Erosion:
       total: 0.5
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -400,7 +400,7 @@ builds:
       fit: 0.25
     Eros' Bow:
       total: 0.47
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -454,7 +454,7 @@ builds:
       fit: 0.6
     Freya's Tears:
       total: 0.54
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.47

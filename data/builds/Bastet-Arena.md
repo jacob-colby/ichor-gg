@@ -7,14 +7,14 @@ builds:
   archetype: core
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Titan's Bane
   - Heartseeker
   flex_slots:
   - Heartseeker
-  - Transcendence
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -37,15 +37,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Transcendence:
-      total: 0.51
-      efficiency: 0.5
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
     The Reaper:
       total: 0.76
       efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Pendulum Blade:
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -189,8 +189,8 @@ builds:
       pick: 0.0
       fit: 0.81
     Pendulum Blade:
-      total: 0.59
-      efficiency: 0.39
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -224,8 +224,8 @@ builds:
   - Runeforged Hammer
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
   - Runeforged Hammer
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -267,7 +267,7 @@ builds:
       pick: 0.0
       fit: 0.73
     Runeforged Hammer:
-      total: 0.54
+      total: 0.55
       efficiency: 0.55
       win: 0.5
       pick: 0.0
@@ -321,8 +321,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Pendulum Blade:
-      total: 0.7
-      efficiency: 0.39
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -388,7 +388,7 @@ builds:
       fit: 0.9
     Tyrfing:
       total: 0.66
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.55
     Pendulum Blade:
-      total: 0.62
-      efficiency: 0.39
+      total: 0.64
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -482,14 +482,14 @@ builds:
   archetype: model
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Titan's Bane
   - Heartseeker
   flex_slots:
   - Heartseeker
-  - Transcendence
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -512,15 +512,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Transcendence:
-      total: 0.51
-      efficiency: 0.5
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
     The Reaper:
       total: 0.76
       efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Pendulum Blade:
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0

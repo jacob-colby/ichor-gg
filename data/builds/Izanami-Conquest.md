@@ -199,12 +199,12 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Rod of Tahuti, Jotunn''s Revenge, Death Metal, Soul Gem, The Reaper,
-    Nimble Ring, Tekko-Kagi, Spear of Desolation, Bragi''s Harp, Hydra''s Lament,
+    Nimble Ring, Tekko-Kagi, Spear of Desolation, Hydra''s Lament, Bragi''s Harp,
     Gluttonous Grimoire, Lernaean Bow, The Crusher, Riptalon, Blood-Bound Book, Heartseeker,
-    Obsidian Shard, Titan''s Bane, Bracer of The Abyss, Golden Blade, Spear of the
-    Magus, Ancient Signet, Arondight, Demon Blade, Rage, Toxic Blade, Chronos'' Pendant,
-    Dreamer''s Idol, Polynomicon, Doom Orb, Avatar''s Parashu, Bancroft''s Talon,
-    The World Stone, Gem of Focus, Heartwood Charm, Berserker''s Shield.'
+    Demon Blade, Rage, Obsidian Shard, Golden Blade, Titan''s Bane, Bracer of The
+    Abyss, Spear of the Magus, Ancient Signet, Arondight, Toxic Blade, Chronos'' Pendant,
+    Dreamer''s Idol, Polynomicon, Pendulum Blade, Doom Orb, Avatar''s Parashu, Bancroft''s
+    Talon, The World Stone, Heartwood Charm, Gem of Focus.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
@@ -214,13 +214,13 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.53
       pick: 0.2
       fit: 0.55
     Death Metal:
       total: 0.52
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.54
       pick: 0.0
       fit: 0.43
@@ -284,13 +284,13 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Rod
-    of Tahuti, Death Metal, Jotunn''s Revenge, Soul Gem, Spear of Desolation, Nimble
+    of Tahuti, Jotunn''s Revenge, Death Metal, Soul Gem, Spear of Desolation, Nimble
     Ring, Bragi''s Harp, Hydra''s Lament, Gluttonous Grimoire, The Reaper, Ancient
     Signet, Blood-Bound Book, Polynomicon, Obsidian Shard, Heartseeker, Tekko-Kagi,
     Spear of the Magus, Chronos'' Pendant, The Crusher, Bracer of The Abyss, Lernaean
-    Bow, Dreamer''s Idol, Doom Orb, Bancroft''s Talon, Heartwood Charm, Soul Reaver,
-    The World Stone, Titan''s Bane, Arondight, Gem of Focus, Golden Blade, Riptalon,
-    Rage, Transcendence, Avatar''s Parashu, Book of Thoth, Demon Blade.'
+    Bow, Doom Orb, Dreamer''s Idol, Bancroft''s Talon, Heartwood Charm, The World
+    Stone, Soul Reaver, Titan''s Bane, Arondight, Rage, Gem of Focus, Golden Blade,
+    Demon Blade, Riptalon, Transcendence, Pendulum Blade, Avatar''s Parashu.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.54
@@ -306,13 +306,13 @@ builds:
       fit: 0.24
     Tyrfing:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.53
       pick: 0.2
       fit: 0.48
     Death Metal:
-      total: 0.54
-      efficiency: 0.63
+      total: 0.53
+      efficiency: 0.62
       win: 0.54
       pick: 0.0
       fit: 0.51
@@ -339,11 +339,11 @@ builds:
   - Jotunn's Revenge
   - Death Metal
   - Silverbranch Bow
-  - Deathbringer
+  - Demon Blade
   - Soul Gem
   flex_slots:
-  - Deathbringer
   - Rage
+  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -358,17 +358,17 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Crit / auto-attack skew (efficiency + fit + win/pick). Underrated for
-    this god: Rod of Tahuti, Death Metal, Jotunn''s Revenge, Soul Gem, The Reaper,
-    Nimble Ring, Spear of Desolation, Tekko-Kagi, Gluttonous Grimoire, Hydra''s Lament,
-    Bragi''s Harp, The Crusher, Lernaean Bow, Blood-Bound Book, Riptalon, Heartseeker,
-    Obsidian Shard, Titan''s Bane, Rage, Spear of the Magus, Bracer of The Abyss,
-    Ancient Signet, Demon Blade, Golden Blade, Arondight, Chronos'' Pendant, Polynomicon,
-    Dreamer''s Idol, Toxic Blade, Doom Orb, Avatar''s Parashu, Bancroft''s Talon,
-    The World Stone, Gem of Focus, Heartwood Charm, Soul Reaver.'
+    this god: Rod of Tahuti, Jotunn''s Revenge, Death Metal, Soul Gem, The Reaper,
+    Nimble Ring, Tekko-Kagi, Spear of Desolation, Gluttonous Grimoire, Hydra''s Lament,
+    Bragi''s Harp, The Crusher, Lernaean Bow, Blood-Bound Book, Rage, Riptalon, Demon
+    Blade, Heartseeker, Obsidian Shard, Titan''s Bane, Spear of the Magus, Ancient
+    Signet, Bracer of The Abyss, Golden Blade, Arondight, Chronos'' Pendant, Toxic
+    Blade, Polynomicon, Dreamer''s Idol, Doom Orb, Pendulum Blade, Avatar''s Parashu,
+    Bancroft''s Talon, The World Stone, Heartwood Charm, Gem of Focus.'
   slot_scores:
     Rage:
-      total: 0.46
-      efficiency: 0.46
+      total: 0.47
+      efficiency: 0.49
       win: 0.54
       pick: 0.0
       fit: 0.41
@@ -380,7 +380,7 @@ builds:
       fit: 0.38
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.54
       pick: 0.0
       fit: 0.46
@@ -390,12 +390,12 @@ builds:
       win: 0.6
       pick: 0.32
       fit: 0.42
-    Deathbringer:
+    Demon Blade:
       total: 0.47
-      efficiency: 0.44
-      win: 0.53
-      pick: 0.22
-      fit: 0.41
+      efficiency: 0.39
+      win: 0.54
+      pick: 0.0
+      fit: 0.63
     Soul Gem:
       total: 0.52
       efficiency: 0.58
@@ -404,7 +404,6 @@ builds:
       fit: 0.47
   community_ordered:
   - Silverbranch Bow
-  - Deathbringer
   starter: *id001
   relic: *id002
 - source: suggested
@@ -438,9 +437,9 @@ builds:
     Tekko-Kagi, Bragi''s Harp, Spear of the Magus, Blood-Bound Book, The Crusher,
     Heartseeker, Dreamer''s Idol, Chronos'' Pendant, Ancient Signet, Titan''s Bane,
     Polynomicon, Bracer of The Abyss, Doom Orb, Riptalon, Lernaean Bow, Arondight,
-    The World Stone, Gem of Focus, Heartwood Charm, Toxic Blade, Bancroft''s Talon,
-    Avatar''s Parashu, Golden Blade, Soul Reaver, Rage, Pendulum Blade, The Cosmic
-    Horror.'
+    The World Stone, Pendulum Blade, Rage, Heartwood Charm, Gem of Focus, Toxic Blade,
+    Bancroft''s Talon, Golden Blade, Avatar''s Parashu, Soul Reaver, Demon Blade,
+    The Cosmic Horror.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.54
@@ -450,7 +449,7 @@ builds:
       fit: 0.46
     Death Metal:
       total: 0.52
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.54
       pick: 0.0
       fit: 0.43
@@ -497,8 +496,8 @@ builds:
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -510,14 +509,14 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, Rod of Tahuti, Soul Gem, Shield
-    of the Phoenix, The Reaper, Kinetic Cuirass, Genji''s Guard, Blood-Bound Book,
-    Jotunn''s Revenge, Gluttonous Grimoire, Death Metal, Yogi''s Necklace, Phoenix
-    Feather, Riptalon, Freya''s Tears, Ethereal Staff, Shield Splitter, Breastplate
-    of Valor, Chandra''s Grace, Bancroft''s Talon, Golden Blade, Runeforged Hammer,
-    Oni Hunter''s Garb, Nimble Ring, Draconic Scale, Spear of Desolation, Hydra''s
-    Lament, Regrowth Striders, Bloodforge, Shogun''s Ofuda, Erosion, Pharaoh''s Curse,
-    Midgardian Mail, Eye of Providence, Toxic Blade, Tekko-Kagi, Bragi''s Harp, Screeching
-    Gargoyle, Leviathan''s Hide.'
+    of the Phoenix, The Reaper, Kinetic Cuirass, Blood-Bound Book, Genji''s Guard,
+    Phoenix Feather, Jotunn''s Revenge, Gluttonous Grimoire, Death Metal, Yogi''s
+    Necklace, Riptalon, Ethereal Staff, Freya''s Tears, Shield Splitter, Breastplate
+    of Valor, Chandra''s Grace, Golden Blade, Runeforged Hammer, Bancroft''s Talon,
+    Oni Hunter''s Garb, Nimble Ring, Draconic Scale, Hydra''s Lament, Spear of Desolation,
+    Regrowth Striders, Bloodforge, Erosion, Midgardian Mail, Pharaoh''s Curse, Shogun''s
+    Ofuda, Toxic Blade, Eye of Providence, Tekko-Kagi, Leviathan''s Hide, Bragi''s
+    Harp, The Crusher.'
   slot_scores:
     Genji's Guard:
       total: 0.51
@@ -584,12 +583,12 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Rod of Tahuti, Jotunn''s Revenge, Soul Gem, The Reaper, Death Metal,
-    Spear of Desolation, Gluttonous Grimoire, Tekko-Kagi, The Crusher, Obsidian Shard,
-    Heartseeker, Riptalon, Titan''s Bane, Spear of the Magus, Nimble Ring, Dreamer''s
-    Idol, Hydra''s Lament, Bragi''s Harp, Toxic Blade, Blood-Bound Book, Lernaean
-    Bow, Doom Orb, Avenging Blade, Avatar''s Parashu, The World Stone, Ancient Signet,
-    Bracer of The Abyss, Polynomicon, Arondight, Chronos'' Pendant, Golden Blade,
-    Pendulum Blade, Rage, The Cosmic Horror, Demon Blade, Bancroft''s Talon.'
+    Spear of Desolation, Tekko-Kagi, Gluttonous Grimoire, The Crusher, Heartseeker,
+    Obsidian Shard, Riptalon, Titan''s Bane, Spear of the Magus, Nimble Ring, Hydra''s
+    Lament, Dreamer''s Idol, Toxic Blade, Bragi''s Harp, Blood-Bound Book, Lernaean
+    Bow, Doom Orb, Avenging Blade, Pendulum Blade, Avatar''s Parashu, The World Stone,
+    Ancient Signet, Rage, Bracer of The Abyss, Arondight, Polynomicon, Demon Blade,
+    Golden Blade, Chronos'' Pendant, The Cosmic Horror, Bancroft''s Talon.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.54
@@ -599,7 +598,7 @@ builds:
       fit: 0.5
     Death Metal:
       total: 0.51
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.54
       pick: 0.0
       fit: 0.36
@@ -659,12 +658,12 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Rod of Tahuti, Jotunn''s Revenge, Death Metal, Soul Gem, Nimble Ring,
-    The Reaper, Riptalon, Tekko-Kagi, Spear of Desolation, Bragi''s Harp, Hydra''s
-    Lament, Gluttonous Grimoire, Lernaean Bow, Golden Blade, Blood-Bound Book, The
-    Crusher, Toxic Blade, Obsidian Shard, Heartseeker, Bracer of The Abyss, Ancient
-    Signet, Spear of the Magus, Titan''s Bane, Polynomicon, Chronos'' Pendant, Arondight,
-    Dreamer''s Idol, Rage, Demon Blade, Doom Orb, Bancroft''s Talon, The World Stone,
-    Avatar''s Parashu, Berserker''s Shield, Soul Reaver.'
+    The Reaper, Riptalon, Tekko-Kagi, Spear of Desolation, Hydra''s Lament, Bragi''s
+    Harp, Gluttonous Grimoire, Golden Blade, Lernaean Bow, Blood-Bound Book, The Crusher,
+    Toxic Blade, Obsidian Shard, Heartseeker, Bracer of The Abyss, Ancient Signet,
+    Rage, Demon Blade, Spear of the Magus, Titan''s Bane, Polynomicon, Arondight,
+    Chronos'' Pendant, Dreamer''s Idol, Doom Orb, Bancroft''s Talon, Pendulum Blade,
+    The World Stone, Avatar''s Parashu, Soul Reaver.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.52
@@ -674,7 +673,7 @@ builds:
       fit: 0.32
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.53
       pick: 0.2
       fit: 0.59
@@ -686,7 +685,7 @@ builds:
       fit: 0.37
     Death Metal:
       total: 0.51
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.54
       pick: 0.0
       fit: 0.35
@@ -736,12 +735,12 @@ builds:
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Rod of Tahuti, Soul Gem, Jotunn''s
     Revenge, Spear of Desolation, Death Metal, Hydra''s Lament, Chronos'' Pendant,
-    Nimble Ring, Gluttonous Grimoire, Arondight, The Reaper, Blood-Bound Book, Bragi''s
-    Harp, Gem of Focus, Heartwood Charm, Obsidian Shard, Ancient Signet, Tekko-Kagi,
-    Spear of the Magus, Bracer of The Abyss, Polynomicon, The Crusher, Lernaean Bow,
-    Damaru, Genji''s Guard, Heartseeker, Dreamer''s Idol, Riptalon, Totem of Death,
-    Titan''s Bane, Pendulum Blade, Doom Orb, Bancroft''s Talon, Golden Blade, Toxic
-    Blade, Soul Reaver, The World Stone.'
+    Nimble Ring, Gluttonous Grimoire, The Reaper, Arondight, Blood-Bound Book, Bragi''s
+    Harp, Heartwood Charm, Gem of Focus, Obsidian Shard, Tekko-Kagi, Ancient Signet,
+    Spear of the Magus, Bracer of The Abyss, The Crusher, Polynomicon, Lernaean Bow,
+    Pendulum Blade, Damaru, Genji''s Guard, Riptalon, Heartseeker, Dreamer''s Idol,
+    Totem of Death, Rage, Titan''s Bane, Doom Orb, Bancroft''s Talon, Golden Blade,
+    Demon Blade, Toxic Blade, The World Stone.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.54
@@ -751,7 +750,7 @@ builds:
       fit: 0.48
     Death Metal:
       total: 0.51
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.54
       pick: 0.0
       fit: 0.35
@@ -811,13 +810,12 @@ builds:
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Rod of Tahuti, Jotunn''s Revenge, Death Metal, Soul Gem,
-    The Reaper, Spear of Desolation, Nimble Ring, Tekko-Kagi, Bragi''s Harp, Hydra''s
-    Lament, Gluttonous Grimoire, Lernaean Bow, The Crusher, Riptalon, Blood-Bound
-    Book, Heartseeker, Obsidian Shard, Titan''s Bane, Bracer of The Abyss, Golden
-    Blade, Spear of the Magus, Ancient Signet, Arondight, Demon Blade, Rage, Toxic
-    Blade, Chronos'' Pendant, Dreamer''s Idol, Polynomicon, Doom Orb, Avatar''s Parashu,
-    Bancroft''s Talon, The World Stone, Gem of Focus, Heartwood Charm, Berserker''s
-    Shield.'
+    The Reaper, Nimble Ring, Spear of Desolation, Tekko-Kagi, Hydra''s Lament, Bragi''s
+    Harp, Gluttonous Grimoire, Lernaean Bow, The Crusher, Riptalon, Blood-Bound Book,
+    Heartseeker, Demon Blade, Rage, Obsidian Shard, Golden Blade, Titan''s Bane, Bracer
+    of The Abyss, Spear of the Magus, Ancient Signet, Arondight, Toxic Blade, Chronos''
+    Pendant, Dreamer''s Idol, Polynomicon, Pendulum Blade, Doom Orb, Avatar''s Parashu,
+    Bancroft''s Talon, The World Stone, Heartwood Charm, Gem of Focus.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
@@ -827,18 +825,18 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.53
       pick: 0.2
       fit: 0.55
     Death Metal:
       total: 0.52
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.54
       pick: 0.0
       fit: 0.43
     Nimble Ring:
-      total: 0.49
+      total: 0.5
       efficiency: 0.57
       win: 0.54
       pick: 0.0
@@ -886,13 +884,13 @@ builds:
     swap_item: Toxic Blade
   rationale: 'The model''s core, corrected where the community is clearly right (efficiency
     + fit + win/pick). Underrated for this god: Rod of Tahuti, Jotunn''s Revenge,
-    Death Metal, Soul Gem, The Reaper, Spear of Desolation, Nimble Ring, Tekko-Kagi,
-    Bragi''s Harp, Hydra''s Lament, Gluttonous Grimoire, Lernaean Bow, The Crusher,
-    Riptalon, Blood-Bound Book, Heartseeker, Obsidian Shard, Titan''s Bane, Bracer
-    of The Abyss, Golden Blade, Spear of the Magus, Ancient Signet, Arondight, Demon
-    Blade, Rage, Toxic Blade, Chronos'' Pendant, Dreamer''s Idol, Polynomicon, Doom
-    Orb, Avatar''s Parashu, Bancroft''s Talon, The World Stone, Gem of Focus, Heartwood
-    Charm, Berserker''s Shield.'
+    Death Metal, Soul Gem, The Reaper, Nimble Ring, Spear of Desolation, Tekko-Kagi,
+    Hydra''s Lament, Bragi''s Harp, Gluttonous Grimoire, Lernaean Bow, The Crusher,
+    Riptalon, Blood-Bound Book, Heartseeker, Demon Blade, Rage, Obsidian Shard, Golden
+    Blade, Titan''s Bane, Bracer of The Abyss, Spear of the Magus, Ancient Signet,
+    Arondight, Toxic Blade, Chronos'' Pendant, Dreamer''s Idol, Polynomicon, Pendulum
+    Blade, Doom Orb, Avatar''s Parashu, Bancroft''s Talon, The World Stone, Heartwood
+    Charm, Gem of Focus.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
@@ -902,7 +900,7 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.53
       pick: 0.2
       fit: 0.55
@@ -914,7 +912,7 @@ builds:
       fit: 0.3
     Death Metal:
       total: 0.52
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.54
       pick: 0.0
       fit: 0.43

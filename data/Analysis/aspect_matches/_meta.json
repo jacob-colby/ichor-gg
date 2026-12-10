@@ -220,6 +220,12 @@
     "value": "aspect-of-ruin"
    }
   ],
+  "heimdallr": [
+   {
+    "name": "Aspect of Vigilance",
+    "value": "aspect-of-vigilance"
+   }
+  ],
   "hel": [
    {
     "name": "Aspect of Divergence",
@@ -293,6 +299,12 @@
    {
     "name": "Aspect of the Squall",
     "value": "aspect-of-the-squall"
+   }
+  ],
+  "kumbhakarna": [
+   {
+    "name": "Aspect of the Rude Awakening",
+    "value": "aspect-of-the-rude-awakening"
    }
   ],
   "kuzenbo": [

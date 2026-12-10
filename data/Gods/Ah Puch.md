@@ -74,7 +74,7 @@ abilities:
 - slot: 1st Ability
   name: Undead Surge
   cooldown:
-  - 10.0
+  - 11.0
   cost:
   - 60.0
   - 65.0
@@ -90,11 +90,11 @@ abilities:
   - 'Damage Scaling: 35% Intelligence'
   - 'Slow: 20 | 25 | 30 | 35 | 40%'
   - 'Slow Duration: 2 seconds'
-  - 'Healing Reduction: -25%'
+  - 'Healing Reduction: -40%'
   - 'Healing Reduction Duration: 5 seconds'
   - 'Range: 9.6 meters'
   - 'Radius: 3.2 meters'
-  - 'Cooldown: 10 seconds'
+  - 'Cooldown: 11 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
   detail_kinds:
   - debuff
@@ -118,7 +118,7 @@ abilities:
 - slot: 2nd Ability
   name: Corpse Explosion
   cooldown:
-  - 10.0
+  - 8.0
   cost:
   - 60.0
   details:
@@ -129,7 +129,7 @@ abilities:
   - 'Corpse Damage Scaling: 30% Intelligence'
   - 'Range: 8.8 meters'
   - 'Radius: 3.2 meters'
-  - 'Cooldown: 10 seconds'
+  - 'Cooldown: 8 seconds'
   - 'Cost: 60 mana'
   detail_kinds:
   - magical
@@ -203,7 +203,8 @@ abilities:
   - 'Damage Dealt Reduction: 3% per stack'
   - 'Debuff Duration: 5 seconds'
   - 'Max Stacks: 3'
-  - 'Radius: 16 meters'
+  - 'Range: 12 meters'
+  - 'Width: 16 meters'
   - 'Cooldown: 110 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
   detail_kinds:
@@ -218,9 +219,10 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  - mechanic
   damage_type: magical
-  description: Unleash a field of spirits at a target location for 6 seconds. Enemies
-    inside the field take Magical Damage every 0.5 seconds
+  description: Unleash a field of spirits in front of you for 6s. Enemies inside the
+    field take Magical Damage every 0.5s
 aspects:
 - name: Aspect of the Death March
   kit_changes: Each decaying corpse you walk over reduces the Cooldown of Fleeting
@@ -229,7 +231,7 @@ aspects:
     targets on ability hits. Empty The Crypts deals less damage per tick but Slows
     haunted enemy gods inside the field.
 source_url: https://wiki.smite2.com/w/Ah_Puch
-last_verified: '2026-11-03'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Ah Puch Basic Attack

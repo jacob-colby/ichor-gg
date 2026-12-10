@@ -65,7 +65,7 @@ abilities:
   details:
   - Each stack fades 10 seconds after the damage was taken
   - Stack count cannot drop below the percentage of your current missing health
-  - 'Percent Penetration: 0.3% Per Stack'
+  - 'Percent Penetration: 0.25% Per Stack'
   - 'Intelligence: 0.5 Per Stack'
   - 'Intelligence Per Level: 0.05 Per Stack'
   - 'Max Stacks: 50'
@@ -209,7 +209,7 @@ abilities:
   - Damaged enemies are also Silenced and Slowed
   - Slowing and Damage over time effects start strong, and fade away over 2 seconds
   - Slow is not affected by diminishing returns
-  - 'Damage: 180 | 260 | 340 | 420 | 500'
+  - 'Damage: 170 | 240 | 310 | 380 | 450'
   - 'Damage Scaling: 100% Strength + 30% Intelligence'
   - 'Damage Over Time: 50 | 80 | 110 | 140 | 170 over 4 ticks'
   - 'Damage Over Time Scaling: 70% Intelligence over 4 ticks'
@@ -242,7 +242,7 @@ aspects:
     in an area and wounds enemy gods. Your attacks and other abilities burst all wound
     stacks to deal bonus damage.
 source_url: https://wiki.smite2.com/w/Izanami
-last_verified: '2026-11-17'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Izanami Basic Attack

@@ -177,12 +177,12 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Transcendence
-  - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Heartseeker
   - Titan's Bane
   flex_slots:
-  - The Reaper
+  - Pendulum Blade
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -199,10 +199,10 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: The Reaper, Hydra''s Lament, Avatar''s Parashu, Tyrfing, Tekko-Kagi,
-    Arondight, Runeforged Hammer, Dominance, Shield Splitter, Eye of the Storm, Avenging
-    Blade, Golden Blade, Lernaean Bow, Silverbranch Bow, Bloodforge, Rage, Toxic Blade,
-    Oath-Sworn Spear, Devourer''s Gauntlet, Riptalon, Deathbringer, Damaru, Genji''s
-    Guard.'
+    Arondight, Runeforged Hammer, Dominance, Avenging Blade, Shield Splitter, Golden
+    Blade, Eye of the Storm, Rage, Lernaean Bow, Bloodforge, Silverbranch Bow, Toxic
+    Blade, Oath-Sworn Spear, Devourer''s Gauntlet, Riptalon, Deathbringer, Damaru,
+    Genji''s Guard.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.67
@@ -216,12 +216,12 @@ builds:
       win: 0.59
       pick: 0.19
       fit: 0.52
-    The Reaper:
+    Pendulum Blade:
       total: 0.58
-      efficiency: 0.52
+      efficiency: 0.43
       win: 0.58
-      pick: 0.0
-      fit: 0.91
+      pick: 0.44
+      fit: 1.0
     The Crusher:
       total: 0.62
       efficiency: 0.51
@@ -243,6 +243,7 @@ builds:
   community_ordered:
   - Jotunn's Revenge
   - Transcendence
+  - Pendulum Blade
   - The Crusher
   - Heartseeker
   - Titan's Bane
@@ -286,10 +287,10 @@ builds:
     swap_item: Toxic Blade
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Hydra''s
     Lament, The Reaper, Arondight, Tyrfing, Avatar''s Parashu, Dominance, Tekko-Kagi,
-    Runeforged Hammer, Genji''s Guard, Shield Splitter, Eye of the Storm, Avenging
-    Blade, Damaru, Breastplate of Valor, Chandra''s Grace, Lernaean Bow, Golden Blade,
-    Bloodforge, Rage, Yogi''s Necklace, Silverbranch Bow, Oath-Sworn Spear, Devourer''s
-    Gauntlet.'
+    Runeforged Hammer, Genji''s Guard, Avenging Blade, Shield Splitter, Eye of the
+    Storm, Damaru, Breastplate of Valor, Rage, Chandra''s Grace, Lernaean Bow, Golden
+    Blade, Bloodforge, Yogi''s Necklace, Silverbranch Bow, Oath-Sworn Spear, Toxic
+    Blade.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.62
@@ -362,10 +363,9 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Hydra''s Lament, The Reaper, Arondight, Avatar''s Parashu, Tyrfing, Tekko-Kagi,
-    Damaru, Genji''s Guard, Runeforged Hammer, Silverbranch Bow, Dominance, Shield
-    Splitter, Eye of the Storm, Avenging Blade, Breastplate of Valor, Toxic Blade,
-    Chandra''s Grace, Lernaean Bow, Golden Blade, Riptalon, Bloodforge, Rage, Screeching
-    Gargoyle.'
+    Damaru, Genji''s Guard, Runeforged Hammer, Silverbranch Bow, Dominance, Avenging
+    Blade, Shield Splitter, Eye of the Storm, Toxic Blade, Breastplate of Valor, Chandra''s
+    Grace, Rage, Lernaean Bow, Golden Blade, Riptalon, Bloodforge, Screeching Gargoyle.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.63
@@ -380,8 +380,8 @@ builds:
       pick: 0.19
       fit: 0.22
     Pendulum Blade:
-      total: 0.54
-      efficiency: 0.39
+      total: 0.55
+      efficiency: 0.43
       win: 0.58
       pick: 0.44
       fit: 0.78
@@ -422,28 +422,28 @@ builds:
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
-  - Berserker's Shield
   - The Crusher
+  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Draconic Scale — physical protection
-    swap_item: Draconic Scale
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Kinetic Cuirass, Shield of the Phoenix, Berserker''s
-    Shield, Shield Splitter, The Reaper, Phoenix Feather, Genji''s Guard, Runeforged
-    Hammer, Yogi''s Necklace, Draconic Scale, Freya''s Tears, Oni Hunter''s Garb,
-    Erosion, Eye of Providence, Breastplate of Valor, Chandra''s Grace, Midgardian
-    Mail, Leviathan''s Hide, Hydra''s Lament, Wyrmskin Hide, Avenging Blade, Hide
-    of the Nemean Lion, Ancile, Stone of Binding, Shifter''s Shield.'
+    this god: Amanita Charm, Kinetic Cuirass, Shield of the Phoenix, Phoenix Feather,
+    Berserker''s Shield, Shield Splitter, The Reaper, Genji''s Guard, Runeforged Hammer,
+    Yogi''s Necklace, Draconic Scale, Freya''s Tears, Oni Hunter''s Garb, Erosion,
+    Eye of Providence, Chandra''s Grace, Midgardian Mail, Breastplate of Valor, Leviathan''s
+    Hide, Wyrmskin Hide, Avenging Blade, Hydra''s Lament, Hide of the Nemean Lion,
+    Ancile, Regrowth Striders, Shifter''s Shield.'
   slot_scores:
     Berserker's Shield:
       total: 0.55
@@ -512,11 +512,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: The Reaper, Avatar''s Parashu, Tekko-Kagi, Hydra''s Lament, Tyrfing,
-    Avenging Blade, Silverbranch Bow, Arondight, Toxic Blade, Riptalon, Oath-Sworn
-    Spear, Runeforged Hammer, Dominance, Shield Splitter, Eye of the Storm, Golden
-    Blade, Lernaean Bow, Bloodforge, Rage, Screeching Gargoyle, Damaru, Genji''s Guard,
-    Devourer''s Gauntlet.'
+    for this god: The Reaper, Avatar''s Parashu, Tekko-Kagi, Hydra''s Lament, Avenging
+    Blade, Tyrfing, Silverbranch Bow, Arondight, Toxic Blade, Oath-Sworn Spear, Riptalon,
+    Runeforged Hammer, Dominance, Shield Splitter, Eye of the Storm, Golden Blade,
+    Rage, Lernaean Bow, Bloodforge, Screeching Gargoyle, Damaru, Genji''s Guard, Devourer''s
+    Gauntlet.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.67
@@ -531,8 +531,8 @@ builds:
       pick: 0.0
       fit: 0.94
     Pendulum Blade:
-      total: 0.57
-      efficiency: 0.39
+      total: 0.58
+      efficiency: 0.43
       win: 0.58
       pick: 0.44
       fit: 1.0
@@ -590,9 +590,9 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Tyrfing, Riptalon, Silverbranch Bow, Tekko-Kagi, The Reaper, Golden
     Blade, Toxic Blade, Lernaean Bow, Dominance, Qin''s Blade, Hydra''s Lament, Dagger
-    of Frenzy, Arondight, Avatar''s Parashu, Berserker''s Shield, Sun Beam Bow, Bloodforge,
-    Runeforged Hammer, Odysseus'' Bow, Shield Splitter, Eye of the Storm, Avenging
-    Blade, Damaru.'
+    of Frenzy, Arondight, Avatar''s Parashu, Sun Beam Bow, Berserker''s Shield, Bloodforge,
+    Runeforged Hammer, Demon Blade, Odysseus'' Bow, Avenging Blade, Shield Splitter,
+    Eye of the Storm.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.57
@@ -602,7 +602,7 @@ builds:
       fit: 0.37
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.58
       pick: 0.0
       fit: 0.79
@@ -664,10 +664,10 @@ builds:
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Hydra''s Lament, Arondight, Damaru,
     Genji''s Guard, Breastplate of Valor, The Reaper, Chandra''s Grace, Tyrfing, Avatar''s
-    Parashu, Screeching Gargoyle, Freya''s Tears, Eye of Erebus, Shield of the Phoenix,
-    Tekko-Kagi, Runeforged Hammer, Dominance, Gladiator''s Shield, Shield Splitter,
-    Eye of the Storm, Avenging Blade, Silverbranch Bow, Regrowth Striders, Toxic Blade,
-    Prophetic Cloak.'
+    Parashu, Screeching Gargoyle, Eye of Erebus, Freya''s Tears, Shield of the Phoenix,
+    Tekko-Kagi, Runeforged Hammer, Dominance, Gladiator''s Shield, Avenging Blade,
+    Shield Splitter, Eye of the Storm, Silverbranch Bow, Regrowth Striders, Toxic
+    Blade, Rage.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.64
@@ -682,8 +682,8 @@ builds:
       pick: 0.0
       fit: 0.75
     Pendulum Blade:
-      total: 0.55
-      efficiency: 0.39
+      total: 0.56
+      efficiency: 0.43
       win: 0.58
       pick: 0.44
       fit: 0.85
@@ -739,10 +739,10 @@ builds:
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: The Reaper, Hydra''s Lament, Avatar''s Parashu, Tyrfing,
-    Tekko-Kagi, Arondight, Runeforged Hammer, Dominance, Shield Splitter, Eye of the
-    Storm, Avenging Blade, Golden Blade, Lernaean Bow, Silverbranch Bow, Bloodforge,
-    Rage, Toxic Blade, Oath-Sworn Spear, Devourer''s Gauntlet, Riptalon, Deathbringer,
-    Damaru, Genji''s Guard.'
+    Tekko-Kagi, Arondight, Runeforged Hammer, Dominance, Avenging Blade, Shield Splitter,
+    Golden Blade, Eye of the Storm, Rage, Lernaean Bow, Bloodforge, Silverbranch Bow,
+    Toxic Blade, Oath-Sworn Spear, Devourer''s Gauntlet, Riptalon, Deathbringer, Damaru,
+    Genji''s Guard.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.67

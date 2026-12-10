@@ -13,8 +13,8 @@ builds:
   - Tyrfing
   - The Reaper
   flex_slots:
-  - Jotunn's Revenge
   - Golden Blade
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -39,12 +39,12 @@ builds:
       fit: 0.69
     Lernaean Bow:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.69
     Toxic Blade:
-      total: 0.59
+      total: 0.6
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -57,7 +57,7 @@ builds:
       fit: 0.49
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -124,7 +124,7 @@ builds:
       fit: 0.28
     Death Metal:
       total: 0.58
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -189,8 +189,8 @@ builds:
       pick: 0.0
       fit: 0.56
     Death Metal:
-      total: 0.54
-      efficiency: 0.63
+      total: 0.53
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -234,8 +234,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Magi's Cloak — physical protection
-    swap_item: Magi's Cloak
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -250,7 +250,7 @@ builds:
       fit: 0.61
     Toxic Blade:
       total: 0.58
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -267,7 +267,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield of the Phoenix:
-      total: 0.58
+      total: 0.59
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -382,7 +382,7 @@ builds:
       fit: 0.66
     Lernaean Bow:
       total: 0.53
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -394,7 +394,7 @@ builds:
       fit: 0.77
     Tyrfing:
       total: 0.6
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -465,7 +465,7 @@ builds:
       pick: 0.0
       fit: 0.55
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -514,7 +514,7 @@ builds:
       fit: 0.46
     Death Metal:
       total: 0.58
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -580,13 +580,13 @@ builds:
       fit: 0.44
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.58
     Death Metal:
       total: 0.61
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -620,8 +620,8 @@ builds:
   - Tyrfing
   - The Reaper
   flex_slots:
-  - Jotunn's Revenge
   - Golden Blade
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -646,12 +646,12 @@ builds:
       fit: 0.69
     Lernaean Bow:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.69
     Toxic Blade:
-      total: 0.59
+      total: 0.6
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -664,7 +664,7 @@ builds:
       fit: 0.49
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69

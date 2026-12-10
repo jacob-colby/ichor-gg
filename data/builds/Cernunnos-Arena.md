@@ -33,18 +33,18 @@ builds:
   slot_scores:
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
     Bragi's Harp:
-      total: 0.54
+      total: 0.53
       efficiency: 0.47
       win: 0.5
       pick: 0.0
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -183,14 +183,14 @@ builds:
       pick: 0.0
       fit: 0.6
     Rage:
-      total: 0.41
-      efficiency: 0.46
+      total: 0.42
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.36
     Death Metal:
-      total: 0.57
-      efficiency: 0.63
+      total: 0.56
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -201,8 +201,8 @@ builds:
       pick: 0.0
       fit: 0.56
     Demon Blade:
-      total: 0.45
-      efficiency: 0.36
+      total: 0.47
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -256,7 +256,7 @@ builds:
       fit: 0.46
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -309,14 +309,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.5
+      total: 0.51
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.5
     Toxic Blade:
-      total: 0.53
-      efficiency: 0.46
+      total: 0.54
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -351,13 +351,13 @@ builds:
   slot_order:
   - Toxic Blade
   - Jotunn's Revenge
-  - Death Metal
+  - Spear of Desolation
   - Rod of Tahuti
   - Dreamer's Idol
   - Soul Gem
   flex_slots:
   - Jotunn's Revenge
-  - Death Metal
+  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -375,7 +375,7 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -386,12 +386,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.47
-    Death Metal:
+    Spear of Desolation:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
-      fit: 0.43
+      fit: 0.46
     Rod of Tahuti:
       total: 0.6
       efficiency: 0.82
@@ -448,13 +448,13 @@ builds:
       fit: 0.67
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.54
     Death Metal:
-      total: 0.52
-      efficiency: 0.63
+      total: 0.51
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -519,14 +519,14 @@ builds:
       pick: 0.0
       fit: 0.49
     Hydra's Lament:
-      total: 0.5
+      total: 0.51
       efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.46
     Death Metal:
-      total: 0.49
-      efficiency: 0.63
+      total: 0.48
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.35
@@ -574,18 +574,18 @@ builds:
   slot_scores:
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
     Bragi's Harp:
-      total: 0.54
+      total: 0.53
       efficiency: 0.47
       win: 0.5
       pick: 0.0
@@ -646,12 +646,12 @@ builds:
       fit: 0.61
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
     Bragi's Harp:
-      total: 0.54
+      total: 0.53
       efficiency: 0.47
       win: 0.5
       pick: 0.0
@@ -711,14 +711,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.5
+      total: 0.51
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.5
     Toxic Blade:
       total: 0.53
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -729,8 +729,8 @@ builds:
       pick: 0.0
       fit: 0.36
     Death Metal:
-      total: 0.55
-      efficiency: 0.63
+      total: 0.54
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -796,8 +796,8 @@ builds:
       pick: 0.0
       fit: 0.23
     Death Metal:
-      total: 0.56
-      efficiency: 0.63
+      total: 0.55
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -845,32 +845,32 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.5
+      total: 0.51
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.5
     Toxic Blade:
       total: 0.55
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.63
     Rage:
-      total: 0.39
-      efficiency: 0.46
+      total: 0.4
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.31
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.44
     Demon Blade:
-      total: 0.42
-      efficiency: 0.36
+      total: 0.44
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -913,7 +913,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.54
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -925,7 +925,7 @@ builds:
       fit: 0.44
     Death Metal:
       total: 0.52
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -936,7 +936,7 @@ builds:
       pick: 0.0
       fit: 0.44
     Dreamer's Idol:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -980,7 +980,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.51
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -997,8 +997,8 @@ builds:
       pick: 0.0
       fit: 0.39
     Death Metal:
-      total: 0.5
-      efficiency: 0.63
+      total: 0.49
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.36
@@ -1024,15 +1024,15 @@ builds:
   - Toxic Blade
   - Jotunn's Revenge
   - Death Metal
-  - Spear of Desolation
+  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Spear of Desolation
+  - Avenging Blade
   - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Screeching Gargoyle — magical protection
     swap_item: Screeching Gargoyle
@@ -1047,13 +1047,13 @@ builds:
   slot_scores:
     Avenging Blade:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.6
     Toxic Blade:
       total: 0.57
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -1064,17 +1064,17 @@ builds:
       pick: 0.0
       fit: 0.44
     Death Metal:
-      total: 0.52
-      efficiency: 0.63
+      total: 0.51
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.41
-    Spear of Desolation:
-      total: 0.52
-      efficiency: 0.6
+    Dreamer's Idol:
+      total: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.44
+      fit: 0.57
     Soul Gem:
       total: 0.71
       efficiency: 0.58
@@ -1113,26 +1113,26 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.54
+      total: 0.55
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.58
     Toxic Blade:
       total: 0.59
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.71
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
     Death Metal:
       total: 0.5
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.38
@@ -1181,7 +1181,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.51
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -1198,8 +1198,8 @@ builds:
       pick: 0.0
       fit: 0.44
     Death Metal:
-      total: 0.48
-      efficiency: 0.63
+      total: 0.47
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.33
@@ -1247,14 +1247,14 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.5
+      total: 0.51
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.5
     Toxic Blade:
       total: 0.53
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -1265,8 +1265,8 @@ builds:
       pick: 0.0
       fit: 0.36
     Death Metal:
-      total: 0.55
-      efficiency: 0.63
+      total: 0.54
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -1295,7 +1295,7 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Toxic Blade
+  - Riptalon
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
@@ -1315,7 +1315,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.53
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -1326,8 +1326,8 @@ builds:
       pick: 0.0
       fit: 0.36
     Death Metal:
-      total: 0.55
-      efficiency: 0.63
+      total: 0.54
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.47

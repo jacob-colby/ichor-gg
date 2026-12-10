@@ -38,8 +38,8 @@ builds:
       pick: 0.0
       fit: 0.68
     Lernaean Bow:
-      total: 0.58
-      efficiency: 0.47
+      total: 0.59
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -57,7 +57,7 @@ builds:
       fit: 0.49
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -124,7 +124,7 @@ builds:
       fit: 0.28
     Death Metal:
       total: 0.58
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -183,8 +183,8 @@ builds:
       pick: 0.0
       fit: 0.6
     Toxic Blade:
-      total: 0.57
-      efficiency: 0.46
+      total: 0.58
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -201,7 +201,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield of the Phoenix:
-      total: 0.58
+      total: 0.59
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -243,7 +243,7 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.64
+      total: 0.65
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -315,8 +315,8 @@ builds:
       pick: 0.0
       fit: 0.67
     Lernaean Bow:
-      total: 0.53
-      efficiency: 0.47
+      total: 0.54
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -328,7 +328,7 @@ builds:
       fit: 0.78
     Tyrfing:
       total: 0.6
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -399,7 +399,7 @@ builds:
       pick: 0.0
       fit: 0.55
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -447,8 +447,8 @@ builds:
       pick: 0.0
       fit: 0.68
     Lernaean Bow:
-      total: 0.58
-      efficiency: 0.47
+      total: 0.59
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -466,7 +466,7 @@ builds:
       fit: 0.49
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68

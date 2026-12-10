@@ -32,7 +32,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.55
+      total: 0.56
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -45,13 +45,13 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.56
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -183,26 +183,26 @@ builds:
       pick: 0.0
       fit: 0.65
     Rage:
-      total: 0.44
-      efficiency: 0.46
+      total: 0.45
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.41
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
     Death Metal:
       total: 0.54
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.46
     Demon Blade:
-      total: 0.49
-      efficiency: 0.36
+      total: 0.51
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -256,7 +256,7 @@ builds:
       fit: 0.46
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -273,7 +273,7 @@ builds:
       pick: 0.0
       fit: 0.33
     Soul Gem:
-      total: 0.74
+      total: 0.75
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -294,8 +294,8 @@ builds:
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.56
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -321,14 +321,14 @@ builds:
       pick: 0.0
       fit: 0.38
     Kinetic Cuirass:
-      total: 0.51
+      total: 0.52
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.42
     Tyrfing:
       total: 0.47
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -416,14 +416,14 @@ builds:
   archetype: attack-speed
   slot_order:
   - Toxic Blade
+  - Jotunn's Revenge
   - Tyrfing
-  - Death Metal
   - Riptalon
   - Silverbranch Bow
   - Soul Gem
   flex_slots:
   - Silverbranch Bow
-  - Death Metal
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -441,23 +441,23 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.57
+      total: 0.58
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.71
+    Jotunn's Revenge:
+      total: 0.49
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.32
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.59
-    Death Metal:
-      total: 0.49
-      efficiency: 0.63
-      win: 0.5
-      pick: 0.0
-      fit: 0.35
     Riptalon:
       total: 0.63
       efficiency: 0.45
@@ -507,7 +507,7 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.5
+      total: 0.51
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -526,7 +526,7 @@ builds:
       fit: 0.47
     Death Metal:
       total: 0.49
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.35
@@ -573,14 +573,14 @@ builds:
     Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.51
+      total: 0.52
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.59
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -627,8 +627,8 @@ builds:
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -646,13 +646,13 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
     Death Metal:
-      total: 0.58
-      efficiency: 0.63
+      total: 0.57
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -705,7 +705,7 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.55
+      total: 0.56
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -718,13 +718,13 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.56
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43

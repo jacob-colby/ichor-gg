@@ -13,7 +13,7 @@ builds:
   - Heartseeker
   - Soul Gem
   flex_slots:
-  - Pendulum Blade
+  - The Crusher
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -44,8 +44,8 @@ builds:
       pick: 0.0
       fit: 0.38
     Pendulum Blade:
-      total: 0.64
-      efficiency: 0.39
+      total: 0.66
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.9
@@ -153,17 +153,17 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Spear of Desolation
+  - Pendulum Blade
   - Rod of Tahuti
   - Dreamer's Idol
-  - Avatar's Parashu
   - Soul Gem
   flex_slots:
   - Dreamer's Idol
-  - Avatar's Parashu
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Talisman of Purification — CC-immunity / cleanse
-    swap_item: Talisman of Purification
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -188,6 +188,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.78
+    Pendulum Blade:
+      total: 0.6
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.78
     Rod of Tahuti:
       total: 0.69
       efficiency: 0.82
@@ -197,12 +203,6 @@ builds:
     Dreamer's Idol:
       total: 0.65
       efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.76
-    Avatar's Parashu:
-      total: 0.61
-      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.76
@@ -256,7 +256,7 @@ builds:
       fit: 0.6
     Magi's Cloak:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -285,12 +285,12 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Spear of Desolation
+  - Pendulum Blade
   - The Crusher
-  - Titan's Bane
   - Heartseeker
   - Soul Gem
   flex_slots:
-  - Titan's Bane
+  - Pendulum Blade
   - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
@@ -320,15 +320,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.74
+    Pendulum Blade:
+      total: 0.68
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.93
     The Crusher:
       total: 0.7
       efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.89
-    Titan's Bane:
-      total: 0.68
-      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.89
@@ -382,7 +382,7 @@ builds:
       fit: 0.71
     Lernaean Bow:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -394,7 +394,7 @@ builds:
       fit: 0.82
     Tyrfing:
       total: 0.62
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -465,8 +465,8 @@ builds:
       pick: 0.0
       fit: 0.85
     Pendulum Blade:
-      total: 0.62
-      efficiency: 0.39
+      total: 0.64
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -508,7 +508,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.61
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -520,7 +520,7 @@ builds:
       fit: 0.78
     Tyrfing:
       total: 0.62
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -620,7 +620,7 @@ builds:
   - Heartseeker
   - Soul Gem
   flex_slots:
-  - Pendulum Blade
+  - The Crusher
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -651,8 +651,8 @@ builds:
       pick: 0.0
       fit: 0.38
     Pendulum Blade:
-      total: 0.64
-      efficiency: 0.39
+      total: 0.66
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.9
@@ -686,7 +686,7 @@ builds:
   - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Pendulum Blade
+  - The Crusher
   - Dreamer's Idol
   situational_swaps:
   - vs_tag: heavy_cc
@@ -711,8 +711,8 @@ builds:
       pick: 0.0
       fit: 0.9
     Pendulum Blade:
-      total: 0.64
-      efficiency: 0.39
+      total: 0.66
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.9

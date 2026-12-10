@@ -214,11 +214,11 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Golden Blade, Hydra''s Lament, Amanita Charm, Genji''s Guard, Tyrfing,
-    The Reaper, Shield Splitter, Runeforged Hammer, Tekko-Kagi, Oni Hunter''s Garb,
+    The Reaper, Runeforged Hammer, Shield Splitter, Tekko-Kagi, Oni Hunter''s Garb,
     Breastplate of Valor, Toxic Blade, Shield of the Phoenix, Lernaean Bow, Dominance,
     Draconic Scale, Avenging Blade, Pharaoh''s Curse, Midgardian Mail, Silverbranch
-    Bow, Erosion, Riptalon, Kinetic Cuirass, Shogun''s Ofuda, Titan''s Bane, Freya''s
-    Tears.'
+    Bow, Erosion, Leviathan''s Hide, Kinetic Cuirass, Shogun''s Ofuda, Titan''s Bane,
+    Freya''s Tears.'
   slot_scores:
     Golden Blade:
       total: 0.57
@@ -288,8 +288,8 @@ builds:
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -302,12 +302,12 @@ builds:
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Golden
     Blade, Hydra''s Lament, Genji''s Guard, Amanita Charm, Breastplate of Valor, Tyrfing,
     The Reaper, Runeforged Hammer, Shield Splitter, Oni Hunter''s Garb, Shield of
-    the Phoenix, Dominance, Tekko-Kagi, Lernaean Bow, Screeching Gargoyle, Arondight,
-    Yogi''s Necklace, Avenging Blade, Draconic Scale, Midgardian Mail, Eye of Providence,
+    the Phoenix, Dominance, Tekko-Kagi, Lernaean Bow, Arondight, Avenging Blade, Screeching
+    Gargoyle, Yogi''s Necklace, Draconic Scale, Midgardian Mail, Eye of Providence,
     Toxic Blade, Leviathan''s Hide, Kinetic Cuirass, Titan''s Bane, Freya''s Tears.'
   slot_scores:
     Golden Blade:
-      total: 0.54
+      total: 0.55
       efficiency: 0.51
       win: 0.67
       pick: 0.11
@@ -364,11 +364,11 @@ builds:
   - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -377,10 +377,10 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Golden Blade, The Reaper, Shield of the Phoenix, Hydra''s
-    Lament, Genji''s Guard, Phoenix Feather, Yogi''s Necklace, Shield Splitter, Riptalon,
-    Tyrfing, Runeforged Hammer, Oni Hunter''s Garb, Breastplate of Valor, Draconic
-    Scale, Bloodforge, Chandra''s Grace, Erosion, Kinetic Cuirass, Tekko-Kagi, Eye
-    of Providence, Midgardian Mail, Toxic Blade, Shifter''s Shield, Pharaoh''s Curse,
+    Lament, Phoenix Feather, Genji''s Guard, Yogi''s Necklace, Shield Splitter, Riptalon,
+    Tyrfing, Runeforged Hammer, Oni Hunter''s Garb, Draconic Scale, Breastplate of
+    Valor, Bloodforge, Chandra''s Grace, Erosion, Kinetic Cuirass, Eye of Providence,
+    Tekko-Kagi, Midgardian Mail, Toxic Blade, Pharaoh''s Curse, Leviathan''s Hide,
     Shogun''s Ofuda, Freya''s Tears.'
   slot_scores:
     Golden Blade:
@@ -454,7 +454,7 @@ builds:
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Golden Blade, Hydra''s Lament, Amanita Charm, The Reaper, Avenging
     Blade, Genji''s Guard, Screeching Gargoyle, Tekko-Kagi, Tyrfing, Stone of Binding,
-    Void Stone, Void Shield, Toxic Blade, Runeforged Hammer, Shield Splitter, Silverbranch
+    Void Stone, Toxic Blade, Void Shield, Runeforged Hammer, Shield Splitter, Silverbranch
     Bow, Riptalon, Breastplate of Valor, Oni Hunter''s Garb, Shield of the Phoenix,
     Titan''s Bane, Lernaean Bow, Dominance, Avatar''s Parashu, Kinetic Cuirass, Freya''s
     Tears.'
@@ -530,10 +530,10 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Golden Blade, Amanita Charm, Hydra''s Lament, Tyrfing, Genji''s Guard,
-    Toxic Blade, The Reaper, Shield Splitter, Runeforged Hammer, Silverbranch Bow,
+    Toxic Blade, The Reaper, Runeforged Hammer, Shield Splitter, Silverbranch Bow,
     Breastplate of Valor, Tekko-Kagi, Oni Hunter''s Garb, Riptalon, Shield of the
-    Phoenix, Lernaean Bow, Dominance, Pharaoh''s Curse, Shogun''s Ofuda, Draconic
-    Scale, Midgardian Mail, Qin''s Blade, Leviathan''s Hide, Erosion, Kinetic Cuirass,
+    Phoenix, Pharaoh''s Curse, Lernaean Bow, Dominance, Draconic Scale, Shogun''s
+    Ofuda, Midgardian Mail, Qin''s Blade, Leviathan''s Hide, Erosion, Kinetic Cuirass,
     Freya''s Tears.'
   slot_scores:
     Golden Blade:
@@ -556,7 +556,7 @@ builds:
       fit: 0.24
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.52
       pick: 0.0
       fit: 0.55
@@ -593,8 +593,8 @@ builds:
   - Amanita Charm
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Screeching Gargoyle — magical protection
     swap_item: Screeching Gargoyle
@@ -607,10 +607,10 @@ builds:
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Golden Blade, Hydra''s Lament, Genji''s
     Guard, Amanita Charm, Breastplate of Valor, Shield of the Phoenix, Screeching
-    Gargoyle, Tyrfing, The Reaper, Arondight, Runeforged Hammer, Shield Splitter,
-    Oni Hunter''s Garb, Gladiator''s Shield, Chandra''s Grace, Draconic Scale, Midgardian
-    Mail, Toxic Blade, Freya''s Tears, Eye of Providence, Tekko-Kagi, Eye of Erebus,
-    Damaru, Leviathan''s Hide, Kinetic Cuirass, Shogun''s Ofuda.'
+    Gargoyle, Tyrfing, The Reaper, Runeforged Hammer, Arondight, Shield Splitter,
+    Oni Hunter''s Garb, Gladiator''s Shield, Chandra''s Grace, Draconic Scale, Toxic
+    Blade, Midgardian Mail, Eye of Erebus, Freya''s Tears, Eye of Providence, Tekko-Kagi,
+    Leviathan''s Hide, Damaru, Phoenix Feather, Kinetic Cuirass.'
   slot_scores:
     Golden Blade:
       total: 0.54
@@ -682,11 +682,11 @@ builds:
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Amanita Charm, Kinetic Cuirass, Genji''s Guard, Tyrfing,
-    The Reaper, Golden Blade, Shield Splitter, Runeforged Hammer, Tekko-Kagi, Freya''s
+    Golden Blade, The Reaper, Runeforged Hammer, Shield Splitter, Tekko-Kagi, Freya''s
     Tears, Hydra''s Lament, Oni Hunter''s Garb, Breastplate of Valor, Toxic Blade,
-    Shield of the Phoenix, Lernaean Bow, Dominance, Draconic Scale, Titan''s Bane,
-    Avenging Blade, Shogun''s Ofuda, Pharaoh''s Curse, Midgardian Mail, Silverbranch
-    Bow, Erosion, Riptalon.'
+    Shield of the Phoenix, Lernaean Bow, Dominance, Draconic Scale, Avenging Blade,
+    Titan''s Bane, Pharaoh''s Curse, Midgardian Mail, Shogun''s Ofuda, Silverbranch
+    Bow, Erosion, Leviathan''s Hide.'
   slot_scores:
     Genji's Guard:
       total: 0.5
@@ -714,7 +714,7 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.52
       pick: 0.0
       fit: 0.51

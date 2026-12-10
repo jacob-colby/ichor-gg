@@ -13,15 +13,15 @@ builds:
   - Mantle Of Discord
   - Amanita Charm
   flex_slots:
-  - Mantle Of Discord
+  - Magi's Cloak
   - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -39,7 +39,7 @@ builds:
       fit: 0.64
     Magi's Cloak:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -50,14 +50,14 @@ builds:
       pick: 0.0
       fit: 0.6
     Freya's Tears:
-      total: 0.55
-      efficiency: 0.61
+      total: 0.54
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.48
     Mantle Of Discord:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -118,7 +118,7 @@ builds:
       fit: 0.62
     Magi's Cloak:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -155,18 +155,18 @@ builds:
   - Stone of Binding
   - Avenging Blade
   - Jotunn's Revenge
-  - Void Stone
+  - Kinetic Cuirass
   - Amanita Charm
   flex_slots:
   - Screeching Gargoyle
-  - Void Stone
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Void Stone — magical protection
+    swap_item: Void Stone
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -189,8 +189,8 @@ builds:
       pick: 0.0
       fit: 0.69
     Avenging Blade:
-      total: 0.57
-      efficiency: 0.47
+      total: 0.58
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -200,12 +200,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.52
-    Void Stone:
+    Kinetic Cuirass:
       total: 0.56
-      efficiency: 0.47
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
-      fit: 0.66
+      fit: 0.5
     Amanita Charm:
       total: 0.67
       efficiency: 0.68
@@ -228,14 +228,14 @@ builds:
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Mantle Of Discord — physical protection
-    swap_item: Mantle Of Discord
+    swap: Magi's Cloak — physical protection
+    swap_item: Magi's Cloak
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -250,7 +250,7 @@ builds:
       fit: 0.66
     Toxic Blade:
       total: 0.58
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.55
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -294,8 +294,8 @@ builds:
   - Breastplate of Valor
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -340,7 +340,7 @@ builds:
       fit: 0.66
     Freya's Tears:
       total: 0.6
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -356,15 +356,15 @@ builds:
   - Mantle Of Discord
   - Amanita Charm
   flex_slots:
-  - Mantle Of Discord
+  - Magi's Cloak
   - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -382,7 +382,7 @@ builds:
       fit: 0.64
     Magi's Cloak:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -393,14 +393,14 @@ builds:
       pick: 0.0
       fit: 0.6
     Freya's Tears:
-      total: 0.55
-      efficiency: 0.61
+      total: 0.54
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.48
     Mantle Of Discord:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -422,8 +422,8 @@ builds:
   - Erosion
   - Stampede
   flex_slots:
-  - Void Stone
   - Shield of the Phoenix
+  - Void Stone
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -466,7 +466,7 @@ builds:
       fit: 1.0
     Erosion:
       total: 0.68
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -489,8 +489,8 @@ builds:
   - Erosion
   - Stampede
   flex_slots:
-  - Void Stone
   - Kinetic Cuirass
+  - Void Stone
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -533,7 +533,7 @@ builds:
       fit: 1.0
     Erosion:
       total: 0.67
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -576,7 +576,7 @@ builds:
   slot_scores:
     Avenging Blade:
       total: 0.6
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -600,7 +600,7 @@ builds:
       fit: 0.92
     Erosion:
       total: 0.62
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -660,8 +660,8 @@ builds:
       pick: 0.0
       fit: 0.9
     Erosion:
-      total: 0.6
-      efficiency: 0.51
+      total: 0.61
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -721,20 +721,20 @@ builds:
       pick: 0.0
       fit: 0.79
     Void Stone:
-      total: 0.59
+      total: 0.58
       efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.7
     Freya's Tears:
       total: 0.58
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.55
     Erosion:
       total: 0.62
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -757,8 +757,8 @@ builds:
   - Erosion
   - Stampede
   flex_slots:
-  - Void Stone
   - Shield of the Phoenix
+  - Void Stone
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -801,7 +801,7 @@ builds:
       fit: 1.0
     Erosion:
       total: 0.68
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.85

@@ -214,9 +214,9 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Soul Gem, Lotus Sickle, Spear of the Magus, Chronos'' Pendant, Dreamer''s
-    Idol, Gluttonous Grimoire, Doom Orb, Gem of Focus, Heartwood Charm, Ancient Signet,
+    Idol, Gluttonous Grimoire, Doom Orb, Heartwood Charm, Gem of Focus, Ancient Signet,
     Polynomicon, The Cosmic Horror, Totem of Death, Blood-Bound Book, Soul Reaver,
-    Bancroft''s Talon, Jade Scepter, Divine Ruin, Staff of Myrddin, Genji''s Guard,
+    Jade Scepter, Bancroft''s Talon, Divine Ruin, Staff of Myrddin, Genji''s Guard,
     Ethereal Staff, Helm of Radiance, Bracer of The Abyss, Death Metal, Rod of Asclepius.'
   slot_scores:
     Book of Thoth:
@@ -375,10 +375,10 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Soul Gem, Lotus Sickle, Spear of the Magus, Dreamer''s Idol, Gluttonous Grimoire,
-    Death Metal, Chronos'' Pendant, Doom Orb, Ancient Signet, Gem of Focus, Heartwood
-    Charm, Polynomicon, The Cosmic Horror, Bragi''s Harp, Blood-Bound Book, Totem
-    of Death, Soul Reaver, Damaru, Genji''s Guard, Triton''s Conch, Bancroft''s Talon,
-    Jade Scepter, Divine Ruin, Breastplate of Valor, Ethereal Staff.'
+    Chronos'' Pendant, Death Metal, Doom Orb, Ancient Signet, Heartwood Charm, Gem
+    of Focus, Polynomicon, The Cosmic Horror, Bragi''s Harp, Blood-Bound Book, Totem
+    of Death, Soul Reaver, Damaru, Genji''s Guard, Triton''s Conch, Jade Scepter,
+    Bancroft''s Talon, Divine Ruin, Ethereal Staff, Breastplate of Valor.'
   slot_scores:
     Book of Thoth:
       total: 0.46
@@ -433,15 +433,15 @@ builds:
   - Amanita Charm
   - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
+  - Spear of Desolation
   - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Freya's Tears — magical protection
-    swap_item: Freya's Tears
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -450,11 +450,11 @@ builds:
     swap_item: Stygian Anchor
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Soul Gem, Shield of the Phoenix, Kinetic Cuirass, Genji''s
-    Guard, Ethereal Staff, Gluttonous Grimoire, Freya''s Tears, Phoenix Feather, Blood-Bound
-    Book, Yogi''s Necklace, Rod of Asclepius, Breastplate of Valor, Lotus Sickle,
-    Chandra''s Grace, Soul Locket, Draconic Scale, Oni Hunter''s Garb, Helm of Radiance,
-    Sphere of Negation, Erosion, Helm of Darkness, Eye of Providence, Regrowth Striders,
-    Shifter''s Shield, Chronos'' Pendant, Spear of the Magus.'
+    Guard, Ethereal Staff, Phoenix Feather, Gluttonous Grimoire, Freya''s Tears, Blood-Bound
+    Book, Yogi''s Necklace, Chandra''s Grace, Rod of Asclepius, Soul Locket, Breastplate
+    of Valor, Lotus Sickle, Draconic Scale, Oni Hunter''s Garb, Helm of Radiance,
+    Erosion, Sphere of Negation, Eye of Providence, Helm of Darkness, Regrowth Striders,
+    Shifter''s Shield, Jade Scepter, Chronos'' Pendant.'
   slot_scores:
     Genji's Guard:
       total: 0.53
@@ -525,8 +525,8 @@ builds:
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Soul Gem, Spear of the Magus, Dreamer''s Idol, Gluttonous Grimoire,
     Doom Orb, Lotus Sickle, The Cosmic Horror, Chronos'' Pendant, Ancient Signet,
-    Polynomicon, Gem of Focus, Heartwood Charm, Blood-Bound Book, Soul Reaver, Totem
-    of Death, Screeching Gargoyle, Genji''s Guard, Bancroft''s Talon, Jade Scepter,
+    Polynomicon, Heartwood Charm, Gem of Focus, Blood-Bound Book, Soul Reaver, Totem
+    of Death, Screeching Gargoyle, Jade Scepter, Genji''s Guard, Bancroft''s Talon,
     Divine Ruin, Ethereal Staff, Helm of Radiance, Bracer of The Abyss, Death Metal,
     Rod of Asclepius.'
   slot_scores:
@@ -544,7 +544,7 @@ builds:
       fit: 0.81
     The World Stone:
       total: 0.55
-      efficiency: 0.49
+      efficiency: 0.5
       win: 0.55
       pick: 0.22
       fit: 0.81
@@ -601,8 +601,8 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Soul Gem, Bragi''s Harp, Gluttonous Grimoire, Lotus Sickle, Blood-Bound
     Book, Bracer of The Abyss, Death Metal, Chronos'' Pendant, Spear of the Magus,
-    Ancient Signet, Polynomicon, Dreamer''s Idol, Doom Orb, Eros'' Bow, Bancroft''s
-    Talon, Gem of Focus, Heartwood Charm, Soul Reaver, The Cosmic Horror, Totem of
+    Ancient Signet, Polynomicon, Dreamer''s Idol, Eros'' Bow, Doom Orb, Bancroft''s
+    Talon, Heartwood Charm, Gem of Focus, Soul Reaver, The Cosmic Horror, Totem of
     Death, Typhon’s Heart, Damaru, Genji''s Guard, Jade Scepter.'
   slot_scores:
     Bracer of The Abyss:
@@ -674,11 +674,11 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Soul Gem, Lotus Sickle, Chronos''
-    Pendant, Gem of Focus, Heartwood Charm, Totem of Death, Damaru, Genji''s Guard,
-    Spear of the Magus, Death Metal, Dreamer''s Idol, Gluttonous Grimoire, Breastplate
-    of Valor, Ancient Signet, Polynomicon, Doom Orb, Chandra''s Grace, Blood-Bound
+    Pendant, Heartwood Charm, Gem of Focus, Totem of Death, Damaru, Genji''s Guard,
+    Spear of the Magus, Death Metal, Dreamer''s Idol, Gluttonous Grimoire, Ancient
+    Signet, Breastplate of Valor, Polynomicon, Chandra''s Grace, Doom Orb, Blood-Bound
     Book, Staff of Myrddin, Bragi''s Harp, Soul Reaver, The Cosmic Horror, Screeching
-    Gargoyle, Freya''s Tears, Eye of Erebus, Shield of the Phoenix.'
+    Gargoyle, Eye of Erebus, Freya''s Tears, Shield of the Phoenix.'
   slot_scores:
     Chronos' Pendant:
       total: 0.53
@@ -687,7 +687,7 @@ builds:
       pick: 0.0
       fit: 0.65
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.6
       win: 0.52
       pick: 0.44
@@ -699,7 +699,7 @@ builds:
       pick: 0.36
       fit: 0.35
     Obsidian Shard:
-      total: 0.52
+      total: 0.51
       efficiency: 0.53
       win: 0.54
       pick: 0.37
@@ -725,15 +725,15 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
+  - Book of Thoth
   - Spear of Desolation
-  - Spear of the Magus
   - Rod of Tahuti
   - Obsidian Shard
   - Lotus Sickle
   - Soul Gem
   flex_slots:
   - Obsidian Shard
-  - Spear of the Magus
+  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -749,24 +749,24 @@ builds:
     swap_item: Divine Ruin
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Soul Gem, Lotus Sickle, Spear of the Magus, Chronos''
-    Pendant, Dreamer''s Idol, Gluttonous Grimoire, Doom Orb, Gem of Focus, Heartwood
-    Charm, Ancient Signet, Polynomicon, The Cosmic Horror, Totem of Death, Blood-Bound
-    Book, Soul Reaver, Bancroft''s Talon, Jade Scepter, Divine Ruin, Staff of Myrddin,
+    Pendant, Dreamer''s Idol, Gluttonous Grimoire, Doom Orb, Heartwood Charm, Gem
+    of Focus, Ancient Signet, Polynomicon, The Cosmic Horror, Totem of Death, Blood-Bound
+    Book, Soul Reaver, Jade Scepter, Bancroft''s Talon, Divine Ruin, Staff of Myrddin,
     Genji''s Guard, Ethereal Staff, Helm of Radiance, Bracer of The Abyss, Death Metal,
     Rod of Asclepius.'
   slot_scores:
+    Book of Thoth:
+      total: 0.49
+      efficiency: 0.48
+      win: 0.55
+      pick: 0.24
+      fit: 0.41
     Spear of Desolation:
       total: 0.62
       efficiency: 0.6
       win: 0.52
       pick: 0.44
       fit: 1.0
-    Spear of the Magus:
-      total: 0.54
-      efficiency: 0.56
-      win: 0.53
-      pick: 0.0
-      fit: 0.72
     Rod of Tahuti:
       total: 0.64
       efficiency: 0.82
@@ -792,6 +792,7 @@ builds:
       pick: 0.0
       fit: 1.0
   community_ordered:
+  - Book of Thoth
   - Spear of Desolation
   - Rod of Tahuti
   - Obsidian Shard
@@ -823,12 +824,12 @@ builds:
     swap: Contagion — anti-heal
     swap_item: Contagion
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Soul Gem, Amanita Charm, Lotus Sickle, Genji''s Guard, Rod of Asclepius,
-    Gluttonous Grimoire, Soul Locket, Void Stone, Doublet of Binding, Chandra''s Grace,
-    Lifebinder, Screeching Gargoyle, Phoenix Feather, Oni Hunter''s Garb, Ethereal
-    Staff, Chronos'' Pendant, Yogi''s Necklace, Spear of the Magus, Shield of the
-    Phoenix, Dreamer''s Idol, Kinetic Cuirass, Blood-Bound Book, Eros'' Bow, Doom
-    Orb, Jade Scepter, Erosion, Gem of Focus.'
+    this god: Soul Gem, Amanita Charm, Lotus Sickle, Genji''s Guard, Gluttonous Grimoire,
+    Rod of Asclepius, Soul Locket, Void Stone, Phoenix Feather, Doublet of Binding,
+    Chandra''s Grace, Lifebinder, Ethereal Staff, Screeching Gargoyle, Oni Hunter''s
+    Garb, Yogi''s Necklace, Chronos'' Pendant, Spear of the Magus, Shield of the Phoenix,
+    Kinetic Cuirass, Dreamer''s Idol, Blood-Bound Book, Eros'' Bow, Jade Scepter,
+    Doom Orb, Erosion, Ancile.'
   slot_scores:
     Book of Thoth:
       total: 0.45
@@ -878,12 +879,12 @@ builds:
   slot_order:
   - Book of Thoth
   - Spear of Desolation
-  - Genji's Guard
   - Rod of Tahuti
   - Lotus Sickle
   - Soul Gem
+  - Triton's Conch
   flex_slots:
-  - Genji's Guard
+  - Triton's Conch
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -899,11 +900,11 @@ builds:
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Soul
-    Gem, Lotus Sickle, Amanita Charm, Genji''s Guard, Triton''s Conch, Rod of Asclepius,
+    Gem, Lotus Sickle, Amanita Charm, Triton''s Conch, Genji''s Guard, Rod of Asclepius,
     Soul Locket, Gluttonous Grimoire, Lifebinder, Death Metal, Ethereal Staff, Blood-Bound
-    Book, Ancient Signet, Polynomicon, Spear of the Magus, Yogi''s Necklace, Void
-    Stone, Chronos'' Pendant, Doom Orb, Oni Hunter''s Garb, Dreamer''s Idol, Chandra''s
-    Grace, Eros'' Bow, Doublet of Binding, Heartwood Charm, Bancroft''s Talon.'
+    Book, Ancient Signet, Polynomicon, Yogi''s Necklace, Spear of the Magus, Void
+    Stone, Chronos'' Pendant, Doom Orb, Phoenix Feather, Oni Hunter''s Garb, Chandra''s
+    Grace, Eros'' Bow, Dreamer''s Idol, Doublet of Binding, Heartwood Charm.'
   slot_scores:
     Book of Thoth:
       total: 0.47
@@ -917,12 +918,6 @@ builds:
       win: 0.52
       pick: 0.44
       fit: 0.5
-    Genji's Guard:
-      total: 0.53
-      efficiency: 0.71
-      win: 0.53
-      pick: 0.0
-      fit: 0.28
     Rod of Tahuti:
       total: 0.61
       efficiency: 0.82
@@ -941,6 +936,12 @@ builds:
       win: 0.53
       pick: 0.0
       fit: 1.0
+    Triton's Conch:
+      total: 0.53
+      efficiency: 0.46
+      win: 0.53
+      pick: 0.0
+      fit: 0.87
   community_ordered:
   - Book of Thoth
   - Spear of Desolation
@@ -975,11 +976,11 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Soul Gem, Lotus Sickle, Amanita Charm, Genji''s Guard, Gluttonous Grimoire,
-    Rod of Asclepius, Soul Locket, Triton''s Conch, Spear of the Magus, Lifebinder,
-    Dreamer''s Idol, Ethereal Staff, Void Stone, Blood-Bound Book, Death Metal, Chronos''
-    Pendant, Doom Orb, Doublet of Binding, Chandra''s Grace, Yogi''s Necklace, Screeching
-    Gargoyle, Phoenix Feather, Ancient Signet, Eros'' Bow, Polynomicon, Oni Hunter''s
-    Garb.'
+    Rod of Asclepius, Soul Locket, Triton''s Conch, Lifebinder, Spear of the Magus,
+    Ethereal Staff, Dreamer''s Idol, Void Stone, Blood-Bound Book, Chronos'' Pendant,
+    Phoenix Feather, Death Metal, Doublet of Binding, Doom Orb, Chandra''s Grace,
+    Yogi''s Necklace, Eros'' Bow, Screeching Gargoyle, Ancient Signet, Oni Hunter''s
+    Garb, Polynomicon.'
   slot_scores:
     Book of Thoth:
       total: 0.45
@@ -1042,8 +1043,8 @@ builds:
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Freya's Tears — magical protection
-    swap_item: Freya's Tears
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -1052,11 +1053,11 @@ builds:
     swap_item: Stygian Anchor
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Soul Gem, Shield of the Phoenix, Kinetic Cuirass, Erosion,
-    Genji''s Guard, Lotus Sickle, Rod of Asclepius, Soul Locket, Freya''s Tears, Void
-    Stone, Phoenix Feather, Stampede, Void Shield, Spectral Armor, Lifebinder, Doublet
-    of Binding, Breastplate of Valor, Chandra''s Grace, Yogi''s Necklace, Ethereal
-    Staff, Draconic Scale, Gluttonous Grimoire, Oni Hunter''s Garb, Eye of Providence,
-    Regrowth Striders, Shifter''s Shield, Glorious Pridwen.'
+    Genji''s Guard, Lotus Sickle, Rod of Asclepius, Soul Locket, Phoenix Feather,
+    Freya''s Tears, Void Stone, Stampede, Spectral Armor, Void Shield, Lifebinder,
+    Doublet of Binding, Chandra''s Grace, Ethereal Staff, Breastplate of Valor, Yogi''s
+    Necklace, Draconic Scale, Gluttonous Grimoire, Oni Hunter''s Garb, Eye of Providence,
+    Regrowth Striders, Shifter''s Shield, Mystical Mail.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -1084,7 +1085,7 @@ builds:
       fit: 1.0
     Erosion:
       total: 0.55
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.53
       pick: 0.0
       fit: 0.87
@@ -1122,15 +1123,15 @@ builds:
     swap: Kinetic Cuirass — physical protection
     swap_item: Kinetic Cuirass
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Soul Gem, Amanita Charm, Void Stone, Gluttonous Grimoire, Lotus
-    Sickle, Genji''s Guard, Screeching Gargoyle, Spear of the Magus, Dreamer''s Idol,
-    Rod of Asclepius, Soul Locket, Doom Orb, Doublet of Binding, Lifebinder, Chandra''s
-    Grace, Phoenix Feather, Ethereal Staff, Yogi''s Necklace, Oni Hunter''s Garb,
-    The Cosmic Horror, Blood-Bound Book, Chronos'' Pendant, Kinetic Cuirass, Eros''
-    Bow, Shield of the Phoenix, Ancient Signet.'
+    Sickle, Genji''s Guard, Screeching Gargoyle, Spear of the Magus, Rod of Asclepius,
+    Soul Locket, Dreamer''s Idol, Doom Orb, Phoenix Feather, Doublet of Binding, Lifebinder,
+    Chandra''s Grace, Ethereal Staff, Yogi''s Necklace, Oni Hunter''s Garb, The Cosmic
+    Horror, Blood-Bound Book, Chronos'' Pendant, Kinetic Cuirass, Eros'' Bow, Shield
+    of the Phoenix, Ancient Signet.'
   slot_scores:
     Void Stone:
       total: 0.55
@@ -1201,11 +1202,11 @@ builds:
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Soul Gem, Amanita Charm, Lotus Sickle, Genji''s Guard, Eros'' Bow, Gluttonous
+    this god: Soul Gem, Amanita Charm, Lotus Sickle, Eros'' Bow, Genji''s Guard, Gluttonous
     Grimoire, Blood-Bound Book, Rod of Asclepius, Soul Locket, Void Stone, Triton''s
-    Conch, Doublet of Binding, Lifebinder, Bragi''s Harp, Yogi''s Necklace, Ethereal
-    Staff, Bancroft''s Talon, Phoenix Feather, Oni Hunter''s Garb, Chandra''s Grace,
-    Screeching Gargoyle, Bracer of The Abyss, Death Metal, Chronos'' Pendant, Spear
+    Conch, Phoenix Feather, Doublet of Binding, Lifebinder, Yogi''s Necklace, Bragi''s
+    Harp, Ethereal Staff, Bancroft''s Talon, Chandra''s Grace, Oni Hunter''s Garb,
+    Screeching Gargoyle, Bracer of The Abyss, Chronos'' Pendant, Death Metal, Spear
     of the Magus, Ancient Signet.'
   slot_scores:
     Bragi's Harp:
@@ -1233,8 +1234,8 @@ builds:
       pick: 0.0
       fit: 0.57
     Eros' Bow:
-      total: 0.51
-      efficiency: 0.5
+      total: 0.52
+      efficiency: 0.51
       win: 0.53
       pick: 0.0
       fit: 0.66
@@ -1277,11 +1278,11 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Soul Gem, Lotus Sickle, Genji''s Guard,
-    Amanita Charm, Chandra''s Grace, Chronos'' Pendant, Screeching Gargoyle, Rod of
-    Asclepius, Soul Locket, Gluttonous Grimoire, Triton''s Conch, Shield of the Phoenix,
-    Void Stone, Gem of Focus, Heartwood Charm, Lifebinder, Doublet of Binding, Ethereal
-    Staff, Freya''s Tears, Blood-Bound Book, Yogi''s Necklace, Phoenix Feather, Eye
-    of Erebus, Oni Hunter''s Garb, Damaru, Spear of the Magus, Totem of Death.'
+    Amanita Charm, Chandra''s Grace, Chronos'' Pendant, Rod of Asclepius, Soul Locket,
+    Screeching Gargoyle, Triton''s Conch, Shield of the Phoenix, Gluttonous Grimoire,
+    Void Stone, Lifebinder, Heartwood Charm, Gem of Focus, Phoenix Feather, Doublet
+    of Binding, Ethereal Staff, Yogi''s Necklace, Freya''s Tears, Eye of Erebus, Blood-Bound
+    Book, Oni Hunter''s Garb, Damaru, Spear of the Magus, Totem of Death.'
   slot_scores:
     Book of Thoth:
       total: 0.44
@@ -1353,11 +1354,11 @@ builds:
     swap_item: Contagion
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Soul Gem, Amanita Charm, Lotus Sickle, Genji''s Guard,
-    Rod of Asclepius, Gluttonous Grimoire, Soul Locket, Void Stone, Doublet of Binding,
-    Chandra''s Grace, Lifebinder, Screeching Gargoyle, Phoenix Feather, Oni Hunter''s
-    Garb, Ethereal Staff, Chronos'' Pendant, Yogi''s Necklace, Spear of the Magus,
-    Shield of the Phoenix, Dreamer''s Idol, Kinetic Cuirass, Blood-Bound Book, Eros''
-    Bow, Doom Orb, Jade Scepter, Erosion, Gem of Focus.'
+    Gluttonous Grimoire, Rod of Asclepius, Soul Locket, Void Stone, Phoenix Feather,
+    Doublet of Binding, Chandra''s Grace, Lifebinder, Ethereal Staff, Screeching Gargoyle,
+    Oni Hunter''s Garb, Yogi''s Necklace, Chronos'' Pendant, Spear of the Magus, Shield
+    of the Phoenix, Kinetic Cuirass, Dreamer''s Idol, Blood-Bound Book, Eros'' Bow,
+    Jade Scepter, Doom Orb, Erosion, Ancile.'
   slot_scores:
     Book of Thoth:
       total: 0.45

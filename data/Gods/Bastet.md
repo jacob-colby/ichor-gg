@@ -78,6 +78,10 @@ abilities:
   name: Pounce
   cooldown:
   - 14.0
+  - 13.5
+  - 13.0
+  - 12.5
+  - 12.0
   cost:
   - 60.0
   - 65.0
@@ -91,7 +95,7 @@ abilities:
   - 'Movement Speed: 25%'
   - 'Range: 8.8 meters'
   - 'Radius: 3.2 meters'
-  - 'Cooldown: 14 seconds'
+  - 'Cooldown: 14 | 13.5 | 13 | 12.5 | 12 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
   detail_kinds:
   - null
@@ -139,6 +143,10 @@ abilities:
   name: Ensnaring Claw
   cooldown:
   - 16.0
+  - 15.5
+  - 15.0
+  - 14.5
+  - 14.0
   cost:
   - 60.0
   - 65.0
@@ -151,14 +159,14 @@ abilities:
   - 'Damage: 55 | 90 | 125 | 160 | 195'
   - 'Damage Scaling: 60% Strength'
   - 'Cat Attack Damage: 20 | 25 | 30 | 35 | 40'
-  - 'Cat Attack Damage Scaling: 30% Strength + 30% Intelligence + 30% Attack Damage'
+  - 'Cat Attack Damage Scaling: 30% Basic Attack Damage'
   - 'Root Duration: 0.5 seconds'
   - 'Slow: 20%'
   - 'Slow Duration: 2 seconds'
   - 'Cat Duration: 4 seconds'
   - 'Range: 11.2 meters'
   - 'Radius: 1.6 meters'
-  - 'Cooldown: 16 seconds'
+  - 'Cooldown: 16 | 15.5 | 15 | 14.5 | 14 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
   detail_kinds:
   - null
@@ -233,7 +241,7 @@ aspects:
     Whip deals less damage but Disarms bleeding enemies. Ensnaring Claw Stuns instead
     of Rooting. Cat Call becomes Huntress of Bast.
 source_url: https://wiki.smite2.com/w/Bastet
-last_verified: '2026-11-02'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Bastet Basic Attack

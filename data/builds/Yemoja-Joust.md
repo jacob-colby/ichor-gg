@@ -45,13 +45,13 @@ builds:
       fit: 0.67
     Freya's Tears:
       total: 0.58
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.56
     Draconic Scale:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -63,7 +63,7 @@ builds:
       fit: 0.85
     Erosion:
       total: 0.56
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -118,13 +118,13 @@ builds:
       fit: 0.65
     Freya's Tears:
       total: 0.55
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.5
     Draconic Scale:
-      total: 0.54
-      efficiency: 0.53
+      total: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -136,7 +136,7 @@ builds:
       fit: 0.88
     Erosion:
       total: 0.55
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -228,8 +228,8 @@ builds:
   - Nimble Ring
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -255,20 +255,20 @@ builds:
       pick: 0.0
       fit: 0.32
     Bragi's Harp:
-      total: 0.47
+      total: 0.46
       efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.46
     Freya's Tears:
       total: 0.47
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.33
     Eros' Bow:
       total: 0.45
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.39
@@ -294,8 +294,8 @@ builds:
   - Lotus Sickle
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -328,7 +328,7 @@ builds:
       fit: 0.67
     Freya's Tears:
       total: 0.6
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -356,12 +356,12 @@ builds:
   - Shield Splitter
   - Soul Gem
   flex_slots:
-  - Shield Splitter
   - Berserker's Shield
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -376,12 +376,12 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.53
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.6
     Berserker's Shield:
-      total: 0.51
+      total: 0.52
       efficiency: 0.72
       win: 0.5
       pick: 0.0
@@ -399,7 +399,7 @@ builds:
       pick: 0.0
       fit: 0.46
     Shield Splitter:
-      total: 0.52
+      total: 0.51
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -453,7 +453,7 @@ builds:
       pick: 0.0
       fit: 0.48
     Shield Splitter:
-      total: 0.51
+      total: 0.5
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -520,13 +520,13 @@ builds:
       fit: 0.67
     Freya's Tears:
       total: 0.58
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.56
     Draconic Scale:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -538,7 +538,7 @@ builds:
       fit: 0.85
     Erosion:
       total: 0.56
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.6

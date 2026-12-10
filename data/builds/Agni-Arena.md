@@ -88,16 +88,16 @@ builds:
   - Bancroft's Talon
   - Book of Thoth
   - Death Metal
+  - Bragi's Harp
   - Spear of Desolation
   - Rod of Tahuti
-  - Dreamer's Idol
   flex_slots:
   - Bancroft's Talon
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Talisman of Purification — CC-immunity / cleanse
-    swap_item: Talisman of Purification
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -128,6 +128,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
+    Bragi's Harp:
+      total: 0.56
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Spear of Desolation:
       total: 0.61
       efficiency: 0.6
@@ -140,12 +146,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
-    Dreamer's Idol:
-      total: 0.6
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
   starter: *id001
   relic: *id002
 - source: suggested
@@ -250,7 +250,7 @@ builds:
       fit: 0.61
     Magi's Cloak:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -520,7 +520,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -784,7 +784,7 @@ builds:
       pick: 0.0
       fit: 0.36
     Death Metal:
-      total: 0.55
+      total: 0.54
       efficiency: 0.56
       win: 0.5
       pick: 0.0
@@ -796,7 +796,7 @@ builds:
       pick: 0.0
       fit: 0.7
     Spear of Desolation:
-      total: 0.59
+      total: 0.58
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -913,7 +913,7 @@ builds:
       fit: 0.57
     Magi's Cloak:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -1046,7 +1046,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -1107,7 +1107,7 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Book of Thoth:
-      total: 0.3
+      total: 0.31
       efficiency: 0.48
       win: 0.5
       pick: 0.0
@@ -1187,7 +1187,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -1248,7 +1248,7 @@ builds:
       fit: 0.63
     Tyrfing:
       total: 0.58
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.63

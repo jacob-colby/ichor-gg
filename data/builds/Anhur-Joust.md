@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -45,7 +45,7 @@ builds:
       fit: 0.66
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -62,8 +62,8 @@ builds:
       pick: 0.0
       fit: 0.8
     Demon Blade:
-      total: 0.58
-      efficiency: 0.36
+      total: 0.59
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -130,12 +130,12 @@ builds:
       fit: 0.24
     Tyrfing:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.49
     The Reaper:
-      total: 0.58
+      total: 0.59
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -183,14 +183,14 @@ builds:
       pick: 0.0
       fit: 0.64
     Rage:
-      total: 0.49
-      efficiency: 0.46
+      total: 0.51
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.52
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -201,8 +201,8 @@ builds:
       pick: 0.0
       fit: 0.78
     Demon Blade:
-      total: 0.58
-      efficiency: 0.36
+      total: 0.59
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -234,8 +234,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Umbral Link — physical protection
+    swap_item: Umbral Link
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -250,7 +250,7 @@ builds:
       fit: 0.52
     Toxic Blade:
       total: 0.55
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -375,7 +375,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.52
+      total: 0.53
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -388,7 +388,7 @@ builds:
       fit: 0.72
     Tyrfing:
       total: 0.62
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: cooldown
   slot_order:
-  - Lernaean Bow
   - Toxic Blade
   - Chandra's Grace
   - Jotunn's Revenge
   - Tyrfing
   - Hydra's Lament
+  - Demon Blade
   flex_slots:
   - Toxic Blade
-  - Lernaean Bow
+  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -440,12 +440,6 @@ builds:
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    Lernaean Bow:
-      total: 0.43
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
     Toxic Blade:
       total: 0.48
       efficiency: 0.44
@@ -466,7 +460,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.49
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -476,6 +470,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.5
+    Demon Blade:
+      total: 0.44
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
   starter: *id001
   relic: *id002
 - source: suggested
@@ -508,7 +508,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -520,7 +520,7 @@ builds:
       fit: 0.66
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.8
     Demon Blade:
-      total: 0.58
-      efficiency: 0.36
+      total: 0.59
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.79

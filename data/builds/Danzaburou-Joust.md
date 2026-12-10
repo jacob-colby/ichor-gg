@@ -9,12 +9,12 @@ builds:
   - Toxic Blade
   - Tyrfing
   - Death Metal
-  - Bragi's Harp
   - The Reaper
+  - Demon Blade
   - Soul Gem
   flex_slots:
   - Death Metal
-  - Bragi's Harp
+  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -32,35 +32,35 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.55
+      total: 0.56
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.67
+      fit: 0.68
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.58
     Death Metal:
       total: 0.55
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.48
-    Bragi's Harp:
-      total: 0.53
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
     The Reaper:
       total: 0.62
       efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.68
+    Demon Blade:
+      total: 0.53
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Soul Gem:
       total: 0.65
       efficiency: 0.58
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -183,26 +183,26 @@ builds:
       pick: 0.0
       fit: 0.66
     Rage:
-      total: 0.45
-      efficiency: 0.46
+      total: 0.46
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.44
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.54
     Death Metal:
-      total: 0.56
-      efficiency: 0.63
+      total: 0.55
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.49
     Demon Blade:
-      total: 0.52
-      efficiency: 0.36
+      total: 0.53
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -224,7 +224,7 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Toxic Blade
+  - Spear of Desolation
   - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
@@ -256,7 +256,7 @@ builds:
       fit: 0.46
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -273,7 +273,7 @@ builds:
       pick: 0.0
       fit: 0.33
     Soul Gem:
-      total: 0.74
+      total: 0.75
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -283,19 +283,19 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
+  - Golden Blade
   - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
-  - Tyrfing
   - Amanita Charm
   - Soul Gem
   flex_slots:
   - Kinetic Cuirass
-  - Tyrfing
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -308,9 +308,15 @@ builds:
   rationale: Lifesteal bruiser skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Golden Blade:
+      total: 0.48
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
     Toxic Blade:
       total: 0.56
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -323,12 +329,6 @@ builds:
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.43
-    Tyrfing:
-      total: 0.48
-      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -375,11 +375,11 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.6
+      total: 0.61
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.77
+      fit: 0.78
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
@@ -448,13 +448,13 @@ builds:
       fit: 0.74
     Tyrfing:
       total: 0.58
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.62
     Death Metal:
       total: 0.5
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.37
@@ -526,7 +526,7 @@ builds:
       fit: 0.47
     Death Metal:
       total: 0.49
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.35
@@ -580,7 +580,7 @@ builds:
       fit: 0.38
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -639,20 +639,20 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.52
+      total: 0.53
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.61
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
     Death Metal:
       total: 0.59
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -682,12 +682,12 @@ builds:
   - Toxic Blade
   - Tyrfing
   - Death Metal
-  - Bragi's Harp
   - The Reaper
+  - Demon Blade
   - Soul Gem
   flex_slots:
   - Death Metal
-  - Bragi's Harp
+  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -705,35 +705,35 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.55
+      total: 0.56
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.67
+      fit: 0.68
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.58
     Death Metal:
       total: 0.55
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.48
-    Bragi's Harp:
-      total: 0.53
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
     The Reaper:
       total: 0.62
       efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.68
+    Demon Blade:
+      total: 0.53
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Soul Gem:
       total: 0.65
       efficiency: 0.58

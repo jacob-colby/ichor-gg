@@ -13,7 +13,7 @@ builds:
   - Heartseeker
   - Soul Gem
   flex_slots:
-  - Pendulum Blade
+  - The Crusher
   - Titan's Bane
   situational_swaps:
   - vs_tag: heavy_cc
@@ -38,8 +38,8 @@ builds:
       pick: 0.0
       fit: 0.9
     Pendulum Blade:
-      total: 0.64
-      efficiency: 0.39
+      total: 0.66
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.9
@@ -153,13 +153,13 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Spear of Desolation
-  - Obsidian Shard
+  - Pendulum Blade
   - Heartseeker
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
   - Heartseeker
-  - Obsidian Shard
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -188,12 +188,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.78
-    Obsidian Shard:
-      total: 0.59
-      efficiency: 0.53
+    Pendulum Blade:
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.66
+      fit: 0.78
     Heartseeker:
       total: 0.6
       efficiency: 0.45
@@ -274,7 +274,7 @@ builds:
       fit: 0.83
     Erosion:
       total: 0.52
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -284,14 +284,14 @@ builds:
   archetype: anti-tank
   slot_order:
   - Jotunn's Revenge
-  - Spear of Desolation
+  - Pendulum Blade
   - The Crusher
   - Titan's Bane
   - Heartseeker
   - Soul Gem
   flex_slots:
   - Titan's Bane
-  - Spear of Desolation
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -314,12 +314,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.93
-    Spear of Desolation:
-      total: 0.67
-      efficiency: 0.6
+    Pendulum Blade:
+      total: 0.68
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.74
+      fit: 0.93
     The Crusher:
       total: 0.7
       efficiency: 0.51
@@ -381,14 +381,14 @@ builds:
       pick: 0.0
       fit: 0.61
     Toxic Blade:
-      total: 0.63
+      total: 0.64
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.83
     Tyrfing:
       total: 0.62
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -465,8 +465,8 @@ builds:
       pick: 0.0
       fit: 0.85
     Pendulum Blade:
-      total: 0.62
-      efficiency: 0.39
+      total: 0.64
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -514,7 +514,7 @@ builds:
       fit: 0.78
     Tyrfing:
       total: 0.62
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -620,7 +620,7 @@ builds:
   - Heartseeker
   - Soul Gem
   flex_slots:
-  - Pendulum Blade
+  - The Crusher
   - Titan's Bane
   situational_swaps:
   - vs_tag: heavy_cc
@@ -645,8 +645,8 @@ builds:
       pick: 0.0
       fit: 0.9
     Pendulum Blade:
-      total: 0.64
-      efficiency: 0.39
+      total: 0.66
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.9
@@ -686,7 +686,7 @@ builds:
   - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Pendulum Blade
+  - The Crusher
   - Dreamer's Idol
   situational_swaps:
   - vs_tag: heavy_cc
@@ -711,8 +711,8 @@ builds:
       pick: 0.0
       fit: 0.9
     Pendulum Blade:
-      total: 0.64
-      efficiency: 0.39
+      total: 0.66
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.9

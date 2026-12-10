@@ -38,8 +38,8 @@ builds:
       pick: 0.0
       fit: 0.63
     Death Metal:
-      total: 0.56
-      efficiency: 0.63
+      total: 0.55
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -183,14 +183,14 @@ builds:
       pick: 0.0
       fit: 0.61
     Rage:
-      total: 0.41
-      efficiency: 0.46
+      total: 0.42
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.36
     Death Metal:
-      total: 0.57
-      efficiency: 0.63
+      total: 0.56
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -201,8 +201,8 @@ builds:
       pick: 0.0
       fit: 0.56
     Demon Blade:
-      total: 0.45
-      efficiency: 0.36
+      total: 0.47
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -243,11 +243,11 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
+      total: 0.54
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.63
+      fit: 0.64
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.65
@@ -256,7 +256,7 @@ builds:
       fit: 0.46
     Death Metal:
       total: 0.53
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -273,7 +273,7 @@ builds:
       pick: 0.0
       fit: 0.33
     Soul Gem:
-      total: 0.74
+      total: 0.75
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.54
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -327,8 +327,8 @@ builds:
       pick: 0.0
       fit: 0.39
     Death Metal:
-      total: 0.49
-      efficiency: 0.63
+      total: 0.48
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.35
@@ -375,7 +375,7 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.57
+      total: 0.58
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -388,7 +388,7 @@ builds:
       fit: 0.45
     Death Metal:
       total: 0.52
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -445,16 +445,16 @@ builds:
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.67
+      fit: 0.68
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.54
     Death Metal:
-      total: 0.52
-      efficiency: 0.63
+      total: 0.51
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -465,7 +465,7 @@ builds:
       pick: 0.0
       fit: 0.77
     Rod of Tahuti:
-      total: 0.53
+      total: 0.54
       efficiency: 0.82
       win: 0.5
       pick: 0.0
@@ -519,14 +519,14 @@ builds:
       pick: 0.0
       fit: 0.49
     Hydra's Lament:
-      total: 0.5
+      total: 0.51
       efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.46
     Death Metal:
-      total: 0.49
-      efficiency: 0.63
+      total: 0.48
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.35
@@ -547,7 +547,7 @@ builds:
 - source: suggested
   archetype: intelligence
   slot_order:
-  - Jotunn's Revenge
+  - Toxic Blade
   - Death Metal
   - Bragi's Harp
   - Spear of Desolation
@@ -555,7 +555,7 @@ builds:
   - Soul Gem
   flex_slots:
   - Spear of Desolation
-  - Jotunn's Revenge
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -567,20 +567,20 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
   rationale: Off-type Intelligence build — this kit scales on it (efficiency + fit).
     Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    Jotunn's Revenge:
+    Toxic Blade:
       total: 0.51
-      efficiency: 0.65
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.36
+      fit: 0.59
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -603,7 +603,7 @@ builds:
       pick: 0.0
       fit: 0.35
     Soul Gem:
-      total: 0.74
+      total: 0.75
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -627,8 +627,8 @@ builds:
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -646,13 +646,13 @@ builds:
       fit: 0.39
     Tyrfing:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
     Death Metal:
-      total: 0.58
-      efficiency: 0.63
+      total: 0.57
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -711,8 +711,8 @@ builds:
       pick: 0.0
       fit: 0.63
     Death Metal:
-      total: 0.56
-      efficiency: 0.63
+      total: 0.55
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.49

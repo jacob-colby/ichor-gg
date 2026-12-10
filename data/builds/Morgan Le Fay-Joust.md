@@ -267,8 +267,8 @@ builds:
       pick: 0.0
       fit: 0.84
     Erosion:
-      total: 0.52
-      efficiency: 0.51
+      total: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -321,7 +321,7 @@ builds:
       pick: 0.0
       fit: 0.85
     Spear of the Magus:
-      total: 0.71
+      total: 0.7
       efficiency: 0.56
       win: 0.5
       pick: 0.0
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -514,7 +514,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -705,8 +705,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Gluttonous Grimoire:
-      total: 0.68
-      efficiency: 0.52
+      total: 0.69
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -717,7 +717,7 @@ builds:
       pick: 0.0
       fit: 0.62
     Jade Scepter:
-      total: 0.51
+      total: 0.52
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -729,7 +729,7 @@ builds:
       pick: 0.0
       fit: 0.57
     Rod of Tahuti:
-      total: 0.64
+      total: 0.65
       efficiency: 0.82
       win: 0.5
       pick: 0.0
@@ -802,8 +802,8 @@ builds:
       pick: 0.0
       fit: 0.44
     Triton's Conch:
-      total: 0.54
-      efficiency: 0.45
+      total: 0.55
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -870,7 +870,7 @@ builds:
       fit: 0.92
     Triton's Conch:
       total: 0.5
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -912,7 +912,7 @@ builds:
       pick: 0.0
       fit: 0.63
     Spear of Desolation:
-      total: 0.54
+      total: 0.53
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -931,7 +931,7 @@ builds:
       fit: 0.86
     Erosion:
       total: 0.54
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -985,7 +985,7 @@ builds:
       pick: 0.0
       fit: 0.7
     Spear of the Magus:
-      total: 0.58
+      total: 0.57
       efficiency: 0.56
       win: 0.5
       pick: 0.0
@@ -1108,7 +1108,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -1180,11 +1180,11 @@ builds:
       pick: 0.0
       fit: 0.65
     Toxic Blade:
-      total: 0.62
-      efficiency: 0.46
+      total: 0.63
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.78
+      fit: 0.79
     Jotunn's Revenge:
       total: 0.59
       efficiency: 0.65
@@ -1193,7 +1193,7 @@ builds:
       fit: 0.52
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -1241,11 +1241,11 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.4
       win: 0.5
       pick: 0.0
-      fit: 0.72
+      fit: 0.73
     Jotunn's Revenge:
       total: 0.58
       efficiency: 0.65
@@ -1272,7 +1272,7 @@ builds:
       fit: 0.84
     Triton's Conch:
       total: 0.56
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -1308,8 +1308,8 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Gluttonous Grimoire:
-      total: 0.68
-      efficiency: 0.52
+      total: 0.69
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -1320,7 +1320,7 @@ builds:
       pick: 0.0
       fit: 0.62
     Jade Scepter:
-      total: 0.51
+      total: 0.52
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -1332,7 +1332,7 @@ builds:
       pick: 0.0
       fit: 0.57
     Rod of Tahuti:
-      total: 0.64
+      total: 0.65
       efficiency: 0.82
       win: 0.5
       pick: 0.0
