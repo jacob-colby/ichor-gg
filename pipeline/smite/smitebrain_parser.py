@@ -27,6 +27,7 @@ Chulainn's "Sundering Axe 7%" is 0.7%), top-3 relics would have had it on
 Morrigan). The Core section is unaffected on all 95 — no kept Core tile
 (top pick or its two alternates) is under 1% — so no core moves.
 """
+import json
 import re
 
 from bs4 import BeautifulSoup
@@ -118,9 +119,14 @@ def _flat_section(soup, title: str) -> list:
     heading = soup.find("h2", string=re.compile(r"^\s*" + title + r"?\s*$"))
     if heading is None:
         return []
+    return _rank_tiles(_tile_entry(el) for el in heading.parent.find_all("div", class_="flex"))
+
+
+def _rank_tiles(entries) -> list:
+    """Dedupe tiles by name (the higher rate wins) and rank them by pick rate
+    descending, then name. `None` entries are skipped."""
     best = {}
-    for el in heading.parent.find_all("div", class_="flex"):
-        entry = _tile_entry(el)
+    for entry in entries:
         if entry is None:
             continue
         seen = best.get(entry["name"])
@@ -176,9 +182,15 @@ def _parse_core_recommended_build(soup) -> list:
         if entries:
             slot_alternatives[int(text)] = entries
 
-    # Second pass: per slot in order, take the first item not already chosen.
-    # If every alternative in a slot is already used, drop the slot (a rare,
-    # correct fallback — a real build never lists the same item twice).
+    return _pick_core(slot_alternatives)
+
+
+def _pick_core(slot_alternatives: dict) -> list:
+    """`{slot number: [tile, ...] in rank order}` -> the Core build.
+
+    Per slot in order, take the first item not already chosen.
+    If every alternative in a slot is already used, drop the slot (a rare,
+    correct fallback — a real build never lists the same item twice)."""
     chosen, used = [], set()
     for n in sorted(slot_alternatives):
         alts = slot_alternatives[n]
@@ -334,8 +346,103 @@ def _parse_stat_index(payload: dict, required: tuple) -> list:
     return rows
 
 
+# ── The 2026-12 shape (SmiteBrain's redesign, first seen by the 2026-11-30 run)
+#
+# Measured 2026-12-09 on live responses (fixtures `smitebrain_*_2026-12.json`).
+# Two things changed at once, and either alone returns ZERO rows from the
+# parser above:
+#
+#   1. Every `__data.json` now opens with a LAYOUT node (`availablePatches`,
+#      `buildLabPatches`: the range selector's patch list) before the page's
+#      own node. `_parse_stat_index` reads the FIRST node with data, which is
+#      now that one, and it holds no `win_rate` anywhere.
+#   2. The page node itself is a typed view model, camelCase, not raw table
+#      rows: the god index is `{rows, scope, freshness}` with `winRate`,
+#      `pickRate`, `matches`, `matchesAnalyzed`, `startTime`, `endTime`,
+#      `aspectName` per row and NO `matches_won`; the item index is
+#      `{snapshot: {items, sample, window, scope}}` with `name`, `winRate`,
+#      `useRate`, `matches`; the god page (HTML) no longer server-renders its
+#      Aspects / Relics / Starters / Core sections at all — they arrive in
+#      `/gods/<slug>/__data.json` as `aspects`, `relics`, `starters` and
+#      `coreItems` (`overall` plus one entry list per numbered slot).
+#
+# `freshness` on the god index is still ONE raw snake_case row, which is how
+# `matches_won` is checked: on 2026-12-09 it read Cupid 701 won of 1,183, and
+# `round(winRate * matches)` gives 701. The rows below derive it that way.
+#
+# The pre-2026-12 shape is still read when the new one is absent, so the
+# older recorded fixtures keep testing what they always tested.
+
+
+def _page_root(payload: dict, key: str):
+    """The decoded root object of the first node whose root carries `key`,
+    or None. Keyed on what the page node HOLDS rather than its position: the
+    position is exactly what moved in 2026-12."""
+    for node in (payload or {}).get("nodes") or []:
+        flat = node.get("data") if isinstance(node, dict) else None
+        if isinstance(flat, list) and flat and isinstance(flat[0], dict) and key in flat[0]:
+            root = _devalue(flat, 0)
+            return root if isinstance(root, dict) else None
+    return None
+
+
+def _god_index_root(payload):
+    root = _page_root(payload, "rows")
+    return root if root is not None and isinstance(root.get("rows"), list) else None
+
+
+def _item_index_root(payload):
+    """The 2026-12 item index: `snapshot` is an OBJECT holding `items`. The
+    pre-2026-12 payload also has a `snapshot` key, as a list, so the key
+    alone does not tell the shapes apart."""
+    root = _page_root(payload, "snapshot")
+    snap = root.get("snapshot") if root is not None else None
+    return root if isinstance(snap, dict) and isinstance(snap.get("items"), list) else None
+
+
+def index_scope(payload: dict) -> dict:
+    """The index response's own `scope` (`time`, `division`, `splitByAspect`),
+    or {} on the pre-2026-12 shape, which had none. Lets a caller check the
+    window it was ANSWERED against the one it asked for."""
+    god, item = _god_index_root(payload), _item_index_root(payload)
+    scope = (god or {}).get("scope") or ((item or {}).get("snapshot") or {}).get("scope")
+    return scope if isinstance(scope, dict) else {}
+
+
+def _won(rate, played):
+    return round(rate * played) if rate is not None and played is not None else None
+
+
+def _god_row(row: dict) -> dict:
+    """One 2026-12 god-index row in the field names everything downstream
+    reads (the pre-2026-12 snake_case). `aspect` keeps the old sentinel: the
+    string "None" on a god-level row."""
+    return {
+        "god": row.get("god"),
+        "slug": row.get("slug"),
+        "aspect": row.get("aspectName") or "None",
+        "win_rate": row.get("winRate"),
+        "pick_rate": row.get("pickRate"),
+        "matches_played": row.get("matches"),
+        "matches_won": _won(row.get("winRate"), row.get("matches")),
+        "matches_analyzed": row.get("matchesAnalyzed"),
+        "start_time": row.get("startTime"),
+        "end_time": row.get("endTime"),
+        "tier": row.get("tier"),
+        "score": row.get("score"),
+    }
+
+
+def _required(rows, required: tuple) -> list:
+    return [r for r in rows if all(r.get(k) is not None for k in required)]
+
+
 def parse_god_index(payload: dict) -> list:
     """Every god row in a `/gods/__data.json` response."""
+    root = _god_index_root(payload)
+    if root is not None:
+        return _required([_god_row(r) for r in root.get("rows") or [] if isinstance(r, dict)],
+                         _GOD_INDEX_REQUIRED)
     return _parse_stat_index(payload, _GOD_INDEX_REQUIRED)
 
 
@@ -347,7 +454,123 @@ def parse_item_index(payload: dict) -> list:
     denominators in the hundreds, and the alternative is discarding the only
     sample size the source gives us for items.
     """
-    rows = _parse_stat_index(payload, _ITEM_INDEX_REQUIRED)
+    root = _item_index_root(payload)
+    if root is not None:
+        items = root["snapshot"]["items"]
+        rows = _required([{"display_name": r.get("name"),
+                           "win_rate": r.get("winRate"),
+                           "matches_played": r.get("matches"),
+                           "use_rate": r.get("useRate")}
+                          for r in items if isinstance(r, dict)], _ITEM_INDEX_REQUIRED)
+    else:
+        rows = _parse_stat_index(payload, _ITEM_INDEX_REQUIRED)
     for row in rows:
         row["matches_won"] = round(row["win_rate"] * row["matches_played"])
     return rows
+
+
+# ── The god page's data (`/gods/<slug>/__data.json`, 2026-12) ───────────────
+
+def _printed(rate):
+    """A fraction on the grid the HTML page PRINTED, which is the grid every
+    stored community rate before 2026-12 sits on: whole percents, one decimal
+    under 1% (see the module docstring, "RATES UNDER 1%"). The JSON carries
+    full precision; putting it on the old grid means a source format change
+    does not, by itself, move a pick-rate tie or a stored figure."""
+    if rate is None:
+        return None
+    pct = rate * 100
+    return round((round(pct) if pct >= 1 else round(pct, 1)) / 100, 4)
+
+
+def _json_tile(entry) -> dict:
+    if not isinstance(entry, dict) or not (entry.get("name") or "").strip():
+        return None
+    if entry.get("pickRate") is None or entry.get("winRate") is None:
+        return None
+    return {"name": entry["name"].strip(), "pick_rate": _printed(entry["pickRate"]),
+            "win_rate": _printed(entry["winRate"])}
+
+
+def _snapshot(section):
+    """A section's `snapshot`, or None when the source marks it unavailable."""
+    if not isinstance(section, dict) or section.get("unavailable"):
+        return None
+    return section.get("snapshot")
+
+
+def _section_tiles(section) -> list:
+    snap = _snapshot(section)
+    entries = snap.get("entries") if isinstance(snap, dict) else None
+    return _rank_tiles(_json_tile(e) for e in entries or [])
+
+
+def parse_god_data(payload: dict) -> dict:
+    """`parse_build_page`'s result, read off the god page's `__data.json`.
+
+    Same keys, same meanings, same rate grid:
+      * `items`: Core, one tile per numbered slot by the same rule
+        (`_pick_core`), from `coreItems.slots` — a list, index 0 is slot 1,
+        each slot's entries already in rank order. The old page listed every
+        item a slot had (15-83 tiles a slot on 89 cached pages), and so does
+        this, so the de-duplicating pick reaches as deep as it did.
+      * `aspects`: every non-baseline aspect, most played first. The JSON's
+        `pickRate` here is a share of ALL matches in the window (Achilles
+        Prowess 0.0038 on ob48), not of the god's; the page printed the god's
+        share, which is `matches / aggregate.matches` (106 / 733 = 14%), and
+        that is what is stored.
+      * `starters`, `starter_sightings`, `relics`: the sections' entries,
+        ranked as `_flat_section` ranks them. Their `pickRate` IS the god's
+        share (Achilles Sundering Axe 155 / 733 = 0.21).
+    """
+    empty = {"items": [], "aspects": [], "starters": [], "starter_sightings": [], "relics": []}
+    root = _page_root(payload, "coreItems")
+    if root is None:
+        return empty
+
+    slots = _snapshot((root.get("coreItems") or {}).get("slots"))
+    slot_alternatives = {}
+    for n, slot in enumerate(slots if isinstance(slots, list) else [], start=1):
+        entries = [t for t in (_json_tile(e) for e in (slot or {}).get("entries") or []) if t]
+        if entries:
+            slot_alternatives[n] = entries
+
+    god_matches = (root.get("aggregate") or {}).get("matches")
+    aspects = []
+    for a in sorted((a for a in root.get("aspects") or []
+                     if isinstance(a, dict) and not a.get("isBaseline")),
+                    key=lambda a: (-(a.get("matches") or 0), a.get("fullName") or "")):
+        name = (a.get("fullName") or "").strip()
+        if not name.startswith("Aspect of") or a.get("winRate") is None:
+            continue
+        share = a["matches"] / god_matches if god_matches and a.get("matches") is not None else None
+        aspects.append({"name": name, "pick_rate": _printed(share),
+                        "win_rate": _printed(a["winRate"])})
+
+    starter_sightings = _section_tiles(root.get("starters"))
+    return {
+        "items": _pick_core(slot_alternatives),
+        "aspects": aspects,
+        "starters": starter_sightings[:STARTERS_SHOWN],
+        "starter_sightings": starter_sightings,
+        "relics": _section_tiles(root.get("relics")),
+    }
+
+
+def parse_god_page(text: str) -> dict:
+    """Either form of a god's build data: the `__data.json` the refresh now
+    fetches, or the pre-2026-12 HTML page (recorded fixtures, old caches)."""
+    if text.lstrip().startswith("{"):
+        return parse_god_data(json.loads(text))
+    return parse_build_page(text)
+
+
+def parsed_nothing(parsed: dict) -> bool:
+    """True when a god page that LOADED yielded no Core, starter, relic or
+    aspect at all. Two causes are on record and both must be refused rather
+    than written, because `notes.merge_build_note` REPLACES the community
+    entry: a window too young to publish any section (the 2026-11-04 one-day
+    window, `achilles_smitebrain_thin_window.html`), and a source shape change
+    (the 2026-11-30 to 12-09 runs parsed this for all 95 gods and reported
+    "0 failure(s)")."""
+    return not any(parsed.get(k) for k in ("items", "starter_sightings", "relics", "aspects"))
