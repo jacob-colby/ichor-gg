@@ -68,6 +68,25 @@ reviewed:
       never priced at 1 gold. Modelling it needs a price, which would be a
       constant (STATE.md §5, "Genie's Lamp cannot be modelled at all").
     reviewed: '2026-11-02'
+  # Ratatoskr's starting acorn, recorded 2026-12-10 when the daily refresh of
+  # 2026-11-19 (1071faa4) put it in his Conquest build as a slot-2 alternate.
+  # Same fact as Genie's Lamp: the god is given it, nobody buys it.
+  - item: Magic Acorn
+    issue: untracked-item
+    detail: "built by 1 god(s) (Ratatoskr) but has no note — run: python -m smite.refresh --refresh 'Magic Acorn' --kind item"
+    reason: >-
+      Ratatoskr spawns with it ("You spawn with a Magic Acorn in your
+      inventory", data/Gods/Ratatoskr.md, Acorn of Yggdrasil); the wiki page
+      (/w/Magic_Acorn) says it is only available to Ratatoskr, not sold, cost 0,
+      +5 Strength, and builds into Lively Acorn, the step before his three
+      tier-3 acorns. It is the god's tier-1 starter, so in a community build it
+      is an unfinished acorn, not a choice. Deliberately NOT fetched: its note
+      would be `God Specific`, cost 0, with a stat line, which
+      `scoring.is_buildable` accepts for its owner, so it would enter
+      Ratatoskr's buildable pool and the gold fit as a free item with stats
+      (the Blink Rune trap). That is a model change, not a data fix. If it
+      drops out of the community build this entry goes stale: delete it.
+    reviewed: '2026-12-10'
   - item: Mote of Chaos
     issue: empty-stats
     detail: numeric tier 2 has no stats

@@ -441,3 +441,28 @@ def test_every_shipped_review_entry_carries_a_reason():
     for entry in doc["reviewed"]:
         assert entry.get("reason", "").strip(), entry
         assert {"item", "issue", "detail"} <= set(entry)
+
+
+def test_a_god_given_starter_is_reviewed_not_fetched():
+    """Magic Acorn: Ratatoskr spawns with it, so a community build can hold it
+    (a slot-2 alternate since 2026-11-19) while the item pool must not. Its
+    wiki shape is `God Specific`, cost 0, +5 Strength, which `is_buildable`
+    ACCEPTS for its owner, so fetching the note would put a free item with
+    stats into his buildable pool and the gold fit. The shipped review entry
+    must match exactly the finding the coverage check raises, and the note
+    must stay absent; fetching it is a model decision, not a data fix."""
+    import yaml
+    from smite import community_target, scoring
+    build = {"god": "Ratatoskr", "builds": [{"source": "community", "slot_order": [
+        {"name": "Thistlethorn Acorn", "alternates": [{"name": "Magic Acorn"}]}]}]}
+    found = data_audit.audit_item_coverage([{"name": "Thistlethorn Acorn"}], [build])
+    doc = yaml.safe_load(data_audit.REVIEWED_PATH.read_text(encoding="utf-8"))
+    open_, done, _ = data_audit.split_reviewed(found, doc["reviewed"])
+    assert open_ == [] and [f["item"] for f in done] == ["Magic Acorn"]
+    assert not (data_audit.REPO_ROOT / "data" / "Items" / "Magic Acorn.md").exists()
+    # Why the note stays out: its wiki shape would be buildable for Ratatoskr.
+    acorn = {"name": "Magic Acorn", "tier": "God Specific", "cost": 0,
+             "stats": {"Strength": "5"}, "god": "Ratatoskr"}
+    assert scoring.is_buildable(acorn, {"name": "Ratatoskr"})
+    # Untracked, a community slot holding it is UNKNOWN, never a scored target.
+    assert community_target.slot_class(None, "Ratatoskr") == community_target.UNKNOWN
