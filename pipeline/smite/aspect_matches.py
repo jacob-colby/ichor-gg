@@ -625,7 +625,9 @@ def parse_split_index(text: str) -> dict:
     start, end = first.get("start_time"), first.get("end_time")
     if not start:
         raise FeedCollapse("split index carries no window start")
-    window = None
+    # The window the index ANSWERED: `scope.time` since the 2026-12 shape,
+    # `selectedTime` in the layout node before it.
+    window = smitebrain_parser.index_scope(payload).get("time")
     for node in payload.get("nodes") or []:
         flat = (node or {}).get("data")
         if isinstance(flat, list) and flat and isinstance(flat[0], dict) \

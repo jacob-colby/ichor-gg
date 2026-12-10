@@ -398,3 +398,99 @@ def test_a_next_patch_is_picked_up_without_a_code_change():
 def test_inline_markup_ignores_rolling_ranges_and_unrelated_values():
     html = INLINE_SELECTOR + '<script>{value:"1w"},{value:"2w"},{value:"1m"},{value:"obsidian"}</script>'
     assert not {"1w", "2w", "1m", "obsidian"} & set(smitebrain_parser.patch_windows(html))
+
+
+# ── The 2026-12 shape (SmiteBrain's redesign) ────────────────────────────
+#
+# Real responses saved 2026-12-09: the god and item indexes on ob49 and
+# Achilles' god-page data on ob48. Every run from 2026-11-30 to 12-09 read
+# ZERO gods, items and build sections off these shapes and reported it as
+# "0 failure(s)". See `smitebrain_parser`, "The 2026-12 shape".
+
+def _fixture_json(name):
+    return json.loads((FIXTURES / name).read_text(encoding="utf-8"))
+
+
+def test_the_2026_12_god_index_reads_every_god_past_the_layout_node():
+    payload = _fixture_json("smitebrain_god_index_2026-12.json")
+    # The break itself: the first data node is now the range selector's
+    # layout, so the old first-node scan sees no row at all.
+    assert smitebrain_parser._parse_stat_index(payload, ("god", "win_rate", "matches_played")) == []
+    rows = smitebrain_parser.parse_god_index(payload)
+    assert len(rows) == 97 and len({r["god"] for r in rows}) == 97
+    assert {r["aspect"] for r in rows} == {"None"}
+    assert {"Kumbhakarna", "Heimdallr"} <= {r["god"] for r in rows}
+
+
+def test_the_2026_12_god_index_derives_wins_and_matches_the_sources_own_raw_row():
+    """`matches_won` is no longer served per row; the `freshness` block is one
+    raw snake_case row and says Cupid won 701 of 1,183."""
+    rows = smitebrain_parser.parse_god_index(_fixture_json("smitebrain_god_index_2026-12.json"))
+    cupid = next(r for r in rows if r["god"] == "Cupid")
+    assert (cupid["matches_won"], cupid["matches_played"]) == (701, 1183)
+    assert cupid["matches_analyzed"] == 13207
+    assert cupid["start_time"] == "2026-12-01T11:30:00.000Z"
+    assert cupid["end_time"].startswith("2026-12-10")
+
+
+def test_the_2026_12_index_states_the_window_it_answered():
+    assert smitebrain_parser.index_scope(
+        _fixture_json("smitebrain_god_index_2026-12.json"))["time"] == "ob49"
+    assert smitebrain_parser.index_scope(
+        _fixture_json("smitebrain_item_index_2026-12.json"))["time"] == "ob49"
+    assert smitebrain_parser.index_scope(_god_index_fixture()) == {}
+
+
+def test_the_2026_12_item_index_reads_every_item():
+    rows = smitebrain_parser.parse_item_index(_fixture_json("smitebrain_item_index_2026-12.json"))
+    assert len(rows) == 241
+    axe = next(r for r in rows if r["display_name"] == "Battle Axe")
+    assert (axe["matches_played"], axe["matches_won"]) == (133, 65)
+    assert axe["use_rate"] == pytest.approx(0.001749, abs=1e-6)
+
+
+def test_the_2026_12_god_data_reads_a_six_slot_core_on_the_printed_grid():
+    parsed = smitebrain_parser.parse_god_data(_fixture_json("smitebrain_achilles_data_2026-12.json"))
+    assert [s["name"] for s in parsed["items"]] == [
+        "Shifter's Shield", "Genji's Guard", "Freya's Tears", "Kinetic Cuirass",
+        "Heartseeker", "Veve Charm"]
+    first = parsed["items"][0]
+    # 193 of 733 matches = 26.3%, stored on the page's whole-percent grid.
+    assert (first["pick_rate"], first["win_rate"]) == (0.26, 0.49)
+    assert [a["name"] for a in first["alternates"]] == ["Runeforged Hammer", "Jotunn's Revenge"]
+
+
+def test_the_2026_12_aspect_rate_is_the_gods_share_not_the_windows():
+    """The JSON's aspect `pickRate` is a share of every match in the window
+    (0.0038); the page printed, and the notes store, the god's (106 / 733)."""
+    parsed = smitebrain_parser.parse_god_data(_fixture_json("smitebrain_achilles_data_2026-12.json"))
+    assert parsed["aspects"] == [{"name": "Aspect of Prowess", "pick_rate": 0.14, "win_rate": 0.49}]
+
+
+def test_the_2026_12_starters_and_relics_rank_like_the_old_sections():
+    parsed = smitebrain_parser.parse_god_data(_fixture_json("smitebrain_achilles_data_2026-12.json"))
+    assert [s["name"] for s in parsed["starters"]] == [
+        "Sundering Axe", "Bluestone Pendant", "Bluestone Brooch"]
+    assert len(parsed["starter_sightings"]) == 21
+    assert [r["name"] for r in parsed["relics"]][:2] == ["Sundering Arc", "Phantom Shell"]
+    # Under 1% keeps one decimal, as the page printed it: 1 of 733 is 0.1%.
+    assert parsed["relics"][-1] == {"name": "Shifter's Shield", "pick_rate": 0.001,
+                                    "win_rate": 0.0}
+
+
+def test_parse_god_page_reads_either_form():
+    data = (FIXTURES / "smitebrain_achilles_data_2026-12.json").read_text(encoding="utf-8")
+    assert len(smitebrain_parser.parse_god_page(data)["items"]) == 6
+    assert len(smitebrain_parser.parse_god_page(_chiron_build_html())["items"]) == 3
+
+
+def test_an_empty_page_is_told_apart_from_a_parsed_one():
+    data = _fixture_json("smitebrain_achilles_data_2026-12.json")
+    assert not smitebrain_parser.parsed_nothing(smitebrain_parser.parse_god_data(data))
+    assert smitebrain_parser.parsed_nothing(smitebrain_parser.parse_god_data({}))
+    assert smitebrain_parser.parsed_nothing(
+        smitebrain_parser.parse_build_page(_thin_window_html()))
+    # The HTML page as served since 2026-12 renders no build section: the
+    # exact read that wrote nothing for 95 gods and reported no failure.
+    assert smitebrain_parser.parsed_nothing(
+        smitebrain_parser.parse_build_page("<html><h2>Community</h2></html>"))

@@ -1084,3 +1084,51 @@ def test_the_cli_step_fails_on_the_refusal(monkeypatch, capsys):
     monkeypatch.setattr(refresh, "refresh_community", refused)
     assert refresh.main(["--community"]) == 1
     assert "::error::community window went BACKWARDS" in capsys.readouterr().out
+
+
+# -- a page that loads and parses to nothing is a failure (2026-12) ----------
+#
+# From 2026-11-30 to 12-09 SmiteBrain's redesign made every god page, the god
+# index and the item index parse to nothing, and the run printed "285/285 build
+# notes updated, 0 failure(s)". Only the collapse guard stopped the commit.
+
+def test_an_empty_god_page_raises_and_leaves_the_note_alone(tmp_path, monkeypatch):
+    monkeypatch.setattr(refresh, "BUILDS_ROOT", tmp_path)
+    fetcher = Mock()
+    fetcher.fetch.return_value = '{"type":"data","nodes":[null]}'
+    with pytest.raises(refresh.EmptyCommunityPage):
+        refresh.refresh_god_builds("Achilles", "Conquest", fetcher, window="ob48")
+    assert not (tmp_path / "Achilles-Conquest.md").exists()
+    url = fetcher.fetch.call_args[0][0]
+    assert url == ("https://smitebrain.com/gods/achilles/__data.json"
+                   "?division=obsidian&time=ob48")
+
+
+def test_an_empty_page_for_a_god_that_never_had_data_is_not_a_failure():
+    exc = refresh.EmptyCommunityPage("Kumbhakarna")
+    assert refresh._not_published_yet(exc, {"builds": []})
+    assert not refresh._not_published_yet(exc, {"builds": [{"source": "community"}]})
+
+
+def test_a_god_index_with_no_rows_raises():
+    fetcher = Mock()
+    fetcher.fetch.return_value = json.dumps(
+        {"nodes": [None, {"type": "data", "data": [{"availablePatches": 1}, []]}]})
+    with pytest.raises(ValueError, match="0 god rows"):
+        refresh.refresh_god_index(fetcher, window="ob49")
+
+
+def test_an_item_index_with_no_rows_raises_before_it_writes(tmp_path):
+    fetcher = Mock()
+    fetcher.fetch.return_value = json.dumps({"nodes": [None]})
+    with pytest.raises(ValueError, match="0 item rows"):
+        refresh.refresh_item_index(fetcher, tmp_path, window="ob49")
+    assert not (tmp_path / refresh.COMMUNITY_ITEMS_FILE).exists()
+
+
+def test_the_2026_12_god_data_builds_a_complete_community_entry():
+    data = (FIXTURES / "smitebrain_achilles_data_2026-12.json").read_text(encoding="utf-8")
+    entry = refresh.community_build_entry("Achilles", data)
+    assert len(entry["slot_order"]) == 6
+    assert entry["aspect"] == "Aspect of Prowess"
+    assert entry["source_url"] == "https://smitebrain.com/gods/achilles/"

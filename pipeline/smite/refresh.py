@@ -665,8 +665,16 @@ def refresh_god_index(community_fetcher, force: bool = False, window=None) -> di
     was silently skipping.
 
     Conquest only, like the rest of the community signal (see COMMUNITY_MODES).
+
+    Zero rows from a response that loaded is a failure, not an empty table:
+    from 2026-11-30 to 12-09 a source shape change read 0 gods here every day
+    and the run reported it as a count.
     """
-    return {r["god"]: r for r in _god_index_rows(community_fetcher, window, force=force)}
+    rows = _god_index_rows(community_fetcher, window, force=force)
+    if not rows:
+        raise ValueError("the god index loaded but parsed to 0 god rows — "
+                         "SmiteBrain changed the shape of /gods/__data.json")
+    return {r["god"]: r for r in rows}
 
 
 def god_index_entry(row: dict) -> dict:
@@ -739,6 +747,11 @@ def refresh_item_index(community_fetcher, data_root: Path, force: bool = False,
         url += f"&{COMMUNITY_WINDOW_PARAM}={window}"
     payload = json.loads(community_fetcher.fetch(url, force=force))
     rows = smitebrain_parser.parse_item_index(payload)
+    if not rows:
+        # Refused BEFORE the write: an empty table would replace the last good
+        # one, and 0 items from a response that loaded is a shape change.
+        raise ValueError("the item index loaded but parsed to 0 item rows — "
+                         "SmiteBrain changed the shape of /items/__data.json")
     # Stripped: the source names one item "Aegis of Acceleration " with a
     # trailing space (2026-11-08), which no record can join on. The god page's
     # tile alt text carries the same space and `_tile_entry` strips it there.
@@ -783,11 +796,15 @@ _KNOWN_ITEM_NAMES = None
 
 
 def community_build_entry(god: str, html: str, index_row: dict | None = None) -> dict:
-    """The `source: community` entry for one god's SmiteBrain build page.
+    """The `source: community` entry for one god's SmiteBrain build data.
     Split from `refresh_god_builds` so `new_entities` can build it before the
-    god's note exists and write it only if the god passes the gate."""
+    god's note exists and write it only if the god passes the gate.
+
+    `html` is the response text: the god page's `__data.json` since 2026-12
+    (`community_data_url`), or the pre-2026-12 HTML page, which no longer
+    server-renders any build section (`smitebrain_parser.parse_god_page`)."""
     url = community_url(god)
-    parsed = smitebrain_parser.parse_build_page(html)
+    parsed = smitebrain_parser.parse_god_page(html)
 
     aspect = parsed["aspects"][0] if parsed["aspects"] else None
     community_entry = {
@@ -866,6 +883,21 @@ def community_url(god: str, window=None) -> str:
     return f"{url}?{COMMUNITY_WINDOW_PARAM}={window}" if window else url
 
 
+def community_data_url(god: str, window=None) -> str:
+    """The god page's own data, which is where its build sections live since
+    SmiteBrain's 2026-12 redesign: the HTML page no longer renders Core,
+    Starters, Relics or Aspects (`smitebrain_parser`, "The 2026-12 shape").
+    Same window parameter, and the same division as the god index, stated
+    rather than left to the site default (which was also Obsidian+ on
+    2026-12-09)."""
+    url = (f"{community_url(god)}__data.json?division={GOD_INDEX_DIVISION}")
+    return f"{url}&{COMMUNITY_WINDOW_PARAM}={window}" if window else url
+
+
+class EmptyCommunityPage(ValueError):
+    """A god's build data loaded and parsed to nothing (`parsed_nothing`)."""
+
+
 def refresh_god_builds(god: str, mode: str, community_fetcher, force: bool = False,
                        index_row: dict | None = None, window=None) -> None:
     """`index_row` is this god's row from `refresh_god_index`, when the caller
@@ -876,7 +908,12 @@ def refresh_god_builds(god: str, mode: str, community_fetcher, force: bool = Fal
     it MUST be the same for every god, or the records are not comparable."""
     if mode.lower() not in COMMUNITY_MODES:
         return
-    html = community_fetcher.fetch(community_url(god, window), force=force)
+    html = community_fetcher.fetch(community_data_url(god, window), force=force)
+    if smitebrain_parser.parsed_nothing(smitebrain_parser.parse_god_page(html)):
+        # Raised BEFORE the write, so the note keeps its last complete record
+        # and the god is counted as a failure instead of "updated".
+        raise EmptyCommunityPage(f"{god}: the build data loaded but parsed to no Core, "
+                                 "starter, relic or aspect")
     notes.merge_build_note(BUILDS_ROOT / f"{god}-{mode}.md", god, mode,
                            community_build_entry(god, html, index_row))
 
@@ -889,7 +926,9 @@ def _not_published_yet(exc: Exception, build_frontmatter: dict) -> bool:
     community data is still a failure: that is a slug change or an outage."""
     status = getattr(getattr(exc, "response", None), "status_code", None)
     had = any(b.get("source") == "community" for b in build_frontmatter.get("builds") or [])
-    return status == 404 and not had
+    # An EMPTY page is the same case once the god has never had data: a slug
+    # the source serves before it has any matches for it (2026-12).
+    return (status == 404 or isinstance(exc, EmptyCommunityPage)) and not had
 
 
 def refresh_community(force: bool = True, allow_shrink: bool = False) -> int:
