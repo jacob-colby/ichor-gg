@@ -2617,6 +2617,24 @@ per-aspect record. `index.json` carries a slim view
 (`build_index.shipped_community_aspects`: no win rates, the six, every
 starter); the note keeps the whole entry.
 
+**The feed moved to SmiteBrain's 2026-12 source (2026-12-10).** The tRPC call
+answers 404 since the redesign, and every run from 11-23 to 12-09 failed on
+it; the store's newest match is 11-22. The replacement is the builds page's
+`__data.json` for a window's first page and `/data/builds?…&cursor=` after it,
+and it DOES paginate, but differently: the cursor is scoped to one patch
+window, and only the newest two windows (`buildLabPatches`) are served at all.
+So retention is "the current and the last patch" (2–4 weeks) where it was a
+rolling 45 days, and the whole gap since 11-22 is still served (OB48 began
+11-17). Two things changed under the store and are recorded, not corrected:
+SmiteBrain's `division=obsidian` population is ~2.2x what it was (OB48 holds
+both; records before 11-22 16:21Z are the old one), and a stored `t` is now
+whole seconds. The ward slot the new feed reports is left out, so `items`
+means what it meant. A run caps its aspect walks at a request budget and
+defers whole feeds, furthest-behind first, so the ~18-day catch-up spans a
+few nights; a deferral is a `::warning::`, not a red run. Evidence and
+numbers: `aspect_matches`' docstring, "THE 2026-12 SOURCE" and "A RUN'S
+BUDGET".
+
 **The window rule reaches back (2026-11-09).** #129's rule read the newest
 window, else the last closed one, and left 21 of 86 aspects below the floor,
 Tsukuyomi's Mangetsu among them (OB47 6, OB46 21; OB45 alone holds 30). Now,
@@ -3827,7 +3845,11 @@ rest for the next run's walk, so a match from a patch the range selector has
 not listed yet is never filed in the old window; and a run whose windows would
 refile a match already stored is refused before it writes, so the committed
 store always agrees with its meta. Rules and evidence are in the module
-docstring ("A PATCH BOUNDARY").
+docstring ("A PATCH BOUNDARY"). Since 2026-12-10 a run stops starting aspect
+walks after `MAX_REQUESTS_PER_RUN` requests (`--budget` overrides it), defers
+the rest whole with a `::warning::`, and the next run walks them first; a
+feed still deferred when its window leaves `buildLabPatches` loses what it
+had not fetched ("A RUN'S BUDGET").
 
 **The passive catalogue lives in `data/_passive_classes.yaml`** — one entry per
 buildable item with passive text, classes per clause, `priced` per clause;
