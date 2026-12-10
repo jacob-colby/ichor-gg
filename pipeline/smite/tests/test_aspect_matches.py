@@ -1,19 +1,31 @@
 """The per-aspect community record: the feed parser, its all-or-nothing guard,
 the store, and the build-note entry. Evidence for every rule is in
-`smite/aspect_matches.py`'s docstring."""
+`smite/aspect_matches.py`'s docstring.
+
+The parser fixtures are real responses of SmiteBrain's 2026-12 feed, saved
+2026-12-10: Tsukuyomi's Aspect of Mangetsu in OB48 (the builds page's
+`__data.json` and the `/data/builds` page its cursor leads to), his no-aspect
+page in OB49, and Vulcan's Aspect of Fortification in OB49 (the one inventory
+wider than six)."""
+import base64
 import copy
 import json
 import re
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import parse_qsl, urlparse
 
 import pytest
 
-from smite import aspect_matches as am
 from smite import notes, refresh
+from smite import aspect_matches as am
 
 FIXTURES = Path(__file__).parent / "fixtures"
 MANGETSU = {"name": "Aspect of Mangetsu", "value": "aspect-of-mangetsu"}
+FORTIFICATION = {"name": "Aspect of Fortification", "value": "aspect-of-fortification"}
+FIRST = "aspect_builds_tsukuyomi_mangetsu_ob48.json"
+MORE = "aspect_builds_tsukuyomi_mangetsu_ob48_more.json"
+NONE = "aspect_builds_tsukuyomi_none_ob49.json"
+VULCAN = "aspect_builds_vulcan_fortification_ob49.json"
 
 
 def _page(name):
@@ -24,23 +36,35 @@ def _doc(name):
     return json.loads(_page(name))
 
 
-def _raw(name, i=0):
-    return copy.deepcopy(_doc(name)["result"]["data"]["builds"][i])
+def _builds(name):
+    doc = _doc(name)
+    return doc["builds"] if "builds" in doc else am._page_view(doc, "fixture")[0]["page"]["builds"]
 
 
-def _text(builds, aspects=(MANGETSU,)):
-    return json.dumps({"result": {"data": {"builds": builds, "availableAspects": list(aspects)}}})
+def _raw(name=MORE, i=0):
+    return copy.deepcopy(_builds(name)[i])
+
+
+def _first_cursor():
+    return am.parse_page(_page(FIRST), "Tsukuyomi", "tsukuyomi", MANGETSU, "ob48")["next_cursor"]
+
+
+def _more(builds, aspects=(MANGETSU,), cursor=None):
+    return json.dumps({"builds": builds, "availableAspects": list(aspects),
+                       "nextCursor": cursor, "exhausted": cursor is None})
 
 
 # -- the parser ----------------------------------------------------------------
 
-def test_a_recorded_page_parses_into_the_stored_shape():
-    records, available, oldest = am.parse_page(
-        _page("aspect_feed_tsukuyomi_mangetsu.json"), "Tsukuyomi", MANGETSU)
+def test_a_recorded_first_page_parses_into_the_stored_shape():
+    page = am.parse_page(_page(FIRST), "Tsukuyomi", "tsukuyomi", MANGETSU, "ob48")
+    records = page["records"]
     assert len(records) == 10
-    assert available == [MANGETSU]
-    assert oldest == _doc("aspect_feed_tsukuyomi_mangetsu.json")["result"]["data"]["builds"][-1][
-        "hz_match_start_timestamp"]
+    assert page["available"] == [MANGETSU]
+    assert page["feed_windows"] == ["ob49", "ob48"]       # buildLabPatches, newest first
+    assert page["exhausted"] is False
+    assert am.cursor_scope(page["next_cursor"]) == [
+        "tsukuyomi", "obsidian", "all", "aspect-of-mangetsu", "", "ob48"]
     for r in records:
         assert tuple(r) == am.RECORD_KEYS
         assert re.fullmatch(r"[0-9a-f]{16}", r["m"])
@@ -48,28 +72,51 @@ def test_a_recorded_page_parses_into_the_stored_shape():
         assert r["placement"] in (1, 2)
         assert len(r["items"]) == 6
         assert all(s is None or re.fullmatch(r"[a-z0-9-]+", s) for s in r["items"])
+        assert not set(r["items"]) & am.TRINKETS
     first = records[0]
-    assert first["items"][:2] == ["ancient-signet", "chronos-pendant"]
-    # "Spear Of The Magus" on the source: keyed on the link, not the spelling.
-    assert first["items"][4] == "spear-of-the-magus"
-    assert first["starter"] == "pendulum-of-the-ages"
-    assert first["enemies"] == ["xbalanque", "nemesis", "ra", "athena", "ne-zha"]
+    assert first["t"] == "2026-12-01T05:21:48.000Z"
+    assert first["items"] == ["book-of-thoth", "chronos-pendant", "polynomicon", "obsidian-shard",
+                              "talisman-of-purification", None]
+    assert first["starter"] == "archmages-gem" and first["relic"] == "aegis-of-acceleration"
+    assert first["enemies"] == ["hua-mulan", "kuzenbo", "medusa", "sol", "thor"]
 
 
-def test_a_no_aspect_record_has_no_aspect_key_and_parses_as_null():
-    raw = _raw("aspect_feed_tsukuyomi_none.json")
-    assert "aspect" not in raw          # tRPC omits a null key
-    assert am.parse_record(raw, "Tsukuyomi", None)["aspect"] is None
+def test_the_page_the_cursor_leads_to_continues_the_walk():
+    cursor = _first_cursor()
+    first = am.parse_page(_page(FIRST), "Tsukuyomi", "tsukuyomi", MANGETSU, "ob48")["records"]
+    page = am.parse_page(_page(MORE), "Tsukuyomi", "tsukuyomi", MANGETSU, "ob48", cursor=cursor)
+    assert len(page["records"]) == 10 and page["feed_windows"] is None
+    assert page["records"][0]["t"] < first[-1]["t"]                 # strictly older
+    assert not {r["m"] for r in page["records"]} & {r["m"] for r in first}
+
+
+def test_a_no_aspect_record_has_a_null_aspect():
+    raw = _raw(NONE)
+    assert raw["aspect"] is None
+    assert am.parse_record(raw, "Tsukuyomi", None, "ob49")["aspect"] is None
+
+
+def test_the_ward_slot_is_left_out_and_vulcans_mods_are_kept():
+    """Every sampled record carries a ward item in its last `additional`
+    slot, which the tRPC feed never reported; Fortification's mods sit in
+    the `additional` slots before it and are inventory, as they were."""
+    raw = _raw(VULCAN)
+    assert [(a["slot"], a["item"]["slug"]) for a in raw["additional"]] == [
+        (7, "shrapnel-mod"), (8, "masterwork-mod"), (9, "bifrost-shard")]
+    rec = am.parse_record(raw, "Vulcan", FORTIFICATION, "ob49")
+    assert rec["items"][6:] == ["shrapnel-mod", "masterwork-mod"] and len(rec["items"]) == 8
+    tsukuyomi = _raw(MORE)
+    assert [a["item"]["slug"] for a in tsukuyomi["additional"]][-1] in am.TRINKETS
+    assert len(am.parse_record(tsukuyomi, "Tsukuyomi", MANGETSU, "ob48")["items"]) == 6
 
 
 def test_no_player_name_and_no_raw_guid_reach_a_record():
-    raw = _raw("aspect_feed_tsukuyomi_mangetsu.json")
-    raw["player_display_name"] = "Somebody Real"
-    line = am._record_line(am.parse_record(raw, "Tsukuyomi", MANGETSU))
-    assert "Somebody" not in line
-    assert raw["hz_match_guid"] not in line
-    assert raw["hz_match_guid"][:8] not in line
-    assert json.loads(line)["m"] == am.match_key(raw["hz_match_guid"])
+    raw = _raw()
+    line = am._record_line(am.parse_record(raw, "Tsukuyomi", MANGETSU, "ob48"))
+    assert raw["playerName"] not in line and raw["profileSlug"] not in line
+    assert raw["matchGuid"] not in line
+    assert raw["matchGuid"][:8] not in line
+    assert json.loads(line)["m"] == am.match_key(raw["matchGuid"])
 
 
 def test_the_same_match_hashes_the_same_in_every_gods_file():
@@ -77,84 +124,102 @@ def test_the_same_match_hashes_the_same_in_every_gods_file():
     assert am.match_key(guid) == am.match_key(guid.upper()) == am.match_key(f" {guid} ")
 
 
-def test_an_unlinked_item_is_slugged_from_its_name():
-    raw = _raw("aspect_feed_tsukuyomi_mangetsu.json")
-    raw["items"]["3"] = {"item_name": "Brawler's Ruin", "detail_href": None}
-    assert am.parse_record(raw, "Tsukuyomi", MANGETSU)["items"][2] == "brawlers-ruin"
+def test_an_item_without_a_slug_is_slugged_from_its_name():
+    raw = _raw()
+    raw["core"][2] = {"name": "Brawler's Ruin", "slug": None, "empty": False}
+    assert am.parse_record(raw, "Tsukuyomi", MANGETSU, "ob48")["items"][2] == "brawlers-ruin"
 
 
-def test_a_link_that_is_not_an_item_link_is_refused():
-    raw = _raw("aspect_feed_tsukuyomi_mangetsu.json")
-    raw["items"]["3"] = {"item_name": "Divine Ruin", "detail_href": "/gods/zeus"}
-    with pytest.raises(am.FeedCollapse, match="not an item"):
-        am.parse_record(raw, "Tsukuyomi", MANGETSU)
+def test_a_slug_that_is_not_an_item_slug_is_refused():
+    raw = _raw()
+    raw["core"][2] = {"name": "Divine Ruin", "slug": "/gods/zeus", "empty": False}
+    with pytest.raises(am.FeedCollapse, match="not an item slug"):
+        am.parse_record(raw, "Tsukuyomi", MANGETSU, "ob48")
 
 
 def test_an_empty_slot_is_kept_in_place_as_null():
-    raw = _raw("aspect_feed_tsukuyomi_mangetsu.json")
-    raw["items"]["6"] = {"item_name": "Empty", "detail_href": None}
-    assert am.parse_record(raw, "Tsukuyomi", MANGETSU)["items"][5] is None
+    raw = _raw()
+    raw["core"][5] = {"name": "Empty", "slug": None, "empty": True}
+    assert am.parse_record(raw, "Tsukuyomi", MANGETSU, "ob48")["items"][5] is None
 
 
-def test_an_inventory_wider_than_six_is_kept_whole():
-    """Vulcan's Aspect of Fortification returns 7 or 8 slots."""
-    raw = _raw("aspect_feed_tsukuyomi_mangetsu.json")
-    raw["items"]["7"] = {"item_name": "Book of Thoth", "detail_href": "/items/book-of-thoth"}
-    raw["items"]["8"] = {"item_name": "Empty", "detail_href": None}
-    assert am.parse_record(raw, "Tsukuyomi", MANGETSU)["items"][6:] == ["book-of-thoth", None]
-
-
-@pytest.mark.parametrize("keys", [["1", "2", "3", "4", "5"], ["1", "2", "3", "4", "5", "7"],
-                                  ["0", "1", "2", "3", "4", "5"]])
-def test_an_inventory_that_is_not_slots_one_to_k_is_refused(keys):
-    raw = _raw("aspect_feed_tsukuyomi_mangetsu.json")
-    item = raw["items"]["1"]
-    raw["items"] = {k: item for k in keys}
-    with pytest.raises(am.FeedCollapse, match="slots"):
-        am.parse_record(raw, "Tsukuyomi", MANGETSU)
+@pytest.mark.parametrize("core, additional", [
+    (5, []),                                              # fewer than six slots
+    (6, [{"slot": 6, "item": None}]),                     # overlaps core
+    (6, [{"slot": 8, "item": None}, {"slot": 7, "item": None}]),   # out of order
+    (6, [{"item": None}]),                                # no slot number
+])
+def test_an_inventory_that_is_not_slots_one_to_k_is_refused(core, additional):
+    raw = _raw()
+    raw["core"] = raw["core"][:1] * core
+    raw["additional"] = additional
+    with pytest.raises(am.FeedCollapse, match="slots|additional"):
+        am.parse_record(raw, "Tsukuyomi", MANGETSU, "ob48")
 
 
 def test_an_ignored_aspect_filter_is_refused():
-    raw = _raw("aspect_feed_tsukuyomi_none.json")      # a no-aspect record
+    raw = _raw(NONE)                                      # a no-aspect record
     with pytest.raises(am.FeedCollapse, match="aspect filter was ignored"):
-        am.parse_record(raw, "Tsukuyomi", MANGETSU)
+        am.parse_record(raw, "Tsukuyomi", MANGETSU, "ob49")
 
 
 def test_an_ignored_none_filter_is_refused():
-    raw = _raw("aspect_feed_tsukuyomi_mangetsu.json")
     with pytest.raises(am.FeedCollapse, match="aspect=none was ignored"):
-        am.parse_record(raw, "Tsukuyomi", None)
+        am.parse_record(_raw(), "Tsukuyomi", None, "ob48")
 
 
-def test_an_ignored_god_filter_is_refused():
-    raw = _raw("aspect_feed_tsukuyomi_none.json")
-    with pytest.raises(am.FeedCollapse, match="godSlug filter"):
-        am.parse_record(raw, "Izanami", None)
+def test_an_ignored_time_filter_is_refused():
+    with pytest.raises(am.FeedCollapse, match="time filter was ignored"):
+        am.parse_record(_raw(), "Tsukuyomi", MANGETSU, "ob49")     # an OB48 match
 
 
-@pytest.mark.parametrize("field, value", [("hz_match_guid", None), ("hz_match_guid", "abc"),
-                                          ("hz_match_start_timestamp", "yesterday"),
-                                          ("player_placement", 3), ("played_role", "Jungler"),
-                                          ("items", None)])
+def test_an_ignored_god_filter_is_refused_on_the_first_page():
+    with pytest.raises(am.FeedCollapse, match="filter did not take effect"):
+        am.parse_page(_page(FIRST), "Izanami", "izanami", MANGETSU, "ob48")
+
+
+def test_a_cursor_scoped_to_another_god_is_refused():
+    other = am.parse_page(_page(FIRST), "Tsukuyomi", "tsukuyomi", MANGETSU, "ob48")["next_cursor"]
+    body = json.loads(base64.urlsafe_b64decode(other.split(".", 1)[1] + "=="))
+    body["scope"][0] = "izanami"
+    forged = "v2." + base64.urlsafe_b64encode(json.dumps(body).encode()).decode().rstrip("=")
+    with pytest.raises(am.FeedCollapse, match="cursor is scoped to"):
+        am.parse_page(_more(_builds(MORE), cursor=forged), "Tsukuyomi", "tsukuyomi", MANGETSU,
+                      "ob48", cursor=other)
+
+
+@pytest.mark.parametrize("cursor", ["opaque", "v3.e30", "v2.!!!", "v2.eyJzY29wZSI6IDF9"])
+def test_a_cursor_of_an_unknown_shape_is_refused(cursor):
+    with pytest.raises(am.FeedCollapse, match="v2 scope cursor"):
+        am.cursor_scope(cursor)
+
+
+@pytest.mark.parametrize("field, value", [("matchGuid", None), ("matchGuid", "abc"),
+                                          ("playedAt", "yesterday"), ("result", "draw"),
+                                          ("role", "Jungler"), ("core", None),
+                                          ("patch", "Season 1"), ("rank", "high")])
 def test_a_record_missing_a_hard_field_is_refused(field, value):
-    raw = _raw("aspect_feed_tsukuyomi_mangetsu.json")
+    raw = _raw()
     raw[field] = value
     with pytest.raises(am.FeedCollapse):
-        am.parse_record(raw, "Tsukuyomi", MANGETSU)
+        am.parse_record(raw, "Tsukuyomi", MANGETSU, "ob48")
 
 
-@pytest.mark.parametrize("text", ["<html>", "{}", '{"result": {"data": {}}}',
-                                  '{"error": {"message": "rate limited"}}'])
-def test_a_response_that_is_not_a_page_is_refused(text):
+@pytest.mark.parametrize("text, cursor", [
+    ("<html>", None), ("{}", None), ('{"type": "redirect", "location": "/gods"}', None),
+    ('{"status": 400, "message": "This build page URL isn\'t valid."}', "c"),
+    ('{"builds": {}}', "c"), ("[]", None)])
+def test_a_response_that_is_not_a_page_is_refused(text, cursor):
     with pytest.raises(am.FeedCollapse):
-        am.parse_page(text, "Tsukuyomi", MANGETSU)
+        am.parse_page(text, "Tsukuyomi", "tsukuyomi", MANGETSU, "ob48",
+                      cursor=_first_cursor() if cursor else None)
 
 
-def test_a_cursor_that_did_not_move_is_refused():
-    builds = _doc("aspect_feed_tsukuyomi_mangetsu.json")["result"]["data"]["builds"]
-    with pytest.raises(am.FeedCollapse, match="cursor did not move"):
-        am.parse_page(_text(builds), "Tsukuyomi", MANGETSU,
-                      cursor=builds[-1]["hz_match_start_timestamp"])
+def test_a_page_out_of_order_is_refused():
+    builds = list(reversed(_builds(MORE)))
+    with pytest.raises(am.FeedCollapse, match="newest-first"):
+        am.parse_page(_more(builds), "Tsukuyomi", "tsukuyomi", MANGETSU, "ob48",
+                      cursor=_first_cursor())
 
 
 def test_timestamps_are_normalised_to_one_spelling():
@@ -165,6 +230,17 @@ def test_timestamps_are_normalised_to_one_spelling():
 def test_the_god_slug_is_the_rule_the_community_refresh_uses():
     for god in am.conquest_gods():
         assert refresh.community_url(god) == f"{refresh.SMITEBRAIN_BASE}{am.god_slug(god)}/"
+
+
+def test_feed_urls_are_the_sites_own():
+    """The first page's query in the canonical order (any other is answered
+    with a redirect); later pages in the order the site's own call sends."""
+    assert am.feed_url("tsukuyomi", "aspect-of-mangetsu", "ob48") == (
+        "https://smitebrain.com/gods/tsukuyomi/builds/__data.json"
+        "?division=obsidian&time=ob48&aspect=aspect-of-mangetsu")
+    assert am.feed_url("tsukuyomi", "none", "ob49", cursor="v2.abc") == (
+        "https://smitebrain.com/data/builds?god=tsukuyomi&role=all&division=obsidian"
+        "&aspect=none&cursor=v2.abc&time=ob49")
 
 
 # -- the walk, the store, and the guard ----------------------------------------
@@ -201,14 +277,43 @@ def test_the_store_is_append_only_and_deduplicated(tmp_path):
     assert stored[1]["role"] == "Mid"                              # stored copy wins
 
 
-class FakeFeed:
-    """Serves getBuilds pages from an in-memory feed, newest first, honouring
-    the cursor the way the real endpoint does (exclusive)."""
+def _devalue_encode(obj):
+    """The inverse of `smitebrain_parser._devalue`, enough for a fake page."""
+    flat = []
 
-    def __init__(self, gods, broken=None, windows=None):
-        self.gods = gods                    # {slug: {"name", "aspects", "feeds": {aspect|none: [raw]}}}
+    def enc(v):
+        i = len(flat)
+        flat.append(None)
+        if isinstance(v, dict):
+            flat[i] = {k: enc(x) for k, x in v.items()}
+        elif isinstance(v, list):
+            flat[i] = [enc(x) for x in v]
+        else:
+            flat[i] = v
+        return i
+    enc(obj)
+    return flat
+
+
+def _cursor(scope, guid):
+    body = json.dumps({"v": 2, "scope": scope, "t": 0, "m": guid, "s": 0}).encode()
+    return "v2." + base64.urlsafe_b64encode(body).decode().rstrip("=")
+
+
+class FakeFeed:
+    """Serves the 2026-12 feed from an in-memory one, newest first: a
+    window's first page as a builds-page `__data.json`, every later page as
+    `/data/builds` JSON behind a scope cursor. Like the real source it is
+    filtered by window, and a match belongs to the window the FAKE's own
+    windows file it in (start-based, `am.window_of`) — the source's view, so
+    a lagging selector or a boundary run past the patch replays as it did."""
+
+    def __init__(self, gods, broken=None, windows=None, feed_windows=None):
+        self.gods = gods                    # {slug: {"aspects", "feeds": {aspect|"none": [raw]}}}
         self.broken = broken or set()
         self.windows = windows or META["windows"]   # what the split index answers, per window
+        self.feed_windows = feed_windows or sorted(
+            self.windows, key=lambda w: self.windows[w]["start"], reverse=True)
         self.urls = []
 
     def __call__(self, url):
@@ -217,20 +322,44 @@ class FakeFeed:
             window = re.search(r"time=(ob\d+)", url).group(1)
             w = self.windows[window]
             return json.dumps(_index_payload(window, w["start"], w["end"]))
-        if not url.startswith(am.FEED_URL):
+        parsed = urlparse(url)
+        q = dict(parse_qsl(parsed.query))
+        if url.startswith(am.BUILDS_MORE_URL):
+            slug, cursor = q["god"], q["cursor"]
+        elif parsed.path.endswith("/builds/__data.json"):
+            slug, cursor = parsed.path.split("/")[2], None
+        else:
             # The range selector: every window the index answers for, newest first.
             options = "".join(f'<option value="{w}">{w}</option>'
                               for w in sorted(self.windows, key=lambda w: self.windows[w]["start"],
                                               reverse=True))
             return f'<select><option value="1w">1w</option>{options}</select>'
-        inp = json.loads(unquote(url.split("input=", 1)[1]))
-        god = self.gods[inp["godSlug"]]
-        if (inp["godSlug"], inp.get("aspect")) in self.broken:
+        aspect, window = q["aspect"], q["time"]
+        god = self.gods[slug]
+        if (slug, aspect) in self.broken:
             return '{"error": "boom"}'
-        feed = god["feeds"].get(inp.get("aspect"), [])
-        cursor = inp.get("lastEvaluatedBuildDate")
-        rows = [b for b in feed if not cursor or b["hz_match_start_timestamp"] < cursor]
-        return _text(rows[:am.PAGE_SIZE], god["aspects"])
+        rows = [dict(b, patch=f"Open Beta {window[2:]}") for b in god["feeds"].get(aspect, [])
+                if am.window_of(am._norm_ts(b["playedAt"]), {"windows": self.windows}) == window]
+        if cursor:
+            after = am.cursor_scope(cursor) and json.loads(
+                base64.urlsafe_b64decode(cursor[3:] + "=" * (-len(cursor[3:]) % 4)))["m"]
+            rows = rows[[b["matchGuid"] for b in rows].index(after) + 1:]
+        chunk, more = rows[:am.PAGE_SIZE], len(rows) > am.PAGE_SIZE
+        scope = [slug, am.DIVISION, "all", aspect, "", window]
+        page = {"builds": chunk, "availableAspects": god["aspects"],
+                "nextCursor": _cursor(scope, chunk[-1]["matchGuid"]) if more else None,
+                "exhausted": not more}
+        if cursor:
+            return json.dumps(page)
+        layout = {"availablePatches": self.feed_windows,
+                  "buildLabPatches": [{"value": w, "label": f"Open Beta {w[2:]}", "startsAt": None}
+                                      for w in self.feed_windows]}
+        view = {"god": {"displayName": slug.title(), "slug": slug}, "page": page,
+                "scope": {"role": "all", "division": am.DIVISION, "time": window,
+                          "aspect": aspect, "vs": None}, "time": window}
+        return json.dumps({"type": "data", "nodes": [
+            None, {"type": "data", "data": _devalue_encode(layout)},
+            {"type": "data", "data": _devalue_encode(view)}]})
 
 
 def _index_payload(window, start, end):
@@ -243,17 +372,14 @@ def _index_payload(window, start, end):
 
 def _raw_at(base, t, aspect_name=None, guid_n=0):
     raw = copy.deepcopy(base)
-    raw["hz_match_start_timestamp"] = t
-    raw["hz_match_guid"] = f"00000000-0000-0000-0000-{guid_n:012d}"
-    if aspect_name:
-        raw["aspect"] = {"item_name": aspect_name, "detail_href": None}
-    else:
-        raw.pop("aspect", None)
+    raw["playedAt"] = t
+    raw["matchGuid"] = f"00000000-0000-0000-0000-{guid_n:012d}"
+    raw["aspect"] = {"name": aspect_name, "slug": None, "empty": False} if aspect_name else None
     return raw
 
 
 def _feed(n, start_hour, aspect_name, offset):
-    base = _raw("aspect_feed_tsukuyomi_mangetsu.json")
+    base = _raw()
     return [_raw_at(base, f"2026-11-0{5 + (h // 24)}T{h % 24:02d}:00:00.000Z", aspect_name, offset + h)
             for h in range(start_hour + n - 1, start_hour - 1, -1)]
 
@@ -293,6 +419,67 @@ def test_a_broken_page_anywhere_writes_nothing(tmp_path):
                    tmp_path, window_ids=["ob47"], log=lambda *_: None)
     after = {p: p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
     assert after == before
+
+
+SHINGETSU = {"name": "Aspect of Shingetsu", "value": "aspect-of-shingetsu"}
+
+
+def _two_aspects():
+    return FakeFeed({"tsukuyomi": {"aspects": [MANGETSU, SHINGETSU], "feeds": {
+        "aspect-of-mangetsu": _feed(25, 0, "Aspect of Mangetsu", 0),
+        "aspect-of-shingetsu": _feed(25, 0, "Aspect of Shingetsu", 500),
+        "none": _feed(12, 0, None, 1000)}}})
+
+
+def _count(root, aspect):
+    return sum(r["aspect"] == aspect for recs in am.load_god(root, "tsukuyomi").values() for r in recs)
+
+
+def test_a_run_past_its_budget_defers_whole_feeds_and_the_next_run_walks_them_first(tmp_path):
+    """A RUN'S BUDGET: a feed is walked whole or not at all, the furthest
+    behind first. Two requests (index, no-aspect page) come before any walk;
+    a budget of 3 lets exactly one feed start, and it finishes."""
+    logged = []
+    first = am.refresh(_two_aspects(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"],
+                       log=logged.append, budget=3)
+    assert first["deferred"] == ["tsukuyomi/aspect-of-shingetsu"]
+    assert _count(tmp_path, "aspect-of-mangetsu") == 25 and _count(tmp_path, "aspect-of-shingetsu") == 0
+    assert any(line.startswith("::warning::aspect feed: 1 of 2 aspect feeds deferred")
+               for line in logged)
+    # Shingetsu's floor is now the oldest, so it goes first and Mangetsu waits.
+    second = am.refresh(_two_aspects(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"],
+                        log=lambda *_: None, budget=3)
+    assert second["deferred"] == ["tsukuyomi/aspect-of-mangetsu"]
+    assert _count(tmp_path, "aspect-of-shingetsu") == 25 and _count(tmp_path, "aspect-of-mangetsu") == 25
+    third = am.refresh(_two_aspects(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"],
+                       log=lambda *_: None)
+    assert third["deferred"] == [] and _count(tmp_path, "aspect-of-mangetsu") == 25
+
+
+def test_a_walk_crosses_into_the_older_window_only_as_far_as_the_store():
+    """The 2026-12 cursor is scoped to one window: a floor in the older window
+    is reached by walking the newer one to its end first."""
+    windows = {"ob46": META["windows"]["ob46"],
+               "ob47": {"start": "2026-11-05T12:00:00.000Z", "end": "2026-11-06T00:00:00.000Z"}}
+    fake = FakeFeed({"tsukuyomi": {"aspects": [MANGETSU], "feeds": {
+        "aspect-of-mangetsu": _feed(24, 0, "Aspect of Mangetsu", 0)}}}, windows=windows)
+    got = am.walk_feed(fake, "tsukuyomi", "Tsukuyomi", MANGETSU, "2026-11-05T05:00:00.000Z",
+                       ["ob47", "ob46"])
+    assert [parse_qsl(urlparse(u).query)[1:] for u in fake.urls][:1] == [[("time", "ob47"),
+                                                                          ("aspect", "aspect-of-mangetsu")]]
+    assert {r["t"] for r in got} >= {f"2026-11-05T{h:02d}:00:00.000Z" for h in range(5, 24)}
+    assert sum("time=ob46" in u for u in fake.urls) == 1              # one page reaches the floor
+
+
+def test_only_the_windows_the_feed_serves_are_walked(tmp_path):
+    fake = _fake()
+    fake.feed_windows = ["ob47"]                    # buildLabPatches: ob46 has aged out
+    am.refresh(fake, ["Tsukuyomi"], tmp_path, window_ids=["ob47", "ob46"], log=lambda *_: None)
+    assert not any("time=ob46" in u and "builds" in u for u in fake.urls)
+    fake = _fake()
+    fake.feed_windows = ["ob49"]
+    with pytest.raises(am.FeedCollapse, match="none of the windows read"):
+        am.refresh(fake, ["Tsukuyomi"], tmp_path, window_ids=["ob47", "ob46"], log=lambda *_: None)
 
 
 def test_a_source_serving_no_matches_at_all_is_refused(tmp_path):
@@ -447,7 +634,7 @@ NONE_OB48 = _hours(17, [12, 13, 14, 15, 16, 17]) + _hours(18, [2, 4, 6])
 
 
 def _raws(times, aspect_name, offset):
-    base = _raw("aspect_feed_tsukuyomi_mangetsu.json")
+    base = _raw()
     ordered = sorted(times, reverse=True)                     # the feed is newest first
     return [_raw_at(base, t, aspect_name, offset + sorted(times).index(t)) for t in ordered]
 

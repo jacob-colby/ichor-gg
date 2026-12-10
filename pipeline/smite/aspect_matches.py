@@ -9,7 +9,11 @@ actually buy, and which ROLE they take it into — which needs no numbers at all
 Tsukuyomi is the case that motivated it: his Aspect of Mangetsu is a magical
 Mid build on a physical Jungler, and no stat overlay can say that.
 
-THE SOURCE, every claim measured 2026-11-08 by hand before this was written:
+THE SOURCE UNTIL 2026-11-22 — the tRPC feed the store was built on. GONE:
+`builds.getBuilds` answers 404 since SmiteBrain's redesign, the run of
+2026-11-23 was the first to fail on it, and THE 2026-12 SOURCE (next section)
+replaced it on 2026-12-10. Kept because every stored record before 11-23
+came from it. Every claim measured 2026-11-08 by hand before this was written:
 
   * `GET /api/trpc/builds.getBuilds?input={godSlug, role, division, aspect,
     lastEvaluatedBuildDate}` — the call behind the builds page's "More Builds"
@@ -48,6 +52,65 @@ THE SOURCE, every claim measured 2026-11-08 by hand before this was written:
     Of The Magus", "Aegis of Acceleration "), so items are keyed on the slug
     in `detail_href`, never on the name. 27% of records hold an "Empty" slot.
     Slot numbers are inventory slots, NOT a confirmed buy order.
+
+THE 2026-12 SOURCE (`feed_url`, `parse_page`; measured 2026-12-10 on live
+responses, saved as the test fixtures):
+
+  * TWO URLS PER WALK. A window's first page is the builds page's own
+    `/gods/<slug>/builds/__data.json?division=&time=&aspect=` — query in
+    that order; any other order is answered with a redirect, not data. Every
+    later page is `/data/builds?god=&role=all&division=&aspect=&cursor=
+    &time=`, the call behind "More Builds" (read out of the route's JS bundle:
+    `fetch("/data/builds?" + {god, role, division, aspect, vs?, cursor},
+    time)`). `/data/builds` without a cursor answers 400. A page is still the
+    10 newest before the cursor, newest first, with `nextCursor` and
+    `exhausted`; the brief's "only the newest 10" was the first page alone.
+  * THE CURSOR IS SCOPED TO ONE PATCH WINDOW. `v2.<base64url JSON>`, holding
+    `scope: [god, division, role, aspect, vs, window]` and the last match's
+    time and GUID; a cursor without the matching `time=` answers 400. So a
+    walk is per window: the newer window to its end, then the older one down
+    to the store. Records name no god, so the scope is the god filter's only
+    evidence on a cursor page; it is checked on every cursor handed on, and
+    an unreadable cursor is refused (`cursor_scope`). Every record's `patch`
+    ("Open Beta 48") must name the window asked for.
+  * ONLY THE NEWEST TWO WINDOWS ARE SERVED. The layout node's
+    `buildLabPatches` was `[ob49, ob48]` on 12-10; `time=ob47` redirects to
+    the default window. Within those two, everything: Tsukuyomi's Mangetsu
+    walked OB48 back to 11-18 02:58Z, its first match after OB48 opened, in 7
+    pages. The tRPC feed's rolling 45 days are now "the current and the last
+    patch", 2 to 4 weeks. So the gap since 11-22 IS recoverable — all of it,
+    since OB48 began 11-17 — and anything older than the last patch is gone
+    at the source once the next one opens.
+  * THE POPULATION WIDENED. The split index's `division=obsidian` aggregate
+    for CLOSED OB47 now counts 157,177 matches (29,581 with an aspect); the
+    stored aggregate of the same window, read before the redesign, counted
+    69,976 (13,559) — 2.2x. On the feed: Tsukuyomi's Mangetsu has 25 OB48
+    matches before 11-22 16:39Z where the store holds 3; 10 of those 25 are
+    rank >= 4400, so it is not only a lower rank floor. Nothing tells which
+    of SmiteBrain's changes this is. The store is NOT re-walked for it:
+    records before the last tRPC run (11-22 16:21Z) are the old population,
+    records after it the new, and OB48 holds both. `rank` is on every record.
+  * THE WINDOWS ARE ROUNDED. The index now answers schedule boundaries
+    (OB48 11-17 11:30:00.000Z to 12-01 11:30:00.000Z), not first and last
+    matches; so OB48's stored start moves from 11:32:50.007Z to 11:30:00Z on
+    the first run, with no stored match between them.
+  * RECORD FIELDS, mapped onto the stored shape unchanged: `matchGuid` -> `m`
+    (hashed as before), `playedAt` -> `t` (WHOLE SECONDS now: the 3 OB48
+    matches both feeds carry read 14:19:09.823Z then 14:19:09.000Z; the
+    dedupe is on `m`, so a match fetched by both is stored once, the stored
+    copy winning), `result` win/loss -> `placement` 1/2, `role`, `rank`,
+    `core` + `additional` -> `items`, `starter`, `relic` (each `{name, slug,
+    empty}`; items keyed on `slug`), `enemies` (now alphabetical, the tRPC
+    feed's were in team order). The same 3 matches agree on items, starter,
+    relic, role, rank, placement and the enemy set.
+  * THE WARD SLOT IS NEW and is left out (`TRINKETS`): every sampled record
+    carries Bifrost Shard, Gjallarflare or Heimdallr's Sight in its last
+    `additional` slot, none of the 52,471 tRPC records did, and none is in
+    `data/Items`. Vulcan's Fortification mods come back in `additional` 7-8
+    ahead of it, as the tRPC feed's slots "7" and "8" did, and are kept.
+  * DEPTH PER RUN: everything since the store's newest match, per aspect.
+    Measured cost is in the run log (`aspect feed: walked N of M ... K
+    requests`); A RUN'S BUDGET below caps it.
 
 WHAT IS STORED, and what is not. `data/Analysis/aspect_matches/<window>/
 <god-slug>.jsonl`, one match per line, oldest first, deduplicated per god on
@@ -152,28 +215,48 @@ fetched again. 36,947 matches: OB44 9,336 (71% of the aggregate's aspect
 matches, the 2.5 missing days), OB45 11,912 (85%), OB46 10,711 (85%), OB47
 4,178 plus the 810-match no-aspect sample (85%).
 
-WHAT ONE RUN FETCHES (`refresh`), about 217 requests at 2.5 s (~9 min) for
-2026-11-08's volumes, on top of the ~100 the community refresh already sends:
+WHAT ONE RUN FETCHES (`refresh`). Until 11-22, about 217 requests at 2.5 s
+(~9 min) for 2026-11-08's volumes; since the 2026-12 source the population is
+~2.2x and each window starts its own walk, so more (the run log counts them).
+On top of the ~100 the community refresh already sends:
   * the newest two windows' split index (start/end + aspect aggregates);
-  * one `aspect=none` page per god: its `availableAspects`, and the 10 newest
-    no-aspect matches as a SAMPLE — a contrast, not a census (it is the 10
-    newest at the time of the run, so it leans to that time of day);
+  * one `aspect=none` page per god, in the newest window: its
+    `availableAspects`, the windows the feed serves (`buildLabPatches`), and
+    the 10 newest no-aspect matches as a SAMPLE — a contrast, not a census
+    (it is the 10 newest at the time of the run, so it leans to that time of
+    day);
   * every aspect feed walked back to the newest match already stored, or, for
-    a feed with nothing stored, to the start of the newest window. A missed
-    day costs nothing: the next run walks further back. So does a held-back
+    a feed with nothing stored, to the start of the newest window, through
+    each window the feed still serves. A missed day costs nothing while its
+    window is served: the next run walks further back. So does a held-back
     match (A PATCH BOUNDARY above).
 
+A RUN'S BUDGET (`MAX_REQUESTS_PER_RUN`, 2026-12-10). The 11-22 -> 12-10 gap
+is ~18 days of a population 2.2x the old one: the split index counts 29,675
+OB48 aspect matches, so ~19k after 11-22 and ~19k more in OB49's first nine
+days (pro rata, REASONED, not measured), ~4,000 pages — nearly three hours at
+2.5 s, past the job's 120-minute timeout. So a run stops STARTING aspect
+walks after `MAX_REQUESTS_PER_RUN` requests, and logs a `::warning::` naming
+how many it deferred. A feed is walked whole or not at all, so a deferred one
+is exactly a missed day: its floor does not move and the next run walks it.
+Feeds go furthest-behind first, so a deferred feed is first in line next run
+and none is starved. The catch-up takes a few nights; a deferral is not a
+refusal and does not turn the run red. The one way it loses data is a feed
+still deferred when its window ages out of `buildLabPatches` (a new patch
+opens): keep the budget well above a day's volume.
+
 ALL OR NOTHING (`FeedCollapse`). Every page is validated before anything is
-written — the feed's shape, every record's hard fields, that the `godSlug` and
-`aspect` filters took effect, that the cursor moved. One failure refuses the
+written — the feed's shape, every record's hard fields, that the god, aspect
+and window filters took effect (the first page's view and scope, every
+cursor's scope, every record's aspect and patch), that the cursor moved. One failure refuses the
 whole run and the store is left exactly as it was, the contract
 `refresh.ParseCollapse` gives the community records. The store is append-only
 (a refresh never deletes a match), so a refused run loses a day at most, and
 the next run's walk recovers it.
 
-A NETWORK FAILURE IS NOT A REFUSAL (`FeedUnreachable`, exit 3). A run is ~217
-requests, and SmiteBrain occasionally drops one: read timeouts on 2026-11-18,
-and on 2026-11-23 (run 45267854788) request 184 closed without a response
+A NETWORK FAILURE IS NOT A REFUSAL (`FeedUnreachable`, exit 3). A run is
+hundreds of requests, and SmiteBrain occasionally drops one: read timeouts on
+2026-11-18, and on 2026-11-23 (run 45267854788) request 184 closed without a response
 (`ConnectionError` wrapping `RemoteDisconnected`). One unretried request failed
 the whole run each time, with nothing wrong with the feed's shape. So
 `PoliteFetcher` retries a connection error, a timeout or an HTTP 5xx after
@@ -299,6 +382,8 @@ build, not Ichor's: his model build still cannot change role (STATE.md §5).
     python -m smite.aspect_matches depth      # gods x windows, aspect matches
 """
 import argparse
+import base64
+import binascii
 import hashlib
 import json
 import math
@@ -321,7 +406,12 @@ STORE_ROOT = DATA_ROOT / "Analysis" / "aspect_matches"
 META_FILE = "_meta.json"
 AGGREGATE_FILE = "_aggregate.json"
 
-FEED_URL = "https://smitebrain.com/api/trpc/builds.getBuilds"
+#: The feed since SmiteBrain's 2026-12 redesign (THE 2026-12 SOURCE): the
+#: builds page's `__data.json` serves a window's first page, `/data/builds`
+#: every page after it by cursor. The tRPC route the store was built on
+#: (`api/trpc/builds.getBuilds`) answers 404 since 2026-11-23.
+BUILDS_PAGE_URL = "https://smitebrain.com/gods/{slug}/builds/__data.json"
+BUILDS_MORE_URL = "https://smitebrain.com/data/builds"
 INDEX_URL = "https://smitebrain.com/gods/__data.json"
 GOD_PAGE_URL = "https://smitebrain.com/gods/{slug}/"
 #: Obsidian+, the same band as `refresh.GOD_INDEX_DIVISION`, so the aspect
@@ -338,6 +428,10 @@ WINDOWS_REFRESHED = 2
 #: largest aspect on record (Izanami's Sickle, ~105 matches/day) is ~470 pages
 #: across the whole 45-day retention.
 MAX_PAGES_PER_FEED = 800
+#: Requests one run may spend on aspect walks before it defers the rest to the
+#: next run (A RUN'S BUDGET). ~58 min at `MIN_INTERVAL`, inside the job's
+#: 120-minute timeout with the community and stats steps beside it.
+MAX_REQUESTS_PER_RUN = 1400
 MIN_INTERVAL = 2.5
 #: Waits before each retry of a request the NETWORK failed (connection error,
 #: timeout, HTTP 5xx). Three retries, ~2 min in all; see A NETWORK FAILURE.
@@ -359,7 +453,17 @@ RECORD_KEYS = ("m", "t", "aspect", "role", "rank", "placement", "items",
                "starter", "relic", "enemies")
 _GUID_RE = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", re.I)
 _TS_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$")
+_SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+_PATCH_RE = re.compile(r"^Open Beta (\d+)$")
 MIN_SLOTS = 6
+#: The ward slot the 2026-12 feed reports after the inventory: one of these on
+#: every record sampled (Tsukuyomi 64 of 64 in OB48, Vulcan 20 of 20 in OB49).
+#: The tRPC feed never reported it (0 of 52,471 stored records hold one, and
+#: the 3 OB48 matches both feeds carry hold the same six items with it left
+#: out), none of the three is in `data/Items`, and it is not an inventory buy.
+#: Left out, so a record means what it meant before the redesign.
+TRINKETS = frozenset({"bifrost-shard", "gjallarflare", "heimdallrs-sight"})
+RESULTS = {"win": 1, "loss": 2}
 
 
 class FeedCollapse(Exception):
@@ -389,13 +493,35 @@ def god_slug(name: str) -> str:
     return name.lower().replace(" ", "-").replace("'", "")
 
 
-def feed_url(slug: str, aspect=None, cursor=None, division=DIVISION) -> str:
-    inp = {"godSlug": slug, "role": "all", "division": division}
-    if aspect:
-        inp["aspect"] = aspect
-    if cursor:
-        inp["lastEvaluatedBuildDate"] = cursor
-    return f"{FEED_URL}?input=" + urllib.parse.quote(json.dumps(inp, separators=(",", ":")))
+def feed_url(slug: str, aspect: str, window: str, cursor=None, division=DIVISION) -> str:
+    """One page of one god's feed for `aspect` (a slug, or "none") in
+    `window`. The first page is the builds page's `__data.json`, its query in
+    the site's canonical order (division, time, aspect: any other order is
+    answered with a redirect, not data); every later page is `/data/builds`
+    with the cursor the page before it returned, in the order the site's own
+    "More Builds" call sends it."""
+    if cursor is None:
+        query = {"division": division, "time": window, "aspect": aspect}
+        return BUILDS_PAGE_URL.format(slug=slug) + "?" + urllib.parse.urlencode(query)
+    query = {"god": slug, "role": "all", "division": division, "aspect": aspect,
+             "cursor": cursor, "time": window}
+    return f"{BUILDS_MORE_URL}?" + urllib.parse.urlencode(query)
+
+
+def cursor_scope(cursor: str) -> list:
+    """The scope a 2026-12 cursor was issued for: `[god, division, role,
+    aspect, vs, window]`, read out of its `v2.<base64url JSON>` body. Raises
+    FeedCollapse on any other shape: the scope is the only evidence a
+    cursor page carries that the god filter held (its records name no god)."""
+    try:
+        version, body = cursor.split(".", 1)
+        body += "=" * (-len(body) % 4)
+        scope = json.loads(base64.urlsafe_b64decode(body))["scope"]
+    except (ValueError, KeyError, TypeError, AttributeError, binascii.Error) as exc:
+        raise FeedCollapse(f"cursor {str(cursor)[:40]!r} is not a v2 scope cursor ({exc!r})")
+    if version != "v2" or not isinstance(scope, list) or len(scope) != 6:
+        raise FeedCollapse(f"cursor {str(cursor)[:40]!r} is not a v2 scope cursor")
+    return scope
 
 
 def index_url(window=None) -> str:
@@ -479,138 +605,218 @@ def _norm_ts(ts) -> str:
 
 
 def _item_slug(entry, where: str):
-    """The slug off `detail_href`, or None for an empty slot / no item.
+    """The item's slug, or None for an empty slot / no item.
 
-    A few items carry no link at all — Brawler's Ruin, on 108 of the first
-    1,893 backfilled records (2026-11-08). Those are slugged from the name by
-    the rule every link follows (`chronos-pendant` for "Chronos' Pendant"),
-    rather than refused: an unlinked item is a real purchase, not a malformed
-    scrape. A link that is present and not an item link IS refused."""
+    The 2026-12 feed sends `{name, slug, empty, ...}`. An entry with no slug
+    but a name is slugged from the name by the rule every slug follows (the
+    tRPC feed left Brawler's Ruin unlinked on 108 of the first 1,893
+    backfilled records), rather than refused: it is a real purchase. A slug
+    that is present and not slug-shaped IS refused."""
     if entry is None:
         return None
-    if not isinstance(entry, dict) or not isinstance(entry.get("item_name"), str):
+    if not isinstance(entry, dict) or not isinstance(entry.get("name"), str):
         raise FeedCollapse(f"{where}: item is {entry!r}")
-    name = entry["item_name"].strip()
-    if name == "Empty":
+    name = entry["name"].strip()
+    if entry.get("empty") is True or name == "Empty":
         return None
-    href = entry.get("detail_href")
-    if not href:
+    slug = entry.get("slug")
+    if not slug:
         if not name:
-            raise FeedCollapse(f"{where}: item with neither a name nor a link")
+            raise FeedCollapse(f"{where}: item with neither a name nor a slug")
         return god_slug(_fold(name))
-    if not href.startswith("/items/") or len(href) <= len("/items/"):
-        raise FeedCollapse(f"{where}: {name!r} links to {href!r}, not an item")
-    return href[len("/items/"):].strip("/")
+    if not isinstance(slug, str) or not _SLUG_RE.match(slug):
+        raise FeedCollapse(f"{where}: {name!r} has slug {slug!r}, not an item slug")
+    return slug
 
 
 def _fold(text) -> str:
     return notes._fold_item_name(text)
 
 
-def _slot_keys(items):
-    """`["1", ..., "k"]` for an inventory of k >= 6 numbered slots, else None.
+def _inventory(raw: dict, where: str):
+    """One slug (or None) per inventory slot: `core`'s slots 1..k, k >= 6,
+    then `additional`'s numbered slots after them, in slot order, with the
+    ward slot (`TRINKETS`) left out. Vulcan's Aspect of Fortification is the
+    one inventory wider than six: its mods come back in `additional` slots 7
+    and 8 (2026-12-10), where the tRPC feed had slots "7" and "8"."""
+    core, extra = raw.get("core"), raw.get("additional")
+    if not isinstance(core, list) or len(core) < MIN_SLOTS:
+        raise FeedCollapse(f"{where}: core is not {MIN_SLOTS}+ slots "
+                           f"({len(core) if isinstance(core, list) else core!r})")
+    if extra is None:
+        extra = []
+    if not isinstance(extra, list) or not all(
+            isinstance(a, dict) and isinstance(a.get("slot"), int) for a in extra):
+        raise FeedCollapse(f"{where}: additional is {extra!r}")
+    slots = [a["slot"] for a in extra]
+    if slots != sorted(set(slots)) or (slots and slots[0] <= len(core)):
+        raise FeedCollapse(f"{where}: additional slots {slots} do not follow core's {len(core)}")
+    items = [_item_slug(e, f"{where} slot {i + 1}") for i, e in enumerate(core)]
+    for a in extra:
+        slug = _item_slug(a.get("item"), f"{where} slot {a['slot']}")
+        if slug is not None and slug not in TRINKETS:
+            items.append(slug)
+    return items
 
-    Six on every record but one aspect's: Vulcan's Aspect of Fortification
-    comes back with 7 or 8 (2026-11-08 backfill), so a fixed six would refuse
-    a real inventory. All k are stored; nothing downstream assumes six."""
-    if not isinstance(items, dict) or not items:
-        return None
-    if not all(isinstance(k, str) and k.isdigit() for k in items):
-        return None
-    keys = sorted(items, key=int)
-    if keys != [str(i) for i in range(1, len(keys) + 1)] or len(keys) < MIN_SLOTS:
-        return None
-    return keys
 
-
-def parse_record(raw: dict, god_name: str, aspect=None) -> dict:
+def parse_record(raw: dict, god_name: str, aspect=None, window=None) -> dict:
     """One feed record -> one stored record. `aspect` is the `{name, value}`
-    the feed was filtered on, or None for the no-aspect feed. Raises
-    FeedCollapse on anything a stored record could not be trusted with."""
+    the feed was filtered on, or None for the no-aspect feed; `window` the
+    patch window it was asked for, which every record's `patch` must name.
+    Raises FeedCollapse on anything a stored record could not be trusted
+    with. The god filter is checked per PAGE (`parse_page`): a 2026-12
+    record does not name its own god."""
     if not isinstance(raw, dict):
         raise FeedCollapse(f"record is {type(raw).__name__}, not an object")
-    guid = raw.get("hz_match_guid")
+    guid = raw.get("matchGuid")
     if not isinstance(guid, str) or not _GUID_RE.match(guid):
         raise FeedCollapse(f"record has no match GUID ({guid!r})")
     where = f"{god_name} {guid[:8]}"
-    if _fold(raw.get("character_choice")) != _fold(god_name):
-        raise FeedCollapse(f"{where}: record is for {raw.get('character_choice')!r} — "
-                           "the godSlug filter did not take effect")
-    got = (raw.get("aspect") or {}).get("item_name")
-    if aspect is None and got:
-        raise FeedCollapse(f"{where}: no-aspect feed returned {got!r} — aspect=none was ignored")
-    if aspect is not None and _fold(got) != _fold(aspect["name"]):
-        raise FeedCollapse(f"{where}: {aspect['value']} feed returned {got!r} — the aspect "
+    got = raw.get("aspect")
+    if got is not None and not isinstance(got, dict):
+        raise FeedCollapse(f"{where}: aspect is {got!r}")
+    got_name = (got or {}).get("name")
+    if aspect is None and got_name:
+        raise FeedCollapse(f"{where}: no-aspect feed returned {got_name!r} — aspect=none was ignored")
+    if aspect is not None and _fold(got_name) != _fold(aspect["name"]):
+        raise FeedCollapse(f"{where}: {aspect['value']} feed returned {got_name!r} — the aspect "
                            "filter was ignored")
-    items = raw.get("items")
-    slots = _slot_keys(items)
-    if slots is None:
-        raise FeedCollapse(f"{where}: items are not slots 1..k, k >= 6 "
-                           f"({sorted(items) if isinstance(items, dict) else items!r})")
-    placement = raw.get("player_placement")
-    if placement not in (1, 2, None):
-        raise FeedCollapse(f"{where}: placement {placement!r}")
-    role = raw.get("played_role")
+    patch = _PATCH_RE.match(raw.get("patch") or "")
+    if window is not None and (not patch or f"ob{patch.group(1)}" != window):
+        raise FeedCollapse(f"{where}: {window} feed returned a {raw.get('patch')!r} match — the "
+                           "time filter was ignored")
+    result = raw.get("result")
+    if result is not None and result not in RESULTS:
+        raise FeedCollapse(f"{where}: result {result!r}")
+    role = raw.get("role")
     if role not in ROLES:
         raise FeedCollapse(f"{where}: role {role!r}")
-    rank = raw.get("player_finishing_rank")
-    if rank is not None and not isinstance(rank, (int, float)):
+    rank = raw.get("rank")
+    if rank is not None and (isinstance(rank, bool) or not isinstance(rank, (int, float))):
         raise FeedCollapse(f"{where}: rank {rank!r}")
     enemies = []
-    for e in raw.get("enemy_gods") or []:
+    for e in raw.get("enemies") or []:
         if e and isinstance(e, dict) and e.get("slug"):
             enemies.append(e["slug"])
     return {
         "m": match_key(guid),
-        "t": _norm_ts(raw.get("hz_match_start_timestamp")),
+        "t": _norm_ts(raw.get("playedAt")),
         "aspect": aspect["value"] if aspect else None,
         "role": role,
         "rank": int(rank) if rank is not None else None,
-        "placement": placement,
-        "items": [_item_slug(items[s], f"{where} slot {s}") for s in slots],
+        "placement": RESULTS.get(result),
+        "items": _inventory(raw, where),
         "starter": _item_slug(raw.get("starter"), f"{where} starter"),
         "relic": _item_slug(raw.get("relic"), f"{where} relic"),
         "enemies": enemies,
     }
 
 
-def parse_page(text: str, god_name: str, aspect=None, cursor=None):
-    """`(records, available_aspects, raw_oldest_timestamp)` for one page."""
+def _page_view(payload: dict, god_name: str):
+    """`(view, feed windows)` off a builds-page `__data.json`: the page node's
+    view model (the node whose root carries `page`) and the layout node's
+    `buildLabPatches` — the windows the builds feed serves at all."""
+    if payload.get("type") != "data":
+        raise FeedCollapse(f"{god_name}: builds page answered {payload.get('type')!r} "
+                           f"({str(payload.get('location', ''))[:80]})")
+    view, feed_windows = None, None
+    for node in payload.get("nodes") or []:
+        flat = (node or {}).get("data")
+        if not (isinstance(flat, list) and flat and isinstance(flat[0], dict)):
+            continue
+        if "page" in flat[0]:
+            view = smitebrain_parser._devalue(flat, 0)
+        if "buildLabPatches" in flat[0]:
+            feed_windows = smitebrain_parser._devalue(flat, flat[0]["buildLabPatches"])
+    if not isinstance(view, dict) or not isinstance(view.get("page"), dict):
+        raise FeedCollapse(f"{god_name}: builds page carries no page node")
+    if feed_windows is not None:
+        # `[{value: "ob49", label, startsAt}, ...]`, newest first (2026-12-10).
+        if not isinstance(feed_windows, list) or not all(
+                isinstance(w, dict) and isinstance(w.get("value"), str) for w in feed_windows):
+            raise FeedCollapse(f"{god_name}: buildLabPatches is {feed_windows!r}")
+        feed_windows = [w["value"] for w in feed_windows]
+    return view, feed_windows
+
+
+def parse_page(text: str, god_name: str, slug: str, aspect, window: str, cursor=None) -> dict:
+    """One page of the 2026-12 feed -> `{records, available, next_cursor,
+    exhausted, feed_windows}`. `aspect` is `{name, value}` or None for the
+    no-aspect feed. A first page (no `cursor`) is a builds-page `__data.json`
+    whose view names its god and scope; a later page is `/data/builds` JSON,
+    and its filters are checked on the cursor it hands on (`cursor_scope`)
+    and on every record's aspect and patch."""
+    want = aspect["value"] if aspect else "none"
     try:
-        data = json.loads(text)["result"]["data"]
-        builds = data["builds"]
-    except (ValueError, KeyError, TypeError) as exc:
-        raise FeedCollapse(f"{god_name}: response is not a getBuilds result ({exc!r})")
+        payload = json.loads(text)
+    except ValueError as exc:
+        raise FeedCollapse(f"{god_name}: response is not JSON ({exc!r})")
+    if not isinstance(payload, dict):
+        raise FeedCollapse(f"{god_name}: response is {type(payload).__name__}, not a page")
+    feed_windows = None
+    if cursor is None:
+        view, feed_windows = _page_view(payload, god_name)
+        scope = view.get("scope") or {}
+        got = ((view.get("god") or {}).get("slug"), scope.get("division"),
+               scope.get("aspect"), view.get("time"))
+        if got != (slug, DIVISION, want, window):
+            raise FeedCollapse(f"{god_name}: asked for {(slug, DIVISION, want, window)}, the "
+                               f"builds page answered {got} — a filter did not take effect")
+        page = view["page"]
+    else:
+        page = payload
+    builds = page.get("builds")
     if not isinstance(builds, list) or len(builds) > PAGE_SIZE:
         raise FeedCollapse(f"{god_name}: builds is not a page of at most {PAGE_SIZE}")
-    available = data.get("availableAspects")
+    available = page.get("availableAspects")
     if not isinstance(available, list) or not all(
             isinstance(a, dict) and a.get("name") and a.get("value") for a in available):
         raise FeedCollapse(f"{god_name}: availableAspects is {available!r}")
-    records = [parse_record(b, god_name, aspect) for b in builds]
+    next_cursor = page.get("nextCursor")
+    if next_cursor is not None:
+        if not isinstance(next_cursor, str):
+            raise FeedCollapse(f"{god_name}: nextCursor is {next_cursor!r}")
+        scope = cursor_scope(next_cursor)
+        if [scope[0], scope[1], scope[3], scope[5]] != [slug, DIVISION, want, window]:
+            raise FeedCollapse(f"{god_name}: the cursor is scoped to {scope}, not "
+                               f"{[slug, DIVISION, want, window]} — a filter did not take effect")
+    records = [parse_record(b, god_name, aspect, window) for b in builds]
     times = [r["t"] for r in records]
     if times != sorted(times, reverse=True):
         raise FeedCollapse(f"{god_name}: page is not newest-first")
-    if cursor and times and times[0] >= _norm_ts(cursor):
-        raise FeedCollapse(f"{god_name}: the cursor did not move ({cursor} -> {times[0]})")
-    oldest_raw = builds[-1].get("hz_match_start_timestamp") if builds else None
-    return records, [{"name": a["name"].strip(), "value": a["value"]} for a in available], oldest_raw
+    return {"records": records,
+            "available": [{"name": a["name"].strip(), "value": a["value"]} for a in available],
+            "next_cursor": next_cursor, "exhausted": page.get("exhausted") is True,
+            "feed_windows": feed_windows}
 
 
-def walk_feed(fetch, slug, god_name, aspect, floor):
+def walk_feed(fetch, slug, god_name, aspect, floor, windows):
     """Every record of one aspect feed newer than `floor` (plus the page that
-    crosses it — the merge dedupes). Stops at a short page: the end of the
-    source's retention."""
-    out, cursor = [], None
-    for _ in range(MAX_PAGES_PER_FEED):
-        records, _, oldest_raw = parse_page(fetch(feed_url(slug, aspect["value"], cursor)),
-                                            god_name, aspect, cursor)
-        out.extend(records)
-        if len(records) < PAGE_SIZE or (floor and records[-1]["t"] <= floor):
-            return out
-        cursor = oldest_raw
-    raise FeedCollapse(f"{god_name} {aspect['value']}: {MAX_PAGES_PER_FEED} pages without "
-                       "reaching the stored data or the end of the feed")
+    crosses it — the merge dedupes). `windows` are the windows to walk, newest
+    first: the 2026-12 cursor is scoped to ONE window, so a walk whose floor
+    lies in an older window walks the newer one to its end and goes on into
+    the next. A window ends where the source says it is exhausted."""
+    out, seen = [], set()
+    for window in windows:
+        cursor = None
+        for _ in range(MAX_PAGES_PER_FEED):
+            page = parse_page(fetch(feed_url(slug, aspect["value"], window, cursor)),
+                              god_name, slug, aspect, window, cursor)
+            records = page["records"]
+            if any(r["m"] in seen for r in records):
+                raise FeedCollapse(f"{god_name} {aspect['value']} {window}: a page repeated a "
+                                   "match — the cursor did not move")
+            seen.update(r["m"] for r in records)
+            out.extend(records)
+            if floor and records and records[-1]["t"] <= floor:
+                return out
+            if page["exhausted"] or not page["next_cursor"]:
+                break
+            cursor = page["next_cursor"]
+        else:
+            raise FeedCollapse(f"{god_name} {aspect['value']} {window}: {MAX_PAGES_PER_FEED} "
+                               "pages without reaching the stored data or the end of the window")
+    return out
 
 
 # -- windows and the aggregate -------------------------------------------------
@@ -814,8 +1020,15 @@ def conquest_gods(builds_root: Path = BUILDS_ROOT) -> list:
 
 
 def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=print,
-            today=None) -> dict:
+            today=None, budget=MAX_REQUESTS_PER_RUN) -> dict:
     """Fetch, validate, and only then write. See the module docstring."""
+    calls = [0]
+    raw_fetch = fetch
+
+    def fetch(url):
+        calls[0] += 1
+        return raw_fetch(url)
+
     meta, aggregate = load_meta(root), load_aggregate(root)
     was = {w: dict(span) for w, span in (meta.get("windows") or {}).items()}
     if window_ids is None:
@@ -841,28 +1054,52 @@ def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=pri
     newest_start = meta["windows"][ordered_windows(meta)[0]]["start"]
     extent = known_extent(meta)
 
-    pending, empty_none_pages, summary, held = {}, 0, {}, 0
+    # The no-aspect page of the newest window, per god: the sample, the god's
+    # aspect list, and (in its layout node) the windows the feed serves.
+    got, jobs, empty_none_pages, feed_windows = {}, [], 0, None
     for god in gods:
         slug = god_slug(god)
-        records, available, _ = parse_page(fetch(feed_url(slug, "none")), god)
-        if not records:
+        page = parse_page(fetch(feed_url(slug, "none", window_ids[0])), god, slug, None,
+                          window_ids[0])
+        if page["feed_windows"] is None:
+            raise FeedCollapse(f"{god}: builds page names no buildLabPatches")
+        if feed_windows is None:
+            feed_windows = page["feed_windows"]
+        elif page["feed_windows"] != feed_windows:
+            raise FeedCollapse(f"{god}: the feed's windows changed mid-run "
+                               f"({feed_windows} -> {page['feed_windows']})")
+        if not page["records"]:
             empty_none_pages += 1
-        meta["aspects"][slug] = available
-        if not available:
+        meta["aspects"][slug] = page["available"]
+        if not page["available"]:
             continue
+        got[slug] = list(page["records"][: NONE_PAGES * PAGE_SIZE])
         stored = [r for recs in load_god(root, slug).values() for r in recs]
-        got = list(records[: NONE_PAGES * PAGE_SIZE])
-        for aspect in available:
+        for aspect in page["available"]:
             mine = [r["t"] for r in stored if r["aspect"] == aspect["value"]]
-            floor = max(mine) if mine else newest_start
-            fresh = walk_feed(fetch, slug, god, aspect, floor)
-            got.extend(fresh)
-            summary[f"{slug}/{aspect['value']}"] = len(fresh)
-        kept = [r for r in got if r["t"] <= extent]
-        held += len(got) - len(kept)
-        pending[slug] = kept
+            jobs.append((max(mine) if mine else newest_start, slug, god, aspect))
     if gods and empty_none_pages > len(gods) / 2:
         raise FeedCollapse(f"{empty_none_pages} of {len(gods)} gods returned no matches at all")
+    walk_windows = [w for w in window_ids if w in (feed_windows or [])]
+    if gods and not walk_windows:
+        raise FeedCollapse(f"the feed serves {feed_windows}, none of the windows read "
+                           f"({window_ids})")
+
+    # A RUN'S BUDGET: each aspect feed is walked whole or not at all, the
+    # furthest-behind first, so a deferred feed is first in line next run.
+    summary, deferred = {}, []
+    for floor, slug, god, aspect in sorted(jobs, key=lambda j: (j[0], j[1], j[3]["value"])):
+        if calls[0] >= budget:
+            deferred.append(f"{slug}/{aspect['value']}")
+            continue
+        fresh = walk_feed(fetch, slug, god, aspect, floor, walk_windows)
+        got[slug].extend(fresh)
+        summary[f"{slug}/{aspect['value']}"] = len(fresh)
+    pending, held = {}, 0
+    for slug, records in got.items():
+        kept = [r for r in records if r["t"] <= extent]
+        held += len(records) - len(kept)
+        pending[slug] = kept
 
     moved = apply_refile(root, refile)
     for (frm, to), kinds in sorted(refile["moves"].items()):
@@ -886,7 +1123,16 @@ def refresh(fetch, gods: list, root: Path = STORE_ROOT, window_ids=None, log=pri
         f"({', '.join(f'{w} +{n}' for w, n in sorted(added.items()))})"
         + (f"; {held} later than {ordered_windows(meta)[0]}'s end ({extent}) held for "
            "the next run" if held else ""))
-    return {"added": added, "feeds": summary, "held": held, "refiled": moved}
+    log(f"  aspect feed: walked {len(summary)} of {len(jobs)} aspect feeds over "
+        f"{', '.join(walk_windows) or 'no window'} (the source serves {feed_windows}); "
+        f"{calls[0]} requests")
+    if deferred:
+        log(f"::warning::aspect feed: {len(deferred)} of {len(jobs)} aspect feeds deferred to "
+            f"the next run — this run reached its {budget}-request budget. Nothing is lost "
+            f"while a deferred feed's window is still served ({', '.join(walk_windows)}); "
+            f"the furthest-behind are walked first next run. First deferred: {deferred[0]}")
+    return {"added": added, "feeds": summary, "held": held, "refiled": moved,
+            "deferred": deferred, "requests": calls[0]}
 
 
 # -- the build-note entry ------------------------------------------------------
@@ -1199,11 +1445,14 @@ def depth_rows(root: Path = STORE_ROOT) -> list:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="python -m smite.aspect_matches")
     ap.add_argument("command", choices=("refresh", "derive", "depth"))
+    ap.add_argument("--budget", type=int, default=MAX_REQUESTS_PER_RUN,
+                    help="requests the aspect walks may spend before deferring the rest "
+                         "(A RUN'S BUDGET)")
     args = ap.parse_args(argv)
     if args.command == "refresh":
         fetch = PoliteFetcher()
         try:
-            refresh(fetch, conquest_gods())
+            refresh(fetch, conquest_gods(), budget=args.budget)
         except RefileRefused as exc:
             print(f"::error::aspect feed refused, store unchanged, and this repeats every run "
                   f"until the store is moved by hand: {exc}")
