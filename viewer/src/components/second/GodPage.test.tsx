@@ -166,6 +166,26 @@ describe("God page — the answer", () => {
     expect(screen.getByTestId("verdict-line")).not.toHaveTextContent(/%/);
   });
 
+  it("names the items that couldn't be priced under a withheld call", async () => {
+    serve(comparison({ verdict: "not enough simulated",
+      coverage: { ichor: 1, community: 0.652, gap: 0.348, ok: false,
+        reason: "community's Stampede (2,700g; active: slow immunity and movement speed) is not simulated; coverage differs by 35% (maximum 14%)",
+        unpriced: { ichor: [], community: [
+          { item: "Stampede", gold: 2700, status: "not simulated", missing: "active: slow immunity and movement speed" }] } } }));
+    render(<App />);
+    const line = await waitFor(() => {
+      const l = screen.getByTestId("verdict-line");
+      expect(l).toHaveAttribute("data-kind", "withheld");
+      return l;
+    });
+    expect(line).toHaveTextContent(
+      "Too much of these two builds is passives the model can't simulate yet, so this isn't measured enough to call. "
+      + "The community's Stampede isn't simulated yet.");
+    // The tail is the quieter honesty clause, as on a measured call.
+    expect(within(line).getByText("The community's Stampede isn't simulated yet.", { exact: false }))
+      .toHaveClass("text-muted");
+  });
+
   it("says when a god has no comparison at all, on both sides", async () => {
     serve(null);
     render(<App />);
