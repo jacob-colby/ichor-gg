@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.8
-    win_rate: 0.5471
-    matches: 954
+    pick_rate: 0.81
+    win_rate: 0.5515
+    matches: 1094
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.46
-    win_rate: 0.51
-    matches: 549
+    win_rate: 0.53
+    matches: 621
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,78 +608,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.55
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Kinetic Cuirass
-  - Magi's Cloak
-  - Shell of Rebuke
-  - Freya's Tears
-  - Mantle Of Discord
-  - Amanita Charm
-  flex_slots:
-  - Freya's Tears
-  - Shell of Rebuke
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
-  - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Kinetic Cuirass:
-      total: 0.63
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
-    Magi's Cloak:
-      total: 0.56
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
-    Shell of Rebuke:
-      total: 0.4
-      efficiency: 0.4
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
-    Freya's Tears:
-      total: 0.55
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Mantle Of Discord:
-      total: 0.56
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
-    Amanita Charm:
-      total: 0.74
-      efficiency: 0.68
-      win: 0.5
-      pick: 0.0
-      fit: 0.8
-  swaps:
-  - added: Shell of Rebuke
-    removed: Erosion
-    reason: Conquest community 64% win over 167 matches (vs 54% on this god), taking
-      the model's weakest slot from Erosion
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

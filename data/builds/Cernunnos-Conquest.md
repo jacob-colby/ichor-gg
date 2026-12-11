@@ -5,126 +5,126 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Strife
-  aspect_pick_rate: 0.19
-  aspect_win_rate: 0.6
+  aspect_pick_rate: 0.2
+  aspect_win_rate: 0.58
   slot_order:
   - name: Devourer's Gauntlet
-    pick_rate: 0.79
+    pick_rate: 0.78
     win_rate: 0.55
     alternates:
     - name: Tyrfing
       pick_rate: 0.11
-      win_rate: 0.49
+      win_rate: 0.51
     - name: Avenging Blade
       pick_rate: 0.01
-      win_rate: 0.67
+      win_rate: 0.62
   - name: Dagger of Frenzy
     pick_rate: 0.38
     win_rate: 0.54
     alternates:
     - name: Tyrfing
-      pick_rate: 0.16
-      win_rate: 0.6
+      pick_rate: 0.15
+      win_rate: 0.58
     - name: Odysseus' Bow
       pick_rate: 0.06
-      win_rate: 0.55
-  - name: Dominance
+      win_rate: 0.61
+  - name: The Executioner
     pick_rate: 0.14
-    win_rate: 0.5
+    win_rate: 0.44
     alternates:
-    - name: The Executioner
-      pick_rate: 0.14
-      win_rate: 0.44
+    - name: Dominance
+      pick_rate: 0.13
+      win_rate: 0.51
     - name: Riptalon
       pick_rate: 0.1
       win_rate: 0.71
   - name: Riptalon
     pick_rate: 0.13
-    win_rate: 0.7
+    win_rate: 0.69
     alternates:
     - name: The Executioner
-      pick_rate: 0.12
-      win_rate: 0.4
+      pick_rate: 0.11
+      win_rate: 0.41
     - name: Dominance
       pick_rate: 0.1
-      win_rate: 0.49
+      win_rate: 0.52
   - name: Silverbranch Bow
     pick_rate: 0.1
-    win_rate: 0.58
+    win_rate: 0.56
     alternates:
-    - name: Qin's Blade
-      pick_rate: 0.09
-      win_rate: 0.47
     - name: The Executioner
       pick_rate: 0.09
-      win_rate: 0.6
+      win_rate: 0.61
+    - name: Qin's Blade
+      pick_rate: 0.08
+      win_rate: 0.45
   - name: Manchu Bow
-    pick_rate: 0.08
+    pick_rate: 0.07
     win_rate: 0.62
     alternates:
     - name: Qin's Blade
       pick_rate: 0.05
-      win_rate: 0.65
-    - name: Hunter's Bow
+      win_rate: 0.6
+    - name: Silverbranch Bow
       pick_rate: 0.05
-      win_rate: 0.44
+      win_rate: 0.54
   community_starters:
   - name: Hunter's Cowl
-    pick_rate: 0.32
-    win_rate: 0.6
+    pick_rate: 0.31
+    win_rate: 0.59
   - name: Sharpshooter's Arrow
     pick_rate: 0.23
-    win_rate: 0.56
+    win_rate: 0.58
   - name: Leather Cowl
     pick_rate: 0.17
-    win_rate: 0.47
+    win_rate: 0.49
   community_relics:
   - name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Aegis of Acceleration
     pick_rate: 0.31
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Agility Relic
-    pick_rate: 0.04
-    win_rate: 0.52
+    pick_rate: 0.05
+    win_rate: 0.54
   starter_sightings:
   - name: Hunter's Cowl
-    pick_rate: 0.32
-    win_rate: 0.6
+    pick_rate: 0.31
+    win_rate: 0.59
   - name: Sharpshooter's Arrow
     pick_rate: 0.23
-    win_rate: 0.56
+    win_rate: 0.58
   - name: Leather Cowl
     pick_rate: 0.17
-    win_rate: 0.47
+    win_rate: 0.49
   - name: Gilded Arrow
-    pick_rate: 0.12
+    pick_rate: 0.13
     win_rate: 0.44
   - name: Death's Embrace
-    pick_rate: 0.06
-    win_rate: 0.65
+    pick_rate: 0.07
+    win_rate: 0.66
   - name: Death's Toll
     pick_rate: 0.03
-    win_rate: 0.62
+    win_rate: 0.58
   - name: Bumba's Spear
     pick_rate: 0.02
-    win_rate: 0.38
+    win_rate: 0.3
   - name: Archmage's Gem
-    pick_rate: 0.01
+    pick_rate: 0.009
     win_rate: 0.8
   - name: Bumba's Golden Dagger
-    pick_rate: 0.006
+    pick_rate: 0.005
     win_rate: 0.0
+  - name: Bumba's Hammer
+    pick_rate: 0.005
+    win_rate: 0.67
   - name: Bluestone Brooch
     pick_rate: 0.004
     win_rate: 0.5
   - name: Bluestone Pendant
     pick_rate: 0.004
     win_rate: 0.5
-  - name: Bumba's Hammer
-    pick_rate: 0.004
-    win_rate: 1.0
   - name: Conduit Gem
     pick_rate: 0.004
     win_rate: 0.5
@@ -137,43 +137,43 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Aegis of Acceleration
     pick_rate: 0.31
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Agility Relic
-    pick_rate: 0.04
-    win_rate: 0.52
+    pick_rate: 0.05
+    win_rate: 0.54
   - name: Blink Rune
     pick_rate: 0.03
-    win_rate: 0.53
+    win_rate: 0.56
   - name: Sundering Arc
-    pick_rate: 0.01
+    pick_rate: 0.009
     win_rate: 0.4
   - name: Phantom Shell
-    pick_rate: 0.008
+    pick_rate: 0.007
     win_rate: 0.75
   source_url: https://smitebrain.com/gods/cernunnos/
-  last_verified: '2026-12-10'
-  god_win_rate: 0.5473251028806584
-  god_matches_won: 266
-  god_matches_played: 486
+  last_verified: '2026-12-11'
+  god_win_rate: 0.5509838998211091
+  god_matches_won: 308
+  god_matches_played: 559
   god_division: obsidian
   god_window_start: '2026-12-01'
-  god_window_end: '2026-12-10'
-  god_matches_analyzed: 13207
+  god_window_end: '2026-12-11'
+  god_matches_analyzed: 15542
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.49
-    win_rate: 0.5549
-    matches: 238
+    pick_rate: 0.48
+    win_rate: 0.5546
+    matches: 268
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.58
-    matches: 292
+    win_rate: 0.57
+    matches: 335
     basis: community
 - source: suggested
   archetype: core
@@ -185,8 +185,8 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Soul Gem
   - Jotunn's Revenge
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -210,39 +210,39 @@ builds:
     Heartwood Charm, Gem of Focus, Pendulum Blade, Deathbringer.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.53
+      total: 0.54
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.38
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.51
     Death Metal:
       total: 0.54
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.5
     Riptalon:
       total: 0.55
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.48
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.29
     Soul Gem:
-      total: 0.53
+      total: 0.54
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.55
   community_ordered:
@@ -251,15 +251,15 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.49
-    win_rate: 0.5549
-    matches: 238
+    pick_rate: 0.48
+    win_rate: 0.5546
+    matches: 268
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.58
-    matches: 292
+    win_rate: 0.57
+    matches: 335
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -268,10 +268,10 @@ builds:
   - Transcendence
   - Tyrfing
   - Death Metal
-  - Riptalon
   - Rod of Tahuti
+  - Soul Gem
   flex_slots:
-  - Riptalon
+  - Tyrfing
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -296,44 +296,43 @@ builds:
     Demon Blade, Transcendence, Pendulum Blade, Avatar''s Parashu, Deathbringer.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.44
     Transcendence:
       total: 0.46
       efficiency: 0.5
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.24
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.48
     Death Metal:
-      total: 0.54
+      total: 0.55
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.51
-    Riptalon:
-      total: 0.54
-      efficiency: 0.45
-      win: 0.7
-      pick: 0.22
-      fit: 0.38
     Rod of Tahuti:
       total: 0.59
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.35
+    Soul Gem:
+      total: 0.54
+      efficiency: 0.58
+      win: 0.56
+      pick: 0.0
+      fit: 0.54
   community_ordered:
   - Tyrfing
-  - Riptalon
   starter: *id001
   relic: *id002
 - source: suggested
@@ -371,39 +370,39 @@ builds:
     Gem of Focus, Toxic Blade, Deathbringer, Pendulum Blade.'
   slot_scores:
     Rage:
-      total: 0.47
+      total: 0.48
       efficiency: 0.49
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.36
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.35
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.47
     Death Metal:
       total: 0.54
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.51
     Riptalon:
       total: 0.55
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.47
     Demon Blade:
       total: 0.47
       efficiency: 0.39
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.55
   community_ordered:
@@ -418,11 +417,11 @@ builds:
   - Tyrfing
   - Death Metal
   - Spear of Desolation
-  - Riptalon
   - Rod of Tahuti
+  - Soul Gem
   flex_slots:
-  - Death Metal
   - Spear of Desolation
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -448,63 +447,62 @@ builds:
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.46
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.45
     Death Metal:
       total: 0.53
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.43
     Spear of Desolation:
       total: 0.53
       efficiency: 0.6
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.46
-    Riptalon:
-      total: 0.55
-      efficiency: 0.45
-      win: 0.7
-      pick: 0.22
-      fit: 0.48
     Rod of Tahuti:
-      total: 0.58
+      total: 0.59
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.33
+    Soul Gem:
+      total: 0.55
+      efficiency: 0.58
+      win: 0.56
+      pick: 0.0
+      fit: 0.63
   community_ordered:
   - Tyrfing
-  - Riptalon
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: bruiser
   slot_order:
+  - Genji's Guard
   - Berserker's Shield
   - Kinetic Cuirass
-  - Tyrfing
   - Death Metal
   - Riptalon
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
   - Death Metal
+  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -522,59 +520,58 @@ builds:
     Regrowth Striders, Spear of the Magus, Midgardian Mail, Polynomicon, Tekko-Kagi,
     The Crusher.'
   slot_scores:
+    Genji's Guard:
+      total: 0.52
+      efficiency: 0.71
+      win: 0.56
+      pick: 0.0
+      fit: 0.15
     Berserker's Shield:
-      total: 0.55
+      total: 0.56
       efficiency: 0.72
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.34
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
-      win: 0.55
+      win: 0.56
       pick: 0.0
-      fit: 0.39
-    Tyrfing:
-      total: 0.53
-      efficiency: 0.54
-      win: 0.6
-      pick: 0.22
       fit: 0.39
     Death Metal:
       total: 0.52
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.36
     Riptalon:
-      total: 0.58
+      total: 0.57
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.64
     Amanita Charm:
-      total: 0.57
+      total: 0.58
       efficiency: 0.68
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.59
   community_ordered:
-  - Tyrfing
   - Riptalon
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: anti-tank
   slot_order:
-  - Avenging Blade
   - Jotunn's Revenge
   - Tyrfing
   - Death Metal
+  - Spear of Desolation
   - Riptalon
   - Rod of Tahuti
   flex_slots:
-  - Death Metal
-  - Avenging Blade
+  - Spear of Desolation
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -589,52 +586,52 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: Rod of Tahuti, Jotunn''s Revenge, Soul Gem, Death Metal, Avenging
-    Blade, Spear of Desolation, Gluttonous Grimoire, The Reaper, Obsidian Shard, Tekko-Kagi,
-    Nimble Ring, Spear of the Magus, The Crusher, Heartseeker, Dreamer''s Idol, Bragi''s
-    Harp, Blood-Bound Book, Titan''s Bane, Hydra''s Lament, Doom Orb, Ancient Signet,
-    The World Stone, Polynomicon, Bracer of The Abyss, Lernaean Bow, Chronos'' Pendant,
-    Toxic Blade, Avatar''s Parashu, Pendulum Blade, Rage, The Cosmic Horror, Arondight,
-    Bancroft''s Talon, Golden Blade, Demon Blade, Soul Reaver, Heartwood Charm.'
+    for this god: Rod of Tahuti, Jotunn''s Revenge, Soul Gem, Death Metal, Spear of
+    Desolation, Gluttonous Grimoire, The Reaper, Obsidian Shard, Tekko-Kagi, Avenging
+    Blade, Nimble Ring, Spear of the Magus, The Crusher, Heartseeker, Dreamer''s Idol,
+    Bragi''s Harp, Blood-Bound Book, Titan''s Bane, Hydra''s Lament, Doom Orb, Ancient
+    Signet, The World Stone, Polynomicon, Bracer of The Abyss, Lernaean Bow, Chronos''
+    Pendant, Toxic Blade, Avatar''s Parashu, Pendulum Blade, Rage, The Cosmic Horror,
+    Arondight, Bancroft''s Talon, Golden Blade, Demon Blade, Soul Reaver, Heartwood
+    Charm.'
   slot_scores:
-    Avenging Blade:
-      total: 0.53
-      efficiency: 0.42
-      win: 0.67
-      pick: 0.01
-      fit: 0.53
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.47
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.45
     Death Metal:
       total: 0.53
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.43
+    Spear of Desolation:
+      total: 0.53
+      efficiency: 0.6
+      win: 0.56
+      pick: 0.0
+      fit: 0.46
     Riptalon:
       total: 0.56
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.55
     Rod of Tahuti:
-      total: 0.59
+      total: 0.6
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.39
   community_ordered:
-  - Avenging Blade
   - Tyrfing
   - Riptalon
   starter: *id001
@@ -642,15 +639,15 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
+  - Jotunn's Revenge
   - Tyrfing
   - Death Metal
+  - Nimble Ring
   - Riptalon
-  - Silverbranch Bow
   - Rod of Tahuti
-  - Soul Gem
   flex_slots:
-  - Soul Gem
-  - Silverbranch Bow
+  - Jotunn's Revenge
+  - Nimble Ring
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -673,46 +670,45 @@ builds:
     Rage, Bancroft''s Talon, Arondight, The World Stone, Demon Blade, Soul Reaver,
     Heartwood Charm, Gem of Focus, Avatar''s Parashu.'
   slot_scores:
+    Jotunn's Revenge:
+      total: 0.53
+      efficiency: 0.65
+      win: 0.56
+      pick: 0.0
+      fit: 0.3
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.54
     Death Metal:
       total: 0.53
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.41
+    Nimble Ring:
+      total: 0.51
+      efficiency: 0.57
+      win: 0.56
+      pick: 0.0
+      fit: 0.39
     Riptalon:
       total: 0.56
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.52
-    Silverbranch Bow:
-      total: 0.51
-      efficiency: 0.49
-      win: 0.58
-      pick: 0.22
-      fit: 0.46
     Rod of Tahuti:
-      total: 0.57
+      total: 0.58
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.25
-    Soul Gem:
-      total: 0.53
-      efficiency: 0.58
-      win: 0.55
-      pick: 0.0
-      fit: 0.49
   community_ordered:
   - Tyrfing
   - Riptalon
-  - Silverbranch Bow
   starter: *id001
   relic: *id002
 - source: suggested
@@ -725,8 +721,8 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Tyrfing
   - Death Metal
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -753,37 +749,37 @@ builds:
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.49
     Tyrfing:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.41
     Death Metal:
       total: 0.52
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.35
     Spear of Desolation:
-      total: 0.53
+      total: 0.54
       efficiency: 0.6
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.49
     Rod of Tahuti:
-      total: 0.56
+      total: 0.57
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.21
     Soul Gem:
-      total: 0.55
+      total: 0.56
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.66
   community_ordered:
@@ -825,39 +821,39 @@ builds:
     Reaver, Heartwood Charm, Gem of Focus, Pendulum Blade, Deathbringer.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.53
+      total: 0.54
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.38
     Death Metal:
       total: 0.54
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.5
     Nimble Ring:
       total: 0.51
       efficiency: 0.57
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.42
     Spear of Desolation:
-      total: 0.51
+      total: 0.52
       efficiency: 0.6
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.37
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.29
     Soul Gem:
-      total: 0.53
+      total: 0.54
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.55
   starter: *id001
@@ -898,39 +894,39 @@ builds:
     Deathbringer.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.53
+      total: 0.54
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.38
     Death Metal:
       total: 0.54
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.5
     Spear of Desolation:
-      total: 0.51
+      total: 0.52
       efficiency: 0.6
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.37
     Riptalon:
       total: 0.55
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.48
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.29
     Soul Gem:
-      total: 0.53
+      total: 0.54
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.55
   community_ordered:
@@ -938,7 +934,7 @@ builds:
   swaps:
   - added: Riptalon
     removed: Nimble Ring
-    reason: community 70% win over 63 matches (vs 55% on this god), taking the model's
+    reason: community 69% win over 73 matches (vs 55% on this god), taking the model's
       weakest slot from Nimble Ring
   starter: *id001
   relic: *id002
@@ -952,8 +948,8 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Tyrfing
   - Jotunn's Revenge
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -969,8 +965,8 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Rod of Tahuti, Soul Gem, The Reaper, Gluttonous Grimoire, Death Metal,
-    Jotunn''s Revenge, Blood-Bound Book, Avenging Blade, Spear of Desolation, Nimble
-    Ring, Bancroft''s Talon, Ethereal Staff, Runeforged Hammer, Obsidian Shard, Hydra''s
+    Jotunn''s Revenge, Blood-Bound Book, Spear of Desolation, Nimble Ring, Bancroft''s
+    Talon, Ethereal Staff, Avenging Blade, Runeforged Hammer, Obsidian Shard, Hydra''s
     Lament, Bragi''s Harp, Yogi''s Necklace, Golden Blade, Ancient Signet, Spear of
     the Magus, The Crusher, Tekko-Kagi, Bloodforge, Heartseeker, Polynomicon, Chronos''
     Pendant, Dreamer''s Idol, Chandra''s Grace, Titan''s Bane, Jade Scepter, Toxic
@@ -980,37 +976,37 @@ builds:
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.36
     Tyrfing:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.41
     Death Metal:
-      total: 0.53
+      total: 0.54
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.47
     Riptalon:
       total: 0.57
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.62
     Rod of Tahuti:
-      total: 0.57
+      total: 0.58
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.27
     Soul Gem:
       total: 0.57
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.77
   community_ordered:
@@ -1057,37 +1053,37 @@ builds:
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.42
     Transcendence:
       total: 0.46
       efficiency: 0.5
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.23
     Tyrfing:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.4
     Death Metal:
       total: 0.54
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.49
     Rod of Tahuti:
-      total: 0.58
+      total: 0.59
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.33
     Soul Gem:
-      total: 0.56
+      total: 0.57
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.75
   community_ordered:
@@ -1133,37 +1129,37 @@ builds:
     Rage:
       total: 0.47
       efficiency: 0.49
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.31
     Jotunn's Revenge:
-      total: 0.52
+      total: 0.53
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.31
     Tyrfing:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.42
     Death Metal:
-      total: 0.53
+      total: 0.54
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.44
     Riptalon:
       total: 0.58
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.65
     Demon Blade:
       total: 0.46
       efficiency: 0.39
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.48
   community_ordered:
@@ -1207,39 +1203,39 @@ builds:
     Jade Scepter, Bracer of The Abyss, Pendulum Blade, Lernaean Bow, Heartwood Charm.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.44
     Tyrfing:
-      total: 0.52
+      total: 0.51
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.37
     Death Metal:
       total: 0.53
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.41
     Spear of Desolation:
-      total: 0.52
+      total: 0.53
       efficiency: 0.6
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.44
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.31
     Soul Gem:
       total: 0.58
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.84
   community_ordered:
@@ -1250,22 +1246,22 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
+  - Genji's Guard
   - Berserker's Shield
   - Kinetic Cuirass
-  - Tyrfing
   - Death Metal
   - Riptalon
   - Amanita Charm
   flex_slots:
-  - Tyrfing
   - Death Metal
+  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -1283,44 +1279,43 @@ builds:
     Spear of the Magus, Bragi''s Harp, Midgardian Mail, The Crusher, Polynomicon,
     Erosion.'
   slot_scores:
+    Genji's Guard:
+      total: 0.52
+      efficiency: 0.71
+      win: 0.56
+      pick: 0.0
+      fit: 0.15
     Berserker's Shield:
-      total: 0.54
+      total: 0.55
       efficiency: 0.72
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.29
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.39
-    Tyrfing:
-      total: 0.52
-      efficiency: 0.54
-      win: 0.6
-      pick: 0.22
-      fit: 0.34
     Death Metal:
       total: 0.52
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.36
     Riptalon:
-      total: 0.58
+      total: 0.57
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.62
     Amanita Charm:
-      total: 0.57
+      total: 0.58
       efficiency: 0.68
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.59
   community_ordered:
-  - Tyrfing
   - Riptalon
   starter: *id001
   relic: *id002
@@ -1332,8 +1327,8 @@ builds:
   - Jotunn's Revenge
   - Death Metal
   - Spear of Desolation
-  - Riptalon
   - Rod of Tahuti
+  - Soul Gem
   flex_slots:
   - Death Metal
   - Spear of Desolation
@@ -1351,69 +1346,68 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: Rod of Tahuti, Soul Gem, Avenging Blade, The Reaper, Gluttonous
-    Grimoire, Jotunn''s Revenge, Death Metal, Blood-Bound Book, Spear of Desolation,
-    Obsidian Shard, Spear of the Magus, The Crusher, Nimble Ring, Bancroft''s Talon,
-    Heartseeker, Dreamer''s Idol, Tekko-Kagi, Ethereal Staff, Runeforged Hammer, Titan''s
-    Bane, Yogi''s Necklace, Hydra''s Lament, Doom Orb, Toxic Blade, Ancient Signet,
-    Bragi''s Harp, Golden Blade, The World Stone, Polynomicon, Bloodforge, Chronos''
-    Pendant, Chandra''s Grace, Jade Scepter, Avatar''s Parashu, Bracer of The Abyss,
-    Pendulum Blade, Lernaean Bow.'
+    for this god: Rod of Tahuti, Soul Gem, The Reaper, Gluttonous Grimoire, Jotunn''s
+    Revenge, Avenging Blade, Death Metal, Blood-Bound Book, Spear of Desolation, Obsidian
+    Shard, Spear of the Magus, The Crusher, Nimble Ring, Bancroft''s Talon, Heartseeker,
+    Dreamer''s Idol, Tekko-Kagi, Ethereal Staff, Runeforged Hammer, Titan''s Bane,
+    Yogi''s Necklace, Hydra''s Lament, Doom Orb, Toxic Blade, Ancient Signet, Bragi''s
+    Harp, Golden Blade, The World Stone, Polynomicon, Bloodforge, Chronos'' Pendant,
+    Chandra''s Grace, Jade Scepter, Avatar''s Parashu, Bracer of The Abyss, Pendulum
+    Blade, Lernaean Bow.'
   slot_scores:
     Avenging Blade:
-      total: 0.56
+      total: 0.54
       efficiency: 0.48
-      win: 0.67
+      win: 0.62
       pick: 0.01
       fit: 0.6
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.44
     Death Metal:
       total: 0.53
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.41
     Spear of Desolation:
-      total: 0.52
+      total: 0.53
       efficiency: 0.6
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.44
-    Riptalon:
-      total: 0.59
-      efficiency: 0.45
-      win: 0.7
-      pick: 0.22
-      fit: 0.7
     Rod of Tahuti:
       total: 0.59
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.37
+    Soul Gem:
+      total: 0.58
+      efficiency: 0.58
+      win: 0.56
+      pick: 0.0
+      fit: 0.84
   community_ordered:
   - Avenging Blade
-  - Riptalon
   starter: *id001
   relic: *id002
   aspect: Aspect of Strife
 - source: suggested
   archetype: attack-speed
   slot_order:
+  - Jotunn's Revenge
   - Tyrfing
   - Death Metal
+  - Nimble Ring
   - Riptalon
-  - Silverbranch Bow
   - Rod of Tahuti
-  - Soul Gem
   flex_slots:
-  - Death Metal
-  - Silverbranch Bow
+  - Jotunn's Revenge
+  - Nimble Ring
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -1437,46 +1431,45 @@ builds:
     Shield, Heartseeker, Jade Scepter, Bloodforge, Titan''s Bane, Doom Orb, Amanita
     Charm, Rage.'
   slot_scores:
+    Jotunn's Revenge:
+      total: 0.52
+      efficiency: 0.65
+      win: 0.56
+      pick: 0.0
+      fit: 0.28
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.51
     Death Metal:
-      total: 0.52
+      total: 0.53
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.38
+    Nimble Ring:
+      total: 0.51
+      efficiency: 0.57
+      win: 0.56
+      pick: 0.0
+      fit: 0.36
     Riptalon:
       total: 0.58
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.69
-    Silverbranch Bow:
-      total: 0.51
-      efficiency: 0.49
-      win: 0.58
-      pick: 0.22
-      fit: 0.42
     Rod of Tahuti:
       total: 0.57
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.23
-    Soul Gem:
-      total: 0.55
-      efficiency: 0.58
-      win: 0.55
-      pick: 0.0
-      fit: 0.66
   community_ordered:
   - Tyrfing
   - Riptalon
-  - Silverbranch Bow
   starter: *id001
   relic: *id002
   aspect: Aspect of Strife
@@ -1484,14 +1477,14 @@ builds:
   archetype: cooldown
   slot_order:
   - Jotunn's Revenge
-  - Tyrfing
+  - Hydra's Lament
   - Death Metal
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Tyrfing
   - Death Metal
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -1519,41 +1512,39 @@ builds:
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.46
-    Tyrfing:
-      total: 0.52
-      efficiency: 0.54
-      win: 0.6
-      pick: 0.22
-      fit: 0.33
-    Death Metal:
+    Hydra's Lament:
       total: 0.51
+      efficiency: 0.55
+      win: 0.56
+      pick: 0.0
+      fit: 0.44
+    Death Metal:
+      total: 0.52
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.33
     Spear of Desolation:
       total: 0.53
       efficiency: 0.6
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.46
     Rod of Tahuti:
-      total: 0.56
+      total: 0.57
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.2
     Soul Gem:
-      total: 0.58
+      total: 0.59
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.87
-  community_ordered:
-  - Tyrfing
   starter: *id001
   relic: *id002
   aspect: Aspect of Strife
@@ -1595,37 +1586,37 @@ builds:
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.36
     Death Metal:
-      total: 0.53
+      total: 0.54
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.47
     The Reaper:
       total: 0.54
       efficiency: 0.57
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.6
     Spear of Desolation:
-      total: 0.51
+      total: 0.52
       efficiency: 0.6
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.35
     Rod of Tahuti:
-      total: 0.57
+      total: 0.58
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.27
     Soul Gem:
       total: 0.57
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.77
   starter: *id001
@@ -1669,37 +1660,37 @@ builds:
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.65
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.36
     Tyrfing:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
-      win: 0.6
-      pick: 0.22
+      win: 0.58
+      pick: 0.2
       fit: 0.41
     Death Metal:
-      total: 0.53
+      total: 0.54
       efficiency: 0.62
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.47
     Riptalon:
       total: 0.57
       efficiency: 0.45
-      win: 0.7
+      win: 0.69
       pick: 0.22
       fit: 0.62
     Rod of Tahuti:
-      total: 0.57
+      total: 0.58
       efficiency: 0.82
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.27
     Soul Gem:
       total: 0.57
       efficiency: 0.58
-      win: 0.55
+      win: 0.56
       pick: 0.0
       fit: 0.77
   community_ordered:
@@ -1708,16 +1699,14 @@ builds:
   swaps:
   - added: Riptalon
     removed: Spear of Desolation
-    reason: community 70% win over 63 matches (vs 55% on this god), taking the model's
+    reason: community 69% win over 73 matches (vs 55% on this god), taking the model's
       weakest slot from Spear of Desolation
   starter: *id001
   relic: *id002
   aspect: Aspect of Strife
 community_aspects:
   source: SmiteBrain per-match feed, obsidian+ (data/Analysis/aspect_matches)
-  complete_from: '2026-09-24'
-  partial_windows:
-    ob44: '2026-09-24'
+  complete_from: '2026-11-03'
   minimum_matches: 30
   window_rule: the newest patch window; else the last closed one; else the newest
     windows pooled, reaching back one closed window at a time, until they hold minimum_matches
@@ -1733,15 +1722,15 @@ community_aspects:
     patches: OB49
     window_rule: newest
     window_start: '2026-12-01'
-    window_end: '2026-12-10'
+    window_end: '2026-12-11'
     matches: 79
     wins: 48
     win_share: 0.61
     aggregate:
-      aspect_matches: 94
-      aspect_win_rate: 0.596
-      no_aspect_matches: 392
-      no_aspect_win_rate: 0.536
+      aspect_matches: 110
+      aspect_win_rate: 0.582
+      no_aspect_matches: 449
+      no_aspect_win_rate: 0.543
     roles:
     - role: Jungle
       matches: 58
@@ -1804,7 +1793,4 @@ community_aspects:
       ob49: 79
       ob48: 187
       ob47: 133
-      ob46: 515
-      ob45: 671
-      ob44: 741
 ---

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.54
-    win_rate: 0.4933
-    matches: 276
+    pick_rate: 0.53
+    win_rate: 0.4979
+    matches: 317
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.54
-    win_rate: 0.49
-    matches: 276
+    pick_rate: 0.53
+    win_rate: 0.5
+    matches: 317
     basis: community
     borrowed_from: Conquest
 - source: suggested

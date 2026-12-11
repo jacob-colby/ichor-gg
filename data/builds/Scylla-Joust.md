@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.87
-    win_rate: 0.497
-    matches: 917
+    pick_rate: 0.86
+    win_rate: 0.4944
+    matches: 1044
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.54
-    win_rate: 0.52
-    matches: 569
+    pick_rate: 0.56
+    win_rate: 0.51
+    matches: 680
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,82 +542,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Book of Thoth
-  - Polynomicon
-  - Spear of Desolation
-  - Obsidian Shard
-  - Rod of Tahuti
-  - Soul Gem
-  flex_slots:
-  - Polynomicon
-  - Book of Thoth
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
-  - vs_tag: magic_heavy
-    swap: Sphere of Negation — magical protection
-    swap_item: Sphere of Negation
-  - vs_tag: physical_heavy
-    swap: Helm of Radiance — physical protection
-    swap_item: Helm of Radiance
-  - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Book of Thoth:
-      total: 0.45
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.42
-    Polynomicon:
-      total: 0.54
-      efficiency: 0.56
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
-    Spear of Desolation:
-      total: 0.8
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 1.0
-    Obsidian Shard:
-      total: 0.71
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.89
-    Rod of Tahuti:
-      total: 0.8
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.79
-    Soul Gem:
-      total: 0.77
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 1.0
-  swaps:
-  - added: Polynomicon
-    removed: Doom Orb
-    reason: Conquest community 66% win over 63 matches (vs 51% on this god), taking
-      the model's weakest slot from Doom Orb
-  - added: Book of Thoth
-    removed: Spear of the Magus
-    reason: Conquest community 59% win over 169 matches (vs 51% on this god), taking
-      the model's weakest slot from Spear of the Magus
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
