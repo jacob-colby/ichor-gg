@@ -5,41 +5,41 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Thunderstruck
-  aspect_pick_rate: 0.25
+  aspect_pick_rate: 0.24
   aspect_win_rate: 0.52
   slot_order:
   - name: Jotunn's Revenge
-    pick_rate: 0.5
-    win_rate: 0.54
+    pick_rate: 0.51
+    win_rate: 0.53
     alternates:
     - name: Eye of Erebus
       pick_rate: 0.11
       win_rate: 0.53
     - name: Shifter's Shield
-      pick_rate: 0.1
-      win_rate: 0.51
+      pick_rate: 0.09
+      win_rate: 0.5
   - name: Hydra's Lament
     pick_rate: 0.26
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.1
       win_rate: 0.57
     - name: Shifter's Shield
       pick_rate: 0.09
-      win_rate: 0.52
+      win_rate: 0.54
   - name: Barbed Carver
     pick_rate: 0.12
     win_rate: 0.5
     alternates:
     - name: The Crusher
-      pick_rate: 0.11
+      pick_rate: 0.12
       win_rate: 0.57
     - name: Heartseeker
       pick_rate: 0.1
-      win_rate: 0.5
+      win_rate: 0.48
   - name: Heartseeker
-    pick_rate: 0.29
+    pick_rate: 0.3
     win_rate: 0.55
     alternates:
     - name: Freya's Tears
@@ -47,7 +47,7 @@ builds:
       win_rate: 0.48
     - name: The Crusher
       pick_rate: 0.07
-      win_rate: 0.55
+      win_rate: 0.56
   - name: Titan's Bane
     pick_rate: 0.08
     win_rate: 0.56
@@ -60,138 +60,138 @@ builds:
       win_rate: 0.65
   - name: Skeggox
     pick_rate: 0.05
-    win_rate: 0.61
+    win_rate: 0.56
     alternates:
     - name: Titan's Bane
       pick_rate: 0.04
-      win_rate: 0.68
+      win_rate: 0.69
     - name: Lucerne Hammer
       pick_rate: 0.03
-      win_rate: 0.56
+      win_rate: 0.55
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.36
-    win_rate: 0.62
+    win_rate: 0.61
   - name: Bluestone Brooch
     pick_rate: 0.22
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Bumba's Cudgel
     pick_rate: 0.21
-    win_rate: 0.4
+    win_rate: 0.41
   community_relics:
   - name: Purification Beads
     pick_rate: 0.51
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.29
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.11
-    win_rate: 0.49
+    win_rate: 0.5
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.36
-    win_rate: 0.62
+    win_rate: 0.61
   - name: Bluestone Brooch
     pick_rate: 0.22
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Bumba's Cudgel
     pick_rate: 0.21
-    win_rate: 0.4
+    win_rate: 0.41
   - name: Bluestone Pendant
     pick_rate: 0.12
-    win_rate: 0.43
+    win_rate: 0.44
   - name: Archmage's Gem
     pick_rate: 0.02
     win_rate: 0.67
   - name: Hunter's Cowl
     pick_rate: 0.02
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Leather Cowl
     pick_rate: 0.01
-    win_rate: 0.36
+    win_rate: 0.35
   - name: Sundering Axe
     pick_rate: 0.01
-    win_rate: 0.52
+    win_rate: 0.48
   - name: Warrior's Axe
-    pick_rate: 0.009
-    win_rate: 0.38
+    pick_rate: 0.01
+    win_rate: 0.33
   - name: Conduit Gem
-    pick_rate: 0.007
-    win_rate: 0.58
+    pick_rate: 0.008
+    win_rate: 0.5
+  - name: Pendulum of the Ages
+    pick_rate: 0.005
+    win_rate: 0.6
   - name: Bumba's Spear
     pick_rate: 0.004
-    win_rate: 0.71
-  - name: Pendulum of the Ages
-    pick_rate: 0.004
-    win_rate: 0.43
+    win_rate: 0.75
   - name: Bumba's Golden Dagger
     pick_rate: 0.003
-    win_rate: 0.0
-  - name: War Flag
-    pick_rate: 0.002
-    win_rate: 0.67
-  - name: Death's Embrace
-    pick_rate: 0.001
     win_rate: 0.0
   - name: Gilded Arrow
     pick_rate: 0.001
     win_rate: 0.0
-  - name: Heroism
-    pick_rate: 0.001
-    win_rate: 1.0
   - name: Sands Of Time
     pick_rate: 0.001
-    win_rate: 1.0
-  - name: Selflessness
-    pick_rate: 0.001
-    win_rate: 0.0
-  - name: Vampiric Shroud
-    pick_rate: 0.001
-    win_rate: 0.0
+    win_rate: 0.5
   - name: War Banner
     pick_rate: 0.001
     win_rate: 0.5
+  - name: War Flag
+    pick_rate: 0.001
+    win_rate: 0.67
+  - name: Death's Embrace
+    pick_rate: 0.0
+    win_rate: 0.0
+  - name: Heroism
+    pick_rate: 0.0
+    win_rate: 1.0
+  - name: Selflessness
+    pick_rate: 0.0
+    win_rate: 0.0
+  - name: Vampiric Shroud
+    pick_rate: 0.0
+    win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.51
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.29
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.11
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Phantom Shell
     pick_rate: 0.05
-    win_rate: 0.45
-  - name: Blink Rune
-    pick_rate: 0.03
-    win_rate: 0.44
+    win_rate: 0.46
   - name: Agility Relic
-    pick_rate: 0.01
-    win_rate: 0.5
+    pick_rate: 0.02
+    win_rate: 0.52
+  - name: Blink Rune
+    pick_rate: 0.02
+    win_rate: 0.47
   source_url: https://smitebrain.com/gods/thor/
-  last_verified: '2026-12-10'
-  god_win_rate: 0.5277310924369748
-  god_matches_won: 942
-  god_matches_played: 1785
+  last_verified: '2026-12-11'
+  god_win_rate: 0.5258536585365854
+  god_matches_won: 1078
+  god_matches_played: 2050
   god_division: obsidian
   god_window_start: '2026-12-01'
-  god_window_end: '2026-12-10'
-  god_matches_analyzed: 13207
+  god_window_end: '2026-12-11'
+  god_matches_analyzed: 15542
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.57
-    win_rate: 0.5389
-    matches: 1017
+    win_rate: 0.5363
+    matches: 1168
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.51
     win_rate: 0.54
-    matches: 910
+    matches: 1046
     basis: community
 - source: suggested
   archetype: core
@@ -222,15 +222,15 @@ builds:
     this god: Amanita Charm, Kinetic Cuirass, The Reaper, Shield Splitter, Berserker''s
     Shield, Runeforged Hammer, Genji''s Guard, Oni Hunter''s Garb, Shield of the Phoenix,
     Draconic Scale, Avenging Blade, Breastplate of Valor, Tyrfing, Erosion, Eye of
-    Providence, Midgardian Mail, Wyrmskin Hide, Golden Blade, Leviathan''s Hide, Phoenix
-    Feather, Hide of the Nemean Lion, Arondight, Freya''s Tears, Sanguine Lash, Shifter''s
-    Shield.'
+    Providence, Shifter''s Shield, Midgardian Mail, Wyrmskin Hide, Golden Blade, Leviathan''s
+    Hide, Phoenix Feather, Hide of the Nemean Lion, Arondight, Freya''s Tears, Sanguine
+    Lash.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
-      win: 0.54
-      pick: 0.5
+      win: 0.53
+      pick: 0.51
       fit: 0.49
     Kinetic Cuirass:
       total: 0.53
@@ -239,16 +239,16 @@ builds:
       pick: 0.0
       fit: 0.49
     The Crusher:
-      total: 0.52
+      total: 0.53
       efficiency: 0.51
       win: 0.57
-      pick: 0.17
+      pick: 0.19
       fit: 0.55
     Heartseeker:
       total: 0.53
       efficiency: 0.45
       win: 0.55
-      pick: 0.48
+      pick: 0.5
       fit: 0.65
     Avatar's Parashu:
       total: 0.53
@@ -271,14 +271,14 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.57
-    win_rate: 0.5389
-    matches: 1017
+    win_rate: 0.5363
+    matches: 1168
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.51
     win_rate: 0.54
-    matches: 910
+    matches: 1046
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -290,7 +290,7 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Heartseeker
+  - Hydra's Lament
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -322,8 +322,8 @@ builds:
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
-      win: 0.54
-      pick: 0.5
+      win: 0.53
+      pick: 0.51
       fit: 0.49
     Transcendence:
       total: 0.46
@@ -334,14 +334,14 @@ builds:
     Hydra's Lament:
       total: 0.52
       efficiency: 0.55
-      win: 0.54
+      win: 0.53
       pick: 0.35
       fit: 0.47
     Heartseeker:
       total: 0.52
       efficiency: 0.45
       win: 0.55
-      pick: 0.48
+      pick: 0.5
       fit: 0.59
     Amanita Charm:
       total: 0.52
@@ -395,10 +395,10 @@ builds:
       pick: 0.0
       fit: 0.22
     Jotunn's Revenge:
-      total: 0.58
+      total: 0.57
       efficiency: 0.65
-      win: 0.54
-      pick: 0.5
+      win: 0.53
+      pick: 0.51
       fit: 0.52
     Transcendence:
       total: 0.44
@@ -410,7 +410,7 @@ builds:
       total: 0.52
       efficiency: 0.45
       win: 0.55
-      pick: 0.48
+      pick: 0.5
       fit: 0.57
     Avatar's Parashu:
       total: 0.52
@@ -459,8 +459,8 @@ builds:
     this god: Amanita Charm, The Reaper, Kinetic Cuirass, Shield of the Phoenix, Phoenix
     Feather, Berserker''s Shield, Shield Splitter, Genji''s Guard, Yogi''s Necklace,
     Runeforged Hammer, Draconic Scale, Oni Hunter''s Garb, Erosion, Bloodforge, Eye
-    of Providence, Chandra''s Grace, Breastplate of Valor, Midgardian Mail, Shifter''s
-    Shield, Leviathan''s Hide, Avenging Blade, Hide of the Nemean Lion, Wyrmskin Hide,
+    of Providence, Shifter''s Shield, Chandra''s Grace, Breastplate of Valor, Midgardian
+    Mail, Leviathan''s Hide, Avenging Blade, Hide of the Nemean Lion, Wyrmskin Hide,
     Freya''s Tears, Regrowth Striders.'
   slot_scores:
     Berserker's Shield:
@@ -470,10 +470,10 @@ builds:
       pick: 0.0
       fit: 0.34
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.55
       efficiency: 0.65
-      win: 0.54
-      pick: 0.5
+      win: 0.53
+      pick: 0.51
       fit: 0.4
     Kinetic Cuirass:
       total: 0.55
@@ -537,10 +537,10 @@ builds:
     Tears.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.59
+      total: 0.58
       efficiency: 0.65
-      win: 0.54
-      pick: 0.5
+      win: 0.53
+      pick: 0.51
       fit: 0.6
     The Reaper:
       total: 0.54
@@ -552,13 +552,13 @@ builds:
       total: 0.54
       efficiency: 0.51
       win: 0.57
-      pick: 0.17
+      pick: 0.19
       fit: 0.67
     Heartseeker:
-      total: 0.54
+      total: 0.55
       efficiency: 0.45
       win: 0.55
-      pick: 0.48
+      pick: 0.5
       fit: 0.77
     Titan's Bane:
       total: 0.53
@@ -619,10 +619,10 @@ builds:
       pick: 0.0
       fit: 0.62
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.53
       efficiency: 0.65
-      win: 0.54
-      pick: 0.5
+      win: 0.53
+      pick: 0.51
       fit: 0.27
     Berserker's Shield:
       total: 0.56
@@ -692,10 +692,10 @@ builds:
       pick: 0.0
       fit: 0.4
     Jotunn's Revenge:
-      total: 0.58
+      total: 0.57
       efficiency: 0.65
-      win: 0.54
-      pick: 0.5
+      win: 0.53
+      pick: 0.51
       fit: 0.55
     Breastplate of Valor:
       total: 0.53
@@ -706,7 +706,7 @@ builds:
     Hydra's Lament:
       total: 0.53
       efficiency: 0.55
-      win: 0.54
+      win: 0.53
       pick: 0.35
       fit: 0.52
     Kinetic Cuirass:
@@ -768,8 +768,8 @@ builds:
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
-      win: 0.54
-      pick: 0.5
+      win: 0.53
+      pick: 0.51
       fit: 0.49
     Kinetic Cuirass:
       total: 0.53
@@ -801,9 +801,7 @@ builds:
   relic: *id002
 community_aspects:
   source: SmiteBrain per-match feed, obsidian+ (data/Analysis/aspect_matches)
-  complete_from: '2026-09-24'
-  partial_windows:
-    ob44: '2026-09-24'
+  complete_from: '2026-11-03'
   minimum_matches: 30
   window_rule: the newest patch window; else the last closed one; else the newest
     windows pooled, reaching back one closed window at a time, until they hold minimum_matches
@@ -819,15 +817,15 @@ community_aspects:
     patches: OB49
     window_rule: newest
     window_start: '2026-12-01'
-    window_end: '2026-12-10'
+    window_end: '2026-12-11'
     matches: 386
     wins: 200
     win_share: 0.52
     aggregate:
-      aspect_matches: 439
+      aspect_matches: 493
       aspect_win_rate: 0.519
-      no_aspect_matches: 1346
-      no_aspect_win_rate: 0.53
+      no_aspect_matches: 1557
+      no_aspect_win_rate: 0.528
     roles:
     - role: Solo
       matches: 295
@@ -905,7 +903,4 @@ community_aspects:
       ob49: 386
       ob48: 661
       ob47: 445
-      ob46: 654
-      ob45: 1004
-      ob44: 714
 ---

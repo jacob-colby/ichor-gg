@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.49
-    win_rate: 0.5667
-    matches: 552
+    pick_rate: 0.51
+    win_rate: 0.5743
+    matches: 664
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.66
-    win_rate: 0.53
-    matches: 744
+    win_rate: 0.54
+    matches: 859
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -614,13 +614,13 @@ builds:
   archetype: hybrid
   slot_order:
   - Toxic Blade
-  - Tyrfing
   - Dagger of Frenzy
-  - Death Metal
-  - Riptalon
+  - Devourer's Gauntlet
+  - Silverbranch Bow
+  - Demon Blade
   - Soul Gem
   flex_slots:
-  - Death Metal
+  - Devourer's Gauntlet
   - Dagger of Frenzy
   situational_swaps:
   - vs_tag: heavy_cc
@@ -644,30 +644,30 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.66
-    Tyrfing:
-      total: 0.54
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
     Dagger of Frenzy:
       total: 0.36
       efficiency: 0.42
       win: 0.5
       pick: 0.0
       fit: 0.3
-    Death Metal:
-      total: 0.53
-      efficiency: 0.62
+    Devourer's Gauntlet:
+      total: 0.44
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
-      fit: 0.43
-    Riptalon:
-      total: 0.61
-      efficiency: 0.45
+      fit: 0.49
+    Silverbranch Bow:
+      total: 0.46
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
-      fit: 0.78
+      fit: 0.44
+    Demon Blade:
+      total: 0.51
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.62
     Soul Gem:
       total: 0.67
       efficiency: 0.58
@@ -677,8 +677,16 @@ builds:
   swaps:
   - added: Dagger of Frenzy
     removed: Jotunn's Revenge
-    reason: Conquest community 59% win over 383 matches (vs 54% on this god), taking
+    reason: Conquest community 61% win over 468 matches (vs 55% on this god), taking
       the model's weakest slot from Jotunn's Revenge
+  - added: Devourer's Gauntlet
+    removed: Death Metal
+    reason: Conquest community 59% win over 664 matches (vs 55% on this god), taking
+      the model's weakest slot from Death Metal
+  - added: Silverbranch Bow
+    removed: Tyrfing
+    reason: Conquest community 61% win over 260 matches (vs 55% on this god), taking
+      the model's weakest slot from Tyrfing
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

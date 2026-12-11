@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.49
-    win_rate: 0.5667
-    matches: 552
+    pick_rate: 0.51
+    win_rate: 0.5743
+    matches: 664
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.66
-    win_rate: 0.53
-    matches: 744
+    win_rate: 0.54
+    matches: 859
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -613,14 +613,14 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
-  - Lernaean Bow
   - Toxic Blade
   - Tyrfing
   - Dagger of Frenzy
   - Riptalon
+  - Silverbranch Bow
   - Soul Gem
   flex_slots:
-  - Lernaean Bow
+  - Silverbranch Bow
   - Dagger of Frenzy
   situational_swaps:
   - vs_tag: heavy_cc
@@ -638,12 +638,6 @@ builds:
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
-    Lernaean Bow:
-      total: 0.53
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
     Toxic Blade:
       total: 0.55
       efficiency: 0.44
@@ -668,6 +662,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.78
+    Silverbranch Bow:
+      total: 0.46
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.44
     Soul Gem:
       total: 0.66
       efficiency: 0.58
@@ -677,8 +677,12 @@ builds:
   swaps:
   - added: Dagger of Frenzy
     removed: Jotunn's Revenge
-    reason: Conquest community 59% win over 383 matches (vs 54% on this god), taking
+    reason: Conquest community 61% win over 468 matches (vs 55% on this god), taking
       the model's weakest slot from Jotunn's Revenge
+  - added: Silverbranch Bow
+    removed: Lernaean Bow
+    reason: Conquest community 61% win over 260 matches (vs 55% on this god), taking
+      the model's weakest slot from Lernaean Bow
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

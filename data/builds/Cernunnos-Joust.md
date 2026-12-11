@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.49
-    win_rate: 0.5549
-    matches: 238
+    pick_rate: 0.48
+    win_rate: 0.5546
+    matches: 268
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.58
-    matches: 292
+    win_rate: 0.57
+    matches: 335
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,7 +677,7 @@ builds:
   swaps:
   - added: Riptalon
     removed: Toxic Blade
-    reason: Conquest community 70% win over 63 matches (vs 55% on this god), taking
+    reason: Conquest community 69% win over 73 matches (vs 55% on this god), taking
       the model's weakest slot from Toxic Blade
   borrowed_from: Conquest
   starter: *id001
@@ -1352,7 +1352,7 @@ builds:
   swaps:
   - added: Riptalon
     removed: Jotunn's Revenge
-    reason: Conquest community 70% win over 63 matches (vs 55% on this god), taking
+    reason: Conquest community 69% win over 73 matches (vs 55% on this god), taking
       the model's weakest slot from Jotunn's Revenge
   borrowed_from: Conquest
   starter: *id001

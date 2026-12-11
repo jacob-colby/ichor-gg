@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.54
-    win_rate: 0.5522
-    matches: 739
+    win_rate: 0.5557
+    matches: 854
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.48
-    win_rate: 0.49
-    matches: 657
+    pick_rate: 0.49
+    win_rate: 0.51
+    matches: 775
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,78 +542,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.65
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Stone of Binding
-  - Kinetic Cuirass
-  - Freya's Tears
-  - Draconic Scale
-  - Amanita Charm
-  - Erosion
-  flex_slots:
-  - Draconic Scale
-  - Stone of Binding
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
-  - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Stone of Binding:
-      total: 0.51
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.53
-    Kinetic Cuirass:
-      total: 0.67
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.72
-    Freya's Tears:
-      total: 0.58
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
-    Draconic Scale:
-      total: 0.58
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.62
-    Amanita Charm:
-      total: 0.79
-      efficiency: 0.68
-      win: 0.5
-      pick: 0.0
-      fit: 0.9
-    Erosion:
-      total: 0.58
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
-  swaps:
-  - added: Stone of Binding
-    removed: Shifter's Shield
-    reason: Conquest community 66% win over 55 matches (vs 51% on this god), taking
-      the model's weakest slot from Shifter's Shield
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.4
-    win_rate: 0.5275
-    matches: 200
+    pick_rate: 0.39
+    win_rate: 0.5392
+    matches: 220
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.46
     win_rate: 0.52
-    matches: 230
+    matches: 259
     basis: community
     borrowed_from: Conquest
 - source: suggested

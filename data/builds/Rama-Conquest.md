@@ -6,48 +6,48 @@ builds:
 - source: community
   aspect: Aspect of Precision
   aspect_pick_rate: 0.02
-  aspect_win_rate: 0.18
+  aspect_win_rate: 0.31
   slot_order:
   - name: Devourer's Gauntlet
     pick_rate: 0.8
-    win_rate: 0.56
+    win_rate: 0.58
     alternates:
     - name: Tyrfing
       pick_rate: 0.15
-      win_rate: 0.56
-    - name: Axe
+      win_rate: 0.55
+    - name: Transcendence
       pick_rate: 0.01
-      win_rate: 0.29
+      win_rate: 0.56
   - name: Dagger of Frenzy
-    pick_rate: 0.51
-    win_rate: 0.57
+    pick_rate: 0.52
+    win_rate: 0.58
     alternates:
     - name: Tyrfing
-      pick_rate: 0.16
-      win_rate: 0.59
+      pick_rate: 0.15
+      win_rate: 0.61
     - name: Odysseus' Bow
       pick_rate: 0.08
-      win_rate: 0.43
+      win_rate: 0.46
   - name: Dominance
-    pick_rate: 0.29
-    win_rate: 0.59
+    pick_rate: 0.3
+    win_rate: 0.58
     alternates:
     - name: The Executioner
-      pick_rate: 0.17
-      win_rate: 0.53
+      pick_rate: 0.18
+      win_rate: 0.54
     - name: Odysseus' Bow
       pick_rate: 0.1
-      win_rate: 0.63
+      win_rate: 0.65
   - name: Silverbranch Bow
     pick_rate: 0.18
     win_rate: 0.61
     alternates:
+    - name: Deathbringer
+      pick_rate: 0.13
+      win_rate: 0.56
     - name: The Executioner
       pick_rate: 0.13
-      win_rate: 0.69
-    - name: Deathbringer
-      pick_rate: 0.12
-      win_rate: 0.53
+      win_rate: 0.67
   - name: Deathbringer
     pick_rate: 0.14
     win_rate: 0.63
@@ -57,55 +57,55 @@ builds:
       win_rate: 0.6
     - name: Qin's Blade
       pick_rate: 0.11
-      win_rate: 0.54
+      win_rate: 0.55
   - name: Manchu Bow
     pick_rate: 0.07
-    win_rate: 0.51
+    win_rate: 0.61
     alternates:
     - name: Deathbringer
       pick_rate: 0.08
-      win_rate: 0.69
+      win_rate: 0.64
     - name: Silverbranch Bow
       pick_rate: 0.06
-      win_rate: 0.65
+      win_rate: 0.64
   community_starters:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.5
+    pick_rate: 0.52
     win_rate: 0.62
   - name: Gilded Arrow
     pick_rate: 0.24
-    win_rate: 0.43
+    win_rate: 0.46
   - name: Hunter's Cowl
     pick_rate: 0.13
-    win_rate: 0.63
+    win_rate: 0.64
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.69
-    win_rate: 0.55
+    pick_rate: 0.7
+    win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.26
     win_rate: 0.57
   - name: Agility Relic
     pick_rate: 0.04
-    win_rate: 0.6
+    win_rate: 0.61
   starter_sightings:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.5
+    pick_rate: 0.52
     win_rate: 0.62
   - name: Gilded Arrow
     pick_rate: 0.24
-    win_rate: 0.43
+    win_rate: 0.46
   - name: Hunter's Cowl
     pick_rate: 0.13
-    win_rate: 0.63
+    win_rate: 0.64
   - name: Leather Cowl
     pick_rate: 0.05
-    win_rate: 0.41
+    win_rate: 0.42
   - name: Death's Embrace
     pick_rate: 0.03
-    win_rate: 0.53
+    win_rate: 0.54
   - name: Death's Toll
-    pick_rate: 0.03
+    pick_rate: 0.02
     win_rate: 0.53
   - name: Bumba's Golden Dagger
     pick_rate: 0.004
@@ -121,14 +121,14 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.69
-    win_rate: 0.55
+    pick_rate: 0.7
+    win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.26
     win_rate: 0.57
   - name: Agility Relic
     pick_rate: 0.04
-    win_rate: 0.6
+    win_rate: 0.61
   - name: Phantom Shell
     pick_rate: 0.003
     win_rate: 0.0
@@ -139,26 +139,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/rama/
-  last_verified: '2026-12-10'
-  god_win_rate: 0.5557206537890045
-  god_matches_won: 374
-  god_matches_played: 673
+  last_verified: '2026-12-11'
+  god_win_rate: 0.5647208121827412
+  god_matches_won: 445
+  god_matches_played: 788
   god_division: obsidian
   god_window_start: '2026-12-01'
-  god_window_end: '2026-12-10'
-  god_matches_analyzed: 13207
+  god_window_end: '2026-12-11'
+  god_matches_analyzed: 15542
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.74
-    win_rate: 0.5584
-    matches: 498
+    pick_rate: 0.76
+    win_rate: 0.5695
+    matches: 599
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.69
-    win_rate: 0.55
-    matches: 464
+    pick_rate: 0.7
+    win_rate: 0.56
+    matches: 552
     basis: community
 - source: suggested
   archetype: core
@@ -188,38 +188,38 @@ builds:
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Jotunn''s Revenge, The Reaper, Tekko-Kagi, Riptalon, Lernaean Bow, The
     Crusher, Demon Blade, Golden Blade, Hydra''s Lament, Heartseeker, Rage, Titan''s
-    Bane, Toxic Blade, Arondight, Avatar''s Parashu, Pendulum Blade, Bloodforge, Transcendence,
-    Barbed Carver, Runeforged Hammer, Berserker''s Shield, Musashi''s Dual Swords,
+    Bane, Toxic Blade, Arondight, Avatar''s Parashu, Pendulum Blade, Bloodforge, Barbed
+    Carver, Runeforged Hammer, Berserker''s Shield, Musashi''s Dual Swords, Transcendence,
     Avenging Blade, Shield Splitter.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.38
     Tyrfing:
-      total: 0.56
+      total: 0.57
       efficiency: 0.54
-      win: 0.59
-      pick: 0.22
+      win: 0.61
+      pick: 0.2
       fit: 0.65
     Dominance:
-      total: 0.54
+      total: 0.53
       efficiency: 0.48
-      win: 0.59
-      pick: 0.45
+      win: 0.58
+      pick: 0.47
       fit: 0.54
     The Reaper:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.44
     Tekko-Kagi:
       total: 0.52
       efficiency: 0.49
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.6
     Silverbranch Bow:
@@ -235,15 +235,15 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.74
-    win_rate: 0.5584
-    matches: 498
+    pick_rate: 0.76
+    win_rate: 0.5695
+    matches: 599
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.69
-    win_rate: 0.55
-    matches: 464
+    pick_rate: 0.7
+    win_rate: 0.56
+    matches: 552
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -253,9 +253,9 @@ builds:
   - Tyrfing
   - Hydra's Lament
   - Dominance
-  - Silverbranch Bow
+  - The Reaper
   flex_slots:
-  - Silverbranch Bow
+  - The Reaper
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -272,51 +272,51 @@ builds:
     swap_item: Toxic Blade
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Jotunn''s
     Revenge, Hydra''s Lament, The Reaper, Heartseeker, Tekko-Kagi, The Crusher, Lernaean
-    Bow, Titan''s Bane, Arondight, Rage, Golden Blade, Riptalon, Demon Blade, Transcendence,
-    Pendulum Blade, Toxic Blade, Avatar''s Parashu, Genji''s Guard, Runeforged Hammer,
-    Bloodforge, Barbed Carver, Damaru, Avenging Blade, Shield Splitter, Eye of the
-    Storm.'
+    Bow, Titan''s Bane, Arondight, Rage, Golden Blade, Riptalon, Demon Blade, Pendulum
+    Blade, Toxic Blade, Avatar''s Parashu, Transcendence, Genji''s Guard, Runeforged
+    Hammer, Bloodforge, Barbed Carver, Damaru, Avenging Blade, Shield Splitter, Eye
+    of the Storm.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.55
+      total: 0.56
       efficiency: 0.65
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.44
     Transcendence:
-      total: 0.47
+      total: 0.46
       efficiency: 0.5
-      win: 0.57
-      pick: 0.0
+      win: 0.56
+      pick: 0.01
       fit: 0.24
     Tyrfing:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
-      win: 0.59
-      pick: 0.22
+      win: 0.61
+      pick: 0.2
       fit: 0.5
     Hydra's Lament:
-      total: 0.51
+      total: 0.52
       efficiency: 0.55
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.42
     Dominance:
       total: 0.53
       efficiency: 0.48
-      win: 0.59
-      pick: 0.45
+      win: 0.58
+      pick: 0.47
       fit: 0.5
-    Silverbranch Bow:
+    The Reaper:
       total: 0.51
-      efficiency: 0.49
-      win: 0.61
-      pick: 0.3
-      fit: 0.34
+      efficiency: 0.57
+      win: 0.58
+      pick: 0.0
+      fit: 0.35
   community_ordered:
+  - Transcendence
   - Tyrfing
   - Dominance
-  - Silverbranch Bow
   starter: *id001
   relic: *id002
 - source: suggested
@@ -348,26 +348,26 @@ builds:
     this god: Jotunn''s Revenge, The Reaper, Tekko-Kagi, Riptalon, Demon Blade, Lernaean
     Bow, Rage, The Crusher, Hydra''s Lament, Heartseeker, Golden Blade, Titan''s Bane,
     Toxic Blade, Arondight, Avatar''s Parashu, Pendulum Blade, Bloodforge, Musashi''s
-    Dual Swords, Transcendence, Barbed Carver, Berserker''s Shield, Runeforged Hammer,
+    Dual Swords, Barbed Carver, Berserker''s Shield, Runeforged Hammer, Transcendence,
     Avenging Blade, Shield Splitter.'
   slot_scores:
     Rage:
       total: 0.5
       efficiency: 0.49
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.46
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.65
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.36
     Tyrfing:
-      total: 0.55
+      total: 0.56
       efficiency: 0.54
-      win: 0.59
-      pick: 0.22
+      win: 0.61
+      pick: 0.2
       fit: 0.61
     Silverbranch Bow:
       total: 0.54
@@ -378,7 +378,7 @@ builds:
     Demon Blade:
       total: 0.5
       efficiency: 0.39
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.7
     Deathbringer:
@@ -397,14 +397,14 @@ builds:
   archetype: burst
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
   - Tyrfing
+  - Hydra's Lament
   - Dominance
   - The Reaper
   - Silverbranch Bow
   flex_slots:
   - Dominance
-  - Transcendence
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -422,37 +422,37 @@ builds:
     god: Jotunn''s Revenge, The Reaper, Hydra''s Lament, Tekko-Kagi, The Crusher,
     Heartseeker, Riptalon, Titan''s Bane, Lernaean Bow, Arondight, Toxic Blade, Pendulum
     Blade, Rage, Golden Blade, Avatar''s Parashu, Demon Blade, Damaru, Genji''s Guard,
-    Transcendence, Runeforged Hammer, Bloodforge, Barbed Carver, Berserker''s Shield,
+    Runeforged Hammer, Bloodforge, Barbed Carver, Berserker''s Shield, Transcendence,
     Avenging Blade.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.55
+      total: 0.56
       efficiency: 0.65
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.46
-    Transcendence:
-      total: 0.45
-      efficiency: 0.5
-      win: 0.57
-      pick: 0.0
-      fit: 0.13
     Tyrfing:
-      total: 0.53
+      total: 0.54
       efficiency: 0.54
-      win: 0.59
-      pick: 0.22
+      win: 0.61
+      pick: 0.2
       fit: 0.47
+    Hydra's Lament:
+      total: 0.51
+      efficiency: 0.55
+      win: 0.58
+      pick: 0.0
+      fit: 0.36
     Dominance:
       total: 0.51
       efficiency: 0.48
-      win: 0.59
-      pick: 0.45
+      win: 0.58
+      pick: 0.47
       fit: 0.4
     The Reaper:
       total: 0.52
       efficiency: 0.57
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.39
     Silverbranch Bow:
@@ -501,39 +501,39 @@ builds:
     Mail, Eye of Providence, Hydra''s Lament, Leviathan''s Hide, Regrowth Striders.'
   slot_scores:
     Genji's Guard:
-      total: 0.52
+      total: 0.53
       efficiency: 0.71
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.13
     Berserker's Shield:
       total: 0.57
       efficiency: 0.72
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.41
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.44
     Tyrfing:
-      total: 0.53
+      total: 0.54
       efficiency: 0.54
-      win: 0.59
-      pick: 0.22
+      win: 0.61
+      pick: 0.2
       fit: 0.46
     The Reaper:
       total: 0.55
       efficiency: 0.57
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.59
     Amanita Charm:
-      total: 0.59
+      total: 0.6
       efficiency: 0.68
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.64
   community_ordered:
@@ -545,13 +545,13 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Tyrfing
-  - Dominance
   - The Reaper
   - Tekko-Kagi
   - Silverbranch Bow
+  - The Crusher
   flex_slots:
   - Tekko-Kagi
-  - Dominance
+  - The Crusher
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -569,37 +569,31 @@ builds:
     for this god: Jotunn''s Revenge, The Reaper, Tekko-Kagi, The Crusher, Riptalon,
     Heartseeker, Titan''s Bane, Toxic Blade, Lernaean Bow, Hydra''s Lament, Avatar''s
     Parashu, Avenging Blade, Rage, Golden Blade, Pendulum Blade, Demon Blade, Arondight,
-    Oath-Sworn Spear, Transcendence, Bloodforge, Runeforged Hammer, Berserker''s Shield,
-    Barbed Carver.'
+    Oath-Sworn Spear, Bloodforge, Runeforged Hammer, Berserker''s Shield, Barbed Carver,
+    Transcendence.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.65
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.5
     Tyrfing:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
-      win: 0.59
-      pick: 0.22
+      win: 0.61
+      pick: 0.2
       fit: 0.54
-    Dominance:
-      total: 0.52
-      efficiency: 0.48
-      win: 0.59
-      pick: 0.45
-      fit: 0.46
     The Reaper:
       total: 0.54
       efficiency: 0.57
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.55
     Tekko-Kagi:
       total: 0.53
       efficiency: 0.49
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.68
     Silverbranch Bow:
@@ -608,9 +602,14 @@ builds:
       win: 0.61
       pick: 0.3
       fit: 0.62
+    The Crusher:
+      total: 0.52
+      efficiency: 0.51
+      win: 0.58
+      pick: 0.0
+      fit: 0.57
   community_ordered:
   - Tyrfing
-  - Dominance
   - Silverbranch Bow
   starter: *id001
   relic: *id002
@@ -642,37 +641,38 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Jotunn''s Revenge, The Reaper, Riptalon, Tekko-Kagi, Golden Blade, Lernaean
     Bow, Toxic Blade, The Crusher, Hydra''s Lament, Heartseeker, Demon Blade, Rage,
-    Titan''s Bane, Arondight, Avatar''s Parashu, Berserker''s Shield, Transcendence,
-    Bloodforge, Pendulum Blade, Runeforged Hammer, Sun Beam Bow, Barbed Carver, Damaru.'
+    Titan''s Bane, Arondight, Avatar''s Parashu, Berserker''s Shield, Bloodforge,
+    Pendulum Blade, Runeforged Hammer, Sun Beam Bow, Barbed Carver, Transcendence,
+    Damaru.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.65
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.29
     Tyrfing:
-      total: 0.56
+      total: 0.57
       efficiency: 0.54
-      win: 0.59
-      pick: 0.22
+      win: 0.61
+      pick: 0.2
       fit: 0.64
     Dominance:
-      total: 0.53
+      total: 0.52
       efficiency: 0.48
-      win: 0.59
-      pick: 0.45
+      win: 0.58
+      pick: 0.47
       fit: 0.48
     The Reaper:
       total: 0.51
       efficiency: 0.57
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.35
     Riptalon:
       total: 0.51
       efficiency: 0.45
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.62
     Silverbranch Bow:
@@ -717,37 +717,37 @@ builds:
     The Reaper, Arondight, Tekko-Kagi, The Crusher, Riptalon, Lernaean Bow, Pendulum
     Blade, Damaru, Genji''s Guard, Heartseeker, Rage, Titan''s Bane, Golden Blade,
     Toxic Blade, Demon Blade, Breastplate of Valor, Chandra''s Grace, Avatar''s Parashu,
-    Berserker''s Shield, Transcendence, Runeforged Hammer, Bloodforge.'
+    Berserker''s Shield, Runeforged Hammer, Bloodforge, Transcendence.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.65
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.48
     Tyrfing:
-      total: 0.53
+      total: 0.54
       efficiency: 0.54
-      win: 0.59
-      pick: 0.22
+      win: 0.61
+      pick: 0.2
       fit: 0.44
     Hydra's Lament:
       total: 0.52
       efficiency: 0.55
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.47
     Arondight:
       total: 0.5
       efficiency: 0.53
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.37
     Dominance:
       total: 0.51
       efficiency: 0.48
-      win: 0.59
-      pick: 0.45
+      win: 0.58
+      pick: 0.47
       fit: 0.37
     Silverbranch Bow:
       total: 0.52
@@ -794,33 +794,33 @@ builds:
     Musashi''s Dual Swords, Avenging Blade, Shield Splitter.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.38
     Tyrfing:
-      total: 0.56
+      total: 0.57
       efficiency: 0.54
-      win: 0.59
-      pick: 0.22
+      win: 0.61
+      pick: 0.2
       fit: 0.65
     The Reaper:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.44
     Tekko-Kagi:
       total: 0.52
       efficiency: 0.49
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.6
     Riptalon:
       total: 0.51
       efficiency: 0.45
-      win: 0.57
+      win: 0.58
       pick: 0.0
       fit: 0.62
     Silverbranch Bow:
@@ -836,9 +836,7 @@ builds:
   relic: *id002
 community_aspects:
   source: SmiteBrain per-match feed, obsidian+ (data/Analysis/aspect_matches)
-  complete_from: '2026-09-24'
-  partial_windows:
-    ob44: '2026-09-24'
+  complete_from: '2026-11-03'
   minimum_matches: 30
   window_rule: the newest patch window; else the last closed one; else the newest
     windows pooled, reaching back one closed window at a time, until they hold minimum_matches
@@ -861,7 +859,7 @@ community_aspects:
     aggregate:
       aspect_matches: 33
       aspect_win_rate: 0.485
-      no_aspect_matches: 1472
+      no_aspect_matches: 1473
       no_aspect_win_rate: 0.541
     roles:
     - role: Carry
@@ -925,7 +923,4 @@ community_aspects:
       ob49: 10
       ob48: 30
       ob47: 12
-      ob46: 7
-      ob45: 9
-      ob44: 4
 ---

@@ -74,10 +74,30 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "status": "nothing-new",
     "excluded": [],
     "skipped": [
+      {
+        "name": "King Arthur",
+        "kind": "god",
+        "why": "no page yet (HTTP 404)"
+      },
+      {
+        "name": "Erlang Shen",
+        "kind": "god",
+        "why": "no page yet (HTTP 404)"
+      },
+      {
+        "name": "Thoth",
+        "kind": "god",
+        "why": "no page yet (HTTP 404)"
+      },
+      {
+        "name": "Skadi",
+        "kind": "god",
+        "why": "no page yet (HTTP 404)"
+      },
       {
         "name": "Maman Brigitte",
         "kind": "god",

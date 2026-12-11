@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.75
-    win_rate: 0.5292
-    matches: 688
+    pick_rate: 0.74
+    win_rate: 0.5289
+    matches: 781
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.5
-    win_rate: 0.48
-    matches: 459
+    win_rate: 0.49
+    matches: 528
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Soul Reaver
     removed: Doom Orb
-    reason: Conquest community 66% win over 83 matches (vs 52% on this god), taking
+    reason: Conquest community 62% win over 95 matches (vs 52% on this god), taking
       the model's weakest slot from Doom Orb
   borrowed_from: Conquest
   starter: *id001

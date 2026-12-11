@@ -71,15 +71,15 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.75
-    win_rate: 0.5301
-    matches: 490
+    win_rate: 0.5263
+    matches: 567
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.68
+    pick_rate: 0.69
     win_rate: 0.52
-    matches: 445
+    matches: 522
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -680,14 +680,14 @@ builds:
   archetype: hybrid
   slot_order:
   - Jotunn's Revenge
+  - Polynomicon
   - Pendulum Blade
-  - The Crusher
   - Heartseeker
   - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - The Crusher
   - Dreamer's Idol
+  - Polynomicon
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -710,18 +710,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.9
+    Polynomicon:
+      total: 0.38
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.0
+      fit: 0.2
     Pendulum Blade:
       total: 0.66
       efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.9
-    The Crusher:
-      total: 0.65
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.79
     Heartseeker:
       total: 0.67
       efficiency: 0.45
@@ -741,10 +741,14 @@ builds:
       pick: 0.0
       fit: 0.97
   swaps:
-  - added: Dreamer's Idol
+  - added: Polynomicon
     removed: Transcendence
-    reason: Conquest community 72% win over 33 matches (vs 52% on this god), taking
+    reason: Conquest community 62% win over 106 matches (vs 52% on this god), taking
       the model's weakest slot from Transcendence
+  - added: Dreamer's Idol
+    removed: The Crusher
+    reason: Conquest community 68% win over 38 matches (vs 52% on this god), taking
+      the model's weakest slot from The Crusher
   borrowed_from: Conquest
   starter: *id001
   relic: *id002
