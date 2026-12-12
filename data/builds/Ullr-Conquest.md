@@ -14,20 +14,20 @@ builds:
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.05
-      win_rate: 0.58
+      win_rate: 0.57
     - name: Jotunn's Revenge
       pick_rate: 0.03
       win_rate: 0.45
   - name: Hydra's Lament
-    pick_rate: 0.66
+    pick_rate: 0.65
     win_rate: 0.53
     alternates:
     - name: Jotunn's Revenge
-      pick_rate: 0.22
-      win_rate: 0.51
+      pick_rate: 0.23
+      win_rate: 0.52
     - name: Transcendence
       pick_rate: 0.06
-      win_rate: 0.57
+      win_rate: 0.56
   - name: Jotunn's Revenge
     pick_rate: 0.53
     win_rate: 0.53
@@ -37,24 +37,24 @@ builds:
       win_rate: 0.53
     - name: The Crusher
       pick_rate: 0.05
-      win_rate: 0.49
+      win_rate: 0.5
   - name: Heartseeker
     pick_rate: 0.58
     win_rate: 0.53
     alternates:
     - name: The Crusher
       pick_rate: 0.1
-      win_rate: 0.5
+      win_rate: 0.48
     - name: Titan's Bane
       pick_rate: 0.08
-      win_rate: 0.54
+      win_rate: 0.53
   - name: Titan's Bane
-    pick_rate: 0.29
+    pick_rate: 0.28
     win_rate: 0.53
     alternates:
     - name: Heartseeker
       pick_rate: 0.14
-      win_rate: 0.53
+      win_rate: 0.52
     - name: The Crusher
       pick_rate: 0.09
       win_rate: 0.6
@@ -64,10 +64,10 @@ builds:
     alternates:
     - name: Titan's Bane
       pick_rate: 0.09
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Lucerne Hammer
       pick_rate: 0.05
-      win_rate: 0.58
+      win_rate: 0.59
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.58
@@ -77,17 +77,17 @@ builds:
     win_rate: 0.43
   - name: Bluestone Brooch
     pick_rate: 0.07
-    win_rate: 0.52
+    win_rate: 0.51
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.69
+    pick_rate: 0.68
     win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.29
-    win_rate: 0.53
+    pick_rate: 0.3
+    win_rate: 0.54
   - name: Blink Rune
-    pick_rate: 0.01
-    win_rate: 0.44
+    pick_rate: 0.02
+    win_rate: 0.53
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.58
@@ -97,21 +97,21 @@ builds:
     win_rate: 0.43
   - name: Bluestone Brooch
     pick_rate: 0.07
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Bluestone Pendant
     pick_rate: 0.04
-    win_rate: 0.52
+    win_rate: 0.49
   - name: Pendulum of the Ages
     pick_rate: 0.006
     win_rate: 0.29
   - name: Archmage's Gem
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.8
   - name: Death's Embrace
     pick_rate: 0.004
     win_rate: 0.25
   - name: Hunter's Cowl
-    pick_rate: 0.003
+    pick_rate: 0.004
     win_rate: 0.0
   - name: Bumba's Golden Dagger
     pick_rate: 0.001
@@ -127,14 +127,14 @@ builds:
     win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.69
+    pick_rate: 0.68
     win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.29
-    win_rate: 0.53
+    pick_rate: 0.3
+    win_rate: 0.54
   - name: Blink Rune
-    pick_rate: 0.01
-    win_rate: 0.44
+    pick_rate: 0.02
+    win_rate: 0.53
   - name: Phantom Shell
     pick_rate: 0.003
     win_rate: 0.67
@@ -142,26 +142,26 @@ builds:
     pick_rate: 0.002
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/ullr/
-  last_verified: '2026-12-11'
-  god_win_rate: 0.5241187384044527
-  god_matches_won: 565
-  god_matches_played: 1078
+  last_verified: '2026-12-12'
+  god_win_rate: 0.5234720992028343
+  god_matches_won: 591
+  god_matches_played: 1129
   god_division: obsidian
   god_window_start: '2026-12-01'
   god_window_end: '2026-12-11'
-  god_matches_analyzed: 15542
+  god_matches_analyzed: 16791
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.87
     win_rate: 0.53
-    matches: 938
+    matches: 982
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.69
+    pick_rate: 0.68
     win_rate: 0.52
-    matches: 744
+    matches: 768
     basis: community
 - source: suggested
   archetype: core
@@ -205,7 +205,7 @@ builds:
       total: 0.53
       efficiency: 0.55
       win: 0.53
-      pick: 0.9
+      pick: 0.89
       fit: 0.37
     Jotunn's Revenge:
       total: 0.57
@@ -242,13 +242,13 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.87
     win_rate: 0.53
-    matches: 938
+    matches: 982
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.69
+    pick_rate: 0.68
     win_rate: 0.52
-    matches: 744
+    matches: 768
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -291,7 +291,7 @@ builds:
       total: 0.54
       efficiency: 0.55
       win: 0.53
-      pick: 0.9
+      pick: 0.89
       fit: 0.42
     Jotunn's Revenge:
       total: 0.57
@@ -373,7 +373,7 @@ builds:
       total: 0.53
       efficiency: 0.55
       win: 0.53
-      pick: 0.9
+      pick: 0.89
       fit: 0.35
     Jotunn's Revenge:
       total: 0.57
@@ -441,7 +441,7 @@ builds:
       total: 0.53
       efficiency: 0.55
       win: 0.53
-      pick: 0.9
+      pick: 0.89
       fit: 0.36
     Jotunn's Revenge:
       total: 0.58
@@ -465,7 +465,7 @@ builds:
       total: 0.5
       efficiency: 0.48
       win: 0.53
-      pick: 0.63
+      pick: 0.61
       fit: 0.43
   community_ordered:
   - Transcendence
@@ -525,7 +525,7 @@ builds:
       total: 0.52
       efficiency: 0.55
       win: 0.53
-      pick: 0.9
+      pick: 0.89
       fit: 0.28
     Jotunn's Revenge:
       total: 0.55
@@ -593,7 +593,7 @@ builds:
       total: 0.52
       efficiency: 0.55
       win: 0.53
-      pick: 0.9
+      pick: 0.89
       fit: 0.32
     Jotunn's Revenge:
       total: 0.59
@@ -617,7 +617,7 @@ builds:
       total: 0.52
       efficiency: 0.48
       win: 0.53
-      pick: 0.63
+      pick: 0.61
       fit: 0.55
   community_ordered:
   - Transcendence
@@ -670,7 +670,7 @@ builds:
       total: 0.52
       efficiency: 0.55
       win: 0.53
-      pick: 0.9
+      pick: 0.89
       fit: 0.31
     Jotunn's Revenge:
       total: 0.56
@@ -744,7 +744,7 @@ builds:
       total: 0.55
       efficiency: 0.55
       win: 0.53
-      pick: 0.9
+      pick: 0.89
       fit: 0.47
     Jotunn's Revenge:
       total: 0.58
@@ -820,7 +820,7 @@ builds:
       total: 0.53
       efficiency: 0.55
       win: 0.53
-      pick: 0.9
+      pick: 0.89
       fit: 0.37
     Jotunn's Revenge:
       total: 0.57

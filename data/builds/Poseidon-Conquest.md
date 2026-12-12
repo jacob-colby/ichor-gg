@@ -10,109 +10,109 @@ builds:
   slot_order:
   - name: Spear of Desolation
     pick_rate: 0.39
-    win_rate: 0.52
+    win_rate: 0.53
     alternates:
     - name: Book of Thoth
       pick_rate: 0.17
       win_rate: 0.5
     - name: Gem of Focus
       pick_rate: 0.06
-      win_rate: 0.47
+      win_rate: 0.48
   - name: Book of Thoth
     pick_rate: 0.14
     win_rate: 0.49
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.18
-      win_rate: 0.51
+      win_rate: 0.52
     - name: The World Stone
       pick_rate: 0.1
-      win_rate: 0.42
+      win_rate: 0.44
   - name: Nimble Ring
     pick_rate: 0.26
-    win_rate: 0.52
+    win_rate: 0.53
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.17
-      win_rate: 0.5
+      win_rate: 0.51
     - name: The World Stone
       pick_rate: 0.06
       win_rate: 0.48
   - name: Rod of Tahuti
     pick_rate: 0.25
-    win_rate: 0.52
+    win_rate: 0.53
     alternates:
     - name: Nimble Ring
       pick_rate: 0.14
       win_rate: 0.46
     - name: Obsidian Shard
       pick_rate: 0.08
-      win_rate: 0.48
+      win_rate: 0.5
   - name: Obsidian Shard
     pick_rate: 0.14
     win_rate: 0.54
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.11
+      pick_rate: 0.1
       win_rate: 0.57
     - name: Nimble Ring
       pick_rate: 0.07
-      win_rate: 0.57
+      win_rate: 0.59
   - name: Evil Eye
     pick_rate: 0.05
     win_rate: 0.46
     alternates:
     - name: Obsidian Shard
-      pick_rate: 0.05
-      win_rate: 0.59
+      pick_rate: 0.06
+      win_rate: 0.6
     - name: Rod of Tahuti
-      pick_rate: 0.03
-      win_rate: 0.67
+      pick_rate: 0.04
+      win_rate: 0.65
   community_starters:
   - name: Pendulum of the Ages
     pick_rate: 0.29
-    win_rate: 0.59
-  - name: Sands Of Time
-    pick_rate: 0.17
-    win_rate: 0.38
+    win_rate: 0.6
   - name: Archmage's Gem
-    pick_rate: 0.15
-    win_rate: 0.55
+    pick_rate: 0.16
+    win_rate: 0.56
+  - name: Sands Of Time
+    pick_rate: 0.16
+    win_rate: 0.39
   community_relics:
   - name: Purification Beads
     pick_rate: 0.59
-    win_rate: 0.52
+    win_rate: 0.54
   - name: Aegis of Acceleration
-    pick_rate: 0.39
-    win_rate: 0.48
+    pick_rate: 0.38
+    win_rate: 0.49
   - name: Blink Rune
     pick_rate: 0.009
     win_rate: 0.33
   starter_sightings:
   - name: Pendulum of the Ages
     pick_rate: 0.29
-    win_rate: 0.59
-  - name: Sands Of Time
-    pick_rate: 0.17
-    win_rate: 0.38
+    win_rate: 0.6
   - name: Archmage's Gem
-    pick_rate: 0.15
-    win_rate: 0.55
+    pick_rate: 0.16
+    win_rate: 0.56
+  - name: Sands Of Time
+    pick_rate: 0.16
+    win_rate: 0.39
   - name: Conduit Gem
     pick_rate: 0.12
-    win_rate: 0.44
+    win_rate: 0.45
   - name: Hunter's Cowl
     pick_rate: 0.07
-    win_rate: 0.55
+    win_rate: 0.57
   - name: Sharpshooter's Arrow
     pick_rate: 0.06
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Leather Cowl
     pick_rate: 0.03
     win_rate: 0.4
   - name: Bumba's Hammer
     pick_rate: 0.02
-    win_rate: 0.7
+    win_rate: 0.67
   - name: Bumba's Spear
     pick_rate: 0.02
     win_rate: 0.45
@@ -135,7 +135,7 @@ builds:
     pick_rate: 0.006
     win_rate: 0.38
   - name: Bluestone Brooch
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.5
   - name: Bluestone Pendant
     pick_rate: 0.003
@@ -152,43 +152,43 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.59
-    win_rate: 0.52
+    win_rate: 0.54
   - name: Aegis of Acceleration
-    pick_rate: 0.39
-    win_rate: 0.48
+    pick_rate: 0.38
+    win_rate: 0.49
   - name: Blink Rune
     pick_rate: 0.009
     win_rate: 0.33
   - name: Agility Relic
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.5
-  - name: Sundering Arc
-    pick_rate: 0.005
-    win_rate: 0.33
   - name: Phantom Shell
-    pick_rate: 0.003
-    win_rate: 0.25
+    pick_rate: 0.004
+    win_rate: 0.4
+  - name: Sundering Arc
+    pick_rate: 0.004
+    win_rate: 0.33
   source_url: https://smitebrain.com/gods/poseidon/
-  last_verified: '2026-12-11'
-  god_win_rate: 0.5035294117647059
-  god_matches_won: 642
-  god_matches_played: 1275
+  last_verified: '2026-12-12'
+  god_win_rate: 0.5129342202512934
+  god_matches_won: 694
+  god_matches_played: 1353
   god_division: obsidian
   god_window_start: '2026-12-01'
   god_window_end: '2026-12-11'
-  god_matches_analyzed: 15542
+  god_matches_analyzed: 16791
   starter:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.46
-    win_rate: 0.5124
-    matches: 586
+    pick_rate: 0.45
+    win_rate: 0.5253
+    matches: 609
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.59
-    win_rate: 0.52
-    matches: 752
+    win_rate: 0.54
+    matches: 798
     basis: community
 - source: suggested
   archetype: core
@@ -224,13 +224,13 @@ builds:
     Coat.'
   slot_scores:
     Spear of Desolation:
-      total: 0.61
+      total: 0.62
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 1.0
     Doom Orb:
-      total: 0.52
+      total: 0.53
       efficiency: 0.51
       win: 0.51
       pick: 0.0
@@ -244,7 +244,7 @@ builds:
     Rod of Tahuti:
       total: 0.66
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.79
     Obsidian Shard:
@@ -254,7 +254,7 @@ builds:
       pick: 0.3
       fit: 0.89
     Soul Gem:
-      total: 0.56
+      total: 0.57
       efficiency: 0.53
       win: 0.51
       pick: 0.0
@@ -266,15 +266,15 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.46
-    win_rate: 0.5124
-    matches: 586
+    pick_rate: 0.45
+    win_rate: 0.5253
+    matches: 609
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.59
-    win_rate: 0.52
-    matches: 752
+    win_rate: 0.54
+    matches: 798
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -304,7 +304,7 @@ builds:
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Soul
     Gem, Death Metal, Ancient Signet, Polynomicon, Spear of the Magus, Doom Orb, Chronos''
     Pendant, Dreamer''s Idol, Heartwood Charm, Bragi''s Harp, Gluttonous Grimoire,
-    Soul Reaver, Blood-Bound Book, Gem of Focus, The Cosmic Horror, The World Stone,
+    Soul Reaver, Blood-Bound Book, The World Stone, Gem of Focus, The Cosmic Horror,
     Bancroft''s Talon, Totem of Death, Triton''s Conch, Genji''s Guard, Jade Scepter,
     Divine Ruin, Ethereal Staff, Damaru, Helm of Radiance.'
   slot_scores:
@@ -317,7 +317,7 @@ builds:
     Spear of Desolation:
       total: 0.56
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 0.61
     Ancient Signet:
@@ -329,7 +329,7 @@ builds:
     Rod of Tahuti:
       total: 0.63
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.57
     Obsidian Shard:
@@ -379,7 +379,7 @@ builds:
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Soul Gem, Spear of the Magus, Dreamer''s Idol, Gluttonous Grimoire, Chronos''
     Pendant, Death Metal, Doom Orb, Ancient Signet, Heartwood Charm, Polynomicon,
-    The Cosmic Horror, Bragi''s Harp, Gem of Focus, Blood-Bound Book, The World Stone,
+    The Cosmic Horror, Bragi''s Harp, Gem of Focus, The World Stone, Blood-Bound Book,
     Totem of Death, Soul Reaver, Damaru, Genji''s Guard, Triton''s Conch, Jade Scepter,
     Bancroft''s Talon, Divine Ruin, Ethereal Staff, Breastplate of Valor.'
   slot_scores:
@@ -390,9 +390,9 @@ builds:
       pick: 0.0
       fit: 0.44
     Spear of Desolation:
-      total: 0.58
+      total: 0.59
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 0.78
     Spear of the Magus:
@@ -402,9 +402,9 @@ builds:
       pick: 0.0
       fit: 0.56
     Rod of Tahuti:
-      total: 0.62
+      total: 0.63
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.56
     Obsidian Shard:
@@ -414,7 +414,7 @@ builds:
       pick: 0.3
       fit: 0.66
     Soul Gem:
-      total: 0.54
+      total: 0.55
       efficiency: 0.53
       win: 0.51
       pick: 0.0
@@ -467,13 +467,13 @@ builds:
     Spear of Desolation:
       total: 0.54
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 0.49
     Rod of Tahuti:
       total: 0.6
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.39
     Obsidian Shard:
@@ -534,13 +534,13 @@ builds:
     Alchemist Coat.'
   slot_scores:
     Spear of Desolation:
-      total: 0.61
+      total: 0.62
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 1.0
     Doom Orb:
-      total: 0.53
+      total: 0.54
       efficiency: 0.51
       win: 0.51
       pick: 0.0
@@ -554,7 +554,7 @@ builds:
     Rod of Tahuti:
       total: 0.67
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.85
     Obsidian Shard:
@@ -564,7 +564,7 @@ builds:
       pick: 0.3
       fit: 0.95
     Soul Gem:
-      total: 0.56
+      total: 0.57
       efficiency: 0.53
       win: 0.51
       pick: 0.0
@@ -604,8 +604,8 @@ builds:
     this god: Soul Gem, Gluttonous Grimoire, Bragi''s Harp, Blood-Bound Book, Bracer
     of The Abyss, Spear of the Magus, Ancient Signet, Death Metal, Dreamer''s Idol,
     Chronos'' Pendant, Polynomicon, Doom Orb, Bancroft''s Talon, Heartwood Charm,
-    Soul Reaver, The Cosmic Horror, Gem of Focus, Typhon’s Heart, Totem of Death,
-    Damaru, Jade Scepter, Genji''s Guard, The World Stone, Divine Ruin.'
+    Soul Reaver, The Cosmic Horror, Gem of Focus, Typhon’s Heart, The World Stone,
+    Totem of Death, Damaru, Jade Scepter, Genji''s Guard, Divine Ruin.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.47
@@ -614,9 +614,9 @@ builds:
       pick: 0.0
       fit: 0.4
     Spear of Desolation:
-      total: 0.52
+      total: 0.53
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 0.4
     Bragi's Harp:
@@ -628,13 +628,13 @@ builds:
     Nimble Ring:
       total: 0.53
       efficiency: 0.57
-      win: 0.52
+      win: 0.53
       pick: 0.4
       fit: 0.48
     Rod of Tahuti:
       total: 0.59
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.32
     Soul Gem:
@@ -679,8 +679,8 @@ builds:
     Charm, Gem of Focus, Totem of Death, Damaru, Spear of the Magus, Genji''s Guard,
     Dreamer''s Idol, Gluttonous Grimoire, Death Metal, Ancient Signet, Doom Orb, Polynomicon,
     Breastplate of Valor, Chandra''s Grace, Blood-Bound Book, The Cosmic Horror, Bragi''s
-    Harp, Soul Reaver, Staff of Myrddin, Screeching Gargoyle, Eye of Erebus, Freya''s
-    Tears, Shield of the Phoenix, The World Stone.'
+    Harp, Soul Reaver, Staff of Myrddin, Screeching Gargoyle, The World Stone, Eye
+    of Erebus, Freya''s Tears, Shield of the Phoenix.'
   slot_scores:
     Chronos' Pendant:
       total: 0.52
@@ -689,9 +689,9 @@ builds:
       pick: 0.0
       fit: 0.63
     Spear of Desolation:
-      total: 0.59
+      total: 0.6
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 0.86
     Heartwood Charm:
@@ -703,7 +703,7 @@ builds:
     Rod of Tahuti:
       total: 0.6
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.37
     Obsidian Shard:
@@ -756,11 +756,11 @@ builds:
     Ancient Signet, Lernaean Bow, Dominance, Chronos'' Pendant, Pendulum Blade, Doom
     Orb, Golden Blade, Polynomicon, Avatar''s Parashu, Silverbranch Bow, Bracer of
     The Abyss, Blood-Bound Book, Heartwood Charm, Soul Reaver, The Cosmic Horror,
-    Toxic Blade, Transcendence, Runeforged Hammer, Triton''s Conch, Gem of Focus,
-    Avenging Blade, The World Stone.'
+    Toxic Blade, Transcendence, Runeforged Hammer, Gem of Focus, Triton''s Conch,
+    The World Stone, Avenging Blade.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.55
+      total: 0.56
       efficiency: 0.65
       win: 0.51
       pick: 0.0
@@ -774,19 +774,19 @@ builds:
     Spear of Desolation:
       total: 0.55
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 0.55
     Nimble Ring:
       total: 0.49
       efficiency: 0.51
-      win: 0.52
+      win: 0.53
       pick: 0.4
       fit: 0.35
     Rod of Tahuti:
       total: 0.61
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.44
     Obsidian Shard:
@@ -833,7 +833,7 @@ builds:
     Idol, Gluttonous Grimoire, Titan''s Bane, The Reaper, Chronos'' Pendant, Doom
     Orb, Ancient Signet, Bragi''s Harp, Tyrfing, Polynomicon, Pendulum Blade, Arondight,
     Avatar''s Parashu, Heartwood Charm, The Cosmic Horror, Blood-Bound Book, Soul
-    Reaver, Tekko-Kagi, Gem of Focus, Triton''s Conch, The World Stone, Totem of Death,
+    Reaver, Tekko-Kagi, Gem of Focus, The World Stone, Triton''s Conch, Totem of Death,
     Transcendence, Runeforged Hammer, Dominance, Jade Scepter, Bancroft''s Talon,
     Divine Ruin, Avenging Blade, Shield Splitter.'
   slot_scores:
@@ -846,19 +846,19 @@ builds:
     Spear of Desolation:
       total: 0.57
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 0.69
     Death Metal:
-      total: 0.51
+      total: 0.52
       efficiency: 0.56
       win: 0.51
       pick: 0.0
       fit: 0.61
     Rod of Tahuti:
-      total: 0.62
+      total: 0.63
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.56
     Obsidian Shard:
@@ -913,13 +913,13 @@ builds:
     Guard, Alchemist Coat.'
   slot_scores:
     Spear of Desolation:
-      total: 0.61
+      total: 0.62
       efficiency: 0.6
-      win: 0.52
+      win: 0.53
       pick: 0.39
       fit: 1.0
     Doom Orb:
-      total: 0.52
+      total: 0.53
       efficiency: 0.51
       win: 0.51
       pick: 0.0
@@ -933,7 +933,7 @@ builds:
     Rod of Tahuti:
       total: 0.66
       efficiency: 0.82
-      win: 0.52
+      win: 0.53
       pick: 0.42
       fit: 0.79
     Obsidian Shard:
@@ -943,7 +943,7 @@ builds:
       pick: 0.3
       fit: 0.89
     Soul Gem:
-      total: 0.56
+      total: 0.57
       efficiency: 0.53
       win: 0.51
       pick: 0.0

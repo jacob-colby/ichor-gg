@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.73
-    win_rate: 0.489
-    matches: 405
+    pick_rate: 0.72
+    win_rate: 0.4833
+    matches: 424
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.39
-    win_rate: 0.47
-    matches: 216
+    win_rate: 0.45
+    matches: 230
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Kinetic Cuirass
+  - Magi's Cloak
+  - Freya's Tears
+  - Mantle Of Discord
+  - Obsidian Shard
+  - Amanita Charm
+  flex_slots:
+  - Magi's Cloak
+  - Obsidian Shard
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Glorious Pridwen — magical protection
+    swap_item: Glorious Pridwen
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Kinetic Cuirass:
+      total: 0.64
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
+    Magi's Cloak:
+      total: 0.57
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.61
+    Freya's Tears:
+      total: 0.58
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
+    Mantle Of Discord:
+      total: 0.57
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.61
+    Obsidian Shard:
+      total: 0.41
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.28
+    Amanita Charm:
+      total: 0.75
+      efficiency: 0.68
+      win: 0.5
+      pick: 0.0
+      fit: 0.82
+  swaps:
+  - added: Obsidian Shard
+    removed: Erosion
+    reason: Conquest community 66% win over 35 matches (vs 48% on this god), taking
+      the model's weakest slot from Erosion
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.75
-    win_rate: 0.5263
-    matches: 567
+    pick_rate: 0.76
+    win_rate: 0.5307
+    matches: 605
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.69
     win_rate: 0.52
-    matches: 522
+    matches: 549
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -741,13 +741,13 @@ builds:
       pick: 0.0
       fit: 1.0
   swaps:
-  - added: Polynomicon
-    removed: Titan's Bane
-    reason: Conquest community 62% win over 106 matches (vs 52% on this god), taking
-      the model's weakest slot from Titan's Bane
   - added: Dreamer's Idol
+    removed: Titan's Bane
+    reason: Conquest community 69% win over 40 matches (vs 52% on this god), taking
+      the model's weakest slot from Titan's Bane
+  - added: Polynomicon
     removed: The Crusher
-    reason: Conquest community 68% win over 38 matches (vs 52% on this god), taking
+    reason: Conquest community 62% win over 111 matches (vs 52% on this god), taking
       the model's weakest slot from The Crusher
   borrowed_from: Conquest
   starter: *id001

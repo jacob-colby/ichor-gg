@@ -71,15 +71,15 @@ builds:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.48
-    win_rate: 0.5837
-    matches: 225
+    win_rate: 0.5775
+    matches: 239
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.41
-    win_rate: 0.53
-    matches: 192
+    win_rate: 0.52
+    matches: 204
     basis: community
     borrowed_from: Conquest
 - source: suggested

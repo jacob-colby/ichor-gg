@@ -72,14 +72,14 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.51
     win_rate: 0.6098
-    matches: 298
+    matches: 313
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.4
     win_rate: 0.56
-    matches: 234
+    matches: 245
     basis: community
     borrowed_from: Conquest
 - source: suggested

@@ -17,67 +17,67 @@ builds:
       win_rate: 0.62
     - name: Chandra's Grace
       pick_rate: 0.11
-      win_rate: 0.54
+      win_rate: 0.55
   - name: Stampede
     pick_rate: 0.17
-    win_rate: 0.53
-    alternates:
-    - name: Genji's Guard
-      pick_rate: 0.15
-      win_rate: 0.56
-    - name: Freya's Tears
-      pick_rate: 0.14
-      win_rate: 0.55
-  - name: Freya's Tears
-    pick_rate: 0.19
-    win_rate: 0.57
+    win_rate: 0.54
     alternates:
     - name: Genji's Guard
       pick_rate: 0.15
       win_rate: 0.57
+    - name: Freya's Tears
+      pick_rate: 0.14
+      win_rate: 0.55
+  - name: Freya's Tears
+    pick_rate: 0.18
+    win_rate: 0.58
+    alternates:
+    - name: Genji's Guard
+      pick_rate: 0.15
+      win_rate: 0.55
     - name: Stampede
       pick_rate: 0.1
       win_rate: 0.57
   - name: Shell of Rebuke
     pick_rate: 0.13
-    win_rate: 0.61
+    win_rate: 0.62
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.19
-      win_rate: 0.61
-    - name: Stampede
+      pick_rate: 0.2
+      win_rate: 0.6
+    - name: Genji's Guard
       pick_rate: 0.07
-      win_rate: 0.65
+      win_rate: 0.58
   - name: Draconic Scale
     pick_rate: 0.04
-    win_rate: 0.74
+    win_rate: 0.75
     alternates:
     - name: Shell of Rebuke
-      pick_rate: 0.09
+      pick_rate: 0.08
       win_rate: 0.61
     - name: Freya's Tears
       pick_rate: 0.06
-      win_rate: 0.57
+      win_rate: 0.59
   - name: Engraved Guard
     pick_rate: 0.04
-    win_rate: 0.65
+    win_rate: 0.67
     alternates:
-    - name: Medal of Defense
-      pick_rate: 0.04
-      win_rate: 0.59
     - name: Sage's Ring
       pick_rate: 0.04
       win_rate: 0.62
+    - name: Medal of Defense
+      pick_rate: 0.04
+      win_rate: 0.6
   community_starters:
   - name: Selflessness
     pick_rate: 0.35
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Heroism
     pick_rate: 0.2
     win_rate: 0.65
-  - name: Bluestone Pendant
+  - name: Warrior's Axe
     pick_rate: 0.09
-    win_rate: 0.59
+    win_rate: 0.45
   community_relics:
   - name: Phantom Shell
     pick_rate: 0.5
@@ -86,36 +86,36 @@ builds:
     pick_rate: 0.23
     win_rate: 0.58
   - name: Sundering Arc
-    pick_rate: 0.14
+    pick_rate: 0.15
     win_rate: 0.54
   starter_sightings:
   - name: Selflessness
     pick_rate: 0.35
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Heroism
     pick_rate: 0.2
     win_rate: 0.65
-  - name: Bluestone Pendant
-    pick_rate: 0.09
-    win_rate: 0.59
   - name: Warrior's Axe
     pick_rate: 0.09
-    win_rate: 0.44
+    win_rate: 0.45
+  - name: Bluestone Pendant
+    pick_rate: 0.08
+    win_rate: 0.57
   - name: War Flag
     pick_rate: 0.06
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Sundering Axe
     pick_rate: 0.05
     win_rate: 0.58
   - name: Bluestone Brooch
     pick_rate: 0.04
-    win_rate: 0.7
+    win_rate: 0.67
   - name: War Banner
     pick_rate: 0.04
-    win_rate: 0.68
+    win_rate: 0.67
   - name: Bumba's Cudgel
     pick_rate: 0.03
-    win_rate: 0.32
+    win_rate: 0.33
   - name: Bumba's Hammer
     pick_rate: 0.02
     win_rate: 0.62
@@ -125,12 +125,12 @@ builds:
   - name: Archmage's Gem
     pick_rate: 0.006
     win_rate: 0.43
-  - name: Sands Of Time
-    pick_rate: 0.003
-    win_rate: 0.33
   - name: Hunter's Cowl
     pick_rate: 0.002
     win_rate: 1.0
+  - name: Sands Of Time
+    pick_rate: 0.002
+    win_rate: 0.33
   - name: Gilded Arrow
     pick_rate: 0.001
     win_rate: 1.0
@@ -142,51 +142,51 @@ builds:
     pick_rate: 0.23
     win_rate: 0.58
   - name: Sundering Arc
-    pick_rate: 0.14
+    pick_rate: 0.15
     win_rate: 0.54
   - name: Purification Beads
     pick_rate: 0.07
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Aegis of Acceleration
     pick_rate: 0.05
-    win_rate: 0.59
+    win_rate: 0.61
   - name: Agility Relic
-    pick_rate: 0.003
-    win_rate: 0.5
+    pick_rate: 0.004
+    win_rate: 0.6
   source_url: https://smitebrain.com/gods/horus/
-  last_verified: '2026-12-11'
-  god_win_rate: 0.5625
-  god_matches_won: 657
-  god_matches_played: 1168
+  last_verified: '2026-12-12'
+  god_win_rate: 0.5638126009693053
+  god_matches_won: 698
+  god_matches_played: 1238
   god_division: obsidian
   god_window_start: '2026-12-01'
   god_window_end: '2026-12-11'
-  god_matches_analyzed: 15542
+  god_matches_analyzed: 16791
   starter:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.55
-    win_rate: 0.58
-    matches: 642
+    win_rate: 0.5864
+    matches: 681
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.5
     win_rate: 0.56
-    matches: 584
+    matches: 619
     basis: community
 - source: suggested
   archetype: core
   slot_order:
-  - Genji's Guard
   - Jotunn's Revenge
+  - Genji's Guard
   - Kinetic Cuirass
   - Freya's Tears
   - Draconic Scale
   - Amanita Charm
   flex_slots:
-  - Freya's Tears
   - Jotunn's Revenge
+  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -208,40 +208,40 @@ builds:
     Feather, Arondight, Stone of Binding, Hide of the Nemean Lion, Wyrmskin Hide,
     Avenging Blade, Gladiator''s Shield, Tyrfing, Mantle Of Discord, Magi''s Cloak.'
   slot_scores:
-    Genji's Guard:
-      total: 0.56
-      efficiency: 0.71
-      win: 0.57
-      pick: 0.23
-      fit: 0.31
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.4
+    Genji's Guard:
+      total: 0.55
+      efficiency: 0.71
+      win: 0.55
+      pick: 0.23
+      fit: 0.31
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.57
       efficiency: 0.61
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.6
     Freya's Tears:
       total: 0.56
       efficiency: 0.6
-      win: 0.57
-      pick: 0.3
+      win: 0.58
+      pick: 0.28
       fit: 0.49
     Draconic Scale:
       total: 0.6
       efficiency: 0.54
-      win: 0.74
+      win: 0.75
       pick: 0.09
       fit: 0.5
     Amanita Charm:
-      total: 0.57
+      total: 0.58
       efficiency: 0.68
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.5
   community_ordered:
@@ -252,34 +252,34 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.55
-    win_rate: 0.58
-    matches: 642
+    win_rate: 0.5864
+    matches: 681
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.5
     win_rate: 0.56
-    matches: 584
+    matches: 619
     basis: community
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Genji's Guard
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield of the Phoenix
+  - Freya's Tears
   - Draconic Scale
   - Amanita Charm
   flex_slots:
-  - Genji's Guard
   - Jotunn's Revenge
+  - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Freya's Tears — magical protection
-    swap_item: Freya's Tears
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -295,44 +295,44 @@ builds:
     Avenging Blade, Screeching Gargoyle, Hide of the Nemean Lion, Wyrmskin Hide, Gladiator''s
     Shield.'
   slot_scores:
-    Genji's Guard:
-      total: 0.56
-      efficiency: 0.71
-      win: 0.57
-      pick: 0.23
-      fit: 0.29
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.57
       efficiency: 0.61
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.6
     Shield of the Phoenix:
       total: 0.58
       efficiency: 0.57
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.79
+    Freya's Tears:
+      total: 0.55
+      efficiency: 0.6
+      win: 0.58
+      pick: 0.28
+      fit: 0.45
     Draconic Scale:
       total: 0.6
       efficiency: 0.54
-      win: 0.74
+      win: 0.75
       pick: 0.09
       fit: 0.5
     Amanita Charm:
       total: 0.62
       efficiency: 0.68
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.8
   community_ordered:
-  - Genji's Guard
+  - Freya's Tears
   - Draconic Scale
   starter: *id001
   relic: *id002
@@ -346,8 +346,8 @@ builds:
   - Draconic Scale
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
   - Screeching Gargoyle
+  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -372,37 +372,37 @@ builds:
     Screeching Gargoyle:
       total: 0.54
       efficiency: 0.52
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.63
     Genji's Guard:
-      total: 0.55
+      total: 0.54
       efficiency: 0.71
-      win: 0.57
+      win: 0.55
       pick: 0.23
       fit: 0.23
     Jotunn's Revenge:
-      total: 0.57
+      total: 0.58
       efficiency: 0.65
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.55
     Kinetic Cuirass:
       total: 0.55
       efficiency: 0.61
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.47
     Draconic Scale:
-      total: 0.58
+      total: 0.59
       efficiency: 0.54
-      win: 0.74
+      win: 0.75
       pick: 0.09
       fit: 0.37
     Amanita Charm:
       total: 0.56
       efficiency: 0.68
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.37
   community_ordered:
@@ -414,8 +414,8 @@ builds:
   archetype: attack-speed
   slot_order:
   - Golden Blade
-  - Genji's Guard
   - Berserker's Shield
+  - Kinetic Cuirass
   - Tyrfing
   - Draconic Scale
   - Amanita Charm
@@ -427,8 +427,8 @@ builds:
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Genji's Guard — magical protection
+    swap_item: Genji's Guard
   - vs_tag: physical_heavy
     swap: Freya's Tears — physical protection
     swap_item: Freya's Tears
@@ -445,51 +445,50 @@ builds:
     Lion.'
   slot_scores:
     Golden Blade:
-      total: 0.52
+      total: 0.53
       efficiency: 0.51
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.56
-    Genji's Guard:
-      total: 0.55
-      efficiency: 0.71
-      win: 0.57
-      pick: 0.23
-      fit: 0.22
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.43
+    Kinetic Cuirass:
+      total: 0.55
+      efficiency: 0.61
+      win: 0.59
+      pick: 0.0
+      fit: 0.45
     Tyrfing:
       total: 0.53
       efficiency: 0.54
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.55
     Draconic Scale:
       total: 0.58
       efficiency: 0.54
-      win: 0.74
+      win: 0.75
       pick: 0.09
       fit: 0.35
     Amanita Charm:
-      total: 0.55
+      total: 0.56
       efficiency: 0.68
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.35
   community_ordered:
-  - Genji's Guard
   - Draconic Scale
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: cooldown
   slot_order:
-  - Genji's Guard
   - Jotunn's Revenge
+  - Genji's Guard
   - Kinetic Cuirass
   - Freya's Tears
   - Draconic Scale
@@ -519,40 +518,40 @@ builds:
     Eye of Erebus, Phoenix Feather, Regrowth Striders, Stone of Binding, Hide of the
     Nemean Lion, Mantle Of Discord, Chandra''s Grace.'
   slot_scores:
-    Genji's Guard:
-      total: 0.58
-      efficiency: 0.71
-      win: 0.57
-      pick: 0.23
-      fit: 0.44
     Jotunn's Revenge:
-      total: 0.55
+      total: 0.56
       efficiency: 0.65
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.43
+    Genji's Guard:
+      total: 0.57
+      efficiency: 0.71
+      win: 0.55
+      pick: 0.23
+      fit: 0.44
     Kinetic Cuirass:
       total: 0.55
       efficiency: 0.61
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.5
     Freya's Tears:
       total: 0.57
       efficiency: 0.6
-      win: 0.57
-      pick: 0.3
+      win: 0.58
+      pick: 0.28
       fit: 0.58
     Draconic Scale:
-      total: 0.58
+      total: 0.59
       efficiency: 0.54
-      win: 0.74
+      win: 0.75
       pick: 0.09
       fit: 0.4
     Amanita Charm:
       total: 0.56
       efficiency: 0.68
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.4
   community_ordered:
@@ -564,8 +563,8 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Genji's Guard
   - Jotunn's Revenge
+  - Genji's Guard
   - Kinetic Cuirass
   - Freya's Tears
   - Shield Splitter
@@ -595,40 +594,40 @@ builds:
     Hide, Avenging Blade, Gladiator''s Shield, Tyrfing, Mantle Of Discord, Magi''s
     Cloak.'
   slot_scores:
-    Genji's Guard:
-      total: 0.56
-      efficiency: 0.71
-      win: 0.57
-      pick: 0.23
-      fit: 0.31
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.4
+    Genji's Guard:
+      total: 0.55
+      efficiency: 0.71
+      win: 0.55
+      pick: 0.23
+      fit: 0.31
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.57
       efficiency: 0.61
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.6
     Freya's Tears:
       total: 0.56
       efficiency: 0.6
-      win: 0.57
-      pick: 0.3
+      win: 0.58
+      pick: 0.28
       fit: 0.49
     Shield Splitter:
       total: 0.55
       efficiency: 0.58
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.56
     Amanita Charm:
-      total: 0.57
+      total: 0.58
       efficiency: 0.68
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.5
   community_ordered:
@@ -639,8 +638,8 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
-  - Genji's Guard
   - Jotunn's Revenge
+  - Genji's Guard
   - Kinetic Cuirass
   - Shield Splitter
   - Draconic Scale
@@ -670,40 +669,40 @@ builds:
     Hide of the Nemean Lion, Wyrmskin Hide, Avenging Blade, Gladiator''s Shield, Tyrfing,
     Mantle Of Discord, Magi''s Cloak.'
   slot_scores:
-    Genji's Guard:
-      total: 0.56
-      efficiency: 0.71
-      win: 0.57
-      pick: 0.23
-      fit: 0.31
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.4
+    Genji's Guard:
+      total: 0.55
+      efficiency: 0.71
+      win: 0.55
+      pick: 0.23
+      fit: 0.31
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.57
       efficiency: 0.61
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.6
     Shield Splitter:
       total: 0.55
       efficiency: 0.58
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.56
     Draconic Scale:
       total: 0.6
       efficiency: 0.54
-      win: 0.74
+      win: 0.75
       pick: 0.09
       fit: 0.5
     Amanita Charm:
-      total: 0.57
+      total: 0.58
       efficiency: 0.68
-      win: 0.58
+      win: 0.59
       pick: 0.0
       fit: 0.5
   community_ordered:
@@ -712,7 +711,7 @@ builds:
   swaps:
   - added: Draconic Scale
     removed: Freya's Tears
-    reason: community 74% win over 47 matches (vs 56% on this god), taking the model's
+    reason: community 75% win over 50 matches (vs 56% on this god), taking the model's
       weakest slot from Freya's Tears
   starter: *id001
   relic: *id002
