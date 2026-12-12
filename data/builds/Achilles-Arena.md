@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Warrior's Axe
     upgrade: Sundering Axe
-    pick_rate: 0.36
-    win_rate: 0.4494
-    matches: 162
+    pick_rate: 0.37
+    win_rate: 0.4492
+    matches: 178
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.42
-    win_rate: 0.45
-    matches: 189
+    pick_rate: 0.41
+    win_rate: 0.46
+    matches: 197
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -476,6 +476,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.8
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Golden Blade
+  - Brawler’s Beat Stick
+  - Jotunn's Revenge
+  - Kinetic Cuirass
+  - Runeforged Hammer
+  - The Reaper
+  flex_slots:
+  - Golden Blade
+  - Brawler’s Beat Stick
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Golden Blade:
+      total: 0.53
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.61
+    Brawler’s Beat Stick:
+      total: 0.44
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.44
+    Jotunn's Revenge:
+      total: 0.57
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.48
+    Kinetic Cuirass:
+      total: 0.56
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.51
+    Runeforged Hammer:
+      total: 0.54
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.0
+      fit: 0.54
+    The Reaper:
+      total: 0.69
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.8
+  swaps:
+  - added: Brawler’s Beat Stick
+    removed: Shield Splitter
+    reason: Conquest community 62% win over 43 matches (vs 45% on this god), taking
+      the model's weakest slot from Shield Splitter
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

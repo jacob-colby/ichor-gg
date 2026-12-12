@@ -6,27 +6,27 @@ builds:
 - source: community
   aspect: Aspect of Obsidian
   aspect_pick_rate: 0.08
-  aspect_win_rate: 0.55
+  aspect_win_rate: 0.54
   slot_order:
   - name: Jotunn's Revenge
-    pick_rate: 0.41
+    pick_rate: 0.42
     win_rate: 0.55
     alternates:
     - name: Barbed Carver
       pick_rate: 0.27
-      win_rate: 0.59
+      win_rate: 0.6
     - name: Devourer's Gauntlet
       pick_rate: 0.14
-      win_rate: 0.57
+      win_rate: 0.56
   - name: Barbed Carver
     pick_rate: 0.27
     win_rate: 0.54
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.27
-      win_rate: 0.55
+      win_rate: 0.56
     - name: The Reaper
-      pick_rate: 0.13
+      pick_rate: 0.12
       win_rate: 0.55
   - name: The Crusher
     pick_rate: 0.23
@@ -34,10 +34,10 @@ builds:
     alternates:
     - name: The Reaper
       pick_rate: 0.18
-      win_rate: 0.54
+      win_rate: 0.55
     - name: Barbed Carver
       pick_rate: 0.13
-      win_rate: 0.53
+      win_rate: 0.54
   - name: Heartseeker
     pick_rate: 0.35
     win_rate: 0.57
@@ -47,7 +47,7 @@ builds:
       win_rate: 0.57
     - name: The Crusher
       pick_rate: 0.07
-      win_rate: 0.68
+      win_rate: 0.69
   - name: Titan's Bane
     pick_rate: 0.08
     win_rate: 0.49
@@ -57,34 +57,34 @@ builds:
       win_rate: 0.57
     - name: Blinking Abyss
       pick_rate: 0.07
-      win_rate: 0.53
+      win_rate: 0.56
   - name: Skeggox
     pick_rate: 0.05
-    win_rate: 0.57
+    win_rate: 0.54
     alternates:
     - name: Heartseeker
       pick_rate: 0.05
-      win_rate: 0.49
-    - name: Blinking Abyss
+      win_rate: 0.51
+    - name: Axe
       pick_rate: 0.04
-      win_rate: 0.72
+      win_rate: 0.59
   community_starters:
   - name: Hunter's Cowl
     pick_rate: 0.41
     win_rate: 0.6
   - name: Leather Cowl
-    pick_rate: 0.22
-    win_rate: 0.45
+    pick_rate: 0.21
+    win_rate: 0.46
   - name: Bumba's Hammer
     pick_rate: 0.14
     win_rate: 0.62
   community_relics:
   - name: Purification Beads
     pick_rate: 0.53
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Aegis of Acceleration
     pick_rate: 0.28
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Blink Rune
     pick_rate: 0.12
     win_rate: 0.59
@@ -93,37 +93,37 @@ builds:
     pick_rate: 0.41
     win_rate: 0.6
   - name: Leather Cowl
-    pick_rate: 0.22
-    win_rate: 0.45
+    pick_rate: 0.21
+    win_rate: 0.46
   - name: Bumba's Hammer
     pick_rate: 0.14
     win_rate: 0.62
   - name: Bluestone Brooch
     pick_rate: 0.08
-    win_rate: 0.55
+    win_rate: 0.54
   - name: Bumba's Cudgel
     pick_rate: 0.06
-    win_rate: 0.49
+    win_rate: 0.51
   - name: Bluestone Pendant
     pick_rate: 0.04
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Sundering Axe
     pick_rate: 0.02
     win_rate: 0.47
+  - name: Archmage's Gem
+    pick_rate: 0.01
+    win_rate: 0.33
   - name: Bumba's Spear
     pick_rate: 0.01
     win_rate: 0.33
-  - name: Archmage's Gem
-    pick_rate: 0.008
-    win_rate: 0.43
   - name: Bumba's Golden Dagger
     pick_rate: 0.006
     win_rate: 0.6
   - name: Vampiric Shroud
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.25
   - name: Warrior's Axe
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.5
   - name: Blood-soaked Shroud
     pick_rate: 0.002
@@ -140,10 +140,10 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.53
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Aegis of Acceleration
     pick_rate: 0.28
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Blink Rune
     pick_rate: 0.12
     win_rate: 0.59
@@ -152,31 +152,31 @@ builds:
     win_rate: 0.45
   - name: Phantom Shell
     pick_rate: 0.02
-    win_rate: 0.65
+    win_rate: 0.63
   - name: Agility Relic
     pick_rate: 0.002
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/pele/
-  last_verified: '2026-12-11'
-  god_win_rate: 0.5470383275261324
-  god_matches_won: 471
-  god_matches_played: 861
+  last_verified: '2026-12-12'
+  god_win_rate: 0.5485651214128036
+  god_matches_won: 497
+  god_matches_played: 906
   god_division: obsidian
   god_window_start: '2026-12-01'
   god_window_end: '2026-12-11'
-  god_matches_analyzed: 15542
+  god_matches_analyzed: 16791
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.63
-    win_rate: 0.5476
-    matches: 542
+    pick_rate: 0.62
+    win_rate: 0.5526
+    matches: 562
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.53
-    win_rate: 0.54
-    matches: 456
+    win_rate: 0.55
+    matches: 480
     basis: community
 - source: suggested
   archetype: core
@@ -188,7 +188,7 @@ builds:
   - The Crusher
   - Heartseeker
   flex_slots:
-  - The Reaper
+  - Hydra's Lament
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -207,14 +207,14 @@ builds:
     this god: Hydra''s Lament, Pendulum Blade, Arondight, Tyrfing, Avatar''s Parashu,
     Tekko-Kagi, Transcendence, Runeforged Hammer, Dominance, Avenging Blade, Shield
     Splitter, Eye of the Storm, Golden Blade, Rage, Lernaean Bow, Damaru, Genji''s
-    Guard, Silverbranch Bow, Bloodforge, Devourer''s Gauntlet, Toxic Blade, Oath-Sworn
+    Guard, Silverbranch Bow, Bloodforge, Toxic Blade, Devourer''s Gauntlet, Oath-Sworn
     Spear, Breastplate of Valor, Chandra''s Grace.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.65
       efficiency: 0.65
       win: 0.55
-      pick: 0.41
+      pick: 0.42
       fit: 1.0
     Transcendence:
       total: 0.49
@@ -229,9 +229,9 @@ builds:
       pick: 0.0
       fit: 0.77
     The Reaper:
-      total: 0.55
+      total: 0.56
       efficiency: 0.52
-      win: 0.54
+      win: 0.55
       pick: 0.28
       fit: 0.78
     The Crusher:
@@ -254,15 +254,15 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.63
-    win_rate: 0.5476
-    matches: 542
+    pick_rate: 0.62
+    win_rate: 0.5526
+    matches: 562
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.53
-    win_rate: 0.54
-    matches: 456
+    win_rate: 0.55
+    matches: 480
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -300,7 +300,7 @@ builds:
       total: 0.6
       efficiency: 0.65
       win: 0.55
-      pick: 0.41
+      pick: 0.42
       fit: 0.71
     Transcendence:
       total: 0.48
@@ -317,7 +317,7 @@ builds:
     The Reaper:
       total: 0.51
       efficiency: 0.52
-      win: 0.54
+      win: 0.55
       pick: 0.28
       fit: 0.47
     The Crusher:
@@ -349,7 +349,7 @@ builds:
   - The Crusher
   - Heartseeker
   flex_slots:
-  - The Reaper
+  - Hydra's Lament
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -375,7 +375,7 @@ builds:
       total: 0.61
       efficiency: 0.65
       win: 0.55
-      pick: 0.41
+      pick: 0.42
       fit: 0.78
     Transcendence:
       total: 0.46
@@ -390,9 +390,9 @@ builds:
       pick: 0.0
       fit: 0.54
     The Reaper:
-      total: 0.52
+      total: 0.53
       efficiency: 0.52
-      win: 0.54
+      win: 0.55
       pick: 0.28
       fit: 0.56
     The Crusher:
@@ -457,7 +457,7 @@ builds:
       total: 0.57
       efficiency: 0.65
       win: 0.55
-      pick: 0.41
+      pick: 0.42
       fit: 0.48
     Berserker's Shield:
       total: 0.53
@@ -523,12 +523,12 @@ builds:
       total: 0.65
       efficiency: 0.65
       win: 0.55
-      pick: 0.41
+      pick: 0.42
       fit: 1.0
     The Reaper:
       total: 0.57
       efficiency: 0.52
-      win: 0.54
+      win: 0.55
       pick: 0.28
       fit: 0.85
     Pendulum Blade:
@@ -599,7 +599,7 @@ builds:
       total: 0.56
       efficiency: 0.65
       win: 0.55
-      pick: 0.41
+      pick: 0.42
       fit: 0.42
     Tyrfing:
       total: 0.55
@@ -610,7 +610,7 @@ builds:
     The Reaper:
       total: 0.52
       efficiency: 0.57
-      win: 0.54
+      win: 0.55
       pick: 0.28
       fit: 0.41
     Riptalon:
@@ -674,7 +674,7 @@ builds:
       total: 0.62
       efficiency: 0.65
       win: 0.55
-      pick: 0.41
+      pick: 0.42
       fit: 0.85
     Hydra's Lament:
       total: 0.55
@@ -748,7 +748,7 @@ builds:
       total: 0.65
       efficiency: 0.65
       win: 0.55
-      pick: 0.41
+      pick: 0.42
       fit: 1.0
     Transcendence:
       total: 0.49

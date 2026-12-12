@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.56
-    win_rate: 0.4814
-    matches: 318
+    pick_rate: 0.54
+    win_rate: 0.4883
+    matches: 323
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.37
-    win_rate: 0.49
-    matches: 210
+    pick_rate: 0.36
+    win_rate: 0.5
+    matches: 216
     basis: community
     borrowed_from: Conquest
 - source: suggested

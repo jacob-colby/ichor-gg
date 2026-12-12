@@ -10,26 +10,26 @@ builds:
   slot_order:
   - name: Shifter's Shield
     pick_rate: 0.15
-    win_rate: 0.37
+    win_rate: 0.36
     alternates:
     - name: Golden Blade
       pick_rate: 0.14
-      win_rate: 0.56
+      win_rate: 0.57
     - name: Berserker's Shield
-      pick_rate: 0.14
+      pick_rate: 0.13
       win_rate: 0.64
   - name: Prophetic Cloak
-    pick_rate: 0.24
+    pick_rate: 0.23
     win_rate: 0.36
     alternates:
     - name: Berserker's Shield
-      pick_rate: 0.15
-      win_rate: 0.42
+      pick_rate: 0.16
+      win_rate: 0.43
     - name: Golden Blade
       pick_rate: 0.12
-      win_rate: 0.59
+      win_rate: 0.58
   - name: Freya's Tears
-    pick_rate: 0.17
+    pick_rate: 0.16
     win_rate: 0.47
     alternates:
     - name: Berserker's Shield
@@ -37,30 +37,30 @@ builds:
       win_rate: 0.49
     - name: Shogun's Ofuda
       pick_rate: 0.09
-      win_rate: 0.38
+      win_rate: 0.39
   - name: Shogun's Ofuda
     pick_rate: 0.1
-    win_rate: 0.59
+    win_rate: 0.58
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.11
-      win_rate: 0.4
+      pick_rate: 0.12
+      win_rate: 0.42
     - name: Sundering Echo
       pick_rate: 0.1
       win_rate: 0.48
   - name: Sundering Echo
     pick_rate: 0.07
-    win_rate: 0.41
+    win_rate: 0.38
     alternates:
     - name: Kinetic Cuirass
       pick_rate: 0.07
-      win_rate: 0.43
+      win_rate: 0.39
     - name: Freya's Tears
       pick_rate: 0.06
-      win_rate: 0.47
+      win_rate: 0.45
   - name: Sage's Ring
     pick_rate: 0.04
-    win_rate: 0.55
+    win_rate: 0.58
     alternates:
     - name: Freya's Tears
       pick_rate: 0.03
@@ -70,64 +70,64 @@ builds:
       win_rate: 0.5
   community_starters:
   - name: Death's Embrace
-    pick_rate: 0.3
-    win_rate: 0.59
+    pick_rate: 0.29
+    win_rate: 0.57
   - name: Death's Toll
     pick_rate: 0.2
-    win_rate: 0.36
+    win_rate: 0.38
   - name: Bluestone Brooch
-    pick_rate: 0.1
-    win_rate: 0.52
+    pick_rate: 0.11
+    win_rate: 0.51
   community_relics:
   - name: Sundering Arc
-    pick_rate: 0.3
-    win_rate: 0.55
+    pick_rate: 0.31
+    win_rate: 0.53
   - name: Phantom Shell
     pick_rate: 0.22
-    win_rate: 0.42
+    win_rate: 0.4
   - name: Purification Beads
     pick_rate: 0.19
-    win_rate: 0.55
+    win_rate: 0.56
   starter_sightings:
   - name: Death's Embrace
-    pick_rate: 0.3
-    win_rate: 0.59
+    pick_rate: 0.29
+    win_rate: 0.57
   - name: Death's Toll
     pick_rate: 0.2
-    win_rate: 0.36
+    win_rate: 0.38
   - name: Bluestone Brooch
-    pick_rate: 0.1
-    win_rate: 0.52
+    pick_rate: 0.11
+    win_rate: 0.51
   - name: Bluestone Pendant
     pick_rate: 0.08
-    win_rate: 0.24
+    win_rate: 0.23
   - name: Warrior's Axe
     pick_rate: 0.08
     win_rate: 0.46
   - name: Sundering Axe
     pick_rate: 0.06
-    win_rate: 0.65
+    win_rate: 0.67
   - name: Hunter's Cowl
     pick_rate: 0.05
-    win_rate: 0.67
+    win_rate: 0.69
   - name: Archmage's Gem
     pick_rate: 0.04
     win_rate: 0.67
   - name: Conduit Gem
     pick_rate: 0.03
-    win_rate: 0.56
-  - name: Leather Cowl
-    pick_rate: 0.03
     win_rate: 0.5
-  - name: Bumba's Hammer
-    pick_rate: 0.01
-    win_rate: 0.33
+  - name: Leather Cowl
+    pick_rate: 0.02
+    win_rate: 0.5
   - name: Sands Of Time
     pick_rate: 0.01
     win_rate: 0.0
   - name: Bumba's Cudgel
-    pick_rate: 0.007
+    pick_rate: 0.009
     win_rate: 0.0
+  - name: Bumba's Hammer
+    pick_rate: 0.009
+    win_rate: 0.33
   - name: Bumba's Spear
     pick_rate: 0.003
     win_rate: 0.0
@@ -139,17 +139,17 @@ builds:
     win_rate: 1.0
   relic_sightings:
   - name: Sundering Arc
-    pick_rate: 0.3
-    win_rate: 0.55
+    pick_rate: 0.31
+    win_rate: 0.53
   - name: Phantom Shell
     pick_rate: 0.22
-    win_rate: 0.42
+    win_rate: 0.4
   - name: Purification Beads
     pick_rate: 0.19
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.18
-    win_rate: 0.41
+    win_rate: 0.42
   - name: Agility Relic
     pick_rate: 0.05
     win_rate: 0.53
@@ -157,26 +157,26 @@ builds:
     pick_rate: 0.05
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/osiris/
-  last_verified: '2026-12-11'
-  god_win_rate: 0.4918032786885246
-  god_matches_won: 150
-  god_matches_played: 305
+  last_verified: '2026-12-12'
+  god_win_rate: 0.48615384615384616
+  god_matches_won: 158
+  god_matches_played: 325
   god_division: obsidian
   god_window_start: '2026-12-01'
   god_window_end: '2026-12-11'
-  god_matches_analyzed: 15542
+  god_matches_analyzed: 16791
   starter:
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.5
-    win_rate: 0.498
-    matches: 152
+    pick_rate: 0.49
+    win_rate: 0.4924
+    matches: 159
     basis: community
   relic:
     name: Sundering Arc
-    pick_rate: 0.3
-    win_rate: 0.55
-    matches: 92
+    pick_rate: 0.31
+    win_rate: 0.53
+    matches: 101
     basis: community
 - source: suggested
   archetype: core
@@ -184,12 +184,12 @@ builds:
   - Golden Blade
   - Berserker's Shield
   - Jotunn's Revenge
-  - Kinetic Cuirass
+  - Tyrfing
   - Amanita Charm
   - Shogun's Ofuda
   flex_slots:
-  - Kinetic Cuirass
   - Jotunn's Revenge
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -213,14 +213,14 @@ builds:
     Golden Blade:
       total: 0.54
       efficiency: 0.51
-      win: 0.59
+      win: 0.58
       pick: 0.16
       fit: 0.58
     Berserker's Shield:
-      total: 0.51
+      total: 0.52
       efficiency: 0.72
-      win: 0.42
-      pick: 0.2
+      win: 0.43
+      pick: 0.22
       fit: 0.41
     Jotunn's Revenge:
       total: 0.47
@@ -228,12 +228,12 @@ builds:
       win: 0.45
       pick: 0.0
       fit: 0.27
-    Kinetic Cuirass:
-      total: 0.48
-      efficiency: 0.61
-      win: 0.43
-      pick: 0.15
-      fit: 0.42
+    Tyrfing:
+      total: 0.47
+      efficiency: 0.54
+      win: 0.45
+      pick: 0.0
+      fit: 0.54
     Amanita Charm:
       total: 0.49
       efficiency: 0.68
@@ -241,41 +241,40 @@ builds:
       pick: 0.0
       fit: 0.32
     Shogun's Ofuda:
-      total: 0.51
+      total: 0.5
       efficiency: 0.49
-      win: 0.59
+      win: 0.58
       pick: 0.17
       fit: 0.41
   community_ordered:
   - Golden Blade
   - Berserker's Shield
-  - Kinetic Cuirass
   - Shogun's Ofuda
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.5
-    win_rate: 0.498
-    matches: 152
+    pick_rate: 0.49
+    win_rate: 0.4924
+    matches: 159
     basis: community
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.3
-    win_rate: 0.55
-    matches: 92
+    pick_rate: 0.31
+    win_rate: 0.53
+    matches: 101
     basis: community
 - source: suggested
   archetype: bruiser
   slot_order:
   - Golden Blade
   - Berserker's Shield
-  - Kinetic Cuirass
   - Shield of the Phoenix
+  - Freya's Tears
   - Amanita Charm
   - Shogun's Ofuda
   flex_slots:
   - Shield of the Phoenix
-  - Kinetic Cuirass
+  - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -284,8 +283,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Kinetic Cuirass — physical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -300,27 +299,27 @@ builds:
     Golden Blade:
       total: 0.53
       efficiency: 0.51
-      win: 0.59
+      win: 0.58
       pick: 0.16
       fit: 0.54
     Berserker's Shield:
       total: 0.52
       efficiency: 0.72
-      win: 0.42
-      pick: 0.2
-      fit: 0.43
-    Kinetic Cuirass:
-      total: 0.49
-      efficiency: 0.61
       win: 0.43
-      pick: 0.15
-      fit: 0.5
+      pick: 0.22
+      fit: 0.43
     Shield of the Phoenix:
       total: 0.49
       efficiency: 0.57
       win: 0.45
       pick: 0.0
       fit: 0.61
+    Freya's Tears:
+      total: 0.48
+      efficiency: 0.6
+      win: 0.47
+      pick: 0.25
+      fit: 0.28
     Amanita Charm:
       total: 0.55
       efficiency: 0.68
@@ -330,13 +329,13 @@ builds:
     Shogun's Ofuda:
       total: 0.51
       efficiency: 0.49
-      win: 0.59
+      win: 0.58
       pick: 0.17
       fit: 0.43
   community_ordered:
   - Golden Blade
   - Berserker's Shield
-  - Kinetic Cuirass
+  - Freya's Tears
   - Shogun's Ofuda
   starter: *id001
   relic: *id002
@@ -357,8 +356,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Genji's Guard — magical protection
+    swap_item: Genji's Guard
   - vs_tag: physical_heavy
     swap: Freya's Tears — physical protection
     swap_item: Freya's Tears
@@ -376,7 +375,7 @@ builds:
     Golden Blade:
       total: 0.52
       efficiency: 0.51
-      win: 0.59
+      win: 0.58
       pick: 0.16
       fit: 0.45
     Avenging Blade:
@@ -388,8 +387,8 @@ builds:
     Berserker's Shield:
       total: 0.5
       efficiency: 0.72
-      win: 0.42
-      pick: 0.2
+      win: 0.43
+      pick: 0.22
       fit: 0.31
     Jotunn's Revenge:
       total: 0.5
@@ -406,7 +405,7 @@ builds:
     Shogun's Ofuda:
       total: 0.49
       efficiency: 0.49
-      win: 0.59
+      win: 0.58
       pick: 0.17
       fit: 0.31
   community_ordered:
@@ -419,24 +418,24 @@ builds:
   archetype: attack-speed
   slot_order:
   - Golden Blade
+  - Genji's Guard
   - Berserker's Shield
-  - Kinetic Cuirass
   - Tyrfing
   - Amanita Charm
   - Shogun's Ofuda
   flex_slots:
   - Tyrfing
-  - Kinetic Cuirass
+  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
-  - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
+    swap: Freya's Tears — magical protection
     swap_item: Freya's Tears
+  - vs_tag: physical_heavy
+    swap: Kinetic Cuirass — physical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -450,21 +449,21 @@ builds:
     Golden Blade:
       total: 0.54
       efficiency: 0.51
-      win: 0.59
+      win: 0.58
       pick: 0.16
       fit: 0.6
-    Berserker's Shield:
-      total: 0.51
-      efficiency: 0.72
-      win: 0.42
-      pick: 0.2
-      fit: 0.41
-    Kinetic Cuirass:
+    Genji's Guard:
       total: 0.47
-      efficiency: 0.61
+      efficiency: 0.71
+      win: 0.45
+      pick: 0.0
+      fit: 0.1
+    Berserker's Shield:
+      total: 0.52
+      efficiency: 0.72
       win: 0.43
-      pick: 0.15
-      fit: 0.36
+      pick: 0.22
+      fit: 0.41
     Tyrfing:
       total: 0.48
       efficiency: 0.54
@@ -478,15 +477,14 @@ builds:
       pick: 0.0
       fit: 0.26
     Shogun's Ofuda:
-      total: 0.51
+      total: 0.5
       efficiency: 0.49
-      win: 0.59
+      win: 0.58
       pick: 0.17
       fit: 0.41
   community_ordered:
   - Golden Blade
   - Berserker's Shield
-  - Kinetic Cuirass
   - Shogun's Ofuda
   starter: *id001
   relic: *id002
@@ -500,8 +498,8 @@ builds:
   - Freya's Tears
   - Shogun's Ofuda
   flex_slots:
-  - Shogun's Ofuda
   - Jotunn's Revenge
+  - Shogun's Ofuda
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -524,9 +522,9 @@ builds:
     Feather, Erosion, Eye of Providence.'
   slot_scores:
     Golden Blade:
-      total: 0.51
+      total: 0.5
       efficiency: 0.51
-      win: 0.59
+      win: 0.58
       pick: 0.16
       fit: 0.37
     Genji's Guard:
@@ -538,8 +536,8 @@ builds:
     Berserker's Shield:
       total: 0.5
       efficiency: 0.72
-      win: 0.42
-      pick: 0.2
+      win: 0.43
+      pick: 0.22
       fit: 0.3
     Jotunn's Revenge:
       total: 0.49
@@ -551,12 +549,12 @@ builds:
       total: 0.5
       efficiency: 0.6
       win: 0.47
-      pick: 0.26
+      pick: 0.25
       fit: 0.4
     Shogun's Ofuda:
       total: 0.49
       efficiency: 0.49
-      win: 0.59
+      win: 0.58
       pick: 0.17
       fit: 0.3
   community_ordered:
@@ -601,14 +599,14 @@ builds:
     Golden Blade:
       total: 0.54
       efficiency: 0.51
-      win: 0.59
+      win: 0.58
       pick: 0.16
       fit: 0.58
     Berserker's Shield:
-      total: 0.51
+      total: 0.52
       efficiency: 0.72
-      win: 0.42
-      pick: 0.2
+      win: 0.43
+      pick: 0.22
       fit: 0.41
     Jotunn's Revenge:
       total: 0.47
@@ -617,9 +615,9 @@ builds:
       pick: 0.0
       fit: 0.27
     Kinetic Cuirass:
-      total: 0.48
+      total: 0.46
       efficiency: 0.61
-      win: 0.43
+      win: 0.39
       pick: 0.15
       fit: 0.42
     Tyrfing:

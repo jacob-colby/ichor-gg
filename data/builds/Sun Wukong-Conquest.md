@@ -6,11 +6,11 @@ builds:
 - source: community
   aspect: Aspect of Transformation
   aspect_pick_rate: 0.14
-  aspect_win_rate: 0.49
+  aspect_win_rate: 0.5
   slot_order:
   - name: Shifter's Shield
     pick_rate: 0.31
-    win_rate: 0.55
+    win_rate: 0.56
     alternates:
     - name: Devourer's Gauntlet
       pick_rate: 0.19
@@ -23,11 +23,11 @@ builds:
     win_rate: 0.55
     alternates:
     - name: Shifter's Shield
-      pick_rate: 0.24
-      win_rate: 0.56
+      pick_rate: 0.23
+      win_rate: 0.55
     - name: Freya's Tears
       pick_rate: 0.08
-      win_rate: 0.53
+      win_rate: 0.54
   - name: Freya's Tears
     pick_rate: 0.23
     win_rate: 0.59
@@ -47,7 +47,7 @@ builds:
       win_rate: 0.53
     - name: Brawler’s Beat Stick
       pick_rate: 0.08
-      win_rate: 0.6
+      win_rate: 0.61
   - name: Rod of Tahuti
     pick_rate: 0.04
     win_rate: 0.56
@@ -57,23 +57,23 @@ builds:
       win_rate: 0.58
     - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.6
+      win_rate: 0.59
   - name: Hide of the Nemean Lion
     pick_rate: 0.03
-    win_rate: 0.62
+    win_rate: 0.64
     alternates:
     - name: Sundering Echo
       pick_rate: 0.03
       win_rate: 0.53
     - name: Medal of Defense
       pick_rate: 0.03
-      win_rate: 0.47
+      win_rate: 0.49
   community_starters:
   - name: Bluestone Brooch
     pick_rate: 0.51
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Bluestone Pendant
-    pick_rate: 0.28
+    pick_rate: 0.27
     win_rate: 0.45
   - name: Archmage's Gem
     pick_rate: 0.1
@@ -81,7 +81,7 @@ builds:
   community_relics:
   - name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.22
     win_rate: 0.53
@@ -91,25 +91,28 @@ builds:
   starter_sightings:
   - name: Bluestone Brooch
     pick_rate: 0.51
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Bluestone Pendant
-    pick_rate: 0.28
+    pick_rate: 0.27
     win_rate: 0.45
   - name: Archmage's Gem
     pick_rate: 0.1
     win_rate: 0.62
   - name: Conduit Gem
-    pick_rate: 0.05
-    win_rate: 0.39
+    pick_rate: 0.06
+    win_rate: 0.41
   - name: Sundering Axe
     pick_rate: 0.02
-    win_rate: 0.59
+    win_rate: 0.57
   - name: Hunter's Cowl
     pick_rate: 0.01
-    win_rate: 0.67
+    win_rate: 0.68
   - name: Leather Cowl
     pick_rate: 0.009
     win_rate: 0.46
+  - name: Pendulum of the Ages
+    pick_rate: 0.005
+    win_rate: 0.86
   - name: Warrior's Axe
     pick_rate: 0.005
     win_rate: 0.14
@@ -117,27 +120,24 @@ builds:
     pick_rate: 0.004
     win_rate: 0.17
   - name: Heroism
-    pick_rate: 0.004
+    pick_rate: 0.003
     win_rate: 0.2
-  - name: Pendulum of the Ages
-    pick_rate: 0.004
-    win_rate: 0.83
+  - name: Vampiric Shroud
+    pick_rate: 0.002
+    win_rate: 0.33
   - name: Blood-soaked Shroud
     pick_rate: 0.001
     win_rate: 0.5
   - name: Bumba's Hammer
     pick_rate: 0.001
     win_rate: 1.0
-  - name: Vampiric Shroud
-    pick_rate: 0.001
-    win_rate: 0.5
   - name: War Flag
     pick_rate: 0.001
     win_rate: 0.5
   relic_sightings:
   - name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.22
     win_rate: 0.53
@@ -145,48 +145,48 @@ builds:
     pick_rate: 0.19
     win_rate: 0.54
   - name: Blink Rune
-    pick_rate: 0.16
-    win_rate: 0.6
+    pick_rate: 0.17
+    win_rate: 0.59
   - name: Phantom Shell
     pick_rate: 0.15
-    win_rate: 0.59
+    win_rate: 0.61
   - name: Agility Relic
     pick_rate: 0.002
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/sun-wukong/
-  last_verified: '2026-12-11'
-  god_win_rate: 0.550817341862118
-  god_matches_won: 775
-  god_matches_played: 1407
+  last_verified: '2026-12-12'
+  god_win_rate: 0.5544488711819389
+  god_matches_won: 835
+  god_matches_played: 1506
   god_division: obsidian
   god_window_start: '2026-12-01'
   god_window_end: '2026-12-11'
-  god_matches_analyzed: 15542
+  god_matches_analyzed: 16791
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.79
-    win_rate: 0.5533
-    matches: 1112
+    pick_rate: 0.78
+    win_rate: 0.5612
+    matches: 1175
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.52
-    matches: 366
+    win_rate: 0.53
+    matches: 392
     basis: community
 - source: suggested
   archetype: core
   slot_order:
-  - Golden Blade
   - Berserker's Shield
   - Jotunn's Revenge
-  - Freya's Tears
   - Kinetic Cuirass
+  - Freya's Tears
+  - Hide of the Nemean Lion
   - Amanita Charm
   flex_slots:
   - Jotunn's Revenge
-  - Golden Blade
+  - Hide of the Nemean Lion
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -202,20 +202,14 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Berserker''s Shield, Rod of Tahuti, Amanita Charm, Kinetic Cuirass,
-    Jotunn''s Revenge, Gluttonous Grimoire, Golden Blade, Genji''s Guard, Shield Splitter,
-    Runeforged Hammer, Tyrfing, Hide of the Nemean Lion, The Reaper, Soul Gem, Oni
-    Hunter''s Garb, Shield of the Phoenix, Hydra''s Lament, Draconic Scale, Breastplate
-    of Valor, Avenging Blade, Nimble Ring, Erosion, Bragi''s Harp, Death Metal, Blood-Bound
-    Book, Midgardian Mail, Eye of Providence, The Crusher, Leviathan''s Hide, Wyrmskin
-    Hide, Phoenix Feather, Lernaean Bow, Dominance, Spear of Desolation, Heartseeker,
-    Tekko-Kagi, Pharaoh''s Curse, Triton''s Conch, Shogun''s Ofuda.'
+    Jotunn''s Revenge, Gluttonous Grimoire, Hide of the Nemean Lion, Golden Blade,
+    Genji''s Guard, Shield Splitter, Runeforged Hammer, Tyrfing, The Reaper, Soul
+    Gem, Oni Hunter''s Garb, Shield of the Phoenix, Hydra''s Lament, Draconic Scale,
+    Breastplate of Valor, Avenging Blade, Nimble Ring, Erosion, Bragi''s Harp, Death
+    Metal, Blood-Bound Book, Midgardian Mail, Eye of Providence, The Crusher, Leviathan''s
+    Hide, Wyrmskin Hide, Phoenix Feather, Lernaean Bow, Dominance, Spear of Desolation,
+    Heartseeker, Tekko-Kagi, Pharaoh''s Curse, Triton''s Conch, Shogun''s Ofuda.'
   slot_scores:
-    Golden Blade:
-      total: 0.52
-      efficiency: 0.51
-      win: 0.56
-      pick: 0.0
-      fit: 0.61
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
@@ -228,18 +222,24 @@ builds:
       win: 0.56
       pick: 0.0
       fit: 0.33
-    Freya's Tears:
-      total: 0.53
-      efficiency: 0.6
-      win: 0.59
-      pick: 0.36
-      fit: 0.26
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
       win: 0.56
       pick: 0.0
       fit: 0.5
+    Freya's Tears:
+      total: 0.53
+      efficiency: 0.6
+      win: 0.59
+      pick: 0.36
+      fit: 0.26
+    Hide of the Nemean Lion:
+      total: 0.52
+      efficiency: 0.54
+      win: 0.64
+      pick: 0.09
+      fit: 0.29
     Amanita Charm:
       total: 0.55
       efficiency: 0.68
@@ -248,31 +248,32 @@ builds:
       fit: 0.4
   community_ordered:
   - Freya's Tears
+  - Hide of the Nemean Lion
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.79
-    win_rate: 0.5533
-    matches: 1112
+    pick_rate: 0.78
+    win_rate: 0.5612
+    matches: 1175
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.52
-    matches: 366
+    win_rate: 0.53
+    matches: 392
     basis: community
 - source: suggested
   archetype: bruiser
   slot_order:
   - Berserker's Shield
   - Kinetic Cuirass
-  - Shield Splitter
-  - Freya's Tears
   - Shield of the Phoenix
+  - Freya's Tears
+  - Hide of the Nemean Lion
   - Amanita Charm
   flex_slots:
   - Freya's Tears
-  - Shield Splitter
+  - Hide of the Nemean Lion
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -281,15 +282,15 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Hide of the Nemean Lion — physical protection
-    swap_item: Hide of the Nemean Lion
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, Rod of Tahuti, Kinetic Cuirass,
     Shield of the Phoenix, Soul Gem, The Reaper, Phoenix Feather, Blood-Bound Book,
-    Shield Splitter, Genji''s Guard, Gluttonous Grimoire, Hide of the Nemean Lion,
+    Hide of the Nemean Lion, Shield Splitter, Genji''s Guard, Gluttonous Grimoire,
     Jotunn''s Revenge, Yogi''s Necklace, Runeforged Hammer, Ethereal Staff, Golden
     Blade, Draconic Scale, Oni Hunter''s Garb, Tyrfing, Erosion, Eye of Providence,
     Bloodforge, Chandra''s Grace, Bancroft''s Talon, Breastplate of Valor, Riptalon,
@@ -309,24 +310,24 @@ builds:
       win: 0.56
       pick: 0.0
       fit: 0.59
-    Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
-      win: 0.56
-      pick: 0.0
-      fit: 0.5
-    Freya's Tears:
-      total: 0.54
-      efficiency: 0.6
-      win: 0.59
-      pick: 0.36
-      fit: 0.33
     Shield of the Phoenix:
       total: 0.55
       efficiency: 0.57
       win: 0.56
       pick: 0.0
       fit: 0.67
+    Freya's Tears:
+      total: 0.54
+      efficiency: 0.6
+      win: 0.59
+      pick: 0.36
+      fit: 0.33
+    Hide of the Nemean Lion:
+      total: 0.53
+      efficiency: 0.54
+      win: 0.64
+      pick: 0.09
+      fit: 0.34
     Amanita Charm:
       total: 0.61
       efficiency: 0.68
@@ -335,6 +336,7 @@ builds:
       fit: 0.79
   community_ordered:
   - Freya's Tears
+  - Hide of the Nemean Lion
   starter: *id001
   relic: *id002
 - source: suggested

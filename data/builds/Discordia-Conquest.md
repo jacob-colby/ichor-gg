@@ -6,28 +6,28 @@ builds:
 - source: community
   aspect: Aspect of the Gilded Victor
   aspect_pick_rate: 0.1
-  aspect_win_rate: 0.5
+  aspect_win_rate: 0.52
   slot_order:
   - name: Chronos' Pendant
-    pick_rate: 0.29
-    win_rate: 0.53
+    pick_rate: 0.3
+    win_rate: 0.52
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.25
       win_rate: 0.56
     - name: Book of Thoth
       pick_rate: 0.16
-      win_rate: 0.45
+      win_rate: 0.46
   - name: Spear of Desolation
     pick_rate: 0.21
-    win_rate: 0.51
+    win_rate: 0.5
     alternates:
     - name: Soul Reaver
-      pick_rate: 0.17
+      pick_rate: 0.18
       win_rate: 0.5
     - name: Chronos' Pendant
       pick_rate: 0.14
-      win_rate: 0.5
+      win_rate: 0.51
   - name: Rod of Tahuti
     pick_rate: 0.2
     win_rate: 0.52
@@ -36,28 +36,28 @@ builds:
       pick_rate: 0.18
       win_rate: 0.59
     - name: Soul Reaver
-      pick_rate: 0.1
+      pick_rate: 0.11
       win_rate: 0.46
   - name: Obsidian Shard
     pick_rate: 0.15
     win_rate: 0.53
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.28
-      win_rate: 0.55
+      pick_rate: 0.29
+      win_rate: 0.54
     - name: Soul Reaver
       pick_rate: 0.08
       win_rate: 0.51
   - name: Evil Eye
     pick_rate: 0.07
-    win_rate: 0.36
+    win_rate: 0.38
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.18
-      win_rate: 0.57
+      win_rate: 0.56
     - name: Rod of Tahuti
       pick_rate: 0.12
-      win_rate: 0.6
+      win_rate: 0.59
   - name: Oracle Staff
     pick_rate: 0.04
     win_rate: 0.49
@@ -67,37 +67,37 @@ builds:
       win_rate: 0.54
     - name: Evil Eye
       pick_rate: 0.06
-      win_rate: 0.53
+      win_rate: 0.51
   community_starters:
   - name: Archmage's Gem
     pick_rate: 0.29
     win_rate: 0.55
   - name: Conduit Gem
-    pick_rate: 0.21
+    pick_rate: 0.2
     win_rate: 0.5
   - name: Bluestone Brooch
     pick_rate: 0.14
-    win_rate: 0.59
+    win_rate: 0.57
   community_relics:
   - name: Purification Beads
     pick_rate: 0.51
     win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.48
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Agility Relic
-    pick_rate: 0.004
-    win_rate: 0.25
+    pick_rate: 0.005
+    win_rate: 0.4
   starter_sightings:
   - name: Archmage's Gem
     pick_rate: 0.29
     win_rate: 0.55
   - name: Conduit Gem
-    pick_rate: 0.21
+    pick_rate: 0.2
     win_rate: 0.5
   - name: Bluestone Brooch
     pick_rate: 0.14
-    win_rate: 0.59
+    win_rate: 0.57
   - name: Pendulum of the Ages
     pick_rate: 0.1
     win_rate: 0.6
@@ -106,16 +106,16 @@ builds:
     win_rate: 0.48
   - name: Sands Of Time
     pick_rate: 0.08
-    win_rate: 0.36
+    win_rate: 0.37
   - name: Death's Embrace
     pick_rate: 0.03
-    win_rate: 0.68
+    win_rate: 0.69
   - name: Death's Toll
     pick_rate: 0.02
     win_rate: 0.44
   - name: Gilded Arrow
     pick_rate: 0.01
-    win_rate: 0.42
+    win_rate: 0.46
   - name: Hunter's Cowl
     pick_rate: 0.01
     win_rate: 0.45
@@ -140,10 +140,10 @@ builds:
     win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.48
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Agility Relic
-    pick_rate: 0.004
-    win_rate: 0.25
+    pick_rate: 0.005
+    win_rate: 0.4
   - name: Phantom Shell
     pick_rate: 0.004
     win_rate: 0.75
@@ -154,26 +154,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/discordia/
-  last_verified: '2026-12-11'
-  god_win_rate: 0.5258883248730964
-  god_matches_won: 518
-  god_matches_played: 985
+  last_verified: '2026-12-12'
+  god_win_rate: 0.5249520153550864
+  god_matches_won: 547
+  god_matches_played: 1042
   god_division: obsidian
   god_window_start: '2026-12-01'
   god_window_end: '2026-12-11'
-  god_matches_analyzed: 15542
+  god_matches_analyzed: 16791
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.5
-    win_rate: 0.529
-    matches: 492
+    pick_rate: 0.49
+    win_rate: 0.5296
+    matches: 511
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.51
     win_rate: 0.53
-    matches: 502
+    matches: 531
     basis: community
 - source: suggested
   archetype: core
@@ -210,19 +210,19 @@ builds:
     Chronos' Pendant:
       total: 0.54
       efficiency: 0.56
-      win: 0.53
-      pick: 0.29
+      win: 0.52
+      pick: 0.3
       fit: 0.63
     Spear of Desolation:
-      total: 0.61
+      total: 0.6
       efficiency: 0.6
-      win: 0.51
+      win: 0.5
       pick: 0.29
       fit: 1.0
     Spear of the Magus:
       total: 0.54
       efficiency: 0.56
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.79
     Rod of Tahuti:
@@ -252,15 +252,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.5
-    win_rate: 0.529
-    matches: 492
+    pick_rate: 0.49
+    win_rate: 0.5296
+    matches: 511
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.51
     win_rate: 0.53
-    matches: 502
+    matches: 531
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -297,19 +297,19 @@ builds:
     Book of Thoth:
       total: 0.44
       efficiency: 0.48
-      win: 0.45
+      win: 0.46
       pick: 0.16
       fit: 0.39
     Ancient Signet:
       total: 0.5
       efficiency: 0.57
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.49
     Spear of Desolation:
-      total: 0.55
+      total: 0.54
       efficiency: 0.6
-      win: 0.51
+      win: 0.5
       pick: 0.29
       fit: 0.61
     Rod of Tahuti:
@@ -371,21 +371,21 @@ builds:
     Staff, Breastplate of Valor.'
   slot_scores:
     Chronos' Pendant:
-      total: 0.52
+      total: 0.51
       efficiency: 0.56
-      win: 0.53
-      pick: 0.29
+      win: 0.52
+      pick: 0.3
       fit: 0.44
     Spear of Desolation:
       total: 0.57
       efficiency: 0.6
-      win: 0.51
+      win: 0.5
       pick: 0.29
       fit: 0.78
     Spear of the Magus:
-      total: 0.51
+      total: 0.5
       efficiency: 0.56
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.56
     Rod of Tahuti:
@@ -448,21 +448,21 @@ builds:
     Midgardian Mail, Regrowth Striders.'
   slot_scores:
     Genji's Guard:
-      total: 0.52
+      total: 0.51
       efficiency: 0.71
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.26
     Kinetic Cuirass:
       total: 0.53
       efficiency: 0.61
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.61
     Spear of Desolation:
-      total: 0.53
+      total: 0.52
       efficiency: 0.6
-      win: 0.51
+      win: 0.5
       pick: 0.29
       fit: 0.49
     Rod of Tahuti:
@@ -472,9 +472,9 @@ builds:
       pick: 0.31
       fit: 0.39
     Amanita Charm:
-      total: 0.59
+      total: 0.58
       efficiency: 0.68
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.81
     Soul Gem:
@@ -522,21 +522,21 @@ builds:
     Bracer of The Abyss, Death Metal, Alchemist Coat.'
   slot_scores:
     Spear of Desolation:
-      total: 0.61
+      total: 0.6
       efficiency: 0.6
-      win: 0.51
+      win: 0.5
       pick: 0.29
       fit: 1.0
     Doom Orb:
-      total: 0.54
+      total: 0.53
       efficiency: 0.51
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.85
     Spear of the Magus:
       total: 0.55
       efficiency: 0.56
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.85
     Rod of Tahuti:
@@ -599,25 +599,25 @@ builds:
     Bracer of The Abyss:
       total: 0.47
       efficiency: 0.52
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.4
     Nimble Ring:
       total: 0.5
       efficiency: 0.57
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.48
     Spear of Desolation:
       total: 0.51
       efficiency: 0.6
-      win: 0.51
+      win: 0.5
       pick: 0.29
       fit: 0.4
     Bragi's Harp:
-      total: 0.49
+      total: 0.48
       efficiency: 0.47
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.63
     Rod of Tahuti:
@@ -674,19 +674,19 @@ builds:
     Chronos' Pendant:
       total: 0.54
       efficiency: 0.56
-      win: 0.53
-      pick: 0.29
+      win: 0.52
+      pick: 0.3
       fit: 0.63
     Heartwood Charm:
       total: 0.5
       efficiency: 0.51
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.63
     Spear of Desolation:
       total: 0.58
       efficiency: 0.6
-      win: 0.51
+      win: 0.5
       pick: 0.29
       fit: 0.86
     Rod of Tahuti:
@@ -748,21 +748,21 @@ builds:
     Metal, Staff of Myrddin, Genji''s Guard, Alchemist Coat.'
   slot_scores:
     Spear of Desolation:
-      total: 0.61
+      total: 0.6
       efficiency: 0.6
-      win: 0.51
+      win: 0.5
       pick: 0.29
       fit: 1.0
     Doom Orb:
-      total: 0.53
+      total: 0.52
       efficiency: 0.51
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.79
     Spear of the Magus:
       total: 0.54
       efficiency: 0.56
-      win: 0.51
+      win: 0.5
       pick: 0.0
       fit: 0.79
     Rod of Tahuti:

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.69
-    win_rate: 0.4817
-    matches: 1501
+    pick_rate: 0.7
+    win_rate: 0.4867
+    matches: 1616
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.61
+    pick_rate: 0.6
     win_rate: 0.48
-    matches: 1327
+    matches: 1385
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Dreamer's Idol
     removed: Spear of the Magus
-    reason: Conquest community 66% win over 152 matches (vs 48% on this god), taking
+    reason: Conquest community 67% win over 162 matches (vs 49% on this god), taking
       the model's weakest slot from Spear of the Magus
   borrowed_from: Conquest
   starter: *id001

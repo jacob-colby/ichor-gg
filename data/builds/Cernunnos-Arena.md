@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.48
-    win_rate: 0.5546
-    matches: 268
+    pick_rate: 0.49
+    win_rate: 0.5569
+    matches: 294
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.57
-    matches: 335
+    win_rate: 0.58
+    matches: 360
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,7 +677,7 @@ builds:
   swaps:
   - added: Riptalon
     removed: Tyrfing
-    reason: Conquest community 69% win over 73 matches (vs 55% on this god), taking
+    reason: Conquest community 71% win over 78 matches (vs 55% on this god), taking
       the model's weakest slot from Tyrfing
   borrowed_from: Conquest
   starter: *id001
@@ -1352,7 +1352,7 @@ builds:
   swaps:
   - added: Riptalon
     removed: Golden Blade
-    reason: Conquest community 69% win over 73 matches (vs 55% on this god), taking
+    reason: Conquest community 71% win over 78 matches (vs 55% on this god), taking
       the model's weakest slot from Golden Blade
   borrowed_from: Conquest
   starter: *id001
