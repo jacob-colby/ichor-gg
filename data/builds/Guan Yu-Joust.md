@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.48
-    win_rate: 0.5775
-    matches: 239
+    pick_rate: 0.52
+    win_rate: 0.5565
+    matches: 310
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.41
-    win_rate: 0.52
-    matches: 204
+    pick_rate: 0.39
+    win_rate: 0.5
+    matches: 232
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -479,7 +479,7 @@ builds:
   swaps:
   - added: Devourer's Gauntlet
     removed: Freya's Tears
-    reason: Conquest community 63% win over 109 matches (vs 53% on this god), taking
+    reason: Conquest community 62% win over 125 matches (vs 52% on this god), taking
       the model's weakest slot from Freya's Tears
   borrowed_from: Conquest
   starter: *id001

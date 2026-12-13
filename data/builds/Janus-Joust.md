@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.7
-    win_rate: 0.4867
-    matches: 1616
+    pick_rate: 0.71
+    win_rate: 0.4901
+    matches: 1860
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.6
+    pick_rate: 0.61
     win_rate: 0.48
-    matches: 1385
+    matches: 1598
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -547,15 +547,15 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
+  - Chronos' Pendant
   - Spear of Desolation
   - Obsidian Shard
   - Rod of Tahuti
   - Dreamer's Idol
-  - Lotus Sickle
   - Soul Gem
   flex_slots:
-  - Lotus Sickle
   - Dreamer's Idol
+  - Chronos' Pendant
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Talisman of Purification — CC-immunity / cleanse
@@ -572,6 +572,12 @@ builds:
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
+    Chronos' Pendant:
+      total: 0.61
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Spear of Desolation:
       total: 0.8
       efficiency: 0.6
@@ -596,12 +602,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.78
-    Lotus Sickle:
-      total: 0.68
-      efficiency: 0.57
-      win: 0.5
-      pick: 0.0
-      fit: 0.8
     Soul Gem:
       total: 0.77
       efficiency: 0.53
@@ -611,8 +611,12 @@ builds:
   swaps:
   - added: Dreamer's Idol
     removed: Spear of the Magus
-    reason: Conquest community 67% win over 162 matches (vs 49% on this god), taking
+    reason: Conquest community 66% win over 183 matches (vs 49% on this god), taking
       the model's weakest slot from Spear of the Magus
+  - added: Chronos' Pendant
+    removed: Lotus Sickle
+    reason: Conquest community 55% win over 367 matches (vs 49% on this god), taking
+      the model's weakest slot from Lotus Sickle
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

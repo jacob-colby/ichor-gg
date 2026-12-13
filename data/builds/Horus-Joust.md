@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.55
-    win_rate: 0.5864
-    matches: 681
+    pick_rate: 0.56
+    win_rate: 0.5829
+    matches: 783
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.5
+    pick_rate: 0.51
     win_rate: 0.56
-    matches: 619
+    matches: 713
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -479,7 +479,7 @@ builds:
   swaps:
   - added: Draconic Scale
     removed: Erosion
-    reason: Conquest community 75% win over 50 matches (vs 56% on this god), taking
+    reason: Conquest community 73% win over 56 matches (vs 56% on this god), taking
       the model's weakest slot from Erosion
   borrowed_from: Conquest
   starter: *id001
