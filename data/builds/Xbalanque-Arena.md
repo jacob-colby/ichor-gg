@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.8
-    win_rate: 0.5583
-    matches: 730
+    pick_rate: 0.81
+    win_rate: 0.5533
+    matches: 816
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.56
-    win_rate: 0.55
-    matches: 511
+    pick_rate: 0.55
+    win_rate: 0.54
+    matches: 554
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -743,7 +743,7 @@ builds:
   swaps:
   - added: Silverbranch Bow
     removed: Qin's Blade
-    reason: Conquest community 63% win over 183 matches (vs 55% on this god), taking
+    reason: Conquest community 63% win over 202 matches (vs 54% on this god), taking
       the model's weakest slot from Qin's Blade
   borrowed_from: Conquest
   starter: *id001

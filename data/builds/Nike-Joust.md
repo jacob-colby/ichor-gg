@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.64
-    win_rate: 0.5047
-    matches: 588
+    pick_rate: 0.63
+    win_rate: 0.5075
+    matches: 653
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.27
-    win_rate: 0.48
-    matches: 248
+    pick_rate: 0.26
+    win_rate: 0.49
+    matches: 269
     basis: community
     borrowed_from: Conquest
 - source: suggested
