@@ -176,6 +176,11 @@ NOT_ENOUGH_SIMULATED = "not enough simulated"
 #: (Erosion, the PARTIAL anti-heal items). No god readable both ways changes
 #: verdict in any mode: the rule decides whether a verdict is shown, never
 #: what it is. False restores the rule as it stood through 2026-11-10.
+#:
+#: Re-measured 2026-12-14 on OB49 (fingerprint 593fc339d632), Conquest only:
+#: withheld 28 -> 11 of 90 judged, 18 open, 1 closes (Sobek), community
+#: better 19 -> 21, no verdict changes for a god readable both ways. A shown
+#: verdict that counted a stated zero is labelled (`damage_only`).
 STATED_ZERO = True
 
 #: EARLY GAME (2026-11-02). The verdict weighs the 2-, 4- and 6-item points
@@ -1865,6 +1870,7 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
                               else why if out["verdict"] == NOT_ENOUGH_SIMULATED else None)
     out["verdict_unwithheld"] = judge(out, withhold=False)
     out["verdict_six_only"] = judge_six_only(out)
+    out["damage_only"] = damage_only(out)
     return out, None
 
 
@@ -2047,6 +2053,24 @@ def stated_zero_words(coverage):
     return ("; counted as zero here, outside the comparison: " + ", ".join(names)) if names else ""
 
 
+def damage_only(r):
+    """THE DAMAGE-ONLY LABEL (Jacob, 2026-12-14). A shown verdict that counted
+    a stated zero says nothing about what that item buys outside the duel, so
+    the page labels it "damage-only verdict" and names the items. Returns
+    `[{item, outside}]`, each item once, Ichor's first; `[]` when the verdict
+    is withheld or no stated zero was counted. Written after `judge`, from
+    its answer, so it is never an input to it."""
+    if r["verdict"] in (ASPECT_NOT_SIMULATED, NOT_ENOUGH_SIMULATED):
+        return []
+    seen, out = set(), []
+    for side in ("ichor", "community"):
+        for z in ((r.get("coverage") or {}).get("stated_zero") or {}).get(side, []):
+            if z["item"] not in seen:
+                seen.add(z["item"])
+                out.append({"item": z["item"], "outside": list(z["outside"])})
+    return out
+
+
 def readable(rows):
     """Rows with a verdict the page can state: a kit match and coverage."""
     return [r for r in rows if r["verdict"] not in (ASPECT_NOT_SIMULATED, NOT_ENOUGH_SIMULATED)]
@@ -2064,7 +2088,8 @@ def god_lines(r):
          f"(six-item rule: {r['verdict_six_only']})",
          "",
          f"Simulated: {r['coverage']['ichor']:.0%} of Ichor's gold, {r['coverage']['community']:.0%} "
-         "of the community's" + stated_zero_words(r["coverage"]),
+         "of the community's" + stated_zero_words(r["coverage"])
+         + (" (damage-only verdict)" if r.get("damage_only") else ""),
          "",
          f"Kit: {kit_line(r['kit'])}",
          "",
@@ -2410,6 +2435,7 @@ def viewer_god(r):
             "verdict": r["verdict"], "verdict_unwithheld": r["verdict_unwithheld"],
             "verdict_six_only": r["verdict_six_only"], "coverage": r["coverage"],
             "withheld_reason": r.get("withheld_reason"),
+            "damage_only": r.get("damage_only") or [],
             "weighted_axes": r["weighted_axes"], "breakpoint_axes": r["breakpoint_axes"],
             "shared": r["shared"],
             "substitutions": r["community_substitutions"],
@@ -2438,6 +2464,7 @@ def write_viewer_files(out_dir, rows, skipped, targets, patch):
         "targets": targets, "skipped": skipped, "verdict_counts": verdict_counts(rows),
         "aspect_majority": ASPECT_MAJORITY,
         "aspect_not_simulated": [r["god"] for r in aspect_excluded(rows)],
+        "damage_only": [r["god"] for r in rows if r.get("damage_only")],
     }), encoding="utf-8")
 
 

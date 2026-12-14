@@ -2876,6 +2876,17 @@ ways. `COVERAGE_GAP` and `COVERAGE_MIN` did not move. The list, the test and
 the exclusions are in `passive_sim.OUT_OF_SCOPE`; the switch and the per-mode
 table are at `side_by_side.STATED_ZERO`.
 
+**Re-measured on OB49 and the damage-only label (2026-12-14, fingerprint
+`593fc339d632`, Jacob's rule).** Rebased onto main and run on the 12-14 data:
+Conquest withheld for coverage 28 → 11 of 90 judged (18 open, 1 closes:
+Sobek, whose Erosion no longer cancels a community movement item); community
+better 19 → 21 (Hua Mulan and Ravana open as community better); no god
+readable both ways changes verdict. Every shown verdict that counted a stated
+zero carries `damage_only` (25 gods, all 18 newly opened among them) and the
+god page labels it "damage-only verdict", naming what the items do that the
+duel leaves out (`side_by_side.damage_only`, `verdict.damageOnlyTail`). A
+stated-zero item is no longer named as unpriced: it is covered, not missing.
+
 Left, in order: (1) ~~decide what a movement/CC/ward passive is worth in a
 comparison that has no movement, CC or wards~~ decided 2026-11-11, above; (2) a measured farm/takedown rate
 for `STACK_MINUTES_TO_FULL`, which is reasoned, not measured; (3) a

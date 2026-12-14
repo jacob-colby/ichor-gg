@@ -438,6 +438,14 @@ def test_coverage_check_threshold_and_gap(ours, theirs, ok):
 
 # ── The withheld reason names what couldn't be priced (criterion 2) ──────
 
+@pytest.fixture
+def no_stated_zero(monkeypatch):
+    """The 2026-12-09 tests read Stampede as unpriced, which it is only with
+    the stated zero off (under it, it is counted as covered and named in
+    `coverage.stated_zero` instead: `test_a_stated_zero_is_not_named_as_unpriced`)."""
+    monkeypatch.setattr(sbs, "STATED_ZERO", False)
+
+
 def _ares_like():
     """Ares' 2026-12-09 shape: the community six holds Stampede (refused)
     and Circe's Hexstone (refused); Ichor's holds Toxic Blade (partial) and
@@ -449,7 +457,7 @@ def _ares_like():
     return items, ["Toxic Blade", "Riptalon"], ["Stampede", "Circe's Hexstone", "Riptalon"]
 
 
-def test_unpriced_items_are_the_refused_and_partial_ones_most_gold_first():
+def test_unpriced_items_are_the_refused_and_partial_ones_most_gold_first(no_stated_zero):
     items, ours, theirs = _ares_like()
     assert sbs.unpriced_items(theirs, items) == [
         {"item": "Stampede", "gold": 2700.0, "status": ps.NOT_SIMULATED,
@@ -462,7 +470,7 @@ def test_unpriced_items_are_the_refused_and_partial_ones_most_gold_first():
          "missing": "the -7% attack speed debuff on the target is not simulated"}]
 
 
-def test_the_withheld_reason_names_the_items_by_gold_and_keeps_the_percentage():
+def test_the_withheld_reason_names_the_items_by_gold_and_keeps_the_percentage(no_stated_zero):
     items, ours, theirs = _ares_like()
     unpriced = {"ichor": sbs.unpriced_items(ours, items),
                 "community": sbs.unpriced_items(theirs, items)}
@@ -476,7 +484,7 @@ def test_the_withheld_reason_names_the_items_by_gold_and_keeps_the_percentage():
         "coverage differs by 35% (maximum 14%)")
 
 
-def test_an_unpriced_item_in_both_sixes_is_named_once_as_both_builds():
+def test_an_unpriced_item_in_both_sixes_is_named_once_as_both_builds(no_stated_zero):
     items, _, _ = _ares_like()
     u = sbs.unpriced_items(["Stampede"], items)
     why = sbs.unpriced_reason({"ichor": u, "community": u}, "p")
@@ -808,3 +816,23 @@ def test_the_words_name_each_item_counted_as_zero_once():
     assert sbs.stated_zero_words(cov) == ("; counted as zero here, outside the comparison: "
                                           "Tekko-Kagi (movement), Heroism (ally, crowd control)")
     assert sbs.stated_zero_words({"stated_zero": {"ichor": [], "community": []}}) == ""
+
+
+# ── The damage-only label (2026-12-14) ────────────────────────────────────
+
+def test_a_shown_verdict_that_counted_a_stated_zero_is_labelled_damage_only():
+    cov = {"stated_zero": {"ichor": [{"item": "Tekko-Kagi", "outside": ["movement"]}],
+                           "community": [{"item": "Tekko-Kagi", "outside": ["movement"]},
+                                         {"item": "Stampede", "outside": ["movement"]}]}}
+    assert sbs.damage_only({"verdict": "Ichor better", "coverage": cov}) == [
+        {"item": "Tekko-Kagi", "outside": ["movement"]}, {"item": "Stampede", "outside": ["movement"]}]
+    for withheld in (sbs.NOT_ENOUGH_SIMULATED, sbs.ASPECT_NOT_SIMULATED):
+        assert sbs.damage_only({"verdict": withheld, "coverage": cov}) == []
+    assert sbs.damage_only({"verdict": "level",
+                            "coverage": {"stated_zero": {"ichor": [], "community": []}}}) == []
+
+
+def test_a_stated_zero_is_not_named_as_unpriced():
+    items = _toy(["Tekko-Kagi", "Erosion", "Deathbringer"])
+    assert [u["item"] for u in sbs.unpriced_items(["Tekko-Kagi", "Erosion", "Deathbringer"], items)] \
+        == ["Erosion"]
