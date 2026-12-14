@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.48
-    win_rate: 0.545
-    matches: 364
+    pick_rate: 0.47
+    win_rate: 0.5366
+    matches: 405
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.33
-    win_rate: 0.53
-    matches: 250
+    win_rate: 0.54
+    matches: 284
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,6 +674,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.5
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Jotunn's Revenge
+  - Kinetic Cuirass
+  - Shield Splitter
+  - Freya's Tears
+  - Rod of Tahuti
+  - Amanita Charm
+  flex_slots:
+  - Freya's Tears
+  - Rod of Tahuti
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Jotunn's Revenge:
+      total: 0.53
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.4
+    Kinetic Cuirass:
+      total: 0.59
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
+    Shield Splitter:
+      total: 0.54
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 0.51
+    Freya's Tears:
+      total: 0.51
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Rod of Tahuti:
+      total: 0.5
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.18
+    Amanita Charm:
+      total: 0.72
+      efficiency: 0.68
+      win: 0.5
+      pick: 0.0
+      fit: 0.75
+  swaps:
+  - added: Rod of Tahuti
+    removed: Erosion
+    reason: Conquest community 62% win over 146 matches (vs 54% on this god), taking
+      the model's weakest slot from Erosion
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

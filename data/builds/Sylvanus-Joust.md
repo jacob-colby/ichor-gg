@@ -72,14 +72,14 @@ builds:
     upgrade: Heroism
     pick_rate: 0.46
     win_rate: 0.5433
-    matches: 435
+    matches: 483
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.49
-    win_rate: 0.52
-    matches: 464
+    win_rate: 0.53
+    matches: 515
     basis: community
     borrowed_from: Conquest
 - source: suggested

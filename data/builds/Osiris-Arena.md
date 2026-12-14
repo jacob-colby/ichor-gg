@@ -71,15 +71,15 @@ builds:
     base: Death's Toll
     upgrade: Death's Embrace
     pick_rate: 0.48
-    win_rate: 0.5006
-    matches: 171
+    win_rate: 0.5025
+    matches: 191
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.54
-    matches: 110
+    win_rate: 0.51
+    matches: 123
     basis: community
     borrowed_from: Conquest
 - source: suggested

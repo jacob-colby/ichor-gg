@@ -71,15 +71,15 @@ builds:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.48
-    win_rate: 0.435
-    matches: 230
+    win_rate: 0.45
+    matches: 263
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.4
+    pick_rate: 0.39
     win_rate: 0.48
-    matches: 192
+    matches: 213
     basis: community
     borrowed_from: Conquest
 - source: suggested

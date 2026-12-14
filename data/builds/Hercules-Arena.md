@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.75
-    win_rate: 0.4467
-    matches: 414
+    win_rate: 0.4367
+    matches: 449
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.33
-    win_rate: 0.38
-    matches: 182
+    win_rate: 0.39
+    matches: 198
     basis: community
     borrowed_from: Conquest
 - source: suggested

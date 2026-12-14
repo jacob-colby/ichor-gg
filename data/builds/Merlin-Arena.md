@@ -72,14 +72,14 @@ builds:
     upgrade: Pendulum of the Ages
     pick_rate: 0.55
     win_rate: 0.45
-    matches: 830
+    matches: 933
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.59
     win_rate: 0.44
-    matches: 890
+    matches: 1001
     basis: community
     borrowed_from: Conquest
 - source: suggested
