@@ -71,15 +71,15 @@ builds:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.41
-    win_rate: 0.4688
-    matches: 272
+    win_rate: 0.4754
+    matches: 303
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.56
+    pick_rate: 0.55
     win_rate: 0.52
-    matches: 371
+    matches: 406
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -1343,6 +1343,79 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  starter: *id001
+  relic: *id002
+  aspect: Aspect of Relativity
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Spear of Desolation
+  - Obsidian Shard
+  - Rod of Tahuti
+  - Lotus Sickle
+  - Eros' Bow
+  - Soul Gem
+  flex_slots:
+  - Spear of Desolation
+  - Obsidian Shard
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Spear of Desolation:
+      total: 0.53
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 0.46
+    Obsidian Shard:
+      total: 0.46
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
+    Rod of Tahuti:
+      total: 0.55
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.29
+    Lotus Sickle:
+      total: 0.63
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    Eros' Bow:
+      total: 0.64
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.78
+    Soul Gem:
+      total: 0.79
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+  swaps:
+  - added: Obsidian Shard
+    removed: Book of Thoth
+    reason: Conquest community 64% win over 59 matches (vs 50% on this god), taking
+      the model's weakest slot from Book of Thoth
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
   aspect: Aspect of Relativity

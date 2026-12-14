@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.41
-    win_rate: 0.5546
-    matches: 290
+    pick_rate: 0.42
+    win_rate: 0.5771
+    matches: 333
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Blink Rune
     pick_rate: 0.39
-    win_rate: 0.57
-    matches: 276
+    win_rate: 0.59
+    matches: 309
     basis: community
     borrowed_from: Conquest
 - source: suggested

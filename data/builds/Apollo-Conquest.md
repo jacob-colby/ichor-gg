@@ -9,7 +9,7 @@ builds:
   aspect_win_rate: 0.47
   slot_order:
   - name: Devourer's Gauntlet
-    pick_rate: 0.68
+    pick_rate: 0.69
     win_rate: 0.54
     alternates:
     - name: Tyrfing
@@ -17,123 +17,123 @@ builds:
       win_rate: 0.51
     - name: Golden Blade
       pick_rate: 0.03
-      win_rate: 0.53
+      win_rate: 0.52
   - name: Dagger of Frenzy
     pick_rate: 0.45
-    win_rate: 0.53
+    win_rate: 0.52
     alternates:
     - name: Odysseus' Bow
       pick_rate: 0.14
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Tyrfing
       pick_rate: 0.12
       win_rate: 0.54
-  - name: The Executioner
+  - name: Dominance
     pick_rate: 0.19
-    win_rate: 0.57
+    win_rate: 0.5
     alternates:
-    - name: Dominance
+    - name: The Executioner
       pick_rate: 0.19
-      win_rate: 0.5
+      win_rate: 0.58
     - name: Odysseus' Bow
-      pick_rate: 0.11
+      pick_rate: 0.12
       win_rate: 0.57
   - name: Silverbranch Bow
     pick_rate: 0.18
-    win_rate: 0.56
+    win_rate: 0.55
     alternates:
     - name: The Executioner
       pick_rate: 0.14
-      win_rate: 0.5
+      win_rate: 0.49
     - name: Dominance
       pick_rate: 0.1
       win_rate: 0.58
   - name: Qin's Blade
     pick_rate: 0.12
-    win_rate: 0.57
+    win_rate: 0.56
     alternates:
     - name: Silverbranch Bow
       pick_rate: 0.14
-      win_rate: 0.62
+      win_rate: 0.63
     - name: The Executioner
-      pick_rate: 0.09
+      pick_rate: 0.08
       win_rate: 0.49
   - name: Manchu Bow
-    pick_rate: 0.07
-    win_rate: 0.45
+    pick_rate: 0.08
+    win_rate: 0.44
     alternates:
     - name: Qin's Blade
       pick_rate: 0.06
       win_rate: 0.56
-    - name: Hunter's Bow
+    - name: Silverbranch Bow
       pick_rate: 0.06
-      win_rate: 0.46
+      win_rate: 0.56
   community_starters:
   - name: Sharpshooter's Arrow
     pick_rate: 0.36
     win_rate: 0.57
   - name: Hunter's Cowl
     pick_rate: 0.2
-    win_rate: 0.6
+    win_rate: 0.58
   - name: Gilded Arrow
     pick_rate: 0.16
-    win_rate: 0.4
+    win_rate: 0.39
   community_relics:
   - name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Aegis of Acceleration
-    pick_rate: 0.29
+    pick_rate: 0.3
     win_rate: 0.51
   - name: Agility Relic
     pick_rate: 0.06
-    win_rate: 0.57
+    win_rate: 0.53
   starter_sightings:
   - name: Sharpshooter's Arrow
     pick_rate: 0.36
     win_rate: 0.57
   - name: Hunter's Cowl
     pick_rate: 0.2
-    win_rate: 0.6
+    win_rate: 0.58
   - name: Gilded Arrow
     pick_rate: 0.16
-    win_rate: 0.4
+    win_rate: 0.39
   - name: Leather Cowl
-    pick_rate: 0.11
+    pick_rate: 0.1
     win_rate: 0.43
   - name: Death's Embrace
     pick_rate: 0.08
     win_rate: 0.61
   - name: Death's Toll
-    pick_rate: 0.04
-    win_rate: 0.45
+    pick_rate: 0.05
+    win_rate: 0.52
   - name: War Banner
-    pick_rate: 0.008
-    win_rate: 0.62
+    pick_rate: 0.007
+    win_rate: 0.57
   - name: War Flag
-    pick_rate: 0.008
-    win_rate: 0.38
+    pick_rate: 0.007
+    win_rate: 0.43
   - name: Bumba's Golden Dagger
     pick_rate: 0.006
-    win_rate: 0.3
+    win_rate: 0.36
   - name: Bumba's Spear
     pick_rate: 0.005
-    win_rate: 0.62
+    win_rate: 0.5
   - name: Heroism
-    pick_rate: 0.005
-    win_rate: 0.75
-  - name: Bumba's Hammer
     pick_rate: 0.004
-    win_rate: 0.33
+    win_rate: 0.75
   - name: Selflessness
     pick_rate: 0.004
+    win_rate: 0.29
+  - name: Bluestone Pendant
+    pick_rate: 0.003
+    win_rate: 0.17
+  - name: Bumba's Hammer
+    pick_rate: 0.003
     win_rate: 0.33
   - name: Bluestone Brooch
     pick_rate: 0.002
     win_rate: 0.33
-  - name: Bluestone Pendant
-    pick_rate: 0.002
-    win_rate: 0.25
   - name: Archmage's Gem
     pick_rate: 0.001
     win_rate: 0.5
@@ -152,43 +152,43 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Aegis of Acceleration
-    pick_rate: 0.29
+    pick_rate: 0.3
     win_rate: 0.51
   - name: Agility Relic
     pick_rate: 0.06
-    win_rate: 0.57
+    win_rate: 0.53
   - name: Phantom Shell
     pick_rate: 0.03
     win_rate: 0.43
   - name: Sundering Arc
     pick_rate: 0.01
-    win_rate: 0.62
+    win_rate: 0.58
   - name: Blink Rune
     pick_rate: 0.003
-    win_rate: 0.4
+    win_rate: 0.33
   source_url: https://smitebrain.com/gods/apollo/
-  last_verified: '2026-12-13'
-  god_win_rate: 0.5287492590397155
-  god_matches_won: 892
-  god_matches_played: 1687
+  last_verified: '2026-12-14'
+  god_win_rate: 0.523109243697479
+  god_matches_won: 996
+  god_matches_played: 1904
   god_division: obsidian
   god_window_start: '2026-12-01'
-  god_window_end: '2026-12-12'
-  god_matches_analyzed: 19008
+  god_window_end: '2026-12-13'
+  god_matches_analyzed: 21500
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.52
-    win_rate: 0.5177
-    matches: 877
+    win_rate: 0.5146
+    matches: 990
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.54
-    matches: 1012
+    win_rate: 0.53
+    matches: 1142
     basis: community
 - source: suggested
   archetype: core
@@ -200,7 +200,7 @@ builds:
   - Silverbranch Bow
   - Demon Blade
   flex_slots:
-  - Dominance
+  - Qin's Blade
   - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -225,7 +225,7 @@ builds:
     Jotunn's Revenge:
       total: 0.51
       efficiency: 0.65
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.3
     Tyrfing:
@@ -241,21 +241,21 @@ builds:
       pick: 0.3
       fit: 0.6
     Qin's Blade:
-      total: 0.5
+      total: 0.49
       efficiency: 0.39
-      win: 0.57
+      win: 0.56
       pick: 0.26
       fit: 0.6
     Silverbranch Bow:
       total: 0.5
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.3
       fit: 0.45
     Demon Blade:
-      total: 0.5
+      total: 0.49
       efficiency: 0.39
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.79
   community_ordered:
@@ -267,14 +267,14 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.52
-    win_rate: 0.5177
-    matches: 877
+    win_rate: 0.5146
+    matches: 990
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.6
-    win_rate: 0.54
-    matches: 1012
+    win_rate: 0.53
+    matches: 1142
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -311,13 +311,13 @@ builds:
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.65
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.44
     Transcendence:
-      total: 0.45
+      total: 0.44
       efficiency: 0.5
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.24
     Tyrfing:
@@ -327,21 +327,21 @@ builds:
       pick: 0.19
       fit: 0.49
     Hydra's Lament:
-      total: 0.5
+      total: 0.49
       efficiency: 0.55
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.42
     The Reaper:
       total: 0.49
       efficiency: 0.57
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.35
     Silverbranch Bow:
-      total: 0.49
+      total: 0.48
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.3
       fit: 0.33
   community_ordered:
@@ -382,15 +382,15 @@ builds:
     Pendulum Blade, Avenging Blade, Shield Splitter.'
   slot_scores:
     Rage:
-      total: 0.49
+      total: 0.48
       efficiency: 0.49
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.52
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.65
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.28
     Tyrfing:
@@ -402,19 +402,19 @@ builds:
     Silverbranch Bow:
       total: 0.5
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.3
       fit: 0.43
     Demon Blade:
-      total: 0.5
+      total: 0.49
       efficiency: 0.39
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.79
     Deathbringer:
-      total: 0.47
+      total: 0.46
       efficiency: 0.44
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.52
   community_ordered:
@@ -456,21 +456,21 @@ builds:
     Lament, Leviathan''s Hide, Shifter''s Shield, Lernaean Bow, Regrowth Striders.'
   slot_scores:
     Genji's Guard:
-      total: 0.51
+      total: 0.5
       efficiency: 0.71
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.14
     Berserker's Shield:
-      total: 0.56
+      total: 0.55
       efficiency: 0.72
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.44
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.47
     Tyrfing:
@@ -480,15 +480,15 @@ builds:
       pick: 0.19
       fit: 0.48
     Shield of the Phoenix:
-      total: 0.53
+      total: 0.52
       efficiency: 0.57
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.58
     Amanita Charm:
-      total: 0.58
+      total: 0.57
       efficiency: 0.68
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.67
   community_ordered:
@@ -530,7 +530,7 @@ builds:
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.65
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.5
     Tyrfing:
@@ -542,25 +542,25 @@ builds:
     The Reaper:
       total: 0.52
       efficiency: 0.57
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.55
     Tekko-Kagi:
       total: 0.51
       efficiency: 0.49
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.68
     Silverbranch Bow:
-      total: 0.53
+      total: 0.52
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.3
       fit: 0.61
     The Crusher:
       total: 0.5
       efficiency: 0.51
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.57
   community_ordered:
@@ -574,12 +574,12 @@ builds:
   - Golden Blade
   - Jotunn's Revenge
   - Tyrfing
-  - Dagger of Frenzy
+  - Dominance
   - Silverbranch Bow
   - Qin's Blade
   flex_slots:
   - Golden Blade
-  - Dagger of Frenzy
+  - Dominance
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -601,15 +601,15 @@ builds:
     Dual Swords, Avenging Blade.'
   slot_scores:
     Golden Blade:
-      total: 0.49
+      total: 0.48
       efficiency: 0.45
-      win: 0.53
+      win: 0.52
       pick: 0.03
       fit: 0.6
     Jotunn's Revenge:
       total: 0.5
       efficiency: 0.65
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.22
     Tyrfing:
@@ -618,28 +618,28 @@ builds:
       win: 0.51
       pick: 0.19
       fit: 0.7
-    Dagger of Frenzy:
-      total: 0.49
-      efficiency: 0.42
-      win: 0.53
-      pick: 0.61
-      fit: 0.45
+    Dominance:
+      total: 0.48
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.3
+      fit: 0.52
     Silverbranch Bow:
       total: 0.51
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.3
       fit: 0.5
     Qin's Blade:
-      total: 0.51
+      total: 0.5
       efficiency: 0.39
-      win: 0.57
+      win: 0.56
       pick: 0.26
       fit: 0.65
   community_ordered:
   - Golden Blade
   - Tyrfing
-  - Dagger of Frenzy
+  - Dominance
   - Silverbranch Bow
   - Qin's Blade
   starter: *id001
@@ -679,7 +679,7 @@ builds:
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.65
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.43
     Tyrfing:
@@ -689,27 +689,27 @@ builds:
       pick: 0.19
       fit: 0.46
     Hydra's Lament:
-      total: 0.51
+      total: 0.5
       efficiency: 0.55
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.5
     Arondight:
       total: 0.48
       efficiency: 0.53
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.4
     Silverbranch Bow:
       total: 0.48
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.3
       fit: 0.31
     Qin's Blade:
-      total: 0.48
+      total: 0.47
       efficiency: 0.39
-      win: 0.57
+      win: 0.56
       pick: 0.26
       fit: 0.47
   community_ordered:
@@ -753,13 +753,13 @@ builds:
     Lernaean Bow:
       total: 0.49
       efficiency: 0.48
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.6
     Jotunn's Revenge:
       total: 0.51
       efficiency: 0.65
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.3
     Tyrfing:
@@ -777,13 +777,13 @@ builds:
     The Reaper:
       total: 0.49
       efficiency: 0.57
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.37
     Demon Blade:
-      total: 0.5
+      total: 0.49
       efficiency: 0.39
-      win: 0.53
+      win: 0.52
       pick: 0.0
       fit: 0.79
   community_ordered:
@@ -809,24 +809,24 @@ community_aspects:
     patches: OB49
     window_rule: newest
     window_start: '2026-12-01'
-    window_end: '2026-12-12'
-    matches: 78
-    wins: 38
-    win_share: 0.49
+    window_end: '2026-12-13'
+    matches: 92
+    wins: 43
+    win_share: 0.47
     aggregate:
-      aspect_matches: 95
-      aspect_win_rate: 0.474
-      no_aspect_matches: 1592
-      no_aspect_win_rate: 0.532
+      aspect_matches: 111
+      aspect_win_rate: 0.468
+      no_aspect_matches: 1793
+      no_aspect_win_rate: 0.526
     roles:
     - role: Solo
-      matches: 47
-      share: 0.6
+      matches: 58
+      share: 0.63
     - role: Support
-      matches: 23
-      share: 0.29
+      matches: 25
+      share: 0.27
     - role: Carry
-      matches: 7
+      matches: 8
       share: 0.09
     - role: Mid
       matches: 1
@@ -835,65 +835,67 @@ community_aspects:
     base_role_share: 0.09
     role_shift:
       role: Solo
-      share: 0.6
-      says: 'most Aspect of Harmony players do not play Carry: Solo 60%, Carry 9%'
+      share: 0.63
+      says: 'most Aspect of Harmony players do not play Carry: Solo 63%, Carry 9%'
     items:
     - name: Berserker's Shield
-      share: 0.71
+      share: 0.73
     - name: Shogun's Ofuda
-      share: 0.68
+      share: 0.67
     - name: Golden Blade
-      share: 0.58
-    - name: Qin's Blade
-      share: 0.27
+      share: 0.6
     - name: Yogi's Necklace
-      share: 0.26
-    - name: Freya's Tears
-      share: 0.24
+      share: 0.29
     - name: Toxic Blade
-      share: 0.24
+      share: 0.25
+    - name: Qin's Blade
+      share: 0.23
     - name: Tyrfing
-      share: 0.22
+      share: 0.23
+    - name: Freya's Tears
+      share: 0.21
     starters:
     - name: Death's Embrace
       share: 0.35
     - name: War Banner
-      share: 0.13
-    - name: Death's Toll
       share: 0.12
+    - name: Death's Toll
+      share: 0.11
     - name: Heroism
-      share: 0.09
-    - name: Selflessness
-      share: 0.06
-    - name: Bluestone Brooch
-      share: 0.04
+      share: 0.08
     - name: Bluestone Pendant
-      share: 0.04
+      share: 0.05
     - name: Leather Cowl
-      share: 0.04
+      share: 0.05
+    - name: Selflessness
+      share: 0.05
+    - name: Bluestone Brooch
+      share: 0.03
+    - name: Hunter's Cowl
+      share: 0.03
     - name: War Flag
-      share: 0.04
+      share: 0.03
     - name: Bumba's Hammer
-      share: 0.03
+      share: 0.02
     - name: Gilded Arrow
-      share: 0.03
+      share: 0.02
     - name: Bumba's Cudgel
       share: 0.01
     - name: Bumba's Golden Dagger
       share: 0.01
-    - name: Hunter's Cowl
+    - name: Sharpshooter's Arrow
       share: 0.01
     - name: Sundering Axe
       share: 0.01
     relics:
     - name: Phantom Shell
-      share: 0.33
-    - name: Sundering Arc
-      share: 0.19
+      share: 0.32
     - name: Aegis of Acceleration
-      share: 0.17
+      share: 0.2
+    - name: Sundering Arc
+      share: 0.2
     matches_by_window:
-      ob49: 78
+      ob49: 92
       ob48: 31
       ob47: 34
 ---

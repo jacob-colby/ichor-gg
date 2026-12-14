@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.52
-    win_rate: 0.5565
-    matches: 310
+    pick_rate: 0.56
+    win_rate: 0.5586
+    matches: 410
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.39
-    win_rate: 0.5
-    matches: 232
+    win_rate: 0.52
+    matches: 285
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,78 +410,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.7
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Golden Blade
-  - Toxic Blade
-  - Berserker's Shield
-  - Kinetic Cuirass
-  - Shield Splitter
-  - Devourer's Gauntlet
-  flex_slots:
-  - Golden Blade
-  - Devourer's Gauntlet
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
-  - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Golden Blade:
-      total: 0.49
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.48
-    Toxic Blade:
-      total: 0.51
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
-    Berserker's Shield:
-      total: 0.54
-      efficiency: 0.72
-      win: 0.5
-      pick: 0.0
-      fit: 0.36
-    Kinetic Cuirass:
-      total: 0.57
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
-    Shield Splitter:
-      total: 0.52
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.46
-    Devourer's Gauntlet:
-      total: 0.45
-      efficiency: 0.4
-      win: 0.5
-      pick: 0.0
-      fit: 0.51
-  swaps:
-  - added: Devourer's Gauntlet
-    removed: Freya's Tears
-    reason: Conquest community 62% win over 125 matches (vs 52% on this god), taking
-      the model's weakest slot from Freya's Tears
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.52
-    win_rate: 0.5677
-    matches: 824
+    pick_rate: 0.53
+    win_rate: 0.5579
+    matches: 942
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.65
-    win_rate: 0.54
-    matches: 1030
+    pick_rate: 0.66
+    win_rate: 0.53
+    matches: 1173
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,7 +677,7 @@ builds:
   swaps:
   - added: Dagger of Frenzy
     removed: Jotunn's Revenge
-    reason: Conquest community 60% win over 602 matches (vs 55% on this god), taking
+    reason: Conquest community 58% win over 676 matches (vs 54% on this god), taking
       the model's weakest slot from Jotunn's Revenge
   borrowed_from: Conquest
   starter: *id001
