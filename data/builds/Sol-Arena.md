@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.34
-    win_rate: 0.5841
-    matches: 117
+    pick_rate: 0.56
+    win_rate: 0.5657
+    matches: 1087
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.6
-    win_rate: 0.63
-    matches: 206
+    pick_rate: 0.53
+    win_rate: 0.57
+    matches: 1029
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -189,7 +189,7 @@ builds:
       pick: 0.0
       fit: 0.56
     Obsidian Shard:
-      total: 0.52
+      total: 0.51
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -250,7 +250,7 @@ builds:
       fit: 0.48
     Magi's Cloak:
       total: 0.48
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -507,7 +507,7 @@ builds:
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -526,7 +526,7 @@ builds:
       fit: 0.59
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -585,14 +585,14 @@ builds:
       pick: 0.0
       fit: 0.76
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69

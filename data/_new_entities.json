@@ -61,20 +61,40 @@
       "name": "Phantom Shell",
       "kind": "item",
       "date": "2026-11-08"
+    },
+    {
+      "name": "Kumbhakarna",
+      "kind": "god",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Heimdallr",
+      "kind": "god",
+      "date": "2026-12-10"
     }
   ],
   "last_run": {
-    "date": "2026-11-11",
+    "date": "2026-12-14",
     "status": "nothing-new",
     "excluded": [],
     "skipped": [
       {
-        "name": "Kumbhakarna",
+        "name": "King Arthur",
         "kind": "god",
         "why": "no page yet (HTTP 404)"
       },
       {
-        "name": "Heimdallr",
+        "name": "Erlang Shen",
+        "kind": "god",
+        "why": "no page yet (HTTP 404)"
+      },
+      {
+        "name": "Thoth",
+        "kind": "god",
+        "why": "no page yet (HTTP 404)"
+      },
+      {
+        "name": "Skadi",
         "kind": "god",
         "why": "no page yet (HTTP 404)"
       },

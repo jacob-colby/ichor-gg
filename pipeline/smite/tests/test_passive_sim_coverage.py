@@ -176,6 +176,19 @@ def test_oath_sworn_growth_per_takedown_stops_at_twenty():
     assert s.state["Oath-Sworn Spear"]["points"] == pytest.approx(20.0)
 
 
+def test_oath_sworn_open_beta_49_text_is_refused_not_run_on_the_open_beta_46_numbers():
+    # Open Beta 49 (wiki, 2026-12-10) moved 5 -> 6 and +1 -> +2. `_oath_sworn`
+    # still carries 5 and +1, so the new text must read NOT_SIMULATED until the
+    # simulator is re-read against it; the frozen Open Beta 46 text still runs.
+    assert ps.lookup(item("Oath-Sworn Spear", passive=text("Oath-Sworn Spear"))).status == ps.SIMULATED
+    ob49 = ("Ability Hit: Target's Physical Protection is reduced by 6 for 4s. On God Kill or "
+            "Assist: This effect increases by 2 Physical Protection. This effect caps at 20 "
+            "total Physical Protection reduction.")
+    pv = ps.lookup(item("Oath-Sworn Spear", passive=ob49))
+    assert pv.status == ps.NOT_SIMULATED
+    assert "changed since the simulator was written" in pv.assumptions[0]
+
+
 def test_sundering_axe_is_true_damage_and_a_heal_on_one_eight_second_timer():
     assert "+150 (+10% of your Item Protections) Bonus True Damage +125 Heal" in text("Sundering Axe")
     assert "Cooldown: 8s" in text("Sundering Axe")

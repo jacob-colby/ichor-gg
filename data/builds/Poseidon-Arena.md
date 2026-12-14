@@ -71,15 +71,15 @@ builds:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.46
-    win_rate: 0.5196
-    matches: 205
+    win_rate: 0.5204
+    matches: 809
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.57
-    win_rate: 0.49
-    matches: 254
+    pick_rate: 0.59
+    win_rate: 0.54
+    matches: 1038
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -88,16 +88,16 @@ builds:
   - Bancroft's Talon
   - Book of Thoth
   - Death Metal
+  - Bragi's Harp
   - Spear of Desolation
   - Rod of Tahuti
-  - Dreamer's Idol
   flex_slots:
   - Bancroft's Talon
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Talisman of Purification — CC-immunity / cleanse
-    swap_item: Talisman of Purification
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -128,6 +128,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
+    Bragi's Harp:
+      total: 0.56
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Spear of Desolation:
       total: 0.61
       efficiency: 0.6
@@ -140,12 +146,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.57
-    Dreamer's Idol:
-      total: 0.6
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
   starter: *id001
   relic: *id002
 - source: suggested
@@ -250,7 +250,7 @@ builds:
       fit: 0.61
     Magi's Cloak:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -514,7 +514,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.6
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.67

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.69
-    win_rate: 0.5287
-    matches: 211
+    pick_rate: 0.41
+    win_rate: 0.4754
+    matches: 303
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.54
-    win_rate: 0.54
-    matches: 165
+    pick_rate: 0.55
+    win_rate: 0.52
+    matches: 406
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -195,7 +195,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Obsidian Shard:
-      total: 0.52
+      total: 0.51
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -268,7 +268,7 @@ builds:
       fit: 0.72
     Erosion:
       total: 0.47
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -459,7 +459,7 @@ builds:
       pick: 0.0
       fit: 0.45
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -520,7 +520,7 @@ builds:
       fit: 0.59
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -586,7 +586,7 @@ builds:
       fit: 0.47
     Tyrfing:
       total: 0.62
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -730,7 +730,7 @@ builds:
       fit: 0.69
     Eros' Bow:
       total: 0.64
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -791,7 +791,7 @@ builds:
       fit: 0.75
     Eros' Bow:
       total: 0.61
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -803,7 +803,7 @@ builds:
       fit: 1.0
     Triton's Conch:
       total: 0.59
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -820,8 +820,8 @@ builds:
   - Soul Gem
   - Triton's Conch
   flex_slots:
-  - Spear of Desolation
   - Triton's Conch
+  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -858,7 +858,7 @@ builds:
       fit: 0.68
     Eros' Bow:
       total: 0.59
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -870,7 +870,7 @@ builds:
       fit: 1.0
     Triton's Conch:
       total: 0.55
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -894,8 +894,8 @@ builds:
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -919,7 +919,7 @@ builds:
       fit: 0.61
     Eros' Bow:
       total: 0.62
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -930,8 +930,8 @@ builds:
       pick: 0.0
       fit: 0.99
     Erosion:
-      total: 0.6
-      efficiency: 0.51
+      total: 0.61
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -997,8 +997,8 @@ builds:
       pick: 0.0
       fit: 0.63
     Eros' Bow:
-      total: 0.59
-      efficiency: 0.5
+      total: 0.6
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -1040,7 +1040,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Nimble Ring:
-      total: 0.47
+      total: 0.48
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -1065,7 +1065,7 @@ builds:
       fit: 0.61
     Eros' Bow:
       total: 0.59
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -1132,7 +1132,7 @@ builds:
       fit: 0.79
     Eros' Bow:
       total: 0.58
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -1175,7 +1175,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.59
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -1187,7 +1187,7 @@ builds:
       fit: 0.57
     Tyrfing:
       total: 0.58
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -1204,8 +1204,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Triton's Conch:
-      total: 0.59
-      efficiency: 0.45
+      total: 0.6
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -1242,7 +1242,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.61
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -1260,7 +1260,7 @@ builds:
       fit: 0.69
     Eros' Bow:
       total: 0.62
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -1271,8 +1271,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Triton's Conch:
-      total: 0.58
-      efficiency: 0.45
+      total: 0.59
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -1333,7 +1333,7 @@ builds:
       fit: 0.69
     Eros' Bow:
       total: 0.64
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -1343,6 +1343,79 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  starter: *id001
+  relic: *id002
+  aspect: Aspect of Relativity
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Spear of Desolation
+  - Obsidian Shard
+  - Rod of Tahuti
+  - Lotus Sickle
+  - Eros' Bow
+  - Soul Gem
+  flex_slots:
+  - Spear of Desolation
+  - Obsidian Shard
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Spear of Desolation:
+      total: 0.53
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 0.46
+    Obsidian Shard:
+      total: 0.46
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
+    Rod of Tahuti:
+      total: 0.55
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.29
+    Lotus Sickle:
+      total: 0.63
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    Eros' Bow:
+      total: 0.64
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.78
+    Soul Gem:
+      total: 0.79
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+  swaps:
+  - added: Obsidian Shard
+    removed: Void Stone
+    reason: Conquest community 64% win over 59 matches (vs 50% on this god), taking
+      the model's weakest slot from Void Stone
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
   aspect: Aspect of Relativity

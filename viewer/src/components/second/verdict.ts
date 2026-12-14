@@ -110,12 +110,16 @@ export function verdictSentence(input: VerdictInput): Verdict {
   }
   if (d.verdict === "aspect not simulated") {
     const aspect = d.kit?.aspect ?? "an aspect";
+    // The share as the page writes player shares elsewhere ("N% of {god}
+    // players ..."); "Most" when a file carries none.
+    const who = d.kit?.pick_rate != null ? `${Math.round(d.kit.pick_rate * 100)}% of ${god} players` : `Most ${god} players`;
     return { kind: "withheld", parts: [{
-      text: `Most ${god} players run ${aspect}, and the combat model can't simulate that aspect yet — so this isn't measured enough to call.` }] };
+      text: `${who} run ${aspect}, and the combat model can't simulate that aspect yet — so this isn't measured enough to call.` }] };
   }
   if (d.verdict === "not enough simulated" || d.coverage?.ok === false) {
     return { kind: "withheld", parts: [{
-      text: "Too much of these two builds is passives the model can't simulate yet, so this isn't measured enough to call." }] };
+      text: "Too much of these two builds is passives the model can't simulate yet, so this isn't measured enough to call." }],
+      tail: unpricedTail(d) };
   }
 
   const [dmg, surv] = d.weighted_axes ?? [d.damage_axis, d.survival_axis];
@@ -163,6 +167,45 @@ export function verdictSentence(input: VerdictInput): Verdict {
     tail = tail ? `${tail} ${swap}` : swap;
   }
   return { kind: "measured", lead, parts, tail };
+}
+
+/** A withheld call's honesty tail: the items that couldn't be priced, by
+ *  name, most gold first (the file's `coverage.unpriced`, ordered by the
+ *  pipeline). Done criterion 2: "a stated reason it is withheld that names
+ *  the items". An item in both sixes with the same status is named once, as
+ *  both builds'. Undefined for files written before the field existed. */
+export function unpricedTail(d: SideBySideData): string | undefined {
+  const u = d.coverage?.unpriced;
+  if (!u) return undefined;
+  // Keyed by item AND status, so an item partial on one side and refused on
+  // the other is stated per side rather than merged under one status.
+  const whose = new Map<string, { item: string; gold: number; partial: boolean; sides: Set<string> }>();
+  for (const side of ["community", "ichor"] as const) {
+    for (const x of u[side] ?? []) {
+      const k = `${x.item}|${x.status}`;
+      const e = whose.get(k) ?? { item: x.item, gold: x.gold, partial: x.status === "partial", sides: new Set() };
+      e.sides.add(side);
+      whose.set(k, e);
+    }
+  }
+  const owner = (s: Set<string>) => s.size === 2 ? "both builds'" : s.has("ichor") ? "Ichor's" : "the community's";
+  // Group by owner and state, keeping each group in gold order.
+  const groups = new Map<string, { names: string[]; partial: boolean }>();
+  for (const { item, ...e } of [...whose.values()].sort((a, b) => b.gold - a.gold)) {
+    const key = `${owner(e.sides)}|${e.partial}`;
+    const g = groups.get(key) ?? { names: [], partial: e.partial };
+    g.names.push(item);
+    groups.set(key, g);
+  }
+  const clauses = [...groups].map(([key, g]) => {
+    const many = g.names.length > 1;
+    const state = g.partial ? (many ? "are only partly simulated" : "is only partly simulated")
+      : (many ? "aren't simulated yet" : "isn't simulated yet");
+    return `${key.split("|")[0]} ${listWords(g.names)} ${state}`;
+  });
+  if (!clauses.length) return undefined;
+  const text = clauses.join("; ");
+  return `${text.charAt(0).toUpperCase()}${text.slice(1)}.`;
 }
 
 /** The sentence as plain text — for tests and accessible names. */

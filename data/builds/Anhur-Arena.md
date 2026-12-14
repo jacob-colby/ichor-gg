@@ -13,7 +13,7 @@ builds:
   - Riptalon
   - Demon Blade
   flex_slots:
-  - Demon Blade
+  - Lernaean Bow
   - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -39,13 +39,13 @@ builds:
       fit: 0.69
     Lernaean Bow:
       total: 0.59
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.7
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -62,24 +62,24 @@ builds:
       pick: 0.0
       fit: 0.8
     Demon Blade:
-      total: 0.58
-      efficiency: 0.36
+      total: 0.59
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.79
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.56
-    win_rate: 0.5123
-    matches: 353
+    pick_rate: 0.71
+    win_rate: 0.4761
+    matches: 922
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.59
-    win_rate: 0.51
-    matches: 372
+    pick_rate: 0.63
+    win_rate: 0.48
+    matches: 818
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -112,7 +112,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.51
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -130,12 +130,12 @@ builds:
       fit: 0.24
     Tyrfing:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.49
     The Reaper:
-      total: 0.58
+      total: 0.59
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -178,19 +178,19 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.56
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.65
     Rage:
-      total: 0.49
-      efficiency: 0.46
+      total: 0.51
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.52
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -201,8 +201,8 @@ builds:
       pick: 0.0
       fit: 0.78
     Demon Blade:
-      total: 0.58
-      efficiency: 0.36
+      total: 0.59
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -234,8 +234,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Magi's Cloak — physical protection
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — physical protection
+    swap_item: Mantle Of Discord
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -250,7 +250,7 @@ builds:
       fit: 0.62
     Toxic Blade:
       total: 0.55
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -322,7 +322,7 @@ builds:
       fit: 0.5
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -375,14 +375,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
+      total: 0.58
       efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.7
     Lernaean Bow:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -394,7 +394,7 @@ builds:
       fit: 0.71
     Tyrfing:
       total: 0.62
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.48
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -466,7 +466,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.49
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -488,7 +488,7 @@ builds:
   - Riptalon
   - Demon Blade
   flex_slots:
-  - Demon Blade
+  - Lernaean Bow
   - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -514,13 +514,13 @@ builds:
       fit: 0.69
     Lernaean Bow:
       total: 0.59
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.7
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.8
     Demon Blade:
-      total: 0.58
-      efficiency: 0.36
+      total: 0.59
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.79

@@ -106,7 +106,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from smite import (ability_heals, build_quality as bq, combat, community_target, damage_value,
-                   efficiency, passive_sim, recommend, scoring)
+                   efficiency, item_evidence, passive_sim, recommend, scoring)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 REPORT_PATH = REPO_ROOT / "data" / "Analysis" / "_side_by_side.md"
@@ -508,6 +508,69 @@ def counted_share(names, items_by_name):
                 or (STATED_ZERO and passive_sim.stated_zero(item)):
             ok += gold
     return ok / total if total else 1.0
+
+
+def unpriced_items(names, items_by_name):
+    """The items `simulated_share` leaves out, most gold first: every item
+    whose passive is NOT SIMULATED or PARTIAL, as `{item, gold, status,
+    missing}`. `missing` is what the clock does not run, in the registry's own
+    words: a refused passive's summary (the whole effect), or a partial one's
+    "not simulated" clause, else its first stated assumption.
+
+    Presentation only (done criterion 2: a withheld verdict names the items
+    that couldn't be priced). It decides nothing; `coverage_check` still
+    reads the shares alone. Under `STATED_ZERO` a stated-zero item is not
+    listed: the rule counts it as covered and `coverage.stated_zero` names it."""
+    out = []
+    for n in names:
+        pv = passive_sim.lookup(items_by_name[n])
+        if STATED_ZERO and passive_sim.stated_zero(items_by_name[n]):
+            continue  # counted as covered: zero in this comparison, named in `stated_zero`
+        entry = unpriced_entry(n, float(items_by_name[n].get("cost") or 0.0),
+                               pv.status, pv.summary, pv.assumptions)
+        if entry:
+            out.append(entry)
+    return sorted(out, key=lambda u: (-u["gold"], u["item"]))
+
+
+def unpriced_entry(name, gold, status, summary, assumptions):
+    """One `unpriced_items` row from a passive's status, summary and
+    assumptions, or None when the clock runs it fully."""
+    if status not in (passive_sim.NOT_SIMULATED, passive_sim.PARTIAL):
+        return None
+    missing = summary
+    if status == passive_sim.PARTIAL:
+        clause = next((c.strip() for c in summary.split(";") if "not simulated" in c), None)
+        missing = clause or (assumptions[0] if assumptions else summary)
+    return {"item": name, "gold": gold, "status": status, "missing": missing}
+
+
+def unpriced_reason(unpriced, coverage_reason):
+    """The withheld reason with the unpriced items named before the
+    percentage: "community's Stampede (2,700g; active: ...) is not
+    simulated; coverage differs by 35% (maximum 14%)". `unpriced` is
+    `{"ichor": [...], "community": [...]}`; an item on both sides with the
+    same status is named once, as both builds'. Ordered by gold, most first."""
+    sides = {}
+    for side in ("ichor", "community"):
+        for u in unpriced.get(side) or []:
+            sides.setdefault((u["item"], u["status"]), (u, []))[1].append(side)
+    owner = {("ichor",): "Ichor's", ("community",): "community's"}
+    named = []
+    for u, who in sorted(sides.values(), key=lambda v: (-v[0]["gold"], v[0]["item"])):
+        whose = owner.get(tuple(who), "both builds'")
+        state = "is not simulated" if u["status"] == passive_sim.NOT_SIMULATED else "is partly simulated"
+        named.append(f"{whose} {u['item']} ({u['gold']:,.0f}g; {u['missing']}) {state}")
+    return "; ".join(named + [coverage_reason])
+
+
+def aspect_reason(kit):
+    """Why an ASPECT_NOT_SIMULATED god has no verdict, naming the aspect and
+    its play share (`kit_for`)."""
+    rate = kit.get("pick_rate")
+    share = f" in {rate:.0%} of games" if rate is not None else ""
+    return (f"the community plays {kit.get('aspect') or 'an aspect'}{share}, "
+            "and combat.py cannot play that aspect")
 
 
 def passives_for(names, items_by_name, disabled=()):
@@ -1735,6 +1798,10 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
     zeros = {side: [{"item": x["item"], "outside": x["stated_zero"]}
                     for x in p["passives"] if x["stated_zero"]]
              for side, p in (("ichor", p_ours), ("community", p_theirs))}
+    unpriced = {"ichor": unpriced_items(ours, items_by_name),
+                "community": unpriced_items(community, items_by_name)}
+    if not ok:
+        why = unpriced_reason(unpriced, why)
     rows = model_rows or {}
 
     diffs = []
@@ -1754,6 +1821,13 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
             if pv.status in (passive_sim.SIMULATED, passive_sim.PARTIAL):
                 entry["passive"]["worth"] = passive_contribution(
                     god, mine, items_by_name, targets, name)
+            if side == "community" and MODE == "Conquest":
+                # Why the community buys it, in its own numbers. EXPLAINS,
+                # never ranks: `item_evidence` docstring (Jacob, 2026-11-06).
+                # Conquest only: the god page draws the detail in Conquest, and
+                # a borrowed six would need the record labelled as borrowed.
+                entry["evidence"] = item_evidence.label(
+                    entry["community"], item_evidence.community_entry(build_note))
             if side == "community" and ours_only:
                 entry["best_swap"] = best_swap(god, ours, name, ours_only, items_by_name, targets,
                                                p_ours)
@@ -1779,10 +1853,16 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
                                  "community": p_theirs["counted_share"]},
                      "gap": abs(p_ours["counted_share"] - p_theirs["counted_share"]),
                      "stated_zero": zeros,
-                     "ok": ok, "reason": why, "ok_simulated_only": ok_simulated},
+                     "ok": ok, "reason": why, "ok_simulated_only": ok_simulated,
+                     "unpriced": unpriced},
         "diffs": diffs,
     }
     out["verdict"] = judge(out)
+    # Why there is no verdict, in words that name what is missing (done
+    # criterion 2). None when there is a verdict. Written AFTER `judge`, from
+    # its answer, so it can never be an input to it.
+    out["withheld_reason"] = (aspect_reason(kit) if out["verdict"] == ASPECT_NOT_SIMULATED
+                              else why if out["verdict"] == NOT_ENOUGH_SIMULATED else None)
     out["verdict_unwithheld"] = judge(out, withhold=False)
     out["verdict_six_only"] = judge_six_only(out)
     return out, None
@@ -2329,6 +2409,7 @@ def viewer_god(r):
             "damage_axis": r["damage_axis"], "survival_axis": r["survival_axis"],
             "verdict": r["verdict"], "verdict_unwithheld": r["verdict_unwithheld"],
             "verdict_six_only": r["verdict_six_only"], "coverage": r["coverage"],
+            "withheld_reason": r.get("withheld_reason"),
             "weighted_axes": r["weighted_axes"], "breakpoint_axes": r["breakpoint_axes"],
             "shared": r["shared"],
             "substitutions": r["community_substitutions"],

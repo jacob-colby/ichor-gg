@@ -436,6 +436,76 @@ def test_coverage_check_threshold_and_gap(ours, theirs, ok):
     assert sbs.coverage_check(ours, theirs)[0] is ok
 
 
+# ── The withheld reason names what couldn't be priced (criterion 2) ──────
+
+def _ares_like():
+    """Ares' 2026-12-09 shape: the community six holds Stampede (refused)
+    and Circe's Hexstone (refused); Ichor's holds Toxic Blade (partial) and
+    shares Riptalon (simulated) with them."""
+    items = {"Stampede": item("Stampede", passive="x", cost=2700),
+             "Circe's Hexstone": item("Circe's Hexstone", passive="x", cost=2500),
+             "Toxic Blade": item("Toxic Blade", passive="x", cost=2600),
+             "Riptalon": item("Riptalon", cost=3000)}
+    return items, ["Toxic Blade", "Riptalon"], ["Stampede", "Circe's Hexstone", "Riptalon"]
+
+
+def test_unpriced_items_are_the_refused_and_partial_ones_most_gold_first():
+    items, ours, theirs = _ares_like()
+    assert sbs.unpriced_items(theirs, items) == [
+        {"item": "Stampede", "gold": 2700.0, "status": ps.NOT_SIMULATED,
+         "missing": "active: slow immunity and movement speed"},
+        {"item": "Circe's Hexstone", "gold": 2500.0, "status": ps.NOT_SIMULATED,
+         "missing": "active: a dash that knocks up and damages"}]
+    # A partial names the clause it does not run, not the half it does.
+    assert sbs.unpriced_items(ours, items) == [
+        {"item": "Toxic Blade", "gold": 2600.0, "status": ps.PARTIAL,
+         "missing": "the -7% attack speed debuff on the target is not simulated"}]
+
+
+def test_the_withheld_reason_names_the_items_by_gold_and_keeps_the_percentage():
+    items, ours, theirs = _ares_like()
+    unpriced = {"ichor": sbs.unpriced_items(ours, items),
+                "community": sbs.unpriced_items(theirs, items)}
+    why = sbs.unpriced_reason(unpriced, "coverage differs by 35% (maximum 14%)")
+    assert why == (
+        "community's Stampede (2,700g; active: slow immunity and movement speed) is not simulated; "
+        "Ichor's Toxic Blade (2,600g; the -7% attack speed debuff on the target is not simulated) "
+        "is partly simulated; "
+        "community's Circe's Hexstone (2,500g; active: a dash that knocks up and damages) "
+        "is not simulated; "
+        "coverage differs by 35% (maximum 14%)")
+
+
+def test_an_unpriced_item_in_both_sixes_is_named_once_as_both_builds():
+    items, _, _ = _ares_like()
+    u = sbs.unpriced_items(["Stampede"], items)
+    why = sbs.unpriced_reason({"ichor": u, "community": u}, "p")
+    assert why.startswith("both builds' Stampede (2,700g;") and why.count("Stampede") == 1
+
+
+def test_the_aspect_reason_names_the_aspect_and_its_share():
+    k = sbs.kit_for(_note("Aspect of Heartbreak", 0.79))
+    assert sbs.aspect_reason(k) == ("the community plays Aspect of Heartbreak in 79% of games, "
+                                    "and combat.py cannot play that aspect")
+
+
+def test_every_withheld_god_in_the_viewer_files_names_an_item_or_an_aspect():
+    """Live invariant over the committed `--json` output, every mode. A
+    refresh that writes a withheld page with only a percentage fails here."""
+    base = Path(__file__).resolve().parents[3] / "viewer" / "public" / "side_by_side"
+    files = [f for f in base.rglob("*.json") if f.name != "_meta.json"]
+    assert files
+    for f in files:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d["verdict"] == sbs.NOT_ENOUGH_SIMULATED:
+            names = [u["item"] for s in ("ichor", "community") for u in d["coverage"]["unpriced"][s]]
+            assert names and all(n in d["withheld_reason"] for n in names), f
+        elif d["verdict"] == sbs.ASPECT_NOT_SIMULATED:
+            assert d["kit"]["aspect"] in d["withheld_reason"], f
+        else:
+            assert d["withheld_reason"] is None, f
+
+
 def test_the_coverage_gap_is_the_band_over_one_median_passive():
     # One item is ~1/6 of a build's gold; the median simulated passive is
     # worth 5.8% on the damage axis (module comment). The gap is the share

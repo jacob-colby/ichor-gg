@@ -1293,13 +1293,32 @@ for _n in ("The Reaper", "Amanita Charm"):
 ACTIVE_REASON = "active item: no simulator written yet (every active in a compared build has one)"
 
 
+#: Simulators whose numbers are typed in, pinned to a substring of the text
+#: they were read from. When the live text no longer carries it, a patch moved
+#: the numbers under the simulator, and `lookup` refuses the item rather than
+#: run the old numbers on the new text (2026-12-10: Open Beta 49 made
+#: Oath-Sworn Spear "reduced by 6" and "+2" per takedown; `_oath_sworn` still
+#: reads the Open Beta 46 5 and +1). Re-reading a simulator against the new
+#: text is a model change with its own measurement, so it is not done here:
+#: update the simulator, then the pin. An item dict with no text is not
+#: checked, so the toy-item tests and the frozen fixture read as before.
+TEXT_PINS = {
+    "Oath-Sworn Spear": "reduced by 5 for 4s. On God Kill or Assist: This effect increases by 1 ",
+}
+
+
 def lookup(item):
     """The `Passive` for an item dict — registry first, then the two
     structural refusals (no passive text; an active), then "not written"."""
     name = item.get("name")
+    text = (item.get("passive") or "").strip()
+    pin = TEXT_PINS.get(name)
+    if pin and text and pin not in text:
+        return Passive(NOT_SIMULATED, _clip(text),
+                       ("passive text changed since the simulator was written; "
+                        f"it reads \"{pin.strip()}\"",))
     if name in REGISTRY:
         return REGISTRY[name]
-    text = (item.get("passive") or "").strip()
     if not text:
         return Passive(NO_PASSIVE, "")
     if "On Use" in text:

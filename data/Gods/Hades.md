@@ -165,7 +165,7 @@ abilities:
   - 'Detonation Damage: 10 | 25 | 40 | 55 | 70'
   - 'Detonation Damage Scaling: 45% Intelligence'
   - 'Heal: 10 | 19 | 28 | 37 | 46'
-  - 'Heal Scaling: 2.5% Physical Protection + 2.5% Magical Protection + 8% Intelligence'
+  - 'Heal Scaling: 2.5% Protections + 6% Intelligence'
   - 'Radius: 3.2 meters'
   - 'Cooldown: 10 | 9.5 | 9 | 8.5 | 8 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
@@ -205,7 +205,7 @@ abilities:
   - You can cancel this ability at any time
   - 'Damage Per Tick: 40 | 55 | 70 | 85 | 100'
   - 'Damage Scaling Per Tick: 25% Intelligence'
-  - 'Protections: 20 | 35 | 50 | 65 | 80 + 10% Protections From Items'
+  - 'Protections: 20 | 30 | 40 | 50 | 60 + 10% Protections From Items'
   - 'Protections Reduced: 10 | 13 | 16 | 19 | 22 + 10%'
   - 'Debuff Duration: 4 seconds'
   - 'Radius: 4.8 meters'
@@ -234,7 +234,7 @@ abilities:
     Magical Damage
 aspects: []
 source_url: https://wiki.smite2.com/w/Hades
-last_verified: '2026-11-02'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Hades Basic Attack

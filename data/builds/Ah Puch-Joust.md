@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.69
-    win_rate: 0.5387
-    matches: 118
+    pick_rate: 0.53
+    win_rate: 0.5002
+    matches: 289
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.47
-    win_rate: 0.41
-    matches: 80
+    pick_rate: 0.48
+    win_rate: 0.51
+    matches: 262
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -267,8 +267,8 @@ builds:
       pick: 0.0
       fit: 0.84
     Erosion:
-      total: 0.52
-      efficiency: 0.51
+      total: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -321,7 +321,7 @@ builds:
       pick: 0.0
       fit: 0.85
     Spear of the Magus:
-      total: 0.71
+      total: 0.7
       efficiency: 0.56
       win: 0.5
       pick: 0.0
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -520,7 +520,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73

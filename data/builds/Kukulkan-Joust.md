@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.77
-    win_rate: 0.4981
-    matches: 396
+    pick_rate: 0.72
+    win_rate: 0.5153
+    matches: 1012
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
-    win_rate: 0.52
-    matches: 267
+    win_rate: 0.49
+    matches: 731
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -267,8 +267,8 @@ builds:
       pick: 0.0
       fit: 0.84
     Erosion:
-      total: 0.52
-      efficiency: 0.51
+      total: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -321,7 +321,7 @@ builds:
       pick: 0.0
       fit: 0.85
     Spear of the Magus:
-      total: 0.71
+      total: 0.7
       efficiency: 0.56
       win: 0.5
       pick: 0.0
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Spear of Desolation
+  - Spear of the Magus
+  - Obsidian Shard
+  - Soul Reaver
+  - Rod of Tahuti
+  - Soul Gem
+  flex_slots:
+  - Spear of the Magus
+  - Soul Reaver
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
+  - vs_tag: physical_heavy
+    swap: Helm of Radiance — physical protection
+    swap_item: Helm of Radiance
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Spear of Desolation:
+      total: 0.8
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Spear of the Magus:
+      total: 0.67
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
+    Obsidian Shard:
+      total: 0.71
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.89
+    Soul Reaver:
+      total: 0.54
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.62
+    Rod of Tahuti:
+      total: 0.8
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
+    Soul Gem:
+      total: 0.77
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+  swaps:
+  - added: Soul Reaver
+    removed: Doom Orb
+    reason: Conquest community 63% win over 127 matches (vs 52% on this god), taking
+      the model's weakest slot from Doom Orb
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -39,12 +39,12 @@ builds:
       fit: 0.73
     Lernaean Bow:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.69
     Toxic Blade:
-      total: 0.61
+      total: 0.62
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -57,7 +57,7 @@ builds:
       fit: 0.49
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.38
-    win_rate: 0.5566
-    matches: 84
+    pick_rate: 0.59
+    win_rate: 0.5478
+    matches: 454
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.46
-    win_rate: 0.51
-    matches: 101
+    pick_rate: 0.47
+    win_rate: 0.53
+    matches: 361
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -124,7 +124,7 @@ builds:
       fit: 0.28
     Death Metal:
       total: 0.58
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -158,7 +158,7 @@ builds:
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
-  - Golden Blade
+  - Berserker's Shield
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -184,7 +184,7 @@ builds:
       fit: 0.63
     Toxic Blade:
       total: 0.59
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -201,7 +201,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield of the Phoenix:
-      total: 0.58
+      total: 0.59
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -316,7 +316,7 @@ builds:
       fit: 0.67
     Lernaean Bow:
       total: 0.53
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -328,7 +328,7 @@ builds:
       fit: 0.78
     Tyrfing:
       total: 0.6
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -375,7 +375,7 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.52
+      total: 0.53
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -399,7 +399,7 @@ builds:
       pick: 0.0
       fit: 0.55
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -448,12 +448,12 @@ builds:
       fit: 0.73
     Lernaean Bow:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.69
     Toxic Blade:
-      total: 0.61
+      total: 0.62
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -466,7 +466,7 @@ builds:
       fit: 0.49
     Tyrfing:
       total: 0.63
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.5
-    win_rate: 0.5094
-    matches: 294
+    pick_rate: 0.56
+    win_rate: 0.5393
+    matches: 959
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.55
-    win_rate: 0.49
-    matches: 323
+    pick_rate: 0.52
+    win_rate: 0.54
+    matches: 890
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -249,8 +249,8 @@ builds:
       pick: 0.0
       fit: 0.56
     Magi's Cloak:
-      total: 0.51
-      efficiency: 0.53
+      total: 0.5
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0

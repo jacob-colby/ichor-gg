@@ -32,6 +32,17 @@ interface Diff {
   passive: PassiveNote;
   model: { text: string };
   best_swap?: { replaces: string; damage_axis: number; survival_axis: number };
+  /** Community side, Conquest only: the record's label (`item_evidence.py`).
+   * Explains why players buy it; never feeds the build. */
+  evidence?: ItemEvidence;
+}
+
+export interface ItemEvidence {
+  label: "too few matches" | "below this god's average" | "above average, not confidently"
+    | "confidently above average" | "no community record";
+  pick_rate: number | null; win_rate: number | null; god_win_rate: number | null;
+  /** pick rate x god matches: an estimate, never a count. */
+  matches: number | null; matches_estimated: boolean; confidence: number | null;
 }
 
 export interface SideBySideData {
@@ -44,7 +55,13 @@ export interface SideBySideData {
   /** Share of each build's gold the combat clock models fully, and whether
    *  the verdict cleared the coverage rule. Absent before 2026-11-02's
    *  fairness pass. */
-  coverage?: { ichor: number; community: number; gap: number; ok: boolean; reason: string | null };
+  coverage?: { ichor: number; community: number; gap: number; ok: boolean; reason: string | null;
+    /** Each six's items the clock does not fully run, most gold first
+     *  (`side_by_side.unpriced_items`). Absent before 2026-12-09. */
+    unpriced?: Record<"ichor" | "community", Unpriced[]> };
+  /** Why there is no verdict, naming the items or the aspect; null with a
+   *  verdict. Absent before 2026-12-09. */
+  withheld_reason?: string | null;
   /** The verdict the rule gives before coverage withholds it. */
   verdict_unwithheld?: string;
   /** Sentences about items in the community six that Ichor's SCORING cannot
@@ -60,6 +77,8 @@ export interface SideBySideData {
   /** Joust/Arena: Ichor's Conquest build under the same mode rules. */
   reference?: Reference | null;
 }
+
+export interface Unpriced { item: string; gold: number; status: "not simulated" | "partial"; missing: string }
 
 export type Mode = "Conquest" | "Joust" | "Arena";
 export const MODES: Mode[] = ["Conquest", "Joust", "Arena"];
