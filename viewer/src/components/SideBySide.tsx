@@ -62,6 +62,11 @@ export interface SideBySideData {
   /** Why there is no verdict, naming the items or the aspect; null with a
    *  verdict. Absent before 2026-12-09. */
   withheld_reason?: string | null;
+  /** A shown verdict that counted a stated zero: items whose whole passive
+   *  is movement, crowd control, an ally or wards, which the duel reads as
+   *  zero for both builds (`side_by_side.damage_only`). The page labels the
+   *  call "damage-only verdict". Empty or absent otherwise. */
+  damage_only?: { item: string; outside: string[] }[];
   /** The verdict the rule gives before coverage withholds it. */
   verdict_unwithheld?: string;
   /** Sentences about items in the community six that Ichor's SCORING cannot

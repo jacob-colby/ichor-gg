@@ -156,17 +156,35 @@ export function verdictSentence(input: VerdictInput): Verdict {
         { text: "The community's six deals " }, { text: `${g.pct}% more damage`, em: true }, { text: "." }];
   }
 
-  const unsim = d.ichor.passives.filter((p) => p.status === "not simulated").map((p) => p.item);
-  let tail: string | undefined;
+  // A stated zero is not "unmeasured": the duel reads it as exactly zero for
+  // both builds, so it gets the damage-only label instead of this clause.
+  const zero = d.damage_only ?? [];
+  const zeroNames = new Set(zero.map((z) => z.item));
+  const unsim = d.ichor.passives
+    .filter((p) => p.status === "not simulated" && !zeroNames.has(p.item)).map((p) => p.item);
+  let tail: string | undefined = damageOnlyTail(zero);
   if (unsim.length) {
     const gap = !dmgEven ? "the damage gap" : !survEven ? "the survival gap" : "the result";
-    tail = `${listWords(unsim)} ${unsim.length === 1 ? "isn't" : "aren't"} simulated yet, so ${gap} is partly unmeasured.`;
+    const clause = `${listWords(unsim)} ${unsim.length === 1 ? "isn't" : "aren't"} simulated yet, so ${gap} is partly unmeasured.`;
+    tail = tail ? `${tail} ${clause}` : clause;
   }
   if (input.draftSwaps) {
     const swap = `Measured before this team's ${input.draftSwaps === 1 ? "swap" : "swaps"}.`;
     tail = tail ? `${tail} ${swap}` : swap;
   }
   return { kind: "measured", lead, parts, tail };
+}
+
+/** The damage-only label (2026-12-14): "Damage-only verdict: it leaves out
+ *  what Tekko-Kagi does for movement." Undefined when nothing was counted as
+ *  a stated zero, or for files written before the field existed. */
+export function damageOnlyTail(zero: { item: string; outside: string[] }[]): string | undefined {
+  if (!zero.length) return undefined;
+  const dims: string[] = [];
+  for (const z of zero) for (const o of z.outside) if (!dims.includes(o)) dims.push(o);
+  const items = zero.map((z) => z.item);
+  const what = dims.map((o) => (o === "ally" ? "allies" : o));
+  return `Damage-only verdict: it leaves out what ${listWords(items)} ${items.length === 1 ? "does" : "do"} for ${listWords(what)}.`;
 }
 
 /** A withheld call's honesty tail: the items that couldn't be priced, by

@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { verdictSentence, verdictText, axisGap, listWords, type VerdictInput } from "./verdict";
+import { verdictSentence, verdictText, axisGap, listWords, damageOnlyTail, type VerdictInput } from "./verdict";
 import type { SideBySideData } from "../SideBySide";
 
 const SIX = ["Lotus Sickle", "Spear of Desolation", "Spear of the Magus", "Rod of Tahuti", "Obsidian Shard", "Soul Gem"];
@@ -174,5 +174,32 @@ describe("helpers", () => {
   it("lists names in prose", () => {
     expect(listWords(["A"])).toBe("A");
     expect(listWords(["A", "B", "C"])).toBe("A, B and C");
+  });
+});
+
+describe("the damage-only label", () => {
+  it("labels a verdict that counted a stated zero and drops it from the unmeasured clause", () => {
+    const d = file({ damage_only: [{ item: "Lotus Sickle", outside: ["ally"] }] }, ["Lotus Sickle"]);
+    const v = verdictSentence(input(d));
+    expect(v.kind).toBe("measured");
+    expect(v.tail).toBe("Damage-only verdict: it leaves out what Lotus Sickle does for allies.");
+  });
+
+  it("keeps the unmeasured clause for an item that is not a stated zero", () => {
+    const d = file({ damage_only: [{ item: "Stampede", outside: ["movement"] }] }, ["Lotus Sickle"]);
+    expect(verdictSentence(input(d)).tail).toBe(
+      "Damage-only verdict: it leaves out what Stampede does for movement. "
+      + "Lotus Sickle isn't simulated yet, so the damage gap is partly unmeasured.");
+  });
+
+  it("names several items and their dimensions once each", () => {
+    expect(damageOnlyTail([{ item: "Tekko-Kagi", outside: ["movement"] },
+      { item: "Heroism", outside: ["ally", "crowd control"] }, { item: "Stampede", outside: ["movement"] }]))
+      .toBe("Damage-only verdict: it leaves out what Tekko-Kagi, Heroism and Stampede do for movement, allies and crowd control.");
+  });
+
+  it("says nothing for files without the field", () => {
+    expect(damageOnlyTail([])).toBeUndefined();
+    expect(verdictSentence(input(file())).tail).toBeUndefined();
   });
 });
