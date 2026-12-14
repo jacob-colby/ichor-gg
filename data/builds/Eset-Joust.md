@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.54
-    win_rate: 0.5917
-    matches: 163
+    pick_rate: 0.52
+    win_rate: 0.6019
+    matches: 397
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.47
-    win_rate: 0.55
-    matches: 142
+    pick_rate: 0.42
+    win_rate: 0.57
+    matches: 320
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -268,7 +268,7 @@ builds:
       fit: 0.83
     Erosion:
       total: 0.52
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -327,7 +327,7 @@ builds:
       pick: 0.0
       fit: 0.84
     Obsidian Shard:
-      total: 0.74
+      total: 0.73
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -393,7 +393,7 @@ builds:
       pick: 0.0
       fit: 0.62
     Spear of Desolation:
-      total: 0.51
+      total: 0.5
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -514,7 +514,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68

@@ -2617,6 +2617,41 @@ per-aspect record. `index.json` carries a slim view
 (`build_index.shipped_community_aspects`: no win rates, the six, every
 starter); the note keeps the whole entry.
 
+**The feed moved to SmiteBrain's 2026-12 source (2026-12-10).** The tRPC call
+answers 404 since the redesign, and every run from 11-23 to 12-09 failed on
+it; the store's newest match is 11-22. The replacement is the builds page's
+`__data.json` for a window's first page and `/data/builds?…&cursor=` after it,
+and it DOES paginate, but differently: the cursor is scoped to one patch
+window, and only the newest two windows (`buildLabPatches`) are served at all.
+So retention is "the current and the last patch" (2–4 weeks) where it was a
+rolling 45 days, and the whole gap since 11-22 is still served (OB48 began
+11-17). Two things changed under the store and are recorded, not corrected:
+SmiteBrain's `division=obsidian` population is ~2.2x what it was (OB48 holds
+both; records before 11-22 16:21Z are the old one), and a stored `t` is now
+whole seconds. The ward slot the new feed reports is left out, so `items`
+means what it meant. A run caps its aspect walks at a request budget and
+defers whole feeds, furthest-behind first, so the ~18-day catch-up spans a
+few nights; a deferral is a `::warning::`, not a red run. Evidence and
+numbers: `aspect_matches`' docstring, "THE 2026-12 SOURCE" and "A RUN'S
+BUDGET".
+
+**The store keeps three patch windows, and the no-aspect feed is a census
+(2026-12-10, issue 180; lever 1, ported from #158).** Retention is Jacob's
+rolling window: the current patch and the two before it, the oldest dropped
+when a new patch lands. The first run to register OB49 drops OB44-OB46, and
+on a local run of it the shown aspect entries went 80 -> 75 (Amaterasu,
+Chronos, Cupid, Da Ji, Horus lost their pooled reach; Hercules gained;
+Tsukuyomi still shown on 52). Every god's no-aspect feed is now walked whole,
+after every aspect feed and inside the same request budget, so it never
+pushes one out; `census_from` per god says from when. #158's OB47 census was
+built from the dead tRPC feed and was not carried over; the census starts on
+the first nightly run, and `python -m smite.build_outcomes` (does a match
+holding more of a build win more? a diagnostic nothing imports) has nothing
+to read on OB49's base kit until it has run some nights. Its readings on the
+old store, and the first on this one: its docstring. Costs and the hold-back
+lag that shaped the census start: `aspect_matches`' docstring, "THE
+NO-ASPECT CENSUS" and "RETENTION".
+
 **The window rule reaches back (2026-11-09).** #129's rule read the newest
 window, else the last closed one, and left 21 of 86 aspects below the floor,
 Tsukuyomi's Mangetsu among them (OB47 6, OB46 21; OB45 alone holds 30). Now,
@@ -2635,8 +2670,8 @@ Tsukuyomi's listed items do, two of which the wiki dates to OB44, before his
 pool); and a snapshot holds no passive text, so a passive change is never
 flagged. A god's own balance change is not guarded at all (5 of the 78 read a
 window older than one). **The walk has no depth limit: it reaches as far back
-as the store holds, so the undecided retention policy is also its reach-back
-limit** — dropping OB44 and OB45 would hide 8 of the 13 it adds, Tsukuyomi
+as the store holds, so the retention policy (three windows since 2026-12-10) is also its reach-back
+limit** — measured 2026-11-09, dropping OB44 and OB45 would hide 8 of the 13 it adds, Tsukuyomi
 among them. Options measured, the wiki cross-check and the numbers:
 `aspect_matches`' docstring; the Tsukuyomi read is pinned on a frozen copy of
 his store (`tests/fixtures/aspect_store_tsukuyomi`).
@@ -2816,10 +2851,44 @@ EHP rises 4–31% on the gods it reaches (Chaac +31%, Mordred +23%). Known
 gap: Sun Wukong's cloud heals "every 0.5 seconds" with no stated duration and
 is cast once at full health, so it lands nothing.
 
-Left, in order: (1) decide what a movement/CC/ward passive is worth in a
-comparison that has no movement, CC or wards — the honest options are a
-stated zero (and counting it as covered) or leaving those gods withheld, and
-that is a rule for Jacob, not a constant; (2) a measured farm/takedown rate
+**Withheld verdicts name what is missing (2026-12-09).** Each comparison
+file's `coverage.unpriced` lists, per side, every NOT SIMULATED or PARTIAL
+item with its gold and the part the clock does not run, and a withheld
+`coverage.reason` / `withheld_reason` names them most gold first before the
+old percentage (`side_by_side.unpriced_items`, `unpriced_reason`); an
+aspect-withheld god's names the aspect and its play share. The god page's
+withheld sentence carries them as its muted tail (`verdict.unpricedTail`).
+Presentation only, written after `judge` — no verdict, axis or share moves.
+
+**The stated zero (2026-11-11, fingerprint `89eb181b72f1`).** Item (1) of the
+list below is decided: a refused passive whose WHOLE effect lies outside the
+comparison (movement, crowd control, an ally, wards) is zero in it for both
+builds, so the coverage test counts it as covered and the page names it.
+Twenty-five items pass, each read against its full text rather than its
+recorded reason; thirteen refused for the same dimensions do not, because
+their text also holds damage, mitigation, healing or a stat (Ragnarok's Wake's
+600 damage, Radiant Bulwark's 20% mitigation). Readable verdicts: Conquest 57
+→ 78 of 95 (Carry 10 → 18 of 19), Joust 46 → 43, Arena 44 → 46. It is not a
+one-way loosening: a pair of refusals that used to cancel stops cancelling
+when only one of them is zero in the duel, which closes five Conquest gods and
+more Joust gods than it opens. No verdict changes for a god readable both
+ways. `COVERAGE_GAP` and `COVERAGE_MIN` did not move. The list, the test and
+the exclusions are in `passive_sim.OUT_OF_SCOPE`; the switch and the per-mode
+table are at `side_by_side.STATED_ZERO`.
+
+**Re-measured on OB49 and the damage-only label (2026-12-14, fingerprint
+`593fc339d632`, Jacob's rule).** Rebased onto main and run on the 12-14 data:
+Conquest withheld for coverage 28 → 11 of 90 judged (18 open, 1 closes:
+Sobek, whose Erosion no longer cancels a community movement item); community
+better 19 → 21 (Hua Mulan and Ravana open as community better); no god
+readable both ways changes verdict. Every shown verdict that counted a stated
+zero carries `damage_only` (25 gods, all 18 newly opened among them) and the
+god page labels it "damage-only verdict", naming what the items do that the
+duel leaves out (`side_by_side.damage_only`, `verdict.damageOnlyTail`). A
+stated-zero item is no longer named as unpriced: it is covered, not missing.
+
+Left, in order: (1) ~~decide what a movement/CC/ward passive is worth in a
+comparison that has no movement, CC or wards~~ decided 2026-11-11, above; (2) a measured farm/takedown rate
 for `STACK_MINUTES_TO_FULL`, which is reasoned, not measured; (3) a
 phone/desktop pass by Jacob; (4) the seven aspect kits, most-played first;
 (5) for each surviving "community better" god, a model change or a stated
@@ -3570,6 +3639,7 @@ python -m smite.build_quality --role Carry    # one role's verdict on its own ob
 python -m smite.build_quality --ward-economy  # the `ward-economy` carriers against a core built without them (~20s)
 python -m smite.side_by_side             # criterion 2: ours vs community, passives SIMULATED (~40s)
 python -m smite.aspect_agreement         # the aspect toggle's build vs what aspect players hold (~5s)
+python -m smite.build_outcomes           # do matches holding more of a build win more? diagnostic (~10s)
 python -m smite.side_by_side --god Medusa    # one god's side-by-side, item diffs and verdict
 python -m smite.order_agreement          # does our buy ORDER contradict the community's? (~40s)
 python -m smite.order_agreement --sweep  # community_weight 0.00 -> 1.00, with the held-out split
@@ -3803,8 +3873,10 @@ session that wrote `patch_feed` could not reach Steam; its fixture is
 constructed. Gods are still not snapshotted. The rules and reasons are in the
 `snapshots.py` and `patch_feed.py` docstrings.
 
-**The per-aspect match store is append-only and lives in git**
-(`data/Analysis/aspect_matches/`, 2026-11-08). `python -m smite.aspect_matches
+**The per-aspect match store is append-only within a window and lives in git**
+(`data/Analysis/aspect_matches/`, 2026-11-08); since 2026-12-10 it keeps
+three patch windows and a run that registers a fourth drops the oldest
+(RETENTION in the module docstring). `python -m smite.aspect_matches
 refresh` is the daily job's step: it validates every page before writing
 anything (`FeedCollapse`), and a refusal sets the step's `rejected` output and
 turns the run red at the end, without costing the day's other data — the next
@@ -3818,7 +3890,11 @@ rest for the next run's walk, so a match from a patch the range selector has
 not listed yet is never filed in the old window; and a run whose windows would
 refile a match already stored is refused before it writes, so the committed
 store always agrees with its meta. Rules and evidence are in the module
-docstring ("A PATCH BOUNDARY").
+docstring ("A PATCH BOUNDARY"). Since 2026-12-10 a run stops starting aspect
+walks after `MAX_REQUESTS_PER_RUN` requests (`--budget` overrides it), defers
+the rest whole with a `::warning::`, and the next run walks them first; a
+feed still deferred when its window leaves `buildLabPatches` loses what it
+had not fetched ("A RUN'S BUDGET").
 
 **The passive catalogue lives in `data/_passive_classes.yaml`** — one entry per
 buildable item with passive text, classes per clause, `priced` per clause;
@@ -3837,8 +3913,8 @@ default-ON one (`price_crit_multipliers`, `price_conversions`,
 **Use `npm run build`, not `tsc --noEmit`** — the latter misses errors that the
 project reference build catches.
 
-Tests: `cd pipeline && python -m pytest smite/tests -q` (1652) ·
-`cd viewer && npm test -- --run` (1115).
+Tests: `cd pipeline && python -m pytest smite/tests -q` (1709) ·
+`cd viewer && npm test -- --run` (1123).
 
 **A new patch's community window lands by itself** (Jacob, 2026-11-08; done
 2026-11-09). No test pins a value the live window moves, daily (2026-11-07) or
@@ -3976,7 +4052,7 @@ signal, and `stats_refresh` logs a `[patch sources]` cross-check against
 | Gods at 0% coverage | **Live in [CURRENT.md](CURRENT.md).** Dated readings, newest first. 3 — Cernunnos, Cupid, Mercury. (2026-11-08, the #124 refresh alone, which touched only `data/` and `viewer/public/`; recorded, not investigated.) Cernunnos is on it for the third reading running, 6 pairs and none matching. Cupid and Mercury are back, at 5 pairs each, after reading 20% on 2026-11-06 — the same two that were on it on 2026-11-03. Ah Puch, Athena, Atlas, Gilgamesh and Mordred now read 60%, 20%, 40%, 33% and 33%. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 6 — Ah Puch, Athena, Atlas, Cernunnos, Gilgamesh, Mordred (2026-11-06, the #117 refresh to the OB47 window alone, which changed no code, weights or tags; recorded, not investigated.) Each of the six has 5 or 6 community pairs and matches none, so one item either way moves a god on or off this row. Cernunnos is the only one carried over: Cupid, Guan Yu and Mercury now read 20%, 60% and 20%, on 5 pairs each. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 4 — Cernunnos, Cupid, Guan Yu, Mercury (2026-11-03, OB47; not investigated in that pass). On the 25 Aug – 7 Sep window it was 1, Mercury: The community window rebuilding (see Community sample) took Khepri off it, to 20% coverage; Mercury is the one god that crossed into it fresh, at 0.0% coverage and 0.0% win-weighted (`n=5` pairs, none matching). That is the third consecutive refresh window in which the single occupant of this row has been a different god — Ares/Yemoja, then Khepri, now Mercury — which is the strongest available sign that this row tracks the DATA and not the model. CHECKED THAT THIS IS REAL: all 90 gods are still in `validate.compute`'s per-god denominator, so nobody left by dropping out of the measure, which is the failure mode this row would otherwise hide |
 | Expert claims | 4 recorded · 3 resolved · 1 open (1 open by decision) |
 | Item effect-tag coverage | 132 of 140 buildable tagged · 8 reviewed, no tag warranted · 0 unreviewed |
-| Tests | 1652 pipeline · 1115 viewer |
+| Tests | 1709 pipeline · 1123 viewer |
 
 A row that opens **Live in [CURRENT.md](CURRENT.md).** is DAILY: its live figure
 is generated into [`docs/CURRENT.md`](CURRENT.md) by `python -m smite.doc_figures

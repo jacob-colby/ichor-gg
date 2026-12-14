@@ -39,13 +39,13 @@ builds:
       fit: 0.83
     Lernaean Bow:
       total: 0.61
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.74
     Tyrfing:
       total: 0.68
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -62,24 +62,24 @@ builds:
       pick: 0.0
       fit: 0.9
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.87
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.79
-    win_rate: 0.5987
-    matches: 502
+    pick_rate: 0.8
+    win_rate: 0.5583
+    matches: 890
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.59
-    win_rate: 0.57
-    matches: 375
+    pick_rate: 0.55
+    win_rate: 0.54
+    matches: 612
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -112,7 +112,7 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.51
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -130,12 +130,12 @@ builds:
       fit: 0.24
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
     The Reaper:
-      total: 0.58
+      total: 0.59
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -183,14 +183,14 @@ builds:
       pick: 0.0
       fit: 0.79
     Rage:
-      total: 0.52
-      efficiency: 0.46
+      total: 0.53
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.57
     Tyrfing:
       total: 0.66
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -201,8 +201,8 @@ builds:
       pick: 0.0
       fit: 0.86
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.88
@@ -218,24 +218,24 @@ builds:
   archetype: bruiser
   slot_order:
   - Golden Blade
+  - Phoenix Feather
   - Berserker's Shield
   - Kinetic Cuirass
-  - Shield of the Phoenix
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Shield of the Phoenix
+  - Kinetic Cuirass
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Mantle Of Discord — magical protection
+    swap_item: Mantle Of Discord
   - vs_tag: physical_heavy
-    swap: Magi's Cloak — physical protection
-    swap_item: Magi's Cloak
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -248,6 +248,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.69
+    Phoenix Feather:
+      total: 0.56
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
     Berserker's Shield:
       total: 0.6
       efficiency: 0.72
@@ -255,20 +261,14 @@ builds:
       pick: 0.0
       fit: 0.48
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.5
-    Shield of the Phoenix:
-      total: 0.55
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -316,7 +316,7 @@ builds:
       fit: 0.9
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -356,8 +356,8 @@ builds:
   - Riptalon
   - Demon Blade
   flex_slots:
-  - Qin's Blade
   - Demon Blade
+  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -382,13 +382,13 @@ builds:
       fit: 0.75
     Lernaean Bow:
       total: 0.56
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.65
     Tyrfing:
       total: 0.64
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -405,8 +405,8 @@ builds:
       pick: 0.0
       fit: 0.84
     Demon Blade:
-      total: 0.53
-      efficiency: 0.36
+      total: 0.55
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -448,7 +448,7 @@ builds:
       fit: 0.52
     Lernaean Bow:
       total: 0.49
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -466,7 +466,7 @@ builds:
       fit: 0.41
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -507,14 +507,14 @@ builds:
     Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
+      total: 0.54
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.63
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -580,13 +580,13 @@ builds:
       fit: 0.68
     Tyrfing:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.6
     Death Metal:
-      total: 0.6
-      efficiency: 0.63
+      total: 0.59
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -646,13 +646,13 @@ builds:
       fit: 0.83
     Lernaean Bow:
       total: 0.61
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.74
     Tyrfing:
       total: 0.68
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -669,8 +669,8 @@ builds:
       pick: 0.0
       fit: 0.9
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -681,13 +681,13 @@ builds:
   slot_order:
   - Golden Blade
   - Lernaean Bow
-  - The Executioner
   - Tyrfing
   - Riptalon
+  - Silverbranch Bow
   - Demon Blade
   flex_slots:
   - Lernaean Bow
-  - The Executioner
+  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -712,19 +712,13 @@ builds:
       fit: 0.83
     Lernaean Bow:
       total: 0.61
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.74
-    The Executioner:
-      total: 0.37
-      efficiency: 0.3
-      win: 0.5
-      pick: 0.0
-      fit: 0.43
     Tyrfing:
       total: 0.68
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -734,16 +728,22 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.9
+    Silverbranch Bow:
+      total: 0.46
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
     Demon Blade:
-      total: 0.62
-      efficiency: 0.36
+      total: 0.63
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.87
   swaps:
-  - added: The Executioner
+  - added: Silverbranch Bow
     removed: Qin's Blade
-    reason: Conquest community 69% win over 95 matches (vs 58% on this god), taking
+    reason: Conquest community 64% win over 223 matches (vs 54% on this god), taking
       the model's weakest slot from Qin's Blade
   borrowed_from: Conquest
   starter: *id001

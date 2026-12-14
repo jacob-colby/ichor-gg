@@ -44,7 +44,7 @@ builds:
       pick: 0.0
       fit: 0.78
     Obsidian Shard:
-      total: 0.71
+      total: 0.7
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.85
-    win_rate: 0.5472
-    matches: 1067
+    pick_rate: 0.7
+    win_rate: 0.4894
+    matches: 2060
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.59
-    win_rate: 0.53
-    matches: 740
+    pick_rate: 0.61
+    win_rate: 0.48
+    matches: 1795
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -268,7 +268,7 @@ builds:
       fit: 0.85
     Erosion:
       total: 0.53
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -321,7 +321,7 @@ builds:
       pick: 0.0
       fit: 0.85
     Spear of the Magus:
-      total: 0.71
+      total: 0.7
       efficiency: 0.56
       win: 0.5
       pick: 0.0
@@ -363,8 +363,8 @@ builds:
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -393,7 +393,7 @@ builds:
       pick: 0.0
       fit: 0.64
     Spear of Desolation:
-      total: 0.5
+      total: 0.49
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -519,7 +519,7 @@ builds:
       pick: 0.0
       fit: 0.78
     Obsidian Shard:
-      total: 0.71
+      total: 0.7
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -579,7 +579,7 @@ builds:
       pick: 0.0
       fit: 1.0
     Obsidian Shard:
-      total: 0.71
+      total: 0.7
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Dreamer's Idol
     removed: Spear of the Magus
-    reason: Conquest community 63% win over 163 matches (vs 55% on this god), taking
+    reason: Conquest community 64% win over 206 matches (vs 49% on this god), taking
       the model's weakest slot from Spear of the Magus
   borrowed_from: Conquest
   starter: *id001

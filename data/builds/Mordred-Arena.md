@@ -13,7 +13,7 @@ builds:
   - Mantle Of Discord
   - Amanita Charm
   flex_slots:
-  - Mantle Of Discord
+  - Magi's Cloak
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
@@ -45,19 +45,19 @@ builds:
       fit: 0.57
     Magi's Cloak:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
     Shield Splitter:
-      total: 0.55
+      total: 0.54
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.51
     Mantle Of Discord:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.48
-    win_rate: 0.5167
-    matches: 225
+    pick_rate: 0.47
+    win_rate: 0.5366
+    matches: 405
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.35
-    win_rate: 0.61
-    matches: 164
+    pick_rate: 0.33
+    win_rate: 0.54
+    matches: 284
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -123,13 +123,13 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.44
     Transcendence:
-      total: 0.36
+      total: 0.37
       efficiency: 0.5
       win: 0.5
       pick: 0.0
@@ -153,17 +153,17 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - Magi's Cloak
-  - Freya's Tears
   - Spear of Desolation
+  - Rod of Tahuti
+  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Freya's Tears
-  - Magi's Cloak
+  - Dreamer's Idol
+  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -188,24 +188,24 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.46
-    Magi's Cloak:
-      total: 0.49
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.46
-    Freya's Tears:
-      total: 0.5
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.38
     Spear of Desolation:
       total: 0.53
       efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.45
+    Rod of Tahuti:
+      total: 0.57
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.32
+    Dreamer's Idol:
+      total: 0.53
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
     Soul Gem:
       total: 0.72
       efficiency: 0.58
@@ -256,7 +256,7 @@ builds:
       fit: 0.55
     Magi's Cloak:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -310,19 +310,19 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
     Stone of Binding:
-      total: 0.59
+      total: 0.58
       efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.68
     Avenging Blade:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -360,8 +360,8 @@ builds:
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -375,14 +375,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.55
+      total: 0.56
       efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.6
     Toxic Blade:
       total: 0.59
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -418,16 +418,16 @@ builds:
   - Genji's Guard
   - Jotunn's Revenge
   - Kinetic Cuirass
+  - Gladiator's Shield
   - Freya's Tears
-  - Spear of Desolation
   - Soul Gem
   flex_slots:
   - Kinetic Cuirass
-  - Spear of Desolation
+  - Gladiator's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -458,18 +458,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.48
-    Freya's Tears:
-      total: 0.58
-      efficiency: 0.61
+    Gladiator's Shield:
+      total: 0.53
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.55
-    Spear of Desolation:
-      total: 0.53
+      fit: 0.62
+    Freya's Tears:
+      total: 0.58
       efficiency: 0.6
       win: 0.5
       pick: 0.0
-      fit: 0.46
+      fit: 0.55
     Soul Gem:
       total: 0.73
       efficiency: 0.58
@@ -554,8 +554,8 @@ builds:
   - Mantle Of Discord
   - Soul Gem
   flex_slots:
-  - Magi's Cloak
   - Mantle Of Discord
+  - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -586,7 +586,7 @@ builds:
       fit: 0.49
     Magi's Cloak:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -598,7 +598,7 @@ builds:
       fit: 0.44
     Mantle Of Discord:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -620,7 +620,7 @@ builds:
   - Mantle Of Discord
   - Amanita Charm
   flex_slots:
-  - Mantle Of Discord
+  - Magi's Cloak
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
@@ -652,19 +652,19 @@ builds:
       fit: 0.57
     Magi's Cloak:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
     Shield Splitter:
-      total: 0.55
+      total: 0.54
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.51
     Mantle Of Discord:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -682,12 +682,12 @@ builds:
   - Kinetic Cuirass
   - Magi's Cloak
   - Shield Splitter
-  - Bracer of The Abyss
-  - Bragi's Harp
+  - Mantle Of Discord
+  - Rod of Tahuti
   - Amanita Charm
   flex_slots:
-  - Bragi's Harp
-  - Bracer of The Abyss
+  - Magi's Cloak
+  - Rod of Tahuti
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -712,28 +712,28 @@ builds:
       fit: 0.57
     Magi's Cloak:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
     Shield Splitter:
-      total: 0.55
+      total: 0.54
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.51
-    Bracer of The Abyss:
-      total: 0.24
-      efficiency: 0.43
+    Mantle Of Discord:
+      total: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
-      fit: 0.04
-    Bragi's Harp:
-      total: 0.38
-      efficiency: 0.44
+      fit: 0.54
+    Rod of Tahuti:
+      total: 0.5
+      efficiency: 0.82
       win: 0.5
       pick: 0.0
-      fit: 0.32
+      fit: 0.18
     Amanita Charm:
       total: 0.7
       efficiency: 0.68
@@ -741,14 +741,10 @@ builds:
       pick: 0.0
       fit: 0.72
   swaps:
-  - added: Bracer of The Abyss
+  - added: Rod of Tahuti
     removed: Jotunn's Revenge
-    reason: Conquest community 70% win over 98 matches (vs 58% on this god), taking
+    reason: Conquest community 62% win over 146 matches (vs 54% on this god), taking
       the model's weakest slot from Jotunn's Revenge
-  - added: Bragi's Harp
-    removed: Mantle Of Discord
-    reason: Conquest community 68% win over 112 matches (vs 58% on this god), taking
-      the model's weakest slot from Mantle Of Discord
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.61
-    win_rate: 0.5238
-    matches: 520
+    pick_rate: 0.55
+    win_rate: 0.45
+    matches: 933
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.59
-    win_rate: 0.5
-    matches: 503
+    win_rate: 0.44
+    matches: 1001
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -267,8 +267,8 @@ builds:
       pick: 0.0
       fit: 0.84
     Erosion:
-      total: 0.52
-      efficiency: 0.51
+      total: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -321,7 +321,7 @@ builds:
       pick: 0.0
       fit: 0.85
     Spear of the Magus:
-      total: 0.71
+      total: 0.7
       efficiency: 0.56
       win: 0.5
       pick: 0.0
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0

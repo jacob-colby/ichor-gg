@@ -50,8 +50,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Pendulum Blade:
-      total: 0.7
-      efficiency: 0.39
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.84
-    win_rate: 0.531
-    matches: 401
+    pick_rate: 0.82
+    win_rate: 0.508
+    matches: 748
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.59
-    win_rate: 0.5
-    matches: 281
+    pick_rate: 0.56
+    win_rate: 0.49
+    matches: 511
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -189,8 +189,8 @@ builds:
       pick: 0.0
       fit: 0.81
     Pendulum Blade:
-      total: 0.59
-      efficiency: 0.39
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -321,8 +321,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Pendulum Blade:
-      total: 0.7
-      efficiency: 0.39
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -333,7 +333,7 @@ builds:
       pick: 0.0
       fit: 0.95
     Titan's Bane:
-      total: 0.72
+      total: 0.71
       efficiency: 0.48
       win: 0.5
       pick: 0.0
@@ -382,24 +382,24 @@ builds:
       fit: 0.74
     Lernaean Bow:
       total: 0.56
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.65
     Toxic Blade:
-      total: 0.64
+      total: 0.65
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.85
     Tyrfing:
       total: 0.64
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.74
     The Reaper:
-      total: 0.61
+      total: 0.62
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.55
     Pendulum Blade:
-      total: 0.62
-      efficiency: 0.39
+      total: 0.64
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -525,8 +525,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Pendulum Blade:
-      total: 0.7
-      efficiency: 0.39
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0

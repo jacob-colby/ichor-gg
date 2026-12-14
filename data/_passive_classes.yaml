@@ -444,6 +444,15 @@ items:
         patch: Open Beta 46
         classes: [B3, C4]
         note: "-5 physical protection for 4s per ability hit, +1 per god kill or assist to 20 — the 5 is the B3 floor; the growth is outcome-triggered"
+      # Open Beta 49 moved the numbers (5 -> 6 base, +1 -> +2 per takedown, cap
+      # still 20) and not the shape, so the classes are the Open Beta 46
+      # variant's: B3 for the flat shred (docs/PASSIVES.md, "B3 — target
+      # shred", which names this item), C4 for the kill-or-assist growth. A new
+      # variant only because the Open Beta 46 `match` carries the number.
+      - match: "reduced by 6"
+        patch: Open Beta 49
+        classes: [B3, C4]
+        note: "-6 physical protection for 4s per ability hit, +2 per god kill or assist to 20 — the 6 is the B3 floor; the growth is outcome-triggered"
   Obsidian Shard:
     classes: [C5, A1]
     note: "+20% cap-ignoring penetration on the first ability cast, once per 10s — the stat is priced, the \"first cast\" needs a rotation length"

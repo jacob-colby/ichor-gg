@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 1.0
   starter: &id001
-    base: Gilded Arrow
-    upgrade: Sharpshooter's Arrow
-    pick_rate: 0.32
-    win_rate: 0.5384
-    matches: 148
+    base: Conduit Gem
+    upgrade: Archmage's Gem
+    pick_rate: 0.56
+    win_rate: 0.5657
+    matches: 1087
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.59
-    win_rate: 0.58
-    matches: 272
+    pick_rate: 0.53
+    win_rate: 0.57
+    matches: 1029
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -195,7 +195,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Obsidian Shard:
-      total: 0.52
+      total: 0.51
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -268,7 +268,7 @@ builds:
       fit: 0.71
     Erosion:
       total: 0.46
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -488,8 +488,8 @@ builds:
   - Heartseeker
   - Soul Gem
   flex_slots:
-  - Heartseeker
   - Toxic Blade
+  - Heartseeker
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -520,7 +520,7 @@ builds:
       fit: 0.59
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -573,20 +573,20 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.6
+      total: 0.61
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.77
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69

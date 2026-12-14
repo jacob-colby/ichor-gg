@@ -46,18 +46,30 @@ def test_the_conquest_notes_say_what_the_store_says():
 
 
 def test_tsukuyomi_mangetsu_is_shown_from_the_committed_store():
-    """The acceptance case, on the live store. Its closed windows can only
-    grow, and OB45 alone holds 30, so whatever the newer windows add the walk
-    never needs OB44 and the entry never goes back to `below minimum` — unless
-    a retention policy drops OB45, which should turn this red on purpose. The
-    exact read is pinned on a frozen copy in `test_aspect_matches.py`."""
+    """The acceptance case, on the live store. While OB45 is stored it alone
+    holds 30, so the walk never needs OB44 and the entry is shown.
+
+    RETENTION (Jacob, issue 180) keeps three windows, so the first run that
+    registers OB49 drops OB44-OB46 — the drop this test used to turn red on,
+    on purpose. Measured on a local run of that drop (2026-12-10,
+    `aspect_matches`' docstring, RETENTION): he stays shown, on 52 matches
+    from OB47-OB49, because the 2026-12 feed's wider population refilled
+    OB48. That is not guaranteed for every later drop, so what is pinned is
+    what holds whatever retention drops: the entry reads only windows the
+    store keeps. The exact read is pinned on a frozen copy in
+    `test_aspect_matches.py`."""
+    meta = am.load_meta()
     fm, _ = notes.read_note(am.BUILDS_ROOT / "Tsukuyomi-Conquest.md")
     entry = next(a for a in fm["community_aspects"]["aspects"] if a["aspect"] == "Aspect of Mangetsu")
     counts = entry["matches_by_window"]
-    assert counts.get("ob46", 0) >= 21 and counts.get("ob45", 0) >= 30
-    assert entry["status"] == "shown" and entry["matches"] >= am.MIN_MATCHES
-    assert "ob44" not in entry["windows"]
-    assert entry["base_role"] == "Jungle"
+    assert set(counts) <= set(meta["windows"])
+    if "ob45" in meta["windows"]:
+        assert counts.get("ob46", 0) >= 21 and counts.get("ob45", 0) >= 30
+        assert entry["status"] == "shown"
+    if entry["status"] == "shown":
+        assert entry["matches"] >= am.MIN_MATCHES and set(entry["windows"]) <= set(meta["windows"])
+        assert "ob44" not in entry["windows"]
+        assert entry["base_role"] == "Jungle"
 
 
 def test_every_shown_entry_names_the_patches_it_pools():

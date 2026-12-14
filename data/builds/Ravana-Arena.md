@@ -13,7 +13,7 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Runeforged Hammer
+  - Heartseeker
   - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.43
-    win_rate: 0.5156
-    matches: 249
+    pick_rate: 0.66
+    win_rate: 0.4888
+    matches: 1106
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Blink Rune
-    pick_rate: 0.34
-    win_rate: 0.49
-    matches: 197
+    pick_rate: 0.35
+    win_rate: 0.48
+    matches: 586
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -99,8 +99,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -135,7 +135,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Heartseeker:
-      total: 0.54
+      total: 0.53
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -201,7 +201,7 @@ builds:
       pick: 0.0
       fit: 0.16
     Heartseeker:
-      total: 0.53
+      total: 0.52
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -267,7 +267,7 @@ builds:
       pick: 0.0
       fit: 0.76
     Runeforged Hammer:
-      total: 0.53
+      total: 0.54
       efficiency: 0.55
       win: 0.5
       pick: 0.0
@@ -309,8 +309,8 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Avenging Blade:
-      total: 0.61
-      efficiency: 0.47
+      total: 0.62
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -363,8 +363,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -382,7 +382,7 @@ builds:
       fit: 0.69
     Toxic Blade:
       total: 0.63
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -394,7 +394,7 @@ builds:
       fit: 0.4
     Tyrfing:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -453,7 +453,7 @@ builds:
       pick: 0.0
       fit: 0.59
     Shield of the Phoenix:
-      total: 0.69
+      total: 0.7
       efficiency: 0.57
       win: 0.5
       pick: 0.0
@@ -472,7 +472,7 @@ builds:
       fit: 0.55
     Freya's Tears:
       total: 0.56
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -488,7 +488,7 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Runeforged Hammer
+  - Heartseeker
   - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
@@ -549,20 +549,20 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - Hydra's Lament
   - Runeforged Hammer
+  - Shifter's Shield
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Runeforged Hammer
-  - Hydra's Lament
+  - Heartseeker
+  - Shifter's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -584,18 +584,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.52
-    Hydra's Lament:
-      total: 0.52
-      efficiency: 0.55
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
     Runeforged Hammer:
       total: 0.55
       efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.55
+    Shifter's Shield:
+      total: 0.46
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
     Heartseeker:
       total: 0.55
       efficiency: 0.45
@@ -609,9 +609,9 @@ builds:
       pick: 0.0
       fit: 0.67
   swaps:
-  - added: Hydra's Lament
+  - added: Shifter's Shield
     removed: Shield Splitter
-    reason: Conquest community 65% win over 64 matches (vs 50% on this god), taking
+    reason: Conquest community 54% win over 436 matches (vs 49% on this god), taking
       the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001

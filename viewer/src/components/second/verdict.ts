@@ -110,12 +110,16 @@ export function verdictSentence(input: VerdictInput): Verdict {
   }
   if (d.verdict === "aspect not simulated") {
     const aspect = d.kit?.aspect ?? "an aspect";
+    // The share as the page writes player shares elsewhere ("N% of {god}
+    // players ..."); "Most" when a file carries none.
+    const who = d.kit?.pick_rate != null ? `${Math.round(d.kit.pick_rate * 100)}% of ${god} players` : `Most ${god} players`;
     return { kind: "withheld", parts: [{
-      text: `Most ${god} players run ${aspect}, and the combat model can't simulate that aspect yet — so this isn't measured enough to call.` }] };
+      text: `${who} run ${aspect}, and the combat model can't simulate that aspect yet — so this isn't measured enough to call.` }] };
   }
   if (d.verdict === "not enough simulated" || d.coverage?.ok === false) {
     return { kind: "withheld", parts: [{
-      text: "Too much of these two builds is passives the model can't simulate yet, so this isn't measured enough to call." }] };
+      text: "Too much of these two builds is passives the model can't simulate yet, so this isn't measured enough to call." }],
+      tail: unpricedTail(d) };
   }
 
   const [dmg, surv] = d.weighted_axes ?? [d.damage_axis, d.survival_axis];
@@ -152,17 +156,74 @@ export function verdictSentence(input: VerdictInput): Verdict {
         { text: "The community's six deals " }, { text: `${g.pct}% more damage`, em: true }, { text: "." }];
   }
 
-  const unsim = d.ichor.passives.filter((p) => p.status === "not simulated").map((p) => p.item);
-  let tail: string | undefined;
+  // A stated zero is not "unmeasured": the duel reads it as exactly zero for
+  // both builds, so it gets the damage-only label instead of this clause.
+  const zero = d.damage_only ?? [];
+  const zeroNames = new Set(zero.map((z) => z.item));
+  const unsim = d.ichor.passives
+    .filter((p) => p.status === "not simulated" && !zeroNames.has(p.item)).map((p) => p.item);
+  let tail: string | undefined = damageOnlyTail(zero);
   if (unsim.length) {
     const gap = !dmgEven ? "the damage gap" : !survEven ? "the survival gap" : "the result";
-    tail = `${listWords(unsim)} ${unsim.length === 1 ? "isn't" : "aren't"} simulated yet, so ${gap} is partly unmeasured.`;
+    const clause = `${listWords(unsim)} ${unsim.length === 1 ? "isn't" : "aren't"} simulated yet, so ${gap} is partly unmeasured.`;
+    tail = tail ? `${tail} ${clause}` : clause;
   }
   if (input.draftSwaps) {
     const swap = `Measured before this team's ${input.draftSwaps === 1 ? "swap" : "swaps"}.`;
     tail = tail ? `${tail} ${swap}` : swap;
   }
   return { kind: "measured", lead, parts, tail };
+}
+
+/** The damage-only label (2026-12-14): "Damage-only verdict: it leaves out
+ *  what Tekko-Kagi does for movement." Undefined when nothing was counted as
+ *  a stated zero, or for files written before the field existed. */
+export function damageOnlyTail(zero: { item: string; outside: string[] }[]): string | undefined {
+  if (!zero.length) return undefined;
+  const dims: string[] = [];
+  for (const z of zero) for (const o of z.outside) if (!dims.includes(o)) dims.push(o);
+  const items = zero.map((z) => z.item);
+  const what = dims.map((o) => (o === "ally" ? "allies" : o));
+  return `Damage-only verdict: it leaves out what ${listWords(items)} ${items.length === 1 ? "does" : "do"} for ${listWords(what)}.`;
+}
+
+/** A withheld call's honesty tail: the items that couldn't be priced, by
+ *  name, most gold first (the file's `coverage.unpriced`, ordered by the
+ *  pipeline). Done criterion 2: "a stated reason it is withheld that names
+ *  the items". An item in both sixes with the same status is named once, as
+ *  both builds'. Undefined for files written before the field existed. */
+export function unpricedTail(d: SideBySideData): string | undefined {
+  const u = d.coverage?.unpriced;
+  if (!u) return undefined;
+  // Keyed by item AND status, so an item partial on one side and refused on
+  // the other is stated per side rather than merged under one status.
+  const whose = new Map<string, { item: string; gold: number; partial: boolean; sides: Set<string> }>();
+  for (const side of ["community", "ichor"] as const) {
+    for (const x of u[side] ?? []) {
+      const k = `${x.item}|${x.status}`;
+      const e = whose.get(k) ?? { item: x.item, gold: x.gold, partial: x.status === "partial", sides: new Set() };
+      e.sides.add(side);
+      whose.set(k, e);
+    }
+  }
+  const owner = (s: Set<string>) => s.size === 2 ? "both builds'" : s.has("ichor") ? "Ichor's" : "the community's";
+  // Group by owner and state, keeping each group in gold order.
+  const groups = new Map<string, { names: string[]; partial: boolean }>();
+  for (const { item, ...e } of [...whose.values()].sort((a, b) => b.gold - a.gold)) {
+    const key = `${owner(e.sides)}|${e.partial}`;
+    const g = groups.get(key) ?? { names: [], partial: e.partial };
+    g.names.push(item);
+    groups.set(key, g);
+  }
+  const clauses = [...groups].map(([key, g]) => {
+    const many = g.names.length > 1;
+    const state = g.partial ? (many ? "are only partly simulated" : "is only partly simulated")
+      : (many ? "aren't simulated yet" : "isn't simulated yet");
+    return `${key.split("|")[0]} ${listWords(g.names)} ${state}`;
+  });
+  if (!clauses.length) return undefined;
+  const text = clauses.join("; ");
+  return `${text.charAt(0).toUpperCase()}${text.slice(1)}.`;
 }
 
 /** The sentence as plain text — for tests and accessible names. */

@@ -12,9 +12,15 @@ base_stats:
   health:
     base: 611.5
     per_level: 86.48
+  health_regen:
+    base: 1.7
+    per_level: 0.2
   mana:
     base: 276.0
     per_level: 42.0
+  mana_regen:
+    base: 1.33
+    per_level: 0.11
   physical_prot:
     base: 18.8
     per_level: 2.76
@@ -24,18 +30,12 @@ base_stats:
   attack_speed:
     base: 1.0
     per_level: 1.51
-  move_speed:
-    base: 370.0
-    per_level: 0.0
   attack_power:
     base: 48.0
     per_level: 2.37
-  health_regen:
-    base: 1.7
-    per_level: 0.2
-  mana_regen:
-    base: 1.33
-    per_level: 0.11
+  move_speed:
+    base: 370.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Ishtar Basic Attack
@@ -44,17 +44,17 @@ abilities:
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 8.8 meters'
   - 'Radius: 0.48 meters'
-  description: Fire a projectile that deals Physical Damage to the first enemy hit
-  damage_type: physical
   detail_kinds:
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Fire a projectile that deals Physical Damage to the first enemy hit
 - slot: Passive
   name: Mark of Vengeance
   cooldown:
-  - 20.0
+  - 30.0
   details:
   - Each Attack against the marked god grants stacking Attack Speed
   - Securing a Kill or Assist on the marked god grants Movement Speed and permanent
@@ -66,9 +66,7 @@ abilities:
   - 'Movement Speed Duration: 5 seconds'
   - 'Max Attack Speed Stacks: 6'
   - 'Max Strength Stacks: 5'
-  - 'Cooldown: 20 seconds'
-  description: When you drop below 75% Health, apply to the enemy god that most recently
-    damaged you for 10 seconds
+  - 'Cooldown: 30 seconds'
   detail_kinds:
   - buff
   - buff
@@ -80,6 +78,8 @@ abilities:
   - buff
   - buff
   - mechanic
+  description: When you drop below 75% Health, apply to the enemy god that most recently
+    damaged you for 10 seconds
 - slot: 1st Ability
   name: Imbue Arrows
   cooldown:
@@ -109,11 +109,6 @@ abilities:
   - 'Storm Shot Range: 12.8 meters'
   - 'Cooldown: 12 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
-  description: 'Spread Shot: Fire 5 arrows in a cone, side arrows deal reduced Physical
-    Damage ; only the center arrow applies on-hit item effects Storm Shot: Gain Attack
-    Speed and fire faster, longer-ranged shots that deal reduced Physical Damage .
-    These Attacks cannot hit structures Imbue your arrows with heavenly light, empowering
-    your Attacks as Strike Shot, Spread Shot, or Storm Shot'
   detail_kinds:
   - physical
   - physical
@@ -130,6 +125,11 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: 'Spread Shot: Fire 5 arrows in a cone, side arrows deal reduced Physical
+    Damage ; only the center arrow applies on-hit item effects Storm Shot: Gain Attack
+    Speed and fire faster, longer-ranged shots that deal reduced Physical Damage .
+    These Attacks cannot hit structures Imbue your arrows with heavenly light, empowering
+    your Attacks as Strike Shot, Spread Shot, or Storm Shot'
 - slot: 2nd Ability
   name: Rolling Thunder
   cooldown:
@@ -142,17 +142,13 @@ abilities:
   - 75.0
   details:
   - Enemies hit by more than 1 strike are Mesmerized
-  - 'Damage: 60 | 85 | 110 | 135 | 160'
+  - 'Damage: 75 | 100 | 125 | 150 | 175'
   - 'Damage Scaling: 40% Strength'
   - 'Mesmerize Duration: 0.75 seconds'
   - 'Range: 2.4 meters'
   - 'Radius: 8.8 meters'
   - 'Cooldown: 13.5 seconds'
   - 'Cost: 55 | 60 | 65 | 70 | 75 mana'
-  description: Call down four lightning strikes in a line, dealing Physical Damage
-    per strike to enemies in each area. Ishtar may aim which direction the strikes
-    travel
-  damage_type: physical
   detail_kinds:
   - stun
   - physical
@@ -162,6 +158,10 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Call down four lightning strikes in a line, dealing Physical Damage
+    per strike to enemies in each area. Ishtar may aim which direction the strikes
+    travel
 - slot: 3rd Ability
   name: Jolt
   cooldown:
@@ -184,8 +184,6 @@ abilities:
   - 'Arrow Radius: 1.6 meters'
   - 'Cooldown: 15 | 14.5 | 14 | 13.5 | 13 seconds'
   - 'Cost: 60 mana'
-  description: Dash forward with your blades, dealing Physical Damage to enemies in
-    your path
   detail_kinds:
   - debuff
   - null
@@ -197,6 +195,8 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Dash forward with your blades, dealing Physical Damage to enemies in
+    your path
 - slot: Ultimate
   name: Blades of Retribution
   cooldown:
@@ -216,11 +216,6 @@ abilities:
   - 'Range: 12.8 meters'
   - 'Cooldown: 90 seconds'
   - 'Cost: 100 mana'
-  description: Each sword hit after the first on the same target deals reduced Physical
-    Damage ; the reduction resets before the recall Become CC Immune and summon five
-    swords of light, firing them out in a cone. Each sword deals Physical Damage and
-    Cripples enemies
-  damage_type: physical
   detail_kinds:
   - null
   - stun
@@ -233,6 +228,11 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Each sword hit after the first on the same target deals reduced Physical
+    Damage ; the reduction resets before the recall Become CC Immune and summon five
+    swords of light, firing them out in a cone. Each sword deals Physical Damage and
+    Cripples enemies
 aspects:
 - name: Aspect of the Passionate Storm
   kit_changes: Your Spread Shot cone is always active on your Attacks. Imbue Arrows
@@ -243,7 +243,7 @@ aspects:
     bonus damage, and at 15 or more stacks the Rooted target explodes for bonus Physical
     Damage over double the area when you land.
 source_url: https://wiki.smite2.com/w/Ishtar
-last_verified: '2026-08-01'
+last_verified: '2026-12-10'
 ---
 <!-- WIKI:START -->
 - Ishtar Basic Attack

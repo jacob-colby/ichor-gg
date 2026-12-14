@@ -107,20 +107,33 @@ jobs:
         run: python -m smite.refresh --community
 
       # What aspect PLAYERS buy, per match, into data/Analysis/aspect_matches
-      # and each Conquest note's `community_aspects`. ~217 requests at a 2.5s
-      # floor, ~9 min (measured 2026-11-08): the newest two windows' split
-      # index, one no-aspect page per god, and every aspect feed walked back to
-      # the newest match already stored. All or nothing: a page it does not
+      # and each Conquest note's `community_aspects`, at a 2.5s floor: the
+      # newest two windows' split index, one no-aspect page per god, every
+      # aspect feed walked back to the newest match already stored, and then
+      # every god's no-aspect feed (the census) on what the aspect feeds left,
+      # all inside one cap, `MAX_REQUESTS_PER_RUN` (~58 min); feeds past the
+      # cap are deferred whole to the next run with a ::warning:: (aspect) or
+      # ::notice:: (census), not a red run (2026-12-10, see
+      # smite/aspect_matches.py, A RUN'S BUDGET and THE NO-ASPECT CENSUS). The
+      # store keeps three patch windows and drops the oldest when a patch
+      # lands; `git add data` stages the deletion (RETENTION). All or nothing: a page it does not
       # trust writes nothing, and the walk recovers the day on the next run, so
       # a refusal must not cost the rest of the day's data. It sets `rejected`
-      # and the last step turns the run red. See smite/aspect_matches.py.
+      # and the last step turns the run red. Exit 2 is the one refusal that
+      # does NOT clear itself (a boundary refile that would lose or duplicate a
+      # stored match): it also sets `recurs`. Exit 3 is not a refusal at all:
+      # a request still failed at the network after three retries with backoff
+      # (11-18 timeouts, 11-23 dropped connection); it sets `network`, and
+      # recovers on the next run. See smite/aspect_matches.py, A NETWORK FAILURE.
       - name: Pull per-aspect match records
         id: aspect_feed
         working-directory: pipeline
         run: |
-          if ! python -m smite.aspect_matches refresh; then
-            echo "rejected=true" >> "$GITHUB_OUTPUT"
-          fi
+          code=0
+          python -m smite.aspect_matches refresh || code=$?
+          if [ "$code" -ne 0 ]; then echo "rejected=true" >> "$GITHUB_OUTPUT"; fi
+          if [ "$code" -eq 2 ]; then echo "recurs=true" >> "$GITHUB_OUTPUT"; fi
+          if [ "$code" -eq 3 ]; then echo "network=true" >> "$GITHUB_OUTPUT"; fi
 
       # The game's patch label, from Steam's announcement feed — read from
       # the title, the official notes link or the body, since Hi-Rez stopped
@@ -545,7 +558,13 @@ jobs:
       - name: Fail the run if the aspect feed was refused
         if: ${{ !cancelled() && steps.aspect_feed.outputs.rejected == 'true' }}
         run: |
-          echo "::error::The per-aspect match feed was refused and the aspect match store is unchanged; see the 'Pull per-aspect match records' step. The next run walks back over the missed day."
+          if [ "${{ steps.aspect_feed.outputs.recurs }}" = "true" ]; then
+            echo "::error::The per-aspect match feed was refused and the aspect match store is unchanged. This refusal does NOT recover by itself: SmiteBrain redrew a patch boundary under stored matches and moving them would lose or duplicate one, so every run will refuse the same way until the store is fixed by hand. Nothing is fetched meanwhile, and the feed keeps only ~45 days. See the 'Pull per-aspect match records' step and smite/aspect_matches.py, A BOUNDARY REDRAWN AFTER STORAGE."
+          elif [ "${{ steps.aspect_feed.outputs.network }}" = "true" ]; then
+            echo "::error::The per-aspect match feed could not be reached: network failure, recovers on the next run. A request to SmiteBrain still failed (dropped connection, timeout or HTTP 5xx) after three retries with backoff, so nothing was written and the aspect match store is unchanged. This is not a source shape change; repeated network failures on consecutive runs mean SmiteBrain is down or blocking us, not that the code is wrong. See the 'Pull per-aspect match records' step."
+          else
+            echo "::error::The per-aspect match feed was refused and the aspect match store is unchanged; see the 'Pull per-aspect match records' step. A transient refusal (a page it did not trust, a source serving nothing) recovers by itself: the next run walks back over the missed days, inside the feed's ~45-day retention. If the next run refuses with the same message, the source changed shape and needs a code change."
+          fi
           exit 1
 
       # A data PR that carries yesterday's figures turns `doc_audit` red on

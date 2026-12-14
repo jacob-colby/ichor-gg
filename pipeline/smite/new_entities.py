@@ -573,7 +573,7 @@ def community_entries(gods: list, community_fetcher) -> None:
         index = {}
     for c in gods:
         try:
-            html = community_fetcher.fetch(refresh.community_url(c["name"]))
+            html = community_fetcher.fetch(refresh.community_data_url(c["name"]))
             c["community_entry"] = refresh.community_build_entry(c["name"], html, index.get(c["name"]))
         except Exception as exc:
             print(f"  [community] {c['name']}: no SmiteBrain build yet ({exc})")

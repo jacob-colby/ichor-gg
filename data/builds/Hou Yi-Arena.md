@@ -32,26 +32,26 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.68
     Lernaean Bow:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -62,24 +62,24 @@ builds:
       pick: 0.0
       fit: 0.81
     Soul Gem:
-      total: 0.59
+      total: 0.6
       efficiency: 0.58
       win: 0.5
       pick: 0.0
-      fit: 0.6
+      fit: 0.61
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.77
-    win_rate: 0.5221
-    matches: 765
+    pick_rate: 0.78
+    win_rate: 0.5067
+    matches: 1303
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.68
-    win_rate: 0.53
-    matches: 676
+    win_rate: 0.5
+    matches: 1136
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -124,7 +124,7 @@ builds:
       fit: 0.24
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -178,25 +178,25 @@ builds:
   slot_scores:
     Lernaean Bow:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.63
     Rage:
-      total: 0.48
-      efficiency: 0.46
+      total: 0.49
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.49
     Tyrfing:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.64
     Death Metal:
-      total: 0.59
-      efficiency: 0.63
+      total: 0.58
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.78
     Demon Blade:
-      total: 0.56
-      efficiency: 0.36
+      total: 0.57
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -234,8 +234,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Magi's Cloak — physical protection
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — physical protection
+    swap_item: Mantle Of Discord
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -250,7 +250,7 @@ builds:
       fit: 0.61
     Toxic Blade:
       total: 0.55
-      efficiency: 0.46
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -322,7 +322,7 @@ builds:
       fit: 0.47
     Tyrfing:
       total: 0.53
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -337,7 +337,7 @@ builds:
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.65
+      fit: 0.64
     Soul Gem:
       total: 0.7
       efficiency: 0.58
@@ -382,7 +382,7 @@ builds:
       fit: 0.67
     Lernaean Bow:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -394,7 +394,7 @@ builds:
       fit: 0.68
     Tyrfing:
       total: 0.6
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -409,7 +409,7 @@ builds:
       efficiency: 0.58
       win: 0.5
       pick: 0.0
-      fit: 0.55
+      fit: 0.56
   starter: *id001
   relic: *id002
 - source: suggested
@@ -422,8 +422,8 @@ builds:
   - Spear of Desolation
   - Soul Gem
   flex_slots:
-  - Death Metal
   - Tyrfing
+  - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -448,7 +448,7 @@ builds:
       fit: 0.43
     Tyrfing:
       total: 0.5
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -460,7 +460,7 @@ builds:
       fit: 0.5
     Death Metal:
       total: 0.5
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.38
@@ -514,7 +514,7 @@ builds:
       fit: 0.21
     Death Metal:
       total: 0.56
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -541,7 +541,7 @@ builds:
       efficiency: 0.58
       win: 0.5
       pick: 0.0
-      fit: 0.87
+      fit: 0.88
   starter: *id001
   relic: *id002
 - source: suggested
@@ -573,20 +573,20 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
+      total: 0.54
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.63
     Tyrfing:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Death Metal:
       total: 0.59
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -639,26 +639,26 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.68
     Lernaean Bow:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.68
     Death Metal:
       total: 0.57
-      efficiency: 0.63
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -669,83 +669,11 @@ builds:
       pick: 0.0
       fit: 0.81
     Soul Gem:
-      total: 0.59
+      total: 0.6
       efficiency: 0.58
       win: 0.5
       pick: 0.0
-      fit: 0.6
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Lernaean Bow
-  - Tyrfing
-  - Death Metal
-  - Riptalon
-  - Deathbringer
-  - Soul Gem
-  flex_slots:
-  - Lernaean Bow
-  - Deathbringer
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Sanguine Lash — magical protection
-    swap_item: Sanguine Lash
-  - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
-  - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Lernaean Bow:
-      total: 0.57
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.66
-    Tyrfing:
-      total: 0.61
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.68
-    Death Metal:
-      total: 0.57
-      efficiency: 0.63
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
-    Riptalon:
-      total: 0.63
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.81
-    Deathbringer:
-      total: 0.45
-      efficiency: 0.44
-      win: 0.5
-      pick: 0.0
-      fit: 0.46
-    Soul Gem:
-      total: 0.59
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.6
-  swaps:
-  - added: Deathbringer
-    removed: Golden Blade
-    reason: Conquest community 60% win over 189 matches (vs 52% on this god), taking
-      the model's weakest slot from Golden Blade
-  borrowed_from: Conquest
+      fit: 0.61
   starter: *id001
   relic: *id002
 ---

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.63
-    win_rate: 0.5725
-    matches: 312
+    pick_rate: 0.71
+    win_rate: 0.5373
+    matches: 728
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.59
-    win_rate: 0.57
-    matches: 293
+    pick_rate: 0.6
+    win_rate: 0.53
+    matches: 615
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -268,7 +268,7 @@ builds:
       fit: 0.84
     Erosion:
       total: 0.53
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -327,7 +327,7 @@ builds:
       pick: 0.0
       fit: 0.86
     Obsidian Shard:
-      total: 0.75
+      total: 0.74
       efficiency: 0.53
       win: 0.5
       pick: 0.0
@@ -514,7 +514,7 @@ builds:
       fit: 0.65
     Tyrfing:
       total: 0.61
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69

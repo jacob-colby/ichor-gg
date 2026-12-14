@@ -436,6 +436,84 @@ def test_coverage_check_threshold_and_gap(ours, theirs, ok):
     assert sbs.coverage_check(ours, theirs)[0] is ok
 
 
+# ── The withheld reason names what couldn't be priced (criterion 2) ──────
+
+@pytest.fixture
+def no_stated_zero(monkeypatch):
+    """The 2026-12-09 tests read Stampede as unpriced, which it is only with
+    the stated zero off (under it, it is counted as covered and named in
+    `coverage.stated_zero` instead: `test_a_stated_zero_is_not_named_as_unpriced`)."""
+    monkeypatch.setattr(sbs, "STATED_ZERO", False)
+
+
+def _ares_like():
+    """Ares' 2026-12-09 shape: the community six holds Stampede (refused)
+    and Circe's Hexstone (refused); Ichor's holds Toxic Blade (partial) and
+    shares Riptalon (simulated) with them."""
+    items = {"Stampede": item("Stampede", passive="x", cost=2700),
+             "Circe's Hexstone": item("Circe's Hexstone", passive="x", cost=2500),
+             "Toxic Blade": item("Toxic Blade", passive="x", cost=2600),
+             "Riptalon": item("Riptalon", cost=3000)}
+    return items, ["Toxic Blade", "Riptalon"], ["Stampede", "Circe's Hexstone", "Riptalon"]
+
+
+def test_unpriced_items_are_the_refused_and_partial_ones_most_gold_first(no_stated_zero):
+    items, ours, theirs = _ares_like()
+    assert sbs.unpriced_items(theirs, items) == [
+        {"item": "Stampede", "gold": 2700.0, "status": ps.NOT_SIMULATED,
+         "missing": "active: slow immunity and movement speed"},
+        {"item": "Circe's Hexstone", "gold": 2500.0, "status": ps.NOT_SIMULATED,
+         "missing": "active: a dash that knocks up and damages"}]
+    # A partial names the clause it does not run, not the half it does.
+    assert sbs.unpriced_items(ours, items) == [
+        {"item": "Toxic Blade", "gold": 2600.0, "status": ps.PARTIAL,
+         "missing": "the -7% attack speed debuff on the target is not simulated"}]
+
+
+def test_the_withheld_reason_names_the_items_by_gold_and_keeps_the_percentage(no_stated_zero):
+    items, ours, theirs = _ares_like()
+    unpriced = {"ichor": sbs.unpriced_items(ours, items),
+                "community": sbs.unpriced_items(theirs, items)}
+    why = sbs.unpriced_reason(unpriced, "coverage differs by 35% (maximum 14%)")
+    assert why == (
+        "community's Stampede (2,700g; active: slow immunity and movement speed) is not simulated; "
+        "Ichor's Toxic Blade (2,600g; the -7% attack speed debuff on the target is not simulated) "
+        "is partly simulated; "
+        "community's Circe's Hexstone (2,500g; active: a dash that knocks up and damages) "
+        "is not simulated; "
+        "coverage differs by 35% (maximum 14%)")
+
+
+def test_an_unpriced_item_in_both_sixes_is_named_once_as_both_builds(no_stated_zero):
+    items, _, _ = _ares_like()
+    u = sbs.unpriced_items(["Stampede"], items)
+    why = sbs.unpriced_reason({"ichor": u, "community": u}, "p")
+    assert why.startswith("both builds' Stampede (2,700g;") and why.count("Stampede") == 1
+
+
+def test_the_aspect_reason_names_the_aspect_and_its_share():
+    k = sbs.kit_for(_note("Aspect of Heartbreak", 0.79))
+    assert sbs.aspect_reason(k) == ("the community plays Aspect of Heartbreak in 79% of games, "
+                                    "and combat.py cannot play that aspect")
+
+
+def test_every_withheld_god_in_the_viewer_files_names_an_item_or_an_aspect():
+    """Live invariant over the committed `--json` output, every mode. A
+    refresh that writes a withheld page with only a percentage fails here."""
+    base = Path(__file__).resolve().parents[3] / "viewer" / "public" / "side_by_side"
+    files = [f for f in base.rglob("*.json") if f.name != "_meta.json"]
+    assert files
+    for f in files:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d["verdict"] == sbs.NOT_ENOUGH_SIMULATED:
+            names = [u["item"] for s in ("ichor", "community") for u in d["coverage"]["unpriced"][s]]
+            assert names and all(n in d["withheld_reason"] for n in names), f
+        elif d["verdict"] == sbs.ASPECT_NOT_SIMULATED:
+            assert d["kit"]["aspect"] in d["withheld_reason"], f
+        else:
+            assert d["withheld_reason"] is None, f
+
+
 def test_the_coverage_gap_is_the_band_over_one_median_passive():
     # One item is ~1/6 of a build's gold; the median simulated passive is
     # worth 5.8% on the damage axis (module comment). The gap is the share
@@ -661,3 +739,100 @@ def test_the_shipped_match_count_agrees_with_the_documented_community_sample():
     assert int(doc_count.replace(",", "")) <= count, (doc_count, count)
     end = doc_audit.day_near(doc_end, start)
     assert start <= end <= date.fromisoformat(table["window_end"]), (doc_end, table["window_end"])
+
+
+# ── The stated zero (2026-11-11) ──────────────────────────────────────────
+
+#: A reason that names a dimension the comparison does not contain.
+ABSENT = ("no movement", "the comparison contains no movement", "no crowd control",
+          "the comparison contains no crowd control", "the comparison contains no ally", "no wards",
+          "the active displaces our god", "the knock-up is crowd control")
+#: Refused for an absent dimension, and NOT a stated zero: the item's text
+#: holds a clause that is damage, mitigation, healing or a stat in the duel.
+#: Each was read against its text when the rule was written
+#: (`passive_sim.OUT_OF_SCOPE`); listing one here is the decision.
+IN_THE_DUEL_ANYWAY = {
+    "Ragnarok's Wake", "Radiant Bulwark", "Chandra's Grace", "Heartwood Charm", "Rod of Asclepius",
+    "Soul Locket", "Damaru", "Circe's Hexstone", "Mantle Of Discord", "Spectral Armor",
+    "Ring of Dispel", "Pharaoh's Curse", "War Banner",
+}
+
+
+def _absent(reason):
+    return reason.startswith(ABSENT)
+
+
+def test_every_stated_zero_is_a_refused_item_with_an_absent_dimension_on_record():
+    for name, outside in ps.OUT_OF_SCOPE.items():
+        p = ps.REGISTRY[name]
+        assert p.status == ps.NOT_SIMULATED, name
+        assert outside and any(_absent(a) for a in p.assumptions), name
+
+
+def test_a_new_refusal_for_an_absent_dimension_has_to_be_decided():
+    """Every registry item refused for movement, crowd control, an ally or
+    wards is either a stated zero or named as in the duel anyway. A new
+    refusal lands in neither set and fails here until its text is read."""
+    refused = {n for n, p in ps.REGISTRY.items()
+               if p.status == ps.NOT_SIMULATED and any(_absent(a) for a in p.assumptions)}
+    assert refused == set(ps.OUT_OF_SCOPE) | IN_THE_DUEL_ANYWAY
+    assert not set(ps.OUT_OF_SCOPE) & IN_THE_DUEL_ANYWAY
+
+
+def test_a_stated_zero_is_only_ever_read_off_a_refused_item():
+    assert ps.stated_zero({"name": "Tekko-Kagi", "passive": "x"}) == ("movement",)
+    assert ps.stated_zero({"name": "Deathbringer", "passive": "x"}) == ()
+    assert ps.stated_zero({"name": "Ragnarok's Wake", "passive": "x"}) == ()
+    assert ps.stated_zero({"name": "Some New Item", "passive": "Does a thing."}) == ()
+
+
+def _toy(names):
+    return {n: {"name": n, "cost": 1000, "passive": "x", "stats": {}} for n in names}
+
+
+def test_the_counted_share_adds_stated_zeros_and_nothing_else(monkeypatch):
+    names = ["Tekko-Kagi", "Erosion", "Deathbringer", "Ragnarok's Wake"]
+    items = _toy(names)
+    assert sbs.simulated_share(names, items) == pytest.approx(0.25)       # Deathbringer
+    assert sbs.counted_share(names, items) == pytest.approx(0.50)         # and Tekko-Kagi
+    monkeypatch.setattr(sbs, "STATED_ZERO", False)
+    assert sbs.counted_share(names, items) == pytest.approx(0.25)
+
+
+def test_one_movement_item_no_longer_withholds_and_one_in_duel_refusal_still_does():
+    full = ["Deathbringer"] * 5
+    items = _toy(full + ["Tekko-Kagi", "Erosion"])
+    share = lambda six: sbs.counted_share(six, items)
+    assert sbs.coverage_check(share(full + ["Tekko-Kagi"]), share(full + ["Deathbringer"]))[0]
+    assert not sbs.coverage_check(share(full + ["Erosion"]), share(full + ["Deathbringer"]))[0]
+    # The pair that used to cancel no longer does: one is zero here, one is not.
+    assert not sbs.coverage_check(share(full + ["Erosion"]), share(full + ["Tekko-Kagi"]))[0]
+
+
+def test_the_words_name_each_item_counted_as_zero_once():
+    cov = {"stated_zero": {"ichor": [{"item": "Tekko-Kagi", "outside": ["movement"]}],
+                           "community": [{"item": "Tekko-Kagi", "outside": ["movement"]},
+                                         {"item": "Heroism", "outside": ["ally", "crowd control"]}]}}
+    assert sbs.stated_zero_words(cov) == ("; counted as zero here, outside the comparison: "
+                                          "Tekko-Kagi (movement), Heroism (ally, crowd control)")
+    assert sbs.stated_zero_words({"stated_zero": {"ichor": [], "community": []}}) == ""
+
+
+# ── The damage-only label (2026-12-14) ────────────────────────────────────
+
+def test_a_shown_verdict_that_counted_a_stated_zero_is_labelled_damage_only():
+    cov = {"stated_zero": {"ichor": [{"item": "Tekko-Kagi", "outside": ["movement"]}],
+                           "community": [{"item": "Tekko-Kagi", "outside": ["movement"]},
+                                         {"item": "Stampede", "outside": ["movement"]}]}}
+    assert sbs.damage_only({"verdict": "Ichor better", "coverage": cov}) == [
+        {"item": "Tekko-Kagi", "outside": ["movement"]}, {"item": "Stampede", "outside": ["movement"]}]
+    for withheld in (sbs.NOT_ENOUGH_SIMULATED, sbs.ASPECT_NOT_SIMULATED):
+        assert sbs.damage_only({"verdict": withheld, "coverage": cov}) == []
+    assert sbs.damage_only({"verdict": "level",
+                            "coverage": {"stated_zero": {"ichor": [], "community": []}}}) == []
+
+
+def test_a_stated_zero_is_not_named_as_unpriced():
+    items = _toy(["Tekko-Kagi", "Erosion", "Deathbringer"])
+    assert [u["item"] for u in sbs.unpriced_items(["Tekko-Kagi", "Erosion", "Deathbringer"], items)] \
+        == ["Erosion"]

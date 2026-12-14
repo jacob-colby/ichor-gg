@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 1.0
   starter: &id001
-    base: Sands Of Time
-    upgrade: Pendulum of the Ages
-    pick_rate: 0.55
-    win_rate: 0.5242
-    matches: 537
+    base: Conduit Gem
+    upgrade: Archmage's Gem
+    pick_rate: 0.49
+    win_rate: 0.5012
+    matches: 973
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.53
-    win_rate: 0.52
-    matches: 517
+    win_rate: 0.5
+    matches: 1053
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -228,8 +228,8 @@ builds:
   - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -243,14 +243,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Freya's Tears:
       total: 0.53
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -393,7 +393,7 @@ builds:
       pick: 0.0
       fit: 0.62
     Spear of Desolation:
-      total: 0.51
+      total: 0.5
       efficiency: 0.6
       win: 0.5
       pick: 0.0
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Book of Thoth
-    reason: Conquest community 61% win over 244 matches (vs 54% on this god), taking
+    reason: Conquest community 58% win over 318 matches (vs 51% on this god), taking
       the model's weakest slot from Book of Thoth
   borrowed_from: Conquest
   starter: *id001
@@ -645,7 +645,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.71
       win: 0.5
       pick: 0.0
@@ -743,7 +743,7 @@ builds:
       fit: 1.0
     Triton's Conch:
       total: 0.66
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -810,7 +810,7 @@ builds:
       fit: 1.0
     Triton's Conch:
       total: 0.61
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.76
@@ -865,7 +865,7 @@ builds:
       fit: 1.0
     Erosion:
       total: 0.69
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -913,8 +913,8 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Screeching Gargoyle:
-      total: 0.62
-      efficiency: 0.53
+      total: 0.61
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -1004,8 +1004,8 @@ builds:
       pick: 0.0
       fit: 0.57
     Eros' Bow:
-      total: 0.58
-      efficiency: 0.5
+      total: 0.59
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -1048,7 +1048,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -1077,8 +1077,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Triton's Conch:
-      total: 0.55
-      efficiency: 0.45
+      total: 0.56
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -1114,7 +1114,7 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.71
       win: 0.5
       pick: 0.0
@@ -1219,7 +1219,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Genji's Guard
-    reason: Conquest community 61% win over 244 matches (vs 54% on this god), taking
+    reason: Conquest community 58% win over 318 matches (vs 51% on this god), taking
       the model's weakest slot from Genji's Guard
   borrowed_from: Conquest
   starter: *id001

@@ -17,8 +17,8 @@ builds:
   - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -39,7 +39,7 @@ builds:
       fit: 0.58
     Freya's Tears:
       total: 0.52
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -57,7 +57,7 @@ builds:
       fit: 0.34
     Erosion:
       total: 0.51
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.9
   starter: &id001
-    base: Sands Of Time
-    upgrade: Pendulum of the Ages
-    pick_rate: 0.34
-    win_rate: 0.425
-    matches: 458
+    base: Conduit Gem
+    upgrade: Archmage's Gem
+    pick_rate: 0.29
+    win_rate: 0.5576
+    matches: 558
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Purification Beads
-    pick_rate: 0.31
-    win_rate: 0.44
-    matches: 418
+    name: Aegis of Acceleration
+    pick_rate: 0.34
+    win_rate: 0.56
+    matches: 654
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -190,7 +190,7 @@ builds:
       fit: 0.44
     Freya's Tears:
       total: 0.49
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.37
@@ -228,8 +228,8 @@ builds:
   - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -268,7 +268,7 @@ builds:
       fit: 0.81
     Erosion:
       total: 0.51
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -426,8 +426,8 @@ builds:
   - Gladiator's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Magi's Cloak — CC-immunity / cleanse
-    swap_item: Magi's Cloak
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -460,7 +460,7 @@ builds:
       fit: 0.62
     Freya's Tears:
       total: 0.57
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -492,8 +492,8 @@ builds:
   - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -514,7 +514,7 @@ builds:
       fit: 0.58
     Freya's Tears:
       total: 0.52
-      efficiency: 0.61
+      efficiency: 0.6
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -532,7 +532,7 @@ builds:
       fit: 0.34
     Erosion:
       total: 0.51
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -542,78 +542,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.9
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Chronos' Pendant
-  - Kinetic Cuirass
-  - Freya's Tears
-  - Spear of Desolation
-  - Rod of Tahuti
-  - Soul Gem
-  flex_slots:
-  - Freya's Tears
-  - Chronos' Pendant
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
-  - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Chronos' Pendant:
-      total: 0.43
-      efficiency: 0.56
-      win: 0.5
-      pick: 0.0
-      fit: 0.29
-    Kinetic Cuirass:
-      total: 0.59
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
-    Freya's Tears:
-      total: 0.52
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.43
-    Spear of Desolation:
-      total: 0.52
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.44
-    Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.34
-    Soul Gem:
-      total: 0.74
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.9
-  swaps:
-  - added: Chronos' Pendant
-    removed: Erosion
-    reason: Conquest community 53% win over 148 matches (vs 44% on this god), taking
-      the model's weakest slot from Erosion
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
