@@ -1,7 +1,9 @@
 """Spot-check packet: select 10 gods by a fixed rule and dump their numbers.
 
-usage (from pipeline/): PYTHONPATH=. PYTHONIOENCODING=utf-8 python ../docs/audits/2026-11-spot-check_extract.py <dir of side_by_side --json output>
-Used for docs/audits/2026-11-spot-check.md. Reads only; writes picked.json beside the input dir.
+usage (from pipeline/): PYTHONPATH=. PYTHONIOENCODING=utf-8 python ../docs/audits/2026-12-spot-check_extract.py <dir of side_by_side --json output>
+Used for docs/audits/2026-12-spot-check.md (rebuilt 2026-12-14 on the damage-only verdicts;
+the 2026-11-14 packet it replaces is in git history). Reads only; writes picked.json beside
+the input dir.
 """
 import glob, json, os, sys
 from pathlib import Path
@@ -33,25 +35,42 @@ for f in sorted(SBS.glob("*.json")):
     rows.append(d)
 
 pick = []
-print("## readable per role (verdict, god, matches)")
+print("## readable per role (verdict, god, matches, damage-only)")
 for role in ["Carry", "Jungle", "Mid", "Solo", "Support"]:
     readable = [d for d in rows if d["role"] == role and d["verdict"] not in UNREADABLE]
     readable.sort(key=lambda d: (-d["_played"], d["god"]))
-    print(role, len(readable), [(d["verdict"], d["god"], d["_played"]) for d in readable])
+    print(role, len(readable), [(d["verdict"], d["god"], d["_played"], bool(d.get("damage_only")))
+                                for d in readable])
     if len(readable) < 2:
         print("  STOP: fewer than 2 readable")
         continue
+    nem = [d for d in readable if d["god"] == "Nemesis"]
     a = [d for d in readable if d["verdict"] == "Ichor better"]
-    if a:
+    if nem and nem[0]["verdict"] == "Ichor better":
+        A, why = nem[0], "Nemesis rule (readable, 'Ichor better')"
+    elif a:
         A, why = a[0], "most-played 'Ichor better'"
     else:
         A = max(readable, key=lambda d: (d["damage_axis"] * d["survival_axis"], -d["_played"]))
         why = "no 'Ichor better' god; highest damage x survival axis product"
-    b = [d for d in readable if d is not A and d["verdict"] in ("community better", "trade-off")]
-    nem = [d for d in b if d["god"] == "Nemesis"]
-    B, whyb = (nem[0], "Nemesis rule") if nem else (b[0], "most-played 'community better' or 'trade-off'")
+    rest = [d for d in readable if d is not A]
+    cb = [d for d in rest if d["verdict"] == "community better"]
+    to = [d for d in rest if d["verdict"] == "trade-off"]
+    if nem and nem[0] is not A and nem[0]["verdict"] in ("community better", "trade-off"):
+        B, whyb = nem[0], "Nemesis rule"
+    elif cb:
+        B, whyb = cb[0], "most-played 'community better'"
+    elif to:
+        B, whyb = to[0], "no 'community better' god; most-played 'trade-off'"
+    else:
+        print("  STOP: no slot B god")
+        continue
     pick += [(A, why), (B, whyb)]
-print("Nemesis:", [(d["verdict"], d["coverage"]) for d in rows if d["god"] == "Nemesis"])
+picked = [d for d, _ in pick]
+n_cb = sum(d["verdict"] == "community better" for d in picked)
+n_do = sum(bool(d.get("damage_only")) for d in picked)
+print(f"quota: community better {n_cb} (need 3), damage-only {n_do} (need 2)",
+      "MET" if n_cb >= 3 and n_do >= 2 else "SHORT")
 
 def f0(x):
     return f"{x:,.0f}"
@@ -59,7 +78,7 @@ def f0(x):
 out = []
 for d, why in pick:
     i, c = d["ichor"], d["community"]
-    out.append(f"\n## {d['god']} — {d['role']}\n")
+    out.append(f"\n## {d['god']} ({d['role']})\n")
     out.append(f"Picked by: {why}. God record: {d['_won']}/{d['_played']} won "
                f"({d['_wr']:.1%}). Kit: {d['kit']['kit']}.\n")
     cov = d["coverage"]
@@ -67,8 +86,13 @@ for d, why in pick:
                f"{d['survival_axis']:.3f} (Ichor ÷ community, 6 items; weighted over 2/4/6: "
                f"{d['weighted_axes'][0]:.3f} / {d['weighted_axes'][1]:.3f}). Without the coverage "
                f"rule: {d['verdict_unwithheld']}; six items only: {d['verdict_six_only']}. "
-               f"Simulated share Ichor {cov['ichor']:.0%}, community {cov['community']:.0%} "
-               f"(gap {cov['gap']:.1%}).\n")
+               f"Simulated share Ichor {cov['ichor']:.0%}, community {cov['community']:.0%}; "
+               f"counted with stated zeros Ichor {cov['counted']['ichor']:.0%}, community "
+               f"{cov['counted']['community']:.0%} (gap {cov['gap']:.1%}).\n")
+    if d.get("damage_only"):
+        zs = "; ".join(f"{z['item']} ({', '.join(z['outside'])})" for z in d["damage_only"])
+        out.append(f"**Damage-only verdict.** Counted as zero, outside what the comparison "
+                   f"measures: {zs}.\n")
     out.append(f"- Ichor: {', '.join(i['items'])} ({f0(i['gold'])} g)")
     out.append(f"- Community: {', '.join(c['items'])} ({f0(c['gold'])} g)")
     if d["shared"]:
