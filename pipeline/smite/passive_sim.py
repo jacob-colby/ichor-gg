@@ -1365,9 +1365,20 @@ def lookup(item):
 #                      it reads 0 here is the instrument's blind spot (4.19)
 #   Ring of Dispel, Pharaoh's Curse, Midgardian Mail
 #                      a debuff on the enemy's output
-#   Erosion, the Echo items, the Acorns, Typhon's Heart, War Banner,
+#   the Echo items, the Acorns, Typhon's Heart, War Banner,
 #   Sharpshooter's Arrow, Xibalban Effigy, Infused Axe, Oracle Staff
 #                      the effect is damage, health or a resource in the duel
+#
+# ERODED, NOT LEFT OUT (Jacob, 2026-12-14, STATE.md 4.35). Erosion was in the
+# list just above until then, as an in-duel effect. Its whole text is
+# "-30% Shields applied to enemy Gods within 11.2m. When this occurs: +10% of
+# your Physical and Magical Protections for 6s": both clauses hang on an enemy
+# shield being applied, and the enemy here applies none, so neither fires. It
+# is the "trigger the duel cannot contain" case below, not a payload the duel
+# would read if modelled. After PR #195 it withheld 16 of 20 Conquest gods,
+# and Jacob chose the stated zero with the damage-only label over keeping them
+# withheld. REVISIT IF the clock gains an enemy with shield sources: then the
+# trigger exists and Erosion must be simulated, not zeroed.
 #
 # What the listed items share: a trigger or a payload the duel cannot contain.
 # "When Hard Crowd Controlled" never fires because the enemy here lands no
@@ -1409,6 +1420,8 @@ OUT_OF_SCOPE = {
     "Heroism": ("ally", "crowd control"),
     # wards
     "Eye of Providence": ("wards",),
+    # an enemy shield: the only trigger of both clauses (see ERODED above)
+    "Erosion": ("enemy shields",),
 }
 
 

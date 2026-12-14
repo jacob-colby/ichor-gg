@@ -2586,14 +2586,14 @@ shipped **off**. Numbers are in the named module.
     36.4% before; after, with the weights change in the hash, `4da7475363f0`
     reads 6.0% / 39.8% / 37.4% on the same data):
 
-        side_by_side, Conquest, 97 gods     before   after
-        Ichor better                            15      25
-        community better                        21      12
-        trade-off                               23      15
-        level                                   17      16
-        early-game build                         3       2
-        not enough simulated                    11      20
-        aspect not simulated                     7       7
+        side_by_side, Conquest, 97 gods     before   after   + Erosion zero
+        Ichor better                            15      25      34
+        community better                        21      12      12
+        trade-off                               23      15      20
+        level                                   17      16      16
+        early-game build                         3       2       2
+        not enough simulated                    11      20       6
+        aspect not simulated                     7       7       7
 
     Blend alone, in a scratch run: Ichor better 21, community better 14.
     The gate alone moved no total; on top of the blend it moved Cernunnos,
@@ -2615,16 +2615,20 @@ shipped **off**. Numbers are in the named module.
     floor, and per second Neith sits 0.03 above Hou Yi. A constant between
     them would be chosen from the community's builds (§1).
 
-    **Why nine more verdicts are withheld, and why it is not fixed here.**
-    Sixteen of the twenty withheld gods wait on one item the new Solo and
-    Support cores buy, Erosion ("-30% Shields applied to enemy Gods"). The
-    clock has no enemy shield, so its passive cannot fire, and
-    `passive_sim`'s rule refuses to call that zero: the effect is damage and
-    survival inside the duel, and §4.20's stated-zero test (`OUT_OF_SCOPE`)
-    leaves it out by name. Re-running the simulation changes nothing (it is
-    deterministic). Unwithheld, the ten newly withheld gods read Ichor
-    better 8, trade-off 2. **REVISIT IF** the clock gains an enemy with shield
-    sources, which is what simulating Erosion honestly needs.
+    **Erosion became a stated zero (Jacob, 2026-12-14).** With the two
+    changes above, sixteen of the twenty withheld gods waited on one item the
+    new Solo and Support cores buy, Erosion ("-30% Shields applied to enemy
+    Gods ... When this occurs: +10% of your Protections"). Both clauses hang on
+    an enemy shield being applied, and the clock's enemy applies none, so
+    neither fires: re-running the simulation changes nothing (it is
+    deterministic). It was first left out of §4.20's stated zeros as an
+    in-duel effect; read against its full text it is the absent-trigger case,
+    and Jacob chose the zero with the damage-only label over keeping those
+    gods withheld. Withheld 20 -> 6: 18 open (Ichor better 13, trade-off 5),
+    Atlas and Geb close (Ichor better either way, now facing a community
+    in-duel refusal Erosion used to cancel), no readable verdict changes.
+    **REVISIT IF** the clock gains an enemy with shield sources: then the
+    trigger exists and Erosion has to be simulated, not zeroed.
 
     **One power drop recorded, not fixed.** Chaac's new `model` six reads
     3651 sustained_squishy at five items and 3466 at six (Amanita Charm
