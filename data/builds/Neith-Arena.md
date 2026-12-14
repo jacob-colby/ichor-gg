@@ -6,67 +6,67 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
+  - Lernaean Bow
   - Toxic Blade
-  - Death Metal
-  - Bragi's Harp
+  - Jotunn's Revenge
+  - Tyrfing
+  - The Reaper
   - Riptalon
-  - Rod of Tahuti
-  - Soul Gem
   flex_slots:
-  - Bragi's Harp
-  - Toxic Blade
+  - Jotunn's Revenge
+  - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Sphere of Negation — magical protection
-    swap_item: Sphere of Negation
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Top weighted-score core (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Toxic Blade:
+    Lernaean Bow:
       total: 0.53
-      efficiency: 0.44
-      win: 0.5
-      pick: 0.0
-      fit: 0.62
-    Death Metal:
-      total: 0.55
-      efficiency: 0.62
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Bragi's Harp:
-      total: 0.53
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.59
+    Toxic Blade:
+      total: 0.56
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    Jotunn's Revenge:
+      total: 0.54
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Tyrfing:
+      total: 0.55
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
+    The Reaper:
+      total: 0.62
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Riptalon:
-      total: 0.59
+      total: 0.63
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.74
-    Rod of Tahuti:
-      total: 0.56
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.3
-    Soul Gem:
-      total: 0.7
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.81
+      fit: 0.82
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
@@ -85,22 +85,22 @@ builds:
 - source: suggested
   archetype: mana-stack
   slot_order:
+  - Lernaean Bow
   - Jotunn's Revenge
   - Transcendence
-  - Death Metal
-  - Bragi's Harp
-  - Rod of Tahuti
-  - Soul Gem
+  - Tyrfing
+  - The Reaper
+  - Heartseeker
   flex_slots:
-  - Bragi's Harp
+  - Heartseeker
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Sphere of Negation — magical protection
-    swap_item: Sphere of Negation
+    swap: Genji's Guard — magical protection
+    swap_item: Genji's Guard
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -110,6 +110,12 @@ builds:
   rationale: mana-stack (efficiency + fit). Arena — math + mode profile (no meta win/pick
     data).
   slot_scores:
+    Lernaean Bow:
+      total: 0.51
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.54
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
@@ -122,30 +128,24 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.24
-    Death Metal:
-      total: 0.57
-      efficiency: 0.62
+    Tyrfing:
+      total: 0.51
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.51
-    Bragi's Harp:
-      total: 0.54
-      efficiency: 0.47
+      fit: 0.48
+    The Reaper:
+      total: 0.59
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
-      fit: 0.61
-    Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.82
+      fit: 0.6
+    Heartseeker:
+      total: 0.5
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.35
-    Soul Gem:
-      total: 0.69
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.79
+      fit: 0.55
   starter: *id001
   relic: *id002
 - source: suggested
@@ -153,83 +153,17 @@ builds:
   slot_order:
   - Toxic Blade
   - Rage
-  - Death Metal
-  - Bragi's Harp
-  - Demon Blade
-  - Soul Gem
-  flex_slots:
-  - Demon Blade
-  - Rage
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
-  - vs_tag: magic_heavy
-    swap: Sphere of Negation — magical protection
-    swap_item: Sphere of Negation
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
-  rationale: Crit / auto-attack skew (efficiency + fit). Arena — math + mode profile
-    (no meta win/pick data).
-  slot_scores:
-    Toxic Blade:
-      total: 0.52
-      efficiency: 0.44
-      win: 0.5
-      pick: 0.0
-      fit: 0.6
-    Rage:
-      total: 0.42
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.36
-    Death Metal:
-      total: 0.56
-      efficiency: 0.62
-      win: 0.5
-      pick: 0.0
-      fit: 0.51
-    Bragi's Harp:
-      total: 0.52
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
-    Demon Blade:
-      total: 0.47
-      efficiency: 0.39
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
-    Soul Gem:
-      total: 0.7
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.81
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: burst
-  slot_order:
-  - Toxic Blade
   - Jotunn's Revenge
-  - Death Metal
-  - Bragi's Harp
-  - Spear of Desolation
-  - Soul Gem
+  - Riptalon
+  - Demon Blade
+  - Deathbringer
   flex_slots:
-  - Death Metal
-  - Bragi's Harp
+  - Rage
+  - Deathbringer
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -237,11 +171,83 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: Crit / auto-attack skew (efficiency + fit). Arena — math + mode profile
+    (no meta win/pick data).
+  slot_scores:
+    Toxic Blade:
+      total: 0.55
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
+    Rage:
+      total: 0.46
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Jotunn's Revenge:
+      total: 0.53
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.41
+    Riptalon:
+      total: 0.62
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.8
+    Demon Blade:
+      total: 0.52
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
+    Deathbringer:
+      total: 0.43
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: burst
+  slot_order:
+  - Lernaean Bow
+  - Toxic Blade
+  - Jotunn's Revenge
+  - Tyrfing
+  - The Reaper
+  - Heartseeker
+  flex_slots:
+  - Heartseeker
+  - Lernaean Bow
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Ability / burst skew (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Lernaean Bow:
+      total: 0.49
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.5
     Toxic Blade:
       total: 0.53
       efficiency: 0.44
@@ -254,30 +260,24 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.46
-    Death Metal:
-      total: 0.53
-      efficiency: 0.62
+    Tyrfing:
+      total: 0.49
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.43
-    Bragi's Harp:
-      total: 0.5
-      efficiency: 0.47
+      fit: 0.45
+    The Reaper:
+      total: 0.61
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
+    Heartseeker:
+      total: 0.49
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.53
-    Spear of Desolation:
-      total: 0.53
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.46
-    Soul Gem:
-      total: 0.73
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.88
   starter: *id001
   relic: *id002
 - source: suggested
@@ -287,63 +287,63 @@ builds:
   - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
+  - Shield of the Phoenix
   - Amanita Charm
-  - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
   - Golden Blade
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
+    swap: Glorious Pridwen — physical protection
+    swap_item: Glorious Pridwen
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Lifesteal bruiser skew (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.5
+      total: 0.52
       efficiency: 0.51
       win: 0.5
       pick: 0.0
-      fit: 0.49
+      fit: 0.53
     Toxic Blade:
-      total: 0.54
+      total: 0.56
       efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.61
+      fit: 0.66
     Berserker's Shield:
-      total: 0.53
+      total: 0.55
       efficiency: 0.72
       win: 0.5
       pick: 0.0
-      fit: 0.35
+      fit: 0.39
     Kinetic Cuirass:
-      total: 0.5
+      total: 0.52
       efficiency: 0.61
       win: 0.5
       pick: 0.0
-      fit: 0.39
-    Amanita Charm:
-      total: 0.64
-      efficiency: 0.68
+      fit: 0.43
+    Shield of the Phoenix:
+      total: 0.58
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.59
-    Soul Gem:
-      total: 0.66
-      efficiency: 0.58
+    Amanita Charm:
+      total: 0.65
+      efficiency: 0.68
       win: 0.5
       pick: 0.0
-      fit: 0.73
+      fit: 0.63
   starter: *id001
   relic: *id002
 - source: suggested
@@ -351,13 +351,13 @@ builds:
   slot_order:
   - Toxic Blade
   - Jotunn's Revenge
-  - Spear of Desolation
-  - Rod of Tahuti
-  - Dreamer's Idol
-  - Soul Gem
+  - Tyrfing
+  - The Reaper
+  - Silverbranch Bow
+  - Heartseeker
   flex_slots:
-  - Jotunn's Revenge
-  - Spear of Desolation
+  - Silverbranch Bow
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -369,65 +369,65 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Full-penetration anti-tank skew (efficiency + fit). Arena — math + mode
     profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.57
+      total: 0.61
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.78
     Jotunn's Revenge:
-      total: 0.55
+      total: 0.59
       efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.45
-    Spear of Desolation:
-      total: 0.54
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.47
-    Rod of Tahuti:
-      total: 0.61
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.4
-    Dreamer's Idol:
-      total: 0.57
+      fit: 0.52
+    Tyrfing:
+      total: 0.51
       efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.6
-    Soul Gem:
-      total: 0.74
-      efficiency: 0.58
+      fit: 0.48
+    The Reaper:
+      total: 0.67
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
-      fit: 0.89
+      fit: 0.76
+    Silverbranch Bow:
+      total: 0.53
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
+    Heartseeker:
+      total: 0.54
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: attack-speed
   slot_order:
+  - Golden Blade
+  - Lernaean Bow
   - Toxic Blade
   - Tyrfing
-  - Death Metal
-  - Bragi's Harp
+  - The Reaper
   - Riptalon
-  - Soul Gem
   flex_slots:
-  - Death Metal
-  - Bragi's Harp
+  - Golden Blade
+  - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -435,65 +435,65 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Basic-attack DPS skew (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Toxic Blade:
-      total: 0.55
-      efficiency: 0.44
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
-    Tyrfing:
-      total: 0.54
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
-    Death Metal:
-      total: 0.51
-      efficiency: 0.62
-      win: 0.5
-      pick: 0.0
-      fit: 0.41
-    Bragi's Harp:
-      total: 0.5
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.53
-    Riptalon:
-      total: 0.61
+    Golden Blade:
+      total: 0.53
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.77
-    Soul Gem:
-      total: 0.66
-      efficiency: 0.58
+      fit: 0.6
+    Lernaean Bow:
+      total: 0.51
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
-      fit: 0.74
+      fit: 0.55
+    Toxic Blade:
+      total: 0.59
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.73
+    Tyrfing:
+      total: 0.57
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.6
+    The Reaper:
+      total: 0.58
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.59
+    Riptalon:
+      total: 0.65
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.85
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: cooldown
   slot_order:
+  - Lernaean Bow
   - Toxic Blade
+  - Chandra's Grace
   - Jotunn's Revenge
+  - Tyrfing
   - Hydra's Lament
-  - Death Metal
-  - Spear of Desolation
-  - Soul Gem
   flex_slots:
-  - Toxic Blade
-  - Death Metal
+  - Tyrfing
+  - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
@@ -501,47 +501,47 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
+    Lernaean Bow:
+      total: 0.47
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.46
     Toxic Blade:
       total: 0.5
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.57
+    Chandra's Grace:
+      total: 0.49
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.53
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.49
+    Tyrfing:
+      total: 0.47
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.41
     Hydra's Lament:
       total: 0.51
       efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.46
-    Death Metal:
-      total: 0.48
-      efficiency: 0.62
-      win: 0.5
-      pick: 0.0
-      fit: 0.35
-    Spear of Desolation:
-      total: 0.55
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Soul Gem:
-      total: 0.75
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.91
   starter: *id001
   relic: *id002
 - source: suggested
@@ -679,67 +679,67 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
+  - Lernaean Bow
   - Toxic Blade
-  - Death Metal
-  - Bragi's Harp
+  - Jotunn's Revenge
+  - Tyrfing
+  - The Reaper
   - Riptalon
-  - Rod of Tahuti
-  - Soul Gem
   flex_slots:
-  - Bragi's Harp
-  - Toxic Blade
+  - Jotunn's Revenge
+  - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Sphere of Negation — magical protection
-    swap_item: Sphere of Negation
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: The model's own answer — no meta signal (efficiency + fit). Arena — math
     + mode profile (no meta win/pick data).
   slot_scores:
-    Toxic Blade:
+    Lernaean Bow:
       total: 0.53
-      efficiency: 0.44
-      win: 0.5
-      pick: 0.0
-      fit: 0.62
-    Death Metal:
-      total: 0.55
-      efficiency: 0.62
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Bragi's Harp:
-      total: 0.53
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.59
+    Toxic Blade:
+      total: 0.56
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    Jotunn's Revenge:
+      total: 0.54
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Tyrfing:
+      total: 0.55
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
+    The Reaper:
+      total: 0.62
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Riptalon:
-      total: 0.59
+      total: 0.63
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.74
-    Rod of Tahuti:
-      total: 0.56
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.3
-    Soul Gem:
-      total: 0.7
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.81
+      fit: 0.82
   starter: *id001
   relic: *id002
 ---

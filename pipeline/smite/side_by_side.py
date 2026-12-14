@@ -181,6 +181,13 @@ NOT_ENOUGH_SIMULATED = "not enough simulated"
 #: withheld 28 -> 11 of 90 judged, 18 open, 1 closes (Sobek), community
 #: better 19 -> 21, no verdict changes for a god readable both ways. A shown
 #: verdict that counted a stated zero is labelled (`damage_only`).
+#:
+#: Erosion joined the stated zeros 2026-12-14 (Jacob; STATE.md 4.35): its only
+#: trigger is an enemy shield, which the duel has none of. On PR #195's builds,
+#: Conquest withheld 20 -> 6 of 97: 18 open (Ichor better 13, trade-off 5, each
+#: the verdict it would have given withheld) and 2 close (Atlas and Geb, Ichor
+#: better both ways, now facing a community in-duel refusal that Erosion used
+#: to cancel). No god readable both ways changes verdict.
 STATED_ZERO = True
 
 #: EARLY GAME (2026-11-02). The verdict weighs the 2-, 4- and 6-item points

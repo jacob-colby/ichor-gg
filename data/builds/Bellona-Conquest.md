@@ -202,11 +202,11 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Genji''s Guard, Shield Splitter, Jotunn''s Revenge, Draconic
-    Scale, Shield of the Phoenix, Hide of the Nemean Lion, Breastplate of Valor, Runeforged
-    Hammer, Erosion, Oni Hunter''s Garb, Eye of Providence, Hydra''s Lament, Shifter''s
-    Shield, The Reaper, Midgardian Mail, Stone of Binding, Leviathan''s Hide, Phoenix
-    Feather, Screeching Gargoyle, Mantle Of Discord, Magi''s Cloak, Wyrmskin Hide,
-    Avenging Blade, Tyrfing, Ancile, Gladiator''s Shield.'
+    Scale, Shield of the Phoenix, Breastplate of Valor, Runeforged Hammer, Erosion,
+    Oni Hunter''s Garb, Hydra''s Lament, Shifter''s Shield, The Reaper, Stone of Binding,
+    Screeching Gargoyle, Mantle Of Discord, Magi''s Cloak, Wyrmskin Hide, Avenging
+    Blade, Tyrfing, Gladiator''s Shield, Void Stone, Sanguine Lash, Void Shield, Prophetic
+    Cloak, Heartseeker, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -288,10 +288,10 @@ builds:
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield of the Phoenix, The Reaper, Phoenix Feather, Genji''s
     Guard, Jotunn''s Revenge, Shield Splitter, Runeforged Hammer, Yogi''s Necklace,
-    Hide of the Nemean Lion, Draconic Scale, Chandra''s Grace, Breastplate of Valor,
-    Oni Hunter''s Garb, Erosion, Hydra''s Lament, Eye of Providence, Bloodforge, Shifter''s
-    Shield, Midgardian Mail, Regrowth Striders, Avenging Blade, Leviathan''s Hide,
-    Wyrmskin Hide, Glorious Pridwen, Screeching Gargoyle, Tyrfing.'
+    Draconic Scale, Chandra''s Grace, Oni Hunter''s Garb, Erosion, Hydra''s Lament,
+    Bloodforge, Golden Blade, Shifter''s Shield, Regrowth Striders, Avenging Blade,
+    Wyrmskin Hide, Glorious Pridwen, Gladiator''s Shield, Void Stone, Umbral Link,
+    Sanguine Lash, Spirit Robe.'
   slot_scores:
     Genji's Guard:
       total: 0.53
@@ -362,10 +362,10 @@ builds:
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Jotunn''s Revenge, Amanita Charm, Genji''s Guard, The Reaper, Screeching
     Gargoyle, Stone of Binding, Shield Splitter, Avenging Blade, Void Stone, Void
-    Shield, The Crusher, Heartseeker, Breastplate of Valor, Shield of the Phoenix,
-    Runeforged Hammer, Titan''s Bane, Draconic Scale, Oni Hunter''s Garb, Hydra''s
-    Lament, Erosion, Eye of Providence, Shifter''s Shield, Midgardian Mail, Leviathan''s
-    Hide, Phoenix Feather, Pendulum Blade, Avatar''s Parashu.'
+    Shield, The Crusher, Heartseeker, Shield of the Phoenix, Runeforged Hammer, Titan''s
+    Bane, Draconic Scale, Hydra''s Lament, Erosion, Shifter''s Shield, Pendulum Blade,
+    Avatar''s Parashu, Wyrmskin Hide, Tekko-Kagi, Gladiator''s Shield, Toxic Blade,
+    Sanguine Lash, Oath-Sworn Spear.'
   slot_scores:
     Screeching Gargoyle:
       total: 0.52
@@ -436,10 +436,10 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Golden Blade, Genji''s Guard, Tyrfing, Jotunn''s Revenge,
     Shield Splitter, Breastplate of Valor, Shield of the Phoenix, Draconic Scale,
-    Oni Hunter''s Garb, Runeforged Hammer, Pharaoh''s Curse, Erosion, Eye of Providence,
-    Toxic Blade, Hydra''s Lament, Midgardian Mail, Shifter''s Shield, The Reaper,
-    Screeching Gargoyle, Leviathan''s Hide, Lernaean Bow, Dominance, Phoenix Feather,
-    Stone of Binding, Silverbranch Bow.'
+    Oni Hunter''s Garb, Runeforged Hammer, Pharaoh''s Curse, Erosion, Toxic Blade,
+    Hydra''s Lament, Shifter''s Shield, Screeching Gargoyle, Lernaean Bow, Dominance,
+    Stone of Binding, Silverbranch Bow, Tekko-Kagi, Riptalon, Qin''s Blade, Void Stone,
+    Gladiator''s Shield.'
   slot_scores:
     Golden Blade:
       total: 0.53
@@ -511,11 +511,11 @@ builds:
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Genji''s Guard, Amanita Charm, Jotunn''s
     Revenge, Breastplate of Valor, Shield of the Phoenix, Hydra''s Lament, Screeching
-    Gargoyle, Shield Splitter, Hide of the Nemean Lion, Gladiator''s Shield, Draconic
-    Scale, Oni Hunter''s Garb, Prophetic Cloak, Erosion, Arondight, Eye of Providence,
-    Runeforged Hammer, Shifter''s Shield, Midgardian Mail, Chandra''s Grace, Leviathan''s
-    Hide, Stone of Binding, Phoenix Feather, The Reaper, Regrowth Striders, Eye of
-    Erebus, Mantle Of Discord.'
+    Gargoyle, Shield Splitter, Gladiator''s Shield, Draconic Scale, Oni Hunter''s
+    Garb, Prophetic Cloak, Erosion, Arondight, Runeforged Hammer, Shifter''s Shield,
+    Midgardian Mail, Chandra''s Grace, Stone of Binding, Regrowth Striders, Mantle
+    Of Discord, Magi''s Cloak, Glorious Pridwen, Void Stone, Void Shield, Pendulum
+    Blade, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
       total: 0.56
@@ -562,69 +562,69 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Genji's Guard
-  - Jotunn's Revenge
-  - Kinetic Cuirass
   - Shield Splitter
+  - Kinetic Cuirass
   - Freya's Tears
+  - Draconic Scale
   - Amanita Charm
+  - Erosion
   flex_slots:
-  - Freya's Tears
-  - Jotunn's Revenge
+  - Draconic Scale
+  - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Draconic Scale — magical protection
-    swap_item: Draconic Scale
+    swap: Shifter's Shield — magical protection
+    swap_item: Shifter's Shield
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Amanita Charm, Genji''s Guard, Shield Splitter, Jotunn''s
-    Revenge, Draconic Scale, Shield of the Phoenix, Breastplate of Valor, Runeforged
-    Hammer, Erosion, Oni Hunter''s Garb, Eye of Providence, Hydra''s Lament, Shifter''s
-    Shield, The Reaper, Midgardian Mail, Stone of Binding, Leviathan''s Hide, Phoenix
-    Feather, Screeching Gargoyle, Mantle Of Discord, Hide of the Nemean Lion, Magi''s
-    Cloak, Wyrmskin Hide, Avenging Blade, Tyrfing, Ancile, Gladiator''s Shield.'
+    Underrated for this god: Amanita Charm, Shield Splitter, Draconic Scale, Erosion,
+    Shifter''s Shield, Runeforged Hammer, Shield of the Phoenix, Jotunn''s Revenge,
+    Wyrmskin Hide, Sanguine Lash, Genji''s Guard, Gladiator''s Shield, Stone of Binding,
+    Hydra''s Lament, Avenging Blade, Hussar''s Wings, Oni Hunter''s Garb, The Reaper,
+    Prophetic Cloak, Breastplate of Valor, Screeching Gargoyle, Heartseeker, Void
+    Stone, Void Shield, Mantle Of Discord, Magi''s Cloak, Tyrfing.'
   slot_scores:
-    Genji's Guard:
-      total: 0.54
-      efficiency: 0.71
-      win: 0.55
-      pick: 0.0
-      fit: 0.29
-    Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
-      win: 0.55
-      pick: 0.0
-      fit: 0.36
-    Kinetic Cuirass:
-      total: 0.56
-      efficiency: 0.61
-      win: 0.53
-      pick: 0.22
-      fit: 0.64
     Shield Splitter:
       total: 0.54
       efficiency: 0.58
       win: 0.55
       pick: 0.0
       fit: 0.6
+    Kinetic Cuirass:
+      total: 0.56
+      efficiency: 0.61
+      win: 0.53
+      pick: 0.22
+      fit: 0.64
     Freya's Tears:
       total: 0.52
       efficiency: 0.6
       win: 0.51
       pick: 0.22
       fit: 0.48
+    Draconic Scale:
+      total: 0.51
+      efficiency: 0.54
+      win: 0.55
+      pick: 0.0
+      fit: 0.54
     Amanita Charm:
       total: 0.56
       efficiency: 0.68
+      win: 0.55
+      pick: 0.0
+      fit: 0.54
+    Erosion:
+      total: 0.51
+      efficiency: 0.52
       win: 0.55
       pick: 0.0
       fit: 0.54

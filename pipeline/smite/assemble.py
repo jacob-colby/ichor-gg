@@ -701,7 +701,7 @@ def conversion_args(weights, eff_scores, gold_values, *, signals):
     }}
 
 
-def quality_signals(signals):
+def quality_signals(signals, share=None):
     """The signal weights `quality` actually applies, for the `model` path.
 
     `scoring.signal_score` computes `quality` as (eff·e + fit·f)/(eff + fit),
@@ -714,10 +714,16 @@ def quality_signals(signals):
     (0.35 / 0.15) efficiency enters `quality` at 0.70, and until 2026-11-04 the
     model build's conversion bonus and cap-overflow charge were weighted 0.35:
     half. The same leak PR #97 fixed for Joust and Arena (`signals=` on those
-    two helpers), one archetype over — STATE.md §5."""
-    eff, fit = float(signals["efficiency"]), float(signals["fit"])
-    total = (eff + fit) or 1.0
-    return {**signals, "efficiency": eff / total, "fit": fit / total,
+    two helpers), one archetype over — STATE.md §5.
+
+    `share`, when given, is `scoring.quality_efficiency_share(weights)`: the
+    split `quality` was actually computed at. Pass it whenever `weights` sets
+    `quality_efficiency_share`, or the adjustment and the ranking disagree
+    about scale again (2026-12-14)."""
+    if share is None:
+        eff, fit = float(signals["efficiency"]), float(signals["fit"])
+        share = eff / ((eff + fit) or 1.0)
+    return {**signals, "efficiency": float(share), "fit": 1.0 - float(share),
             "win": 0.0, "pick": 0.0}
 
 

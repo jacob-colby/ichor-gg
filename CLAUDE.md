@@ -13,10 +13,14 @@ Five things that are easy to get wrong here, all expanded in that file:
    (leakage-free coverage against a random-core baseline). Headline coverage
    moving the *other* way is expected and is not by itself a reason to revert.
 
-2. **Check the negative-results register (§4) first.** Thirty-four
+2. **Check the negative-results register (§4) first.** Thirty-five
    correct-looking improvements have been implemented and measured, and all
-   but two shipped off. Re-running them against the old metric will just
-   reproduce the old answer. **§4.34 is the newest:** a REFUSAL — the fit
+   but three shipped off. Re-running them against the old metric will just
+   reproduce the old answer. **§4.35 is the newest and SHIPS ON:** the
+   model build weighs efficiency and fit evenly in Conquest, and the
+   Intelligence gate counts the basic attack, which shuts it for every
+   physical god, Neith included. It lowers leakage-free coverage on
+   purpose; read it before reverting either half. **§4.34 before it:** a REFUSAL — the fit
    map and the simulator read different scaling lines on 72 of 95 gods, and
    closing it either way is a model change. Read it before widening
    `damage_value.ability_damage_components` or narrowing

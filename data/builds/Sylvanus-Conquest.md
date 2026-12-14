@@ -226,9 +226,8 @@ builds:
     Grimoire, Shield of the Phoenix, Breastplate of Valor, Draconic Scale, Erosion,
     Eye of Providence, Oni Hunter''s Garb, Spear of Desolation, Shifter''s Shield,
     Helm of Darkness, Lotus Sickle, Helm of Radiance, Screeching Gargoyle, Midgardian
-    Mail, Stone of Binding, Blood-Bound Book, Leviathan''s Hide, Phoenix Feather,
-    Mantle Of Discord, Magi''s Cloak, Gladiator''s Shield, Hide of the Nemean Lion,
-    Prophetic Cloak, Chronos'' Pendant.'
+    Mail, Stone of Binding, Leviathan''s Hide, Mantle Of Discord, Magi''s Cloak, Gladiator''s
+    Shield, Prophetic Cloak, Void Stone, Void Shield, Hussar''s Wings, Glorious Pridwen.'
   slot_scores:
     Genji's Guard:
       total: 0.58
@@ -311,10 +310,9 @@ builds:
     this god: Amanita Charm, Soul Gem, Shield of the Phoenix, Rod of Tahuti, Kinetic
     Cuirass, Blood-Bound Book, Phoenix Feather, Gluttonous Grimoire, Ethereal Staff,
     Yogi''s Necklace, Chandra''s Grace, Breastplate of Valor, Draconic Scale, Oni
-    Hunter''s Garb, Bancroft''s Talon, Erosion, Spear of Desolation, Eye of Providence,
-    Rod of Asclepius, Soul Locket, Lotus Sickle, Shifter''s Shield, Regrowth Striders,
-    Glorious Pridwen, Midgardian Mail, Leviathan''s Hide, Helm of Radiance, Helm of
-    Darkness.'
+    Hunter''s Garb, Bancroft''s Talon, Erosion, Rod of Asclepius, Soul Locket, Lotus
+    Sickle, Shifter''s Shield, Regrowth Striders, Glorious Pridwen, Helm of Darkness,
+    Gladiator''s Shield, Sphere of Negation, Lifebinder, Spirit Robe, Umbral Link.'
   slot_scores:
     Genji's Guard:
       total: 0.57
@@ -387,8 +385,8 @@ builds:
     Cuirass, Spear of Desolation, Screeching Gargoyle, Stone of Binding, Void Stone,
     Void Shield, Breastplate of Valor, Obsidian Shard, Shield of the Phoenix, Spear
     of the Magus, Draconic Scale, Oni Hunter''s Garb, Dreamer''s Idol, Lotus Sickle,
-    Erosion, Eye of Providence, Helm of Radiance, Blood-Bound Book, Doom Orb, Shifter''s
-    Shield, Helm of Darkness, Midgardian Mail, The World Stone, Leviathan''s Hide.'
+    Erosion, Helm of Radiance, Doom Orb, Shifter''s Shield, Helm of Darkness, Midgardian
+    Mail, The World Stone, Gladiator''s Shield, Prophetic Cloak, The Cosmic Horror.'
   slot_scores:
     Screeching Gargoyle:
       total: 0.52
@@ -458,10 +456,10 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Rod of Tahuti, Amanita Charm, Kinetic Cuirass, Soul Gem, Gluttonous
     Grimoire, Breastplate of Valor, Shield of the Phoenix, Nimble Ring, Spear of Desolation,
-    Oni Hunter''s Garb, Lotus Sickle, Draconic Scale, Blood-Bound Book, Bragi''s Harp,
-    Helm of Radiance, Erosion, Eros'' Bow, Screeching Gargoyle, Eye of Providence,
-    Midgardian Mail, Ancient Signet, Shifter''s Shield, Helm of Darkness, Leviathan''s
-    Hide, Phoenix Feather, Stone of Binding, Bracer of The Abyss, Death Metal.'
+    Oni Hunter''s Garb, Lotus Sickle, Draconic Scale, Bragi''s Harp, Helm of Radiance,
+    Erosion, Eros'' Bow, Screeching Gargoyle, Midgardian Mail, Shifter''s Shield,
+    Helm of Darkness, Leviathan''s Hide, Stone of Binding, Bracer of The Abyss, Mantle
+    Of Discord, Gladiator''s Shield, Void Stone, Void Shield, Prophetic Cloak.'
   slot_scores:
     Genji's Guard:
       total: 0.55
@@ -532,10 +530,10 @@ builds:
     + fit + win/pick). Underrated for this god: Rod of Tahuti, Amanita Charm, Soul
     Gem, Kinetic Cuirass, Breastplate of Valor, Shield of the Phoenix, Spear of Desolation,
     Lotus Sickle, Screeching Gargoyle, Gluttonous Grimoire, Chronos'' Pendant, Gladiator''s
-    Shield, Draconic Scale, Oni Hunter''s Garb, Prophetic Cloak, Erosion, Eye of Providence,
-    Helm of Radiance, Blood-Bound Book, Shifter''s Shield, Heartwood Charm, Midgardian
-    Mail, Gem of Focus, Helm of Darkness, Chandra''s Grace, Leviathan''s Hide, Stone
-    of Binding, Phoenix Feather.'
+    Shield, Draconic Scale, Oni Hunter''s Garb, Prophetic Cloak, Erosion, Shifter''s
+    Shield, Heartwood Charm, Midgardian Mail, Gem of Focus, Helm of Darkness, Chandra''s
+    Grace, Stone of Binding, Regrowth Striders, Glorious Pridwen, Void Stone, Void
+    Shield, Totem of Death.'
   slot_scores:
     Genji's Guard:
       total: 0.59
@@ -607,12 +605,11 @@ builds:
     win/pick). Underrated for this god: Rod of Tahuti, Amanita Charm, Jotunn''s Revenge,
     Kinetic Cuirass, Berserker''s Shield, Soul Gem, Gluttonous Grimoire, Shield Splitter,
     The Reaper, Spear of Desolation, Breastplate of Valor, Golden Blade, Runeforged
-    Hammer, Hydra''s Lament, Shield of the Phoenix, Oni Hunter''s Garb, Draconic Scale,
-    The Crusher, Lotus Sickle, Death Metal, Heartseeker, Blood-Bound Book, Erosion,
-    Helm of Radiance, Bragi''s Harp, Eye of Providence, Obsidian Shard, Screeching
-    Gargoyle, Nimble Ring, Tekko-Kagi, Midgardian Mail, Titan''s Bane, Shifter''s
-    Shield, Toxic Blade, Arondight, Ancient Signet, Helm of Darkness, Leviathan''s
-    Hide, Avenging Blade.'
+    Hammer, Hydra''s Lament, Shield of the Phoenix, Draconic Scale, The Crusher, Lotus
+    Sickle, Death Metal, Heartseeker, Erosion, Bragi''s Harp, Obsidian Shard, Screeching
+    Gargoyle, Tekko-Kagi, Titan''s Bane, Shifter''s Shield, Toxic Blade, Helm of Darkness,
+    Avenging Blade, Stone of Binding, Lernaean Bow, Dominance, Wyrmskin Hide, Triton''s
+    Conch, Gladiator''s Shield, Riptalon, Pendulum Blade, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
       total: 0.56
@@ -688,9 +685,9 @@ builds:
     Phoenix, Runeforged Hammer, Blood-Bound Book, Helm of Radiance, Hydra''s Lament,
     Obsidian Shard, Death Metal, Draconic Scale, Oni Hunter''s Garb, Berserker''s
     Shield, Helm of Darkness, Ancient Signet, Spear of the Magus, Erosion, The Crusher,
-    Chronos'' Pendant, Eye of Providence, Screeching Gargoyle, Polynomicon, Heartseeker,
-    Dreamer''s Idol, Midgardian Mail, Shifter''s Shield, Jade Scepter, Leviathan''s
-    Hide, Phoenix Feather, Stone of Binding, Titan''s Bane.'
+    Screeching Gargoyle, Heartseeker, Shifter''s Shield, Stone of Binding, Titan''s
+    Bane, Triton''s Conch, Ethereal Staff, Avenging Blade, Bragi''s Harp, Gladiator''s
+    Shield, Golden Blade, Wyrmskin Hide, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
       total: 0.56
@@ -736,22 +733,22 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Genji's Guard
-  - Breastplate of Valor
   - Kinetic Cuirass
+  - Draconic Scale
   - Freya's Tears
-  - Draconic Scale
+  - Shifter's Shield
   - Amanita Charm
+  - Erosion
   flex_slots:
-  - Breastplate of Valor
-  - Draconic Scale
+  - Erosion
+  - Shifter's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Erosion — magical protection
-    swap_item: Erosion
+    swap: Genji's Guard — magical protection
+    swap_item: Genji's Guard
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -759,41 +756,35 @@ builds:
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Amanita Charm, Kinetic Cuirass, Rod of Tahuti, Soul Gem,
-    Gluttonous Grimoire, Shield of the Phoenix, Breastplate of Valor, Draconic Scale,
-    Erosion, Eye of Providence, Oni Hunter''s Garb, Spear of Desolation, Shifter''s
-    Shield, Helm of Darkness, Lotus Sickle, Helm of Radiance, Screeching Gargoyle,
-    Midgardian Mail, Stone of Binding, Blood-Bound Book, Leviathan''s Hide, Phoenix
-    Feather, Mantle Of Discord, Magi''s Cloak, Gladiator''s Shield, Hide of the Nemean
-    Lion, Prophetic Cloak, Chronos'' Pendant.'
+    Underrated for this god: Kinetic Cuirass, Amanita Charm, Gluttonous Grimoire,
+    Soul Gem, Draconic Scale, Shield of the Phoenix, Erosion, Shifter''s Shield, Gladiator''s
+    Shield, Helm of Darkness, Prophetic Cloak, Stone of Binding, Rod of Tahuti, Breastplate
+    of Valor, Screeching Gargoyle, Hussar''s Wings, Oni Hunter''s Garb, Lotus Sickle,
+    Glorious Pridwen, Eye of Providence, Void Stone, Spear of Desolation, Mantle Of
+    Discord, Magi''s Cloak, Void Shield, Midgardian Mail, Leviathan''s Hide, Helm
+    of Radiance.'
   slot_scores:
-    Genji's Guard:
-      total: 0.58
-      efficiency: 0.71
-      win: 0.59
-      pick: 0.16
-      fit: 0.36
-    Breastplate of Valor:
-      total: 0.51
-      efficiency: 0.63
-      win: 0.53
-      pick: 0.0
-      fit: 0.36
     Kinetic Cuirass:
       total: 0.55
       efficiency: 0.61
       win: 0.53
       pick: 0.0
       fit: 0.67
+    Draconic Scale:
+      total: 0.51
+      efficiency: 0.54
+      win: 0.53
+      pick: 0.0
+      fit: 0.57
     Freya's Tears:
       total: 0.54
       efficiency: 0.6
       win: 0.52
       pick: 0.22
       fit: 0.56
-    Draconic Scale:
-      total: 0.51
-      efficiency: 0.54
+    Shifter's Shield:
+      total: 0.5
+      efficiency: 0.5
       win: 0.53
       pick: 0.0
       fit: 0.57
@@ -803,8 +794,13 @@ builds:
       win: 0.53
       pick: 0.0
       fit: 0.57
+    Erosion:
+      total: 0.5
+      efficiency: 0.52
+      win: 0.53
+      pick: 0.0
+      fit: 0.57
   community_ordered:
-  - Genji's Guard
   - Freya's Tears
   starter: *id001
   relic: *id002

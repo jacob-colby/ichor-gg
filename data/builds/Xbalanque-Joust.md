@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: cooldown
   slot_order:
+  - Toxic Blade
   - Chandra's Grace
   - Jotunn's Revenge
   - Tyrfing
   - Hydra's Lament
   - Qin's Blade
-  - Demon Blade
   flex_slots:
   - Qin's Blade
-  - Demon Blade
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Talisman of Purification — CC-immunity / cleanse
@@ -435,11 +435,17 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
+    Toxic Blade:
+      total: 0.45
+      efficiency: 0.36
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
     Chandra's Grace:
       total: 0.51
       efficiency: 0.45
@@ -470,12 +476,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.52
-    Demon Blade:
-      total: 0.45
-      efficiency: 0.39
-      win: 0.5
-      pick: 0.0
-      fit: 0.51
   starter: *id001
   relic: *id002
 - source: suggested

@@ -162,14 +162,52 @@ HYBRID_MIN_ABILITIES = 3
 def off_type_share(god, weights=None):
     """How much of this god's ability damage scales on the stat their
     `damage_type` label says is useless. 0.0 when the kit scrape is too thin
-    to trust."""
+    to trust.
+
+    `hybrid_scaling.count_basic_attacks` (on in _weights.yaml since
+    2026-12-14) counts the basic attack in the INTELLIGENCE direction: a
+    physical god's share is read per second off
+    `damage_value.power_shares_per_second`, abilities at their cooldowns and
+    the basic attack at base attack speed. `kit.scaling_profile` drops the
+    Basic Attack slot on purpose (it is the same 100% Strength + 20%
+    Intelligence on everyone, so it says nothing about the KIT), and that
+    left the gate blind to the one thing a hunter does most. Cupid (43%),
+    Hou Yi (51%), Medusa (48%), Cernunnos (38%) and Izanami (41%) were
+    admitted on ability scaling alone; each then filled one or two slots with
+    Rod of Tahuti, Bragi's Harp, Soul Gem or Death Metal, and four of the five
+    lost the `side_by_side` combat comparison.
+
+    MEASURED 2026-12-14 (fingerprint 593fc339d632, with
+    `quality_efficiency_share` 0.50). Per second, no physical god on the
+    roster reaches the 0.30 floor (Neith is highest at 0.25, Danzaburou 0.24,
+    Hou Yi 0.22), so in practice this closes the gate for all 15 physical gods
+    it used to open. Against the even blend alone, `side_by_side` moved
+    Cernunnos, Cupid, Hou Yi and Izanami to Ichor better and Medusa from
+    community better to level, and changed no other verdict among the 15.
+    Neith (trade-off), Danzaburou and Mordred (Ichor better) keep their
+    verdicts with no Intelligence item, although the community builds 5, 4
+    and 3 of their six slots from it: the combat arithmetic cannot see why,
+    and §4.35 records it as the cost. A reading that keeps Neith open and
+    shuts Hou Yi does not exist in the kit data: one swing per rotation
+    leaves Hou Yi (0.41) and Medusa (0.43) above the floor, and per second
+    Neith (0.25) sits 0.03 above Hou Yi. Separating them would be a constant
+    chosen from the community's builds, which is §1's leak.
+
+    The MAGICAL direction is unchanged. The same count would RAISE a mage's
+    Strength share (the basic attack is Strength-heavy on them too) and admit
+    Strength items for most of the roster's mages, which is a different change
+    with its own measurement still to do."""
     cfg = ((weights or {}).get("hybrid_scaling") or {})
     min_abilities = cfg.get("min_abilities", HYBRID_MIN_ABILITIES)
     profile = kit.scaling_profile(god)
     if profile["n_scaling_abilities"] < min_abilities:
         return 0.0
-    return (profile["int_share"] if god.get("damage_type") == "physical"
-            else profile["str_share"])
+    if god.get("damage_type") != "physical":
+        return profile["str_share"]
+    if cfg.get("count_basic_attacks", False):
+        shares = damage_value.power_shares_per_second(god)
+        return shares["Intelligence"] if shares else 0.0
+    return profile["int_share"]
 
 
 def is_hybrid_scaler(god, weights=None):
@@ -763,6 +801,38 @@ def measured_win_rates(god_build, weights=None):
     return sorted(rates)
 
 
+def quality_efficiency_share(weights):
+    """Efficiency's share of `quality`, the model build's ranking.
+
+    `quality_efficiency_share` in _weights.yaml when set, else what the
+    signals imply: eff / (eff + fit). That fallback is 0.50 in Joust and Arena
+    (0.5 / 0.5) and 0.70 in Conquest (0.35 / 0.15), because Conquest's two
+    weights were tuned for the BLENDED total and only their ratio reached
+    `quality` (2026-12-14, STATE.md §4.35).
+
+    Why Conquest is set to 0.50 rather than left at 0.70. `efficiency` is
+    god-agnostic: it is a stat-value residual against gold, the same number
+    for every god. At 0.70 it outvotes fit on a large gap, and five items
+    sitting at the top of it (Rod of Tahuti .816, Genji's Guard .726,
+    Berserker's Shield .725, Amanita Charm .711, Kinetic Cuirass .700,
+    Jotunn's Revenge .663 just under) reached the model core of 34 to 51 of 97
+    gods each. Nineteen gods, 16 of them Solo, shared at least four of one
+    five-item tank template; seven of the nineteen were "community better"
+    in `side_by_side`, the instrument that has never seen a community build.
+    At 0.50 (the split Joust and Arena already use) the combat comparison
+    reads Ichor better 15 -> 21 and community better 21 -> 14. The
+    leakage-free coverage sweep puts 0.50 below 0.70 (36.7% against 39.3% at
+    fingerprint 593fc339d632, bootstrap CIs overlapping): that measure counts
+    a build that matches the community as better, so it is reported, and it
+    is not what decides this."""
+    share = weights.get("quality_efficiency_share")
+    if share is not None:
+        return float(share)
+    w = weights["signals"]
+    total = (w["efficiency"] + w["fit"]) or 1.0
+    return w["efficiency"] / total
+
+
 def signal_score(item, god, god_build, eff_score, weights, item_tags,
                  stat_overlay=None, tag_bonus=None, base_map=None,
                  stat_reference=None, adaptive_grant=0.0, denom_exclude=()):
@@ -778,7 +848,8 @@ def signal_score(item, god, god_build, eff_score, weights, item_tags,
     # sits in the same [0,1] range as its inputs. Meta signals (win/pick) are
     # deliberately excluded: quality answers "is this good for the god?", not
     # "is this already popular?", which is what the underrated check needs.
-    quality = (w["efficiency"] * eff_score + w["fit"] * fit) / ((w["efficiency"] + w["fit"]) or 1.0)
+    share = quality_efficiency_share(weights)
+    quality = share * eff_score + (1.0 - share) * fit
     return {"item": item["name"], "efficiency": eff_score, "win": win_norm,
             "pick": pick, "fit": fit, "quality": quality, "total": total,
             "tags": list(item_tags or [])}

@@ -7,18 +7,18 @@ builds:
   archetype: core
   slot_order:
   - Toxic Blade
-  - Death Metal
-  - Bragi's Harp
+  - Jotunn's Revenge
+  - Tyrfing
+  - The Reaper
   - Riptalon
-  - Rod of Tahuti
-  - Soul Gem
+  - Demon Blade
   flex_slots:
-  - Toxic Blade
-  - Bragi's Harp
+  - Jotunn's Revenge
+  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -26,47 +26,47 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
+      total: 0.57
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.63
-    Death Metal:
+      fit: 0.7
+    Jotunn's Revenge:
+      total: 0.54
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Tyrfing:
       total: 0.55
-      efficiency: 0.62
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.49
-    Bragi's Harp:
-      total: 0.53
-      efficiency: 0.47
+      fit: 0.56
+    The Reaper:
+      total: 0.62
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
-      fit: 0.59
+      fit: 0.67
     Riptalon:
-      total: 0.59
+      total: 0.63
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.74
-    Rod of Tahuti:
-      total: 0.56
-      efficiency: 0.82
+      fit: 0.82
+    Demon Blade:
+      total: 0.51
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
-      fit: 0.3
-    Soul Gem:
-      total: 0.71
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.84
+      fit: 0.63
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
@@ -87,20 +87,20 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Transcendence
-  - Death Metal
-  - Bragi's Harp
-  - Rod of Tahuti
-  - Soul Gem
+  - Tyrfing
+  - Hydra's Lament
+  - The Reaper
+  - Heartseeker
   flex_slots:
-  - Bragi's Harp
+  - Hydra's Lament
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Sphere of Negation — magical protection
-    swap_item: Sphere of Negation
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -122,30 +122,30 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.24
-    Death Metal:
-      total: 0.57
-      efficiency: 0.62
+    Tyrfing:
+      total: 0.51
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.51
-    Bragi's Harp:
-      total: 0.54
-      efficiency: 0.47
+      fit: 0.48
+    Hydra's Lament:
+      total: 0.49
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
-      fit: 0.61
-    Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.82
+      fit: 0.42
+    The Reaper:
+      total: 0.59
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
-      fit: 0.35
-    Soul Gem:
-      total: 0.7
-      efficiency: 0.58
+      fit: 0.6
+    Heartseeker:
+      total: 0.5
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.82
+      fit: 0.55
   starter: *id001
   relic: *id002
 - source: suggested
@@ -153,17 +153,17 @@ builds:
   slot_order:
   - Toxic Blade
   - Rage
-  - Death Metal
-  - Bragi's Harp
+  - Jotunn's Revenge
+  - Riptalon
   - Demon Blade
-  - Soul Gem
+  - Deathbringer
   flex_slots:
-  - Demon Blade
   - Rage
+  - Deathbringer
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -171,47 +171,47 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Crit / auto-attack skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.52
+      total: 0.56
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.61
+      fit: 0.68
     Rage:
-      total: 0.42
+      total: 0.46
       efficiency: 0.49
       win: 0.5
       pick: 0.0
-      fit: 0.36
-    Death Metal:
-      total: 0.56
-      efficiency: 0.62
+      fit: 0.42
+    Jotunn's Revenge:
+      total: 0.53
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.51
-    Bragi's Harp:
-      total: 0.52
-      efficiency: 0.47
+      fit: 0.41
+    Riptalon:
+      total: 0.62
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.56
+      fit: 0.8
     Demon Blade:
-      total: 0.47
+      total: 0.52
       efficiency: 0.39
       win: 0.5
       pick: 0.0
-      fit: 0.54
-    Soul Gem:
-      total: 0.71
-      efficiency: 0.58
+      fit: 0.64
+    Deathbringer:
+      total: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.84
+      fit: 0.42
   starter: *id001
   relic: *id002
 - source: suggested
@@ -219,17 +219,17 @@ builds:
   slot_order:
   - Toxic Blade
   - Jotunn's Revenge
-  - Death Metal
-  - Spear of Desolation
-  - Rod of Tahuti
-  - Soul Gem
+  - Tyrfing
+  - The Reaper
+  - The Crusher
+  - Heartseeker
   flex_slots:
-  - Spear of Desolation
-  - Death Metal
+  - Heartseeker
+  - The Crusher
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -237,8 +237,8 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Ability / burst skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
@@ -254,96 +254,96 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.46
-    Death Metal:
-      total: 0.53
-      efficiency: 0.62
+    Tyrfing:
+      total: 0.49
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
+    The Reaper:
+      total: 0.61
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
+    The Crusher:
+      total: 0.47
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.43
-    Spear of Desolation:
-      total: 0.53
-      efficiency: 0.6
+    Heartseeker:
+      total: 0.49
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.46
-    Rod of Tahuti:
-      total: 0.57
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.33
-    Soul Gem:
-      total: 0.75
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.91
+      fit: 0.53
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: bruiser
   slot_order:
+  - Golden Blade
   - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
-  - Death Metal
+  - Shield of the Phoenix
   - Amanita Charm
-  - Soul Gem
   flex_slots:
   - Kinetic Cuirass
-  - Death Metal
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
+    swap: Glorious Pridwen — physical protection
+    swap_item: Glorious Pridwen
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Lifesteal bruiser skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Golden Blade:
+      total: 0.47
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.43
     Toxic Blade:
-      total: 0.54
+      total: 0.57
       efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.62
+      fit: 0.67
     Berserker's Shield:
-      total: 0.53
+      total: 0.55
       efficiency: 0.72
       win: 0.5
       pick: 0.0
-      fit: 0.35
+      fit: 0.39
     Kinetic Cuirass:
-      total: 0.5
+      total: 0.52
       efficiency: 0.61
       win: 0.5
       pick: 0.0
-      fit: 0.39
-    Death Metal:
-      total: 0.48
-      efficiency: 0.62
+      fit: 0.43
+    Shield of the Phoenix:
+      total: 0.58
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
-      fit: 0.35
+      fit: 0.59
     Amanita Charm:
-      total: 0.65
+      total: 0.67
       efficiency: 0.68
       win: 0.5
       pick: 0.0
-      fit: 0.62
-    Soul Gem:
-      total: 0.67
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.76
+      fit: 0.66
   starter: *id001
   relic: *id002
 - source: suggested
@@ -351,17 +351,17 @@ builds:
   slot_order:
   - Toxic Blade
   - Jotunn's Revenge
-  - Death Metal
-  - Spear of Desolation
-  - Rod of Tahuti
-  - Soul Gem
+  - Riptalon
+  - Silverbranch Bow
+  - The Crusher
+  - Heartseeker
   flex_slots:
-  - Spear of Desolation
-  - Death Metal
+  - Silverbranch Bow
+  - The Crusher
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Screeching Gargoyle — magical protection
     swap_item: Screeching Gargoyle
@@ -369,65 +369,65 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Full-penetration anti-tank skew (efficiency + fit). Joust — math + mode
     profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.58
+      total: 0.61
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.71
+      fit: 0.79
     Jotunn's Revenge:
-      total: 0.55
+      total: 0.59
       efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.45
-    Death Metal:
+      fit: 0.52
+    Riptalon:
+      total: 0.67
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.89
+    Silverbranch Bow:
+      total: 0.53
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
+    The Crusher:
       total: 0.52
-      efficiency: 0.62
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
-      fit: 0.42
-    Spear of Desolation:
+      fit: 0.54
+    Heartseeker:
       total: 0.54
-      efficiency: 0.6
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.47
-    Rod of Tahuti:
-      total: 0.61
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.4
-    Soul Gem:
-      total: 0.75
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.92
+      fit: 0.64
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: attack-speed
   slot_order:
   - Toxic Blade
+  - Jotunn's Revenge
   - Tyrfing
-  - Death Metal
+  - The Reaper
   - Riptalon
-  - Rod of Tahuti
-  - Soul Gem
+  - Silverbranch Bow
   flex_slots:
-  - Rod of Tahuti
-  - Death Metal
+  - Silverbranch Bow
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -435,65 +435,65 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Basic-attack DPS skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.56
+      total: 0.59
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.68
+      fit: 0.75
+    Jotunn's Revenge:
+      total: 0.5
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.35
     Tyrfing:
-      total: 0.54
+      total: 0.57
       efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.54
-    Death Metal:
-      total: 0.51
-      efficiency: 0.62
+      fit: 0.6
+    The Reaper:
+      total: 0.58
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
-      fit: 0.41
+      fit: 0.59
     Riptalon:
-      total: 0.61
+      total: 0.65
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.77
-    Rod of Tahuti:
-      total: 0.54
-      efficiency: 0.82
+      fit: 0.85
+    Silverbranch Bow:
+      total: 0.51
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
-      fit: 0.25
-    Soul Gem:
-      total: 0.68
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.77
+      fit: 0.52
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: cooldown
   slot_order:
   - Toxic Blade
+  - Chandra's Grace
   - Jotunn's Revenge
+  - Tyrfing
   - Hydra's Lament
-  - Death Metal
-  - Spear of Desolation
-  - Soul Gem
+  - Pendulum Blade
   flex_slots:
-  - Hydra's Lament
-  - Death Metal
+  - Tyrfing
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
@@ -501,8 +501,8 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
@@ -512,36 +512,36 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.58
+    Chandra's Grace:
+      total: 0.49
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.53
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.49
+    Tyrfing:
+      total: 0.47
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.41
     Hydra's Lament:
       total: 0.51
       efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.46
-    Death Metal:
-      total: 0.48
-      efficiency: 0.62
-      win: 0.5
-      pick: 0.0
-      fit: 0.35
-    Spear of Desolation:
-      total: 0.55
-      efficiency: 0.6
+    Pendulum Blade:
+      total: 0.46
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.49
-    Soul Gem:
-      total: 0.76
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.94
   starter: *id001
   relic: *id002
 - source: suggested
@@ -680,18 +680,18 @@ builds:
   archetype: model
   slot_order:
   - Toxic Blade
-  - Death Metal
-  - Bragi's Harp
+  - Jotunn's Revenge
+  - Tyrfing
+  - The Reaper
   - Riptalon
-  - Rod of Tahuti
-  - Soul Gem
+  - Demon Blade
   flex_slots:
-  - Toxic Blade
-  - Bragi's Harp
+  - Jotunn's Revenge
+  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -699,47 +699,47 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
+      total: 0.57
       efficiency: 0.44
       win: 0.5
       pick: 0.0
-      fit: 0.63
-    Death Metal:
+      fit: 0.7
+    Jotunn's Revenge:
+      total: 0.54
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Tyrfing:
       total: 0.55
-      efficiency: 0.62
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.49
-    Bragi's Harp:
-      total: 0.53
-      efficiency: 0.47
+      fit: 0.56
+    The Reaper:
+      total: 0.62
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
-      fit: 0.59
+      fit: 0.67
     Riptalon:
-      total: 0.59
+      total: 0.63
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.74
-    Rod of Tahuti:
-      total: 0.56
-      efficiency: 0.82
+      fit: 0.82
+    Demon Blade:
+      total: 0.51
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
-      fit: 0.3
-    Soul Gem:
-      total: 0.71
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.84
+      fit: 0.63
   starter: *id001
   relic: *id002
 ---

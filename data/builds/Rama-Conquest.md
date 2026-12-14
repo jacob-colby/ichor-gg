@@ -193,7 +193,7 @@ builds:
     Crusher, Golden Blade, Hydra''s Lament, Heartseeker, Rage, Titan''s Bane, Toxic
     Blade, Qin''s Blade, Arondight, Avatar''s Parashu, Pendulum Blade, Bloodforge,
     Barbed Carver, Runeforged Hammer, Berserker''s Shield, Musashi''s Dual Swords,
-    Avenging Blade, Shield Splitter, Transcendence.'
+    Avenging Blade, Sun Beam Bow.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.55
@@ -278,8 +278,7 @@ builds:
     Revenge, Hydra''s Lament, The Reaper, Heartseeker, Tekko-Kagi, The Crusher, Lernaean
     Bow, Titan''s Bane, Arondight, Rage, Golden Blade, Riptalon, Pendulum Blade, Toxic
     Blade, Avatar''s Parashu, Qin''s Blade, Genji''s Guard, Runeforged Hammer, Bloodforge,
-    Transcendence, Barbed Carver, Damaru, Avenging Blade, Shield Splitter, Eye of
-    the Storm.'
+    Transcendence, Barbed Carver, Avenging Blade, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.56
@@ -353,7 +352,7 @@ builds:
     The Crusher, Hydra''s Lament, Heartseeker, Golden Blade, Titan''s Bane, Toxic
     Blade, Qin''s Blade, Arondight, Avatar''s Parashu, Pendulum Blade, Bloodforge,
     Musashi''s Dual Swords, Barbed Carver, Berserker''s Shield, Runeforged Hammer,
-    Avenging Blade, Shield Splitter, Transcendence.'
+    Avenging Blade, Sun Beam Bow.'
   slot_scores:
     Rage:
       total: 0.51
@@ -427,8 +426,8 @@ builds:
     god: Jotunn''s Revenge, The Reaper, Hydra''s Lament, Tekko-Kagi, The Crusher,
     Heartseeker, Riptalon, Titan''s Bane, Lernaean Bow, Arondight, Toxic Blade, Pendulum
     Blade, Rage, Golden Blade, Avatar''s Parashu, Qin''s Blade, Damaru, Genji''s Guard,
-    Runeforged Hammer, Bloodforge, Barbed Carver, Berserker''s Shield, Avenging Blade,
-    Transcendence.'
+    Runeforged Hammer, Bloodforge, Barbed Carver, Avenging Blade, Musashi''s Dual
+    Swords.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.56
@@ -499,11 +498,11 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, The Reaper, Shield of the Phoenix,
-    Kinetic Cuirass, Phoenix Feather, Genji''s Guard, Jotunn''s Revenge, Riptalon,
-    Yogi''s Necklace, Golden Blade, Shield Splitter, Freya''s Tears, Runeforged Hammer,
-    Oni Hunter''s Garb, Breastplate of Valor, Chandra''s Grace, Draconic Scale, Toxic
-    Blade, Bloodforge, Pharaoh''s Curse, Shogun''s Ofuda, Erosion, Tekko-Kagi, Midgardian
-    Mail, Eye of Providence, Hydra''s Lament, Leviathan''s Hide, Regrowth Striders.'
+    Kinetic Cuirass, Phoenix Feather, Jotunn''s Revenge, Riptalon, Yogi''s Necklace,
+    Golden Blade, Shield Splitter, Runeforged Hammer, Chandra''s Grace, Draconic Scale,
+    Toxic Blade, Bloodforge, Pharaoh''s Curse, Shogun''s Ofuda, Erosion, Tekko-Kagi,
+    Regrowth Striders, Lernaean Bow, Heartseeker, Umbral Link, Glorious Pridwen, Spirit
+    Robe.'
   slot_scores:
     Genji's Guard:
       total: 0.53
@@ -572,8 +571,8 @@ builds:
     for this god: Jotunn''s Revenge, The Reaper, Tekko-Kagi, The Crusher, Riptalon,
     Heartseeker, Titan''s Bane, Toxic Blade, Lernaean Bow, Hydra''s Lament, Avatar''s
     Parashu, Avenging Blade, Rage, Golden Blade, Pendulum Blade, Qin''s Blade, Arondight,
-    Oath-Sworn Spear, Bloodforge, Runeforged Hammer, Berserker''s Shield, Barbed Carver,
-    Transcendence.'
+    Oath-Sworn Spear, Bloodforge, Runeforged Hammer, Barbed Carver, Musashi''s Dual
+    Swords, Screeching Gargoyle.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.57
@@ -645,7 +644,8 @@ builds:
     this god: Jotunn''s Revenge, The Reaper, Riptalon, Tekko-Kagi, Golden Blade, Lernaean
     Bow, Toxic Blade, The Crusher, Hydra''s Lament, Qin''s Blade, Heartseeker, Rage,
     Titan''s Bane, Arondight, Avatar''s Parashu, Berserker''s Shield, Bloodforge,
-    Pendulum Blade, Runeforged Hammer, Sun Beam Bow, Barbed Carver, Damaru, Transcendence.'
+    Pendulum Blade, Runeforged Hammer, Sun Beam Bow, Barbed Carver, Musashi''s Dual
+    Swords, Hastened Fatalis.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.54
@@ -719,7 +719,7 @@ builds:
     The Reaper, Arondight, Tekko-Kagi, The Crusher, Riptalon, Lernaean Bow, Pendulum
     Blade, Damaru, Genji''s Guard, Heartseeker, Rage, Titan''s Bane, Golden Blade,
     Toxic Blade, Qin''s Blade, Breastplate of Valor, Chandra''s Grace, Avatar''s Parashu,
-    Berserker''s Shield, Runeforged Hammer, Bloodforge, Transcendence.'
+    Barbed Carver, Screeching Gargoyle, Gladiator''s Shield.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.57
@@ -766,22 +766,22 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
+  - Lernaean Bow
   - Jotunn's Revenge
   - Tyrfing
-  - The Reaper
   - Tekko-Kagi
   - Riptalon
-  - Silverbranch Bow
+  - Demon Blade
   flex_slots:
-  - Riptalon
-  - Silverbranch Bow
+  - Jotunn's Revenge
+  - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -789,12 +789,18 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Jotunn''s Revenge, The Reaper, Tekko-Kagi, Riptalon,
-    Lernaean Bow, The Crusher, Golden Blade, Hydra''s Lament, Heartseeker, Rage, Titan''s
-    Bane, Toxic Blade, Qin''s Blade, Arondight, Avatar''s Parashu, Pendulum Blade,
-    Bloodforge, Transcendence, Barbed Carver, Runeforged Hammer, Berserker''s Shield,
-    Musashi''s Dual Swords, Avenging Blade, Shield Splitter.'
+    Underrated for this god: Tekko-Kagi, Riptalon, Jotunn''s Revenge, Lernaean Bow,
+    The Reaper, Golden Blade, Heartseeker, Toxic Blade, Qin''s Blade, The Crusher,
+    Rage, Titan''s Bane, Hydra''s Lament, Musashi''s Dual Swords, Pendulum Blade,
+    Avatar''s Parashu, Barbed Carver, Arondight, Bloodforge, Sun Beam Bow, Runeforged
+    Hammer, Berserker''s Shield, Avenging Blade.'
   slot_scores:
+    Lernaean Bow:
+      total: 0.51
+      efficiency: 0.48
+      win: 0.59
+      pick: 0.0
+      fit: 0.54
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
@@ -807,12 +813,6 @@ builds:
       win: 0.58
       pick: 0.2
       fit: 0.65
-    The Reaper:
-      total: 0.53
-      efficiency: 0.57
-      win: 0.59
-      pick: 0.0
-      fit: 0.44
     Tekko-Kagi:
       total: 0.53
       efficiency: 0.49
@@ -825,15 +825,15 @@ builds:
       win: 0.59
       pick: 0.0
       fit: 0.62
-    Silverbranch Bow:
-      total: 0.54
-      efficiency: 0.49
+    Demon Blade:
+      total: 0.53
+      efficiency: 0.39
       win: 0.61
-      pick: 0.32
-      fit: 0.52
+      pick: 0.22
+      fit: 0.7
   community_ordered:
   - Tyrfing
-  - Silverbranch Bow
+  - Demon Blade
   starter: *id001
   relic: *id002
 community_aspects:

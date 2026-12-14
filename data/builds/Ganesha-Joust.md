@@ -379,7 +379,7 @@ builds:
       efficiency: 0.47
       win: 0.5
       pick: 0.0
-      fit: 0.62
+      fit: 0.63
     Berserker's Shield:
       total: 0.52
       efficiency: 0.72

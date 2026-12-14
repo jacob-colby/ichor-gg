@@ -759,3 +759,13 @@ def test_require_any_item_seeds_the_best_ranked_one_and_counts_toward_the_stat()
     assert "conv_a" not in core                                # exactly one
     assert core[1:3] == ["mana1", "mana2"]                     # 2 more, not 3: it counts
     assert core[3:] == ["p0", "p1", "p2"]
+
+
+def test_quality_signals_takes_the_share_quality_was_computed_at():
+    """`share` replaces the ratio of the signals, so the conversion and
+    overflow adjustments enter at the same scale as `quality` itself once
+    `quality_efficiency_share` is set (2026-12-14)."""
+    c = assemble.quality_signals({"efficiency": 0.35, "win": 0.45, "pick": 0.05, "fit": 0.15}, 0.5)
+    assert c["efficiency"] == pytest.approx(0.5)
+    assert c["fit"] == pytest.approx(0.5)
+    assert c["win"] == c["pick"] == 0.0

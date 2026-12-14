@@ -222,12 +222,11 @@ builds:
     this god: Berserker''s Shield, Amanita Charm, Rod of Tahuti, Kinetic Cuirass,
     Genji''s Guard, Shield Splitter, Jotunn''s Revenge, Gluttonous Grimoire, Breastplate
     of Valor, Soul Gem, Tyrfing, Shield of the Phoenix, Draconic Scale, Runeforged
-    Hammer, Golden Blade, Oni Hunter''s Garb, Erosion, Hydra''s Lament, Eye of Providence,
-    The Reaper, Nimble Ring, Hide of the Nemean Lion, Midgardian Mail, Pharaoh''s
-    Curse, Shogun''s Ofuda, Spear of Desolation, Screeching Gargoyle, Bragi''s Harp,
-    Leviathan''s Hide, Stone of Binding, Phoenix Feather, Helm of Radiance, Blood-Bound
-    Book, Mantle Of Discord, Magi''s Cloak, Helm of Darkness, Lernaean Bow, Dominance,
-    Death Metal.'
+    Hammer, Golden Blade, Oni Hunter''s Garb, Erosion, Hydra''s Lament, The Reaper,
+    Nimble Ring, Midgardian Mail, Pharaoh''s Curse, Shogun''s Ofuda, Screeching Gargoyle,
+    Bragi''s Harp, Stone of Binding, Helm of Darkness, Lernaean Bow, Dominance, Avenging
+    Blade, Tekko-Kagi, Wyrmskin Hide, Void Stone, Gladiator''s Shield, Void Shield,
+    Heartseeker, Sanguine Lash, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
       total: 0.51
@@ -305,14 +304,13 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, Soul Gem, Shield of the Phoenix,
-    Rod of Tahuti, Kinetic Cuirass, The Reaper, Genji''s Guard, Phoenix Feather, Blood-Bound
-    Book, Jotunn''s Revenge, Gluttonous Grimoire, Shield Splitter, Yogi''s Necklace,
-    Ethereal Staff, Golden Blade, Runeforged Hammer, Tyrfing, Breastplate of Valor,
-    Chandra''s Grace, Oni Hunter''s Garb, Draconic Scale, Riptalon, Bancroft''s Talon,
-    Hydra''s Lament, Bloodforge, Erosion, Nimble Ring, Eye of Providence, Hide of
-    the Nemean Lion, Regrowth Striders, Pharaoh''s Curse, Midgardian Mail, Shogun''s
-    Ofuda, Spear of Desolation, Bragi''s Harp, Leviathan''s Hide, Avenging Blade,
-    Lernaean Bow.'
+    Kinetic Cuirass, The Reaper, Genji''s Guard, Phoenix Feather, Blood-Bound Book,
+    Jotunn''s Revenge, Gluttonous Grimoire, Shield Splitter, Yogi''s Necklace, Ethereal
+    Staff, Golden Blade, Runeforged Hammer, Tyrfing, Chandra''s Grace, Draconic Scale,
+    Riptalon, Bancroft''s Talon, Hydra''s Lament, Bloodforge, Erosion, Regrowth Striders,
+    Pharaoh''s Curse, Shogun''s Ofuda, Bragi''s Harp, Avenging Blade, Lernaean Bow,
+    Dominance, Glorious Pridwen, Sphere of Negation, Wyrmskin Hide, Umbral Link, Gladiator''s
+    Shield, Lifebinder, Spirit Robe.'
   slot_scores:
     Genji's Guard:
       total: 0.51
@@ -381,11 +379,11 @@ builds:
     for this god: Rod of Tahuti, Berserker''s Shield, Jotunn''s Revenge, Amanita Charm,
     Gluttonous Grimoire, Kinetic Cuirass, Soul Gem, Genji''s Guard, Screeching Gargoyle,
     Stone of Binding, The Reaper, Spear of Desolation, Avenging Blade, Shield Splitter,
-    Void Stone, Void Shield, Breastplate of Valor, The Crusher, Tekko-Kagi, Tyrfing,
-    Heartseeker, Shield of the Phoenix, Obsidian Shard, Runeforged Hammer, Oni Hunter''s
-    Garb, Draconic Scale, Titan''s Bane, Toxic Blade, Hydra''s Lament, Spear of the
-    Magus, Golden Blade, Erosion, Nimble Ring, Eye of Providence, Dreamer''s Idol,
-    Midgardian Mail, Blood-Bound Book, Helm of Radiance.'
+    Void Stone, Void Shield, The Crusher, Tekko-Kagi, Tyrfing, Heartseeker, Shield
+    of the Phoenix, Obsidian Shard, Runeforged Hammer, Draconic Scale, Titan''s Bane,
+    Toxic Blade, Hydra''s Lament, Spear of the Magus, Golden Blade, Erosion, Riptalon,
+    Pharaoh''s Curse, Bragi''s Harp, Shogun''s Ofuda, Avatar''s Parashu, Pendulum
+    Blade, Oath-Sworn Spear, The Executioner.'
   slot_scores:
     Screeching Gargoyle:
       total: 0.5
@@ -455,10 +453,10 @@ builds:
     Genji''s Guard, Tyrfing, Jotunn''s Revenge, Golden Blade, Shield Splitter, Gluttonous
     Grimoire, Breastplate of Valor, Soul Gem, Shield of the Phoenix, Nimble Ring,
     Oni Hunter''s Garb, Draconic Scale, Runeforged Hammer, Pharaoh''s Curse, Shogun''s
-    Ofuda, Erosion, Hydra''s Lament, Eye of Providence, Hide of the Nemean Lion, Toxic
-    Blade, Spear of Desolation, Midgardian Mail, Bragi''s Harp, The Reaper, Blood-Bound
-    Book, Screeching Gargoyle, Helm of Radiance, Leviathan''s Hide, Lernaean Bow,
-    Dominance, Phoenix Feather, Stone of Binding, Mantle Of Discord, Magi''s Cloak.'
+    Ofuda, Erosion, Hydra''s Lament, Toxic Blade, Midgardian Mail, Bragi''s Harp,
+    Screeching Gargoyle, Lernaean Bow, Dominance, Stone of Binding, Tekko-Kagi, Helm
+    of Darkness, Riptalon, Qin''s Blade, Void Stone, Void Shield, Gladiator''s Shield,
+    Heartseeker, Wyrmskin Hide, Sanguine Lash.'
   slot_scores:
     Golden Blade:
       total: 0.49
@@ -529,10 +527,10 @@ builds:
     of Valor, Shield of the Phoenix, Spear of Desolation, Gluttonous Grimoire, Hydra''s
     Lament, Screeching Gargoyle, Shield Splitter, Chronos'' Pendant, Oni Hunter''s
     Garb, Draconic Scale, Gladiator''s Shield, Nimble Ring, Tyrfing, Runeforged Hammer,
-    Blood-Bound Book, Arondight, Erosion, Helm of Radiance, Eye of Providence, Midgardian
-    Mail, Golden Blade, Heartwood Charm, Gem of Focus, Ancient Signet, Helm of Darkness,
-    Leviathan''s Hide, The Reaper, Chandra''s Grace, Phoenix Feather, Pharaoh''s Curse,
-    Stone of Binding.'
+    Arondight, Erosion, Golden Blade, Heartwood Charm, Gem of Focus, Helm of Darkness,
+    Chandra''s Grace, Pharaoh''s Curse, Stone of Binding, Shogun''s Ofuda, Bragi''s
+    Harp, Regrowth Striders, Void Stone, Void Shield, Glorious Pridwen, Totem of Death,
+    Pendulum Blade.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -602,11 +600,10 @@ builds:
     Charm, Jotunn''s Revenge, Kinetic Cuirass, Genji''s Guard, Shield Splitter, Gluttonous
     Grimoire, Soul Gem, The Reaper, Runeforged Hammer, Breastplate of Valor, Tyrfing,
     Hydra''s Lament, Shield of the Phoenix, Spear of Desolation, Draconic Scale, Oni
-    Hunter''s Garb, The Crusher, Golden Blade, Heartseeker, Erosion, Eye of Providence,
-    Tekko-Kagi, Hide of the Nemean Lion, Titan''s Bane, Midgardian Mail, Death Metal,
-    Screeching Gargoyle, Blood-Bound Book, Avenging Blade, Bragi''s Harp, Leviathan''s
-    Hide, Helm of Radiance, Phoenix Feather, Stone of Binding, Nimble Ring, Obsidian
-    Shard, Arondight.'
+    Hunter''s Garb, The Crusher, Golden Blade, Heartseeker, Erosion, Tekko-Kagi, Titan''s
+    Bane, Screeching Gargoyle, Avenging Blade, Bragi''s Harp, Stone of Binding, Lernaean
+    Bow, Dominance, Wyrmskin Hide, Helm of Darkness, Pharaoh''s Curse, Shogun''s Ofuda,
+    Toxic Blade, Sanguine Lash, Void Stone, Gladiator''s Shield, Pendulum Blade.'
   slot_scores:
     Genji's Guard:
       total: 0.51
@@ -674,13 +671,13 @@ builds:
   rationale: 'Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit + win/pick). Underrated for this god: Rod of Tahuti, Berserker''s Shield,
     Amanita Charm, Gluttonous Grimoire, Kinetic Cuirass, Soul Gem, Jotunn''s Revenge,
-    Genji''s Guard, Spear of Desolation, Shield Splitter, Breastplate of Valor, The
-    Reaper, Nimble Ring, Tyrfing, Blood-Bound Book, Runeforged Hammer, Shield of the
-    Phoenix, Helm of Radiance, Bragi''s Harp, Obsidian Shard, Oni Hunter''s Garb,
-    Death Metal, Hydra''s Lament, Draconic Scale, Golden Blade, Ancient Signet, Helm
-    of Darkness, Spear of the Magus, The Crusher, Erosion, Polynomicon, Tekko-Kagi,
-    Eye of Providence, Chronos'' Pendant, Heartseeker, Midgardian Mail, Dreamer''s
-    Idol, Screeching Gargoyle, Jade Scepter.'
+    Genji''s Guard, Spear of Desolation, Shield Splitter, The Reaper, Nimble Ring,
+    Tyrfing, Blood-Bound Book, Runeforged Hammer, Shield of the Phoenix, Helm of Radiance,
+    Bragi''s Harp, Obsidian Shard, Death Metal, Hydra''s Lament, Draconic Scale, Golden
+    Blade, Helm of Darkness, Spear of the Magus, The Crusher, Erosion, Tekko-Kagi,
+    Heartseeker, Stone of Binding, Pharaoh''s Curse, Shogun''s Ofuda, Titan''s Bane,
+    Lernaean Bow, Dominance, Ethereal Staff, Triton''s Conch, Toxic Blade, Sanguine
+    Lash.'
   slot_scores:
     Genji's Guard:
       total: 0.51
@@ -723,57 +720,50 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Genji's Guard
+  - Golden Blade
   - Berserker's Shield
-  - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
+  - Freya's Tears
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
-  - Jotunn's Revenge
+  - Freya's Tears
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Freya's Tears — magical protection
-    swap_item: Freya's Tears
+    swap: Draconic Scale — magical protection
+    swap_item: Draconic Scale
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Erosion — physical protection
+    swap_item: Erosion
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Berserker''s Shield, Amanita Charm, Rod of Tahuti, Kinetic
-    Cuirass, Genji''s Guard, Shield Splitter, Jotunn''s Revenge, Gluttonous Grimoire,
-    Breastplate of Valor, Soul Gem, Tyrfing, Shield of the Phoenix, Draconic Scale,
-    Runeforged Hammer, Golden Blade, Oni Hunter''s Garb, Erosion, Hydra''s Lament,
-    Eye of Providence, The Reaper, Nimble Ring, Midgardian Mail, Pharaoh''s Curse,
-    Shogun''s Ofuda, Spear of Desolation, Screeching Gargoyle, Bragi''s Harp, Leviathan''s
-    Hide, Stone of Binding, Phoenix Feather, Helm of Radiance, Blood-Bound Book, Hide
-    of the Nemean Lion, Mantle Of Discord, Magi''s Cloak, Helm of Darkness, Lernaean
-    Bow, Dominance, Death Metal.'
+    Underrated for this god: Berserker''s Shield, Kinetic Cuirass, Amanita Charm,
+    Shield Splitter, Golden Blade, Tyrfing, Draconic Scale, Gluttonous Grimoire, Erosion,
+    Genji''s Guard, Runeforged Hammer, Jotunn''s Revenge, Shield of the Phoenix, Bragi''s
+    Harp, Pharaoh''s Curse, Soul Gem, Shogun''s Ofuda, Stone of Binding, Sanguine
+    Lash, Hydra''s Lament, Gladiator''s Shield, Lernaean Bow, Rod of Tahuti, Dominance,
+    Wyrmskin Hide, Oni Hunter''s Garb, Breastplate of Valor, Avenging Blade, Screeching
+    Gargoyle, Helm of Darkness, The Reaper, Heartseeker, Void Stone, Tekko-Kagi, Nimble
+    Ring, Void Shield, Midgardian Mail, Hussar''s Wings.'
   slot_scores:
-    Genji's Guard:
-      total: 0.51
-      efficiency: 0.71
+    Golden Blade:
+      total: 0.48
+      efficiency: 0.51
       win: 0.51
       pick: 0.0
-      fit: 0.24
+      fit: 0.48
     Berserker's Shield:
       total: 0.55
       efficiency: 0.72
       win: 0.51
       pick: 0.0
       fit: 0.44
-    Jotunn's Revenge:
-      total: 0.5
-      efficiency: 0.65
-      win: 0.51
-      pick: 0.0
-      fit: 0.28
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
@@ -786,12 +776,20 @@ builds:
       win: 0.51
       pick: 0.0
       fit: 0.48
+    Freya's Tears:
+      total: 0.48
+      efficiency: 0.6
+      win: 0.45
+      pick: 0.2
+      fit: 0.4
     Amanita Charm:
       total: 0.53
       efficiency: 0.68
       win: 0.51
       pick: 0.0
       fit: 0.44
+  community_ordered:
+  - Freya's Tears
   starter: *id001
   relic: *id002
 community_aspects:
