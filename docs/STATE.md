@@ -2553,6 +2553,86 @@ shipped **off**. Numbers are in the named module.
     above run over `data/Gods`. The cost row patches
     `ability_damage_components` in memory to sum every damage-labelled line.
 
+35. **Even value and fit for the model build, and the basic attack in the
+    Intelligence gate (2026-12-14)** — SHIPS ON, both halves, in one PR because
+    they were found and measured together. Not a null: it is recorded here
+    because it moves the leakage-free measure DOWN on purpose, and the next
+    session should not read that as a reason to revert it.
+
+    **The defect.** The `model` build ranks by `quality`, and Conquest's
+    `quality` weighed efficiency at 0.70 (0.35 / 0.15 renormalised; Joust and
+    Arena were already 0.50). Efficiency is god-agnostic, so a handful of
+    items at the top of it reached a third to a half of all model cores:
+    Jotunn's Revenge 51 of 97, Kinetic Cuirass 42, Amanita Charm 41, Genji's
+    Guard 39, Rod of Tahuti 34. Nineteen gods, 16 of them Solo, held at least
+    four of one five-item tank template, and 7 of the 19 were community
+    better in `side_by_side`. Separately, `kit.scaling_profile` drops the
+    Basic Attack slot, so the hybrid gate read hunters off ability scaling
+    alone (Hou Yi 51% Intelligence, Medusa 48%, Cupid 43%) and filled one or
+    two of their slots with Rod of Tahuti, Bragi's Harp, Soul Gem or Death
+    Metal.
+
+    **The change.** `quality_efficiency_share: 0.50` (read by
+    `scoring.quality_efficiency_share`, and passed to `assemble.quality_signals`
+    so the conversion and overflow adjustments stay on `quality`'s scale), and
+    `hybrid_scaling.count_basic_attacks: true`, which reads a physical god's
+    off-type share per second off `damage_value.power_shares_per_second`.
+    Per second no physical god reaches 0.30 (Neith 0.25 is highest), so the
+    gate is shut for all 15 it used to open. The magical direction is not
+    touched: the same count raises a mage's Strength share, and admitting
+    Strength items for most mages is its own change.
+
+    **Measured on fingerprint `593fc339d632`** (control 5.8% / 39.3% /
+    36.4% before; after, with the weights change in the hash, `4da7475363f0`
+    reads 6.0% / 39.8% / 37.4% on the same data):
+
+        side_by_side, Conquest, 97 gods     before   after
+        Ichor better                            15      25
+        community better                        21      12
+        trade-off                               23      15
+        level                                   17      16
+        early-game build                         3       2
+        not enough simulated                    11      20
+        aspect not simulated                     7       7
+
+    Blend alone, in a scratch run: Ichor better 21, community better 14.
+    The gate alone moved no total; on top of the blend it moved Cernunnos,
+    Cupid, Hou Yi and Izanami to Ichor better and Medusa to level, and no
+    other verdict among the 15. Got worse: Anhur (Ichor better to level),
+    Bastet (Ichor better to trade-off), Ullr (trade-off to community better),
+    Rama (trade-off to level). Held out: `model_audit heldout` win-weighted
+    +0.0482, Spearman +0.0050, PASS; tuning +0.0289 / -0.0100.
+
+    **What it costs, stated so it is not rediscovered.** (1) The leakage-free
+    sweep with the gate change in reads 37.3% at eff 0.50 against 39.8% at
+    0.70, bootstrap CIs overlapping. That measure counts a build that matches
+    the community as better; the combat comparison, which has never seen one,
+    is what decided this. (2) Neith, Danzaburou and Mordred lose every
+    Intelligence item although the community builds 5, 4 and 3 of their six
+    slots from it; their verdicts did not move (trade-off, Ichor better,
+    Ichor better). No reading of the kit keeps Neith open and shuts Hou Yi:
+    one swing per rotation leaves Hou Yi (0.41) and Medusa (0.43) above the
+    floor, and per second Neith sits 0.03 above Hou Yi. A constant between
+    them would be chosen from the community's builds (§1).
+
+    **Why nine more verdicts are withheld, and why it is not fixed here.**
+    Sixteen of the twenty withheld gods wait on one item the new Solo and
+    Support cores buy, Erosion ("-30% Shields applied to enemy Gods"). The
+    clock has no enemy shield, so its passive cannot fire, and
+    `passive_sim`'s rule refuses to call that zero: the effect is damage and
+    survival inside the duel, and §4.20's stated-zero test (`OUT_OF_SCOPE`)
+    leaves it out by name. Re-running the simulation changes nothing (it is
+    deterministic). Unwithheld, the ten newly withheld gods read Ichor
+    better 8, trade-off 2. **REVISIT IF** the clock gains an enemy with shield
+    sources, which is what simulating Erosion honestly needs.
+
+    **One power drop recorded, not fixed.** Chaac's new `model` six reads
+    3651 sustained_squishy at five items and 3466 at six (Amanita Charm
+    last, after Draconic Scale): the ability channel loses one cast's worth,
+    1591 to 1351, with the same kill and assist. Amanita added to the other
+    four or five alone does not reproduce it, so it is the clock's cast
+    timing on this exact six. It is in `KNOWN_POWER_DROPS` with that reason.
+
 Reading 1–5 through §1: each made `efficiency` more informative but less like
 the community's data, which the gate punishes by construction. That is a
 hypothesis, not a proof — but re-running them against the *old* metric will
@@ -3913,8 +3993,8 @@ default-ON one (`price_crit_multipliers`, `price_conversions`,
 **Use `npm run build`, not `tsc --noEmit`** — the latter misses errors that the
 project reference build catches.
 
-Tests: `cd pipeline && python -m pytest smite/tests -q` (1709) ·
-`cd viewer && npm test -- --run` (1123).
+Tests: `cd pipeline && python -m pytest smite/tests -q` (1767) ·
+`cd viewer && npm test -- --run` (1127).
 
 **A new patch's community window lands by itself** (Jacob, 2026-11-08; done
 2026-11-09). No test pins a value the live window moves, daily (2026-11-07) or
@@ -4052,7 +4132,7 @@ signal, and `stats_refresh` logs a `[patch sources]` cross-check against
 | Gods at 0% coverage | **Live in [CURRENT.md](CURRENT.md).** Dated readings, newest first. 3 — Cernunnos, Cupid, Mercury. (2026-11-08, the #124 refresh alone, which touched only `data/` and `viewer/public/`; recorded, not investigated.) Cernunnos is on it for the third reading running, 6 pairs and none matching. Cupid and Mercury are back, at 5 pairs each, after reading 20% on 2026-11-06 — the same two that were on it on 2026-11-03. Ah Puch, Athena, Atlas, Gilgamesh and Mordred now read 60%, 20%, 40%, 33% and 33%. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 6 — Ah Puch, Athena, Atlas, Cernunnos, Gilgamesh, Mordred (2026-11-06, the #117 refresh to the OB47 window alone, which changed no code, weights or tags; recorded, not investigated.) Each of the six has 5 or 6 community pairs and matches none, so one item either way moves a god on or off this row. Cernunnos is the only one carried over: Cupid, Guan Yu and Mercury now read 20%, 60% and 20%, on 5 pairs each. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 4 — Cernunnos, Cupid, Guan Yu, Mercury (2026-11-03, OB47; not investigated in that pass). On the 25 Aug – 7 Sep window it was 1, Mercury: The community window rebuilding (see Community sample) took Khepri off it, to 20% coverage; Mercury is the one god that crossed into it fresh, at 0.0% coverage and 0.0% win-weighted (`n=5` pairs, none matching). That is the third consecutive refresh window in which the single occupant of this row has been a different god — Ares/Yemoja, then Khepri, now Mercury — which is the strongest available sign that this row tracks the DATA and not the model. CHECKED THAT THIS IS REAL: all 90 gods are still in `validate.compute`'s per-god denominator, so nobody left by dropping out of the measure, which is the failure mode this row would otherwise hide |
 | Expert claims | 4 recorded · 3 resolved · 1 open (1 open by decision) |
 | Item effect-tag coverage | 132 of 140 buildable tagged · 8 reviewed, no tag warranted · 0 unreviewed |
-| Tests | 1709 pipeline · 1123 viewer |
+| Tests | 1767 pipeline · 1127 viewer |
 
 A row that opens **Live in [CURRENT.md](CURRENT.md).** is DAILY: its live figure
 is generated into [`docs/CURRENT.md`](CURRENT.md) by `python -m smite.doc_figures

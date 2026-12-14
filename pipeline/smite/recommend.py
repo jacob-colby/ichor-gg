@@ -289,9 +289,13 @@ def _build_entry_set(god, items, god_build, weights, tags_map, mode, eff_scores,
             # `quality`'s own scale, not the blended total's: in Conquest
             # efficiency is 0.35 of `total` but 0.70 of `quality`.
             **assemble.conversion_args(weights, eff_scores, gold_values,
-                                       signals=assemble.quality_signals(core_profile["signals"])),
+                                       signals=assemble.quality_signals(
+                                           core_profile["signals"],
+                                           scoring.quality_efficiency_share(weights))),
             **assemble.overflow_args(weights, eff_scores, gold_values,
-                                     signals=assemble.quality_signals(core_profile["signals"])))
+                                     signals=assemble.quality_signals(
+                                           core_profile["signals"],
+                                           scoring.quality_efficiency_share(weights))))
         entries.append(_entry("model", model_core, model_rows, items_by_name,
                               tags_map, weights, core_profile, flex_count,
                               starter, aspect_name, positions=positions, relic=relic))

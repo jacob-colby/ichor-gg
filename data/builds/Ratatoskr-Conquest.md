@@ -228,7 +228,8 @@ builds:
     this god: The Reaper, Pendulum Blade, Hydra''s Lament, Tyrfing, Tekko-Kagi, Arondight,
     Transcendence, Runeforged Hammer, Dominance, Avenging Blade, Shield Splitter,
     Eye of the Storm, Golden Blade, Rage, Lernaean Bow, Bloodforge, Barbed Carver,
-    Silverbranch Bow, Toxic Blade, Oath-Sworn Spear, Devourer''s Gauntlet, Deathbringer.'
+    Silverbranch Bow, Toxic Blade, Oath-Sworn Spear, Devourer''s Gauntlet, Sanguine
+    Lash.'
   slot_scores:
     Ashwhorl Acorn:
       total: 0.58
@@ -315,7 +316,7 @@ builds:
     Lament, The Reaper, Arondight, Tyrfing, Pendulum Blade, Transcendence, Dominance,
     Genji''s Guard, Tekko-Kagi, Runeforged Hammer, Avenging Blade, Shield Splitter,
     Eye of the Storm, Damaru, Breastplate of Valor, Rage, Chandra''s Grace, Lernaean
-    Bow, Golden Blade, Bloodforge, Barbed Carver, Yogi''s Necklace.'
+    Bow, Golden Blade, Bloodforge, Barbed Carver, Oath-Sworn Spear.'
   slot_scores:
     Ashwhorl Acorn:
       total: 0.55
@@ -390,7 +391,7 @@ builds:
     god: Hydra''s Lament, Pendulum Blade, The Reaper, Arondight, Tyrfing, Tekko-Kagi,
     Genji''s Guard, Damaru, Transcendence, Runeforged Hammer, Dominance, Silverbranch
     Bow, Avenging Blade, Shield Splitter, Eye of the Storm, Breastplate of Valor,
-    Toxic Blade, Chandra''s Grace, Rage, Lernaean Bow, Golden Blade, Bloodforge.'
+    Toxic Blade, Chandra''s Grace, Lernaean Bow, Golden Blade, Riptalon, Barbed Carver.'
   slot_scores:
     Ashwhorl Acorn:
       total: 0.54
@@ -464,11 +465,10 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Kinetic Cuirass, Shield of the Phoenix, Phoenix Feather,
-    Berserker''s Shield, Shield Splitter, Genji''s Guard, The Reaper, Runeforged Hammer,
-    Yogi''s Necklace, Draconic Scale, Freya''s Tears, Oni Hunter''s Garb, Erosion,
-    Eye of Providence, Shifter''s Shield, Chandra''s Grace, Midgardian Mail, Breastplate
-    of Valor, Leviathan''s Hide, Wyrmskin Hide, Avenging Blade, Hydra''s Lament, Hide
-    of the Nemean Lion.'
+    Berserker''s Shield, Shield Splitter, The Reaper, Runeforged Hammer, Yogi''s Necklace,
+    Draconic Scale, Freya''s Tears, Oni Hunter''s Garb, Erosion, Shifter''s Shield,
+    Chandra''s Grace, Wyrmskin Hide, Avenging Blade, Regrowth Striders, Void Stone,
+    Glorious Pridwen, Gladiator''s Shield, Hussar''s Wings, Spirit Robe.'
   slot_scores:
     Ashwhorl Acorn:
       total: 0.61
@@ -618,7 +618,7 @@ builds:
     this god: Tyrfing, Riptalon, Silverbranch Bow, Tekko-Kagi, The Reaper, Golden
     Blade, Toxic Blade, Lernaean Bow, Dominance, Qin''s Blade, Hydra''s Lament, Dagger
     of Frenzy, Arondight, Sun Beam Bow, Berserker''s Shield, Pendulum Blade, Bloodforge,
-    Barbed Carver, Transcendence, Runeforged Hammer, Demon Blade, Odysseus'' Bow.'
+    Barbed Carver, Runeforged Hammer, Demon Blade, Odysseus'' Bow, Hastened Fatalis.'
   slot_scores:
     Ashwhorl Acorn:
       total: 0.59
@@ -692,8 +692,8 @@ builds:
     + fit + win/pick). Underrated for this god: Hydra''s Lament, Arondight, Pendulum
     Blade, Genji''s Guard, Damaru, Breastplate of Valor, The Reaper, Chandra''s Grace,
     Tyrfing, Screeching Gargoyle, Eye of Erebus, Freya''s Tears, Shield of the Phoenix,
-    Tekko-Kagi, Transcendence, Runeforged Hammer, Dominance, Gladiator''s Shield,
-    Avenging Blade, Shield Splitter, Eye of the Storm, Silverbranch Bow.'
+    Tekko-Kagi, Runeforged Hammer, Dominance, Gladiator''s Shield, Regrowth Striders,
+    Prophetic Cloak, Glorious Pridwen, Talisman of Purification, Circe''s Hexstone.'
   slot_scores:
     Ashwhorl Acorn:
       total: 0.53
@@ -741,15 +741,15 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Ashwhorl Acorn
-  - Briskberry Acorn
-  - Thistlethorn Acorn
+  - The Reaper
   - Jotunn's Revenge
+  - Pendulum Blade
   - The Crusher
+  - Heartseeker
   - Titan's Bane
   flex_slots:
-  - Titan's Bane
-  - Ashwhorl Acorn
+  - The Reaper
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -764,41 +764,41 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: The Reaper, Pendulum Blade, Hydra''s Lament, Tyrfing,
-    Tekko-Kagi, Arondight, Transcendence, Runeforged Hammer, Dominance, Avenging Blade,
-    Shield Splitter, Eye of the Storm, Golden Blade, Rage, Lernaean Bow, Bloodforge,
-    Barbed Carver, Silverbranch Bow, Toxic Blade, Oath-Sworn Spear, Devourer''s Gauntlet,
-    Deathbringer.'
+    Underrated for this god: The Reaper, Pendulum Blade, Tekko-Kagi, Hydra''s Lament,
+    Tyrfing, Arondight, Runeforged Hammer, Dominance, Golden Blade, Avenging Blade,
+    Transcendence, Lernaean Bow, Shield Splitter, Eye of the Storm, Barbed Carver,
+    Rage, Oath-Sworn Spear, Bloodforge, Silverbranch Bow, Toxic Blade, Devourer''s
+    Gauntlet, Sanguine Lash.'
   slot_scores:
-    Ashwhorl Acorn:
-      total: 0.58
-      efficiency: 0.68
-      win: 0.57
-      pick: 0.23
-      fit: 0.52
-    Briskberry Acorn:
-      total: 0.59
-      efficiency: 0.73
-      win: 0.51
-      pick: 0.57
-      fit: 0.52
-    Thistlethorn Acorn:
-      total: 0.61
-      efficiency: 0.7
-      win: 0.54
-      pick: 0.61
-      fit: 0.61
+    The Reaper:
+      total: 0.55
+      efficiency: 0.52
+      win: 0.52
+      pick: 0.0
+      fit: 0.91
     Jotunn's Revenge:
       total: 0.64
       efficiency: 0.65
       win: 0.52
       pick: 0.56
       fit: 1.0
+    Pendulum Blade:
+      total: 0.53
+      efficiency: 0.43
+      win: 0.52
+      pick: 0.0
+      fit: 1.0
     The Crusher:
       total: 0.57
       efficiency: 0.51
       win: 0.51
       pick: 0.28
+      fit: 1.0
+    Heartseeker:
+      total: 0.56
+      efficiency: 0.45
+      win: 0.53
+      pick: 0.27
       fit: 1.0
     Titan's Bane:
       total: 0.56
@@ -807,11 +807,9 @@ builds:
       pick: 0.18
       fit: 1.0
   community_ordered:
-  - Ashwhorl Acorn
-  - Briskberry Acorn
-  - Thistlethorn Acorn
   - Jotunn's Revenge
   - The Crusher
+  - Heartseeker
   - Titan's Bane
   starter: *id001
   relic: *id002

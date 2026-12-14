@@ -224,10 +224,9 @@ builds:
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: The Reaper, Golden Blade, Amanita Charm, Kinetic Cuirass, Genji''s Guard,
     Tyrfing, Hydra''s Lament, Runeforged Hammer, Shield Splitter, Tekko-Kagi, The
-    Crusher, Oni Hunter''s Garb, Breastplate of Valor, Titan''s Bane, Toxic Blade,
-    Shield of the Phoenix, Lernaean Bow, Dominance, Draconic Scale, Avenging Blade,
-    Pharaoh''s Curse, Midgardian Mail, Shogun''s Ofuda, Silverbranch Bow, Erosion,
-    Leviathan''s Hide, Freya''s Tears.'
+    Crusher, Titan''s Bane, Toxic Blade, Shield of the Phoenix, Lernaean Bow, Dominance,
+    Draconic Scale, Avenging Blade, Pharaoh''s Curse, Shogun''s Ofuda, Silverbranch
+    Bow, Erosion, Riptalon, Wyrmskin Hide, Demon Blade, Sanguine Lash, Qin''s Blade.'
   slot_scores:
     Golden Blade:
       total: 0.58
@@ -311,9 +310,9 @@ builds:
     Reaper, Golden Blade, Genji''s Guard, Hydra''s Lament, Amanita Charm, Kinetic
     Cuirass, Breastplate of Valor, Tyrfing, Runeforged Hammer, Shield Splitter, Oni
     Hunter''s Garb, Shield of the Phoenix, The Crusher, Titan''s Bane, Dominance,
-    Tekko-Kagi, Lernaean Bow, Arondight, Avenging Blade, Screeching Gargoyle, Yogi''s
-    Necklace, Draconic Scale, Midgardian Mail, Eye of Providence, Toxic Blade, Leviathan''s
-    Hide, Freya''s Tears.'
+    Tekko-Kagi, Lernaean Bow, Arondight, Avenging Blade, Screeching Gargoyle, Toxic
+    Blade, Riptalon, Pendulum Blade, Gladiator''s Shield, Sanguine Lash, Qin''s Blade,
+    Freya''s Tears.'
   slot_scores:
     Golden Blade:
       total: 0.56
@@ -386,11 +385,11 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: The Reaper, Amanita Charm, Golden Blade, Shield of the Phoenix, Kinetic
-    Cuirass, Phoenix Feather, Genji''s Guard, Yogi''s Necklace, Shield Splitter, Hydra''s
-    Lament, Riptalon, Tyrfing, Runeforged Hammer, Oni Hunter''s Garb, Draconic Scale,
-    Breastplate of Valor, Bloodforge, Chandra''s Grace, Erosion, The Crusher, Eye
-    of Providence, Tekko-Kagi, Midgardian Mail, Toxic Blade, Pharaoh''s Curse, Shogun''s
-    Ofuda, Leviathan''s Hide, Freya''s Tears.'
+    Cuirass, Phoenix Feather, Yogi''s Necklace, Shield Splitter, Riptalon, Tyrfing,
+    Runeforged Hammer, Draconic Scale, Bloodforge, Chandra''s Grace, Erosion, The
+    Crusher, Tekko-Kagi, Toxic Blade, Pharaoh''s Curse, Shogun''s Ofuda, Regrowth
+    Striders, Avenging Blade, Lernaean Bow, Dominance, Umbral Link, Devourer''s Gauntlet,
+    Glorious Pridwen.'
   slot_scores:
     Golden Blade:
       total: 0.57
@@ -463,9 +462,9 @@ builds:
     for this god: The Reaper, Golden Blade, Amanita Charm, Avenging Blade, Kinetic
     Cuirass, Genji''s Guard, Hydra''s Lament, The Crusher, Screeching Gargoyle, Tekko-Kagi,
     Titan''s Bane, Tyrfing, Stone of Binding, Void Stone, Toxic Blade, Void Shield,
-    Runeforged Hammer, Shield Splitter, Silverbranch Bow, Riptalon, Breastplate of
-    Valor, Oni Hunter''s Garb, Shield of the Phoenix, Lernaean Bow, Dominance, Avatar''s
-    Parashu, Freya''s Tears.'
+    Runeforged Hammer, Shield Splitter, Silverbranch Bow, Riptalon, Lernaean Bow,
+    Dominance, Avatar''s Parashu, Pharaoh''s Curse, Pendulum Blade, Oath-Sworn Spear,
+    The Executioner.'
   slot_scores:
     Golden Blade:
       total: 0.56
@@ -538,10 +537,9 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: The Reaper, Golden Blade, Amanita Charm, Tyrfing, Kinetic Cuirass, Genji''s
     Guard, Hydra''s Lament, Toxic Blade, Runeforged Hammer, Shield Splitter, Silverbranch
-    Bow, Breastplate of Valor, Tekko-Kagi, Oni Hunter''s Garb, Riptalon, Shield of
-    the Phoenix, Pharaoh''s Curse, Lernaean Bow, Dominance, Shogun''s Ofuda, The Crusher,
-    Draconic Scale, Midgardian Mail, Qin''s Blade, Leviathan''s Hide, Erosion, Freya''s
-    Tears.'
+    Bow, Tekko-Kagi, Oni Hunter''s Garb, Riptalon, Shield of the Phoenix, Pharaoh''s
+    Curse, Lernaean Bow, Dominance, Shogun''s Ofuda, The Crusher, Titan''s Bane, Draconic
+    Scale, Qin''s Blade, Avenging Blade, Demon Blade, Dagger of Frenzy, Freya''s Tears.'
   slot_scores:
     Golden Blade:
       total: 0.58
@@ -614,9 +612,9 @@ builds:
     + fit + win/pick). Underrated for this god: The Reaper, Genji''s Guard, Golden
     Blade, Hydra''s Lament, Amanita Charm, Breastplate of Valor, Kinetic Cuirass,
     Shield of the Phoenix, Screeching Gargoyle, Tyrfing, Runeforged Hammer, Arondight,
-    Shield Splitter, Oni Hunter''s Garb, Gladiator''s Shield, Chandra''s Grace, Draconic
-    Scale, The Crusher, Toxic Blade, Midgardian Mail, Eye of Erebus, Eye of Providence,
-    Tekko-Kagi, Leviathan''s Hide, Damaru, Phoenix Feather, Freya''s Tears.'
+    Shield Splitter, Gladiator''s Shield, Chandra''s Grace, The Crusher, Toxic Blade,
+    Tekko-Kagi, Pharaoh''s Curse, Shogun''s Ofuda, Pendulum Blade, Prophetic Cloak,
+    Lernaean Bow, Dominance, Regrowth Striders, Riptalon, Freya''s Tears.'
   slot_scores:
     Golden Blade:
       total: 0.55
@@ -665,42 +663,42 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Genji's Guard
+  - Golden Blade
   - Berserker's Shield
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Genji's Guard
-  - Tyrfing
+  - Jotunn's Revenge
+  - Amanita Charm
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Draconic Scale — physical protection
+    swap_item: Draconic Scale
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Amanita Charm, Kinetic Cuirass, Genji''s Guard, Tyrfing,
-    Golden Blade, The Reaper, Runeforged Hammer, Shield Splitter, Tekko-Kagi, Freya''s
-    Tears, Hydra''s Lament, The Crusher, Oni Hunter''s Garb, Breastplate of Valor,
-    Toxic Blade, Shield of the Phoenix, Lernaean Bow, Dominance, Draconic Scale, Avenging
-    Blade, Titan''s Bane, Pharaoh''s Curse, Midgardian Mail, Shogun''s Ofuda, Silverbranch
-    Bow, Erosion, Leviathan''s Hide.'
+    Underrated for this god: Golden Blade, Tyrfing, Kinetic Cuirass, Amanita Charm,
+    The Reaper, Runeforged Hammer, Tekko-Kagi, Toxic Blade, Shield Splitter, The Crusher,
+    Lernaean Bow, Dominance, Riptalon, Avenging Blade, Titan''s Bane, Demon Blade,
+    Hydra''s Lament, Pharaoh''s Curse, Shogun''s Ofuda, Silverbranch Bow, Sanguine
+    Lash, Wyrmskin Hide, Qin''s Blade, Draconic Scale, Genji''s Guard, Shield of the
+    Phoenix, Erosion.'
   slot_scores:
-    Genji's Guard:
-      total: 0.53
-      efficiency: 0.71
-      win: 0.58
-      pick: 0.0
-      fit: 0.11
+    Golden Blade:
+      total: 0.58
+      efficiency: 0.51
+      win: 0.69
+      pick: 0.1
+      fit: 0.54
     Berserker's Shield:
       total: 0.6
       efficiency: 0.72
@@ -732,6 +730,7 @@ builds:
       pick: 0.0
       fit: 0.29
   community_ordered:
+  - Golden Blade
   - Berserker's Shield
   - Jotunn's Revenge
   starter: *id001

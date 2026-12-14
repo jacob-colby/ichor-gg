@@ -30,6 +30,16 @@ signals:
   win: 0.45          # SmiteBrain high-elo win rate (performance)
   pick: 0.05         # SmiteBrain pick rate (popularity)
   fit: 0.15          # archetype + kit god-fit
+# Efficiency's share of `quality`, the ranking the `model` build (and the
+# hybrid built on it) is assembled by. Without this key it is eff / (eff + fit)
+# of the signals above: 0.70 here, because 0.35 / 0.15 were tuned for the
+# blended total and only their ratio reached `quality`. Set 2026-12-14 to the
+# 0.50 Joust and Arena already use, after five god-agnostic tank and value
+# items reached a third to a half of all model cores (19 gods sharing one
+# five-item template, 7 of them losing the combat comparison). Evidence and
+# the cost on leakage-free coverage: `scoring.quality_efficiency_share` and
+# STATE.md §4.35. The blended `core` build does not read this.
+quality_efficiency_share: 0.50
 hybrid:
   # The hybrid build is the model's core, corrected only where the model is
   # near-indifferent AND the community's evidence is strong. Loosening either
@@ -1383,6 +1393,13 @@ hybrid_scaling:
   enabled: true
   min_off_share: 0.30
   min_abilities: 3
+  # Count the basic attack when deciding whether a PHYSICAL god may buy
+  # Intelligence items (2026-12-14). Read per second, abilities at their
+  # cooldowns and the basic attack at base attack speed. No physical god
+  # reaches 0.30 that way (Neith 0.25 is highest), so the gate is shut for
+  # them in practice. Evidence, including what it costs Neith, Danzaburou and
+  # Mordred: `scoring.off_type_share` and STATE.md §4.35.
+  count_basic_attacks: true
 
 kit_blend: 0.3       # how much the parsed ability-scaling profile skews god-fit (0 = role map only).
                      # Swept 2026-07-22: 0.3 captures the full coverage gain (Susano 80->100%)

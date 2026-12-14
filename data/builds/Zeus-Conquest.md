@@ -223,8 +223,8 @@ builds:
     Dreamer''s Idol, Bracer of The Abyss, Obsidian Shard, Chronos'' Pendant, Ancient
     Signet, Doom Orb, Polynomicon, The World Stone, Bancroft''s Talon, Heartwood Charm,
     The Cosmic Horror, Gem of Focus, Soul Reaver, Typhon’s Heart, Totem of Death,
-    Bragi''s Harp, Book of Thoth, Jade Scepter, Divine Ruin, Ethereal Staff, Genji''s
-    Guard, Helm of Radiance.'
+    Bragi''s Harp, Book of Thoth, Jade Scepter, Divine Ruin, Ethereal Staff, Helm
+    of Radiance, Staff of Myrddin.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.51
@@ -309,7 +309,7 @@ builds:
     Book, Polynomicon, Spear of the Magus, Chronos'' Pendant, Bancroft''s Talon, Doom
     Orb, Dreamer''s Idol, Bracer of The Abyss, The World Stone, Heartwood Charm, Obsidian
     Shard, Soul Reaver, Gem of Focus, The Cosmic Horror, Book of Thoth, Totem of Death,
-    Typhon’s Heart, Genji''s Guard, Triton''s Conch, Jade Scepter, Divine Ruin.'
+    Typhon’s Heart, Genji''s Guard, Triton''s Conch, Divine Ruin, Ethereal Staff.'
   slot_scores:
     Book of Thoth:
       total: 0.46
@@ -384,7 +384,8 @@ builds:
     Book, Dreamer''s Idol, Chronos'' Pendant, Death Metal, Obsidian Shard, Doom Orb,
     Ancient Signet, The World Stone, Polynomicon, Bracer of The Abyss, Heartwood Charm,
     Bancroft''s Talon, Gem of Focus, The Cosmic Horror, Soul Reaver, Totem of Death,
-    Damaru, Genji''s Guard, Typhon’s Heart, Book of Thoth, Jade Scepter, Divine Ruin.'
+    Damaru, Genji''s Guard, Typhon’s Heart, Divine Ruin, Triton''s Conch, Ethereal
+    Staff.'
   slot_scores:
     Bragi's Harp:
       total: 0.51
@@ -456,10 +457,10 @@ builds:
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield of the Phoenix, Gluttonous Grimoire, Blood-Bound
     Book, Kinetic Cuirass, Genji''s Guard, Phoenix Feather, Ethereal Staff, Bancroft''s
-    Talon, Yogi''s Necklace, Freya''s Tears, Nimble Ring, Breastplate of Valor, Chandra''s
-    Grace, Oni Hunter''s Garb, Draconic Scale, Helm of Radiance, Sphere of Negation,
-    Spear of the Magus, Ancient Signet, Erosion, Regrowth Striders, Eye of Providence,
-    Helm of Darkness, Jade Scepter, Obsidian Shard.'
+    Talon, Yogi''s Necklace, Freya''s Tears, Nimble Ring, Chandra''s Grace, Oni Hunter''s
+    Garb, Draconic Scale, Sphere of Negation, Erosion, Regrowth Striders, Helm of
+    Darkness, Lifebinder, Shifter''s Shield, Obsidian Shard, Glorious Pridwen, Umbral
+    Link, Gladiator''s Shield, Spirit Robe.'
   slot_scores:
     Genji's Guard:
       total: 0.53
@@ -534,7 +535,7 @@ builds:
     Horror, Ancient Signet, Bracer of The Abyss, Chronos'' Pendant, Polynomicon, Bancroft''s
     Talon, Heartwood Charm, Soul Reaver, Gem of Focus, Typhon’s Heart, Totem of Death,
     Book of Thoth, Jade Scepter, Screeching Gargoyle, Divine Ruin, Bragi''s Harp,
-    Genji''s Guard, Ethereal Staff.'
+    Ethereal Staff, Staff of Myrddin.'
   slot_scores:
     Spear of Desolation:
       total: 0.58
@@ -608,8 +609,8 @@ builds:
     of The Abyss, Spear of the Magus, Ancient Signet, Death Metal, Dreamer''s Idol,
     Chronos'' Pendant, Polynomicon, Obsidian Shard, Doom Orb, Bancroft''s Talon, The
     World Stone, Heartwood Charm, Soul Reaver, Gem of Focus, The Cosmic Horror, Typhon’s
-    Heart, Totem of Death, Damaru, Book of Thoth, Jade Scepter, Genji''s Guard, Divine
-    Ruin.'
+    Heart, Totem of Death, Book of Thoth, Jade Scepter, Divine Ruin, Ethereal Staff,
+    Triton''s Conch.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.5
@@ -683,9 +684,9 @@ builds:
     + fit + win/pick). Underrated for this god: Chronos'' Pendant, Gluttonous Grimoire,
     Nimble Ring, Heartwood Charm, Blood-Bound Book, Gem of Focus, Bragi''s Harp, Spear
     of the Magus, Damaru, Ancient Signet, Genji''s Guard, Dreamer''s Idol, Death Metal,
-    Totem of Death, Bracer of The Abyss, Polynomicon, Obsidian Shard, Doom Orb, Bancroft''s
-    Talon, The World Stone, Breastplate of Valor, Chandra''s Grace, Soul Reaver, The
-    Cosmic Horror, Typhon’s Heart, Screeching Gargoyle.'
+    Totem of Death, Bracer of The Abyss, Polynomicon, Obsidian Shard, Doom Orb, The
+    World Stone, Breastplate of Valor, Chandra''s Grace, Soul Reaver, Screeching Gargoyle,
+    Freya''s Tears, Staff of Myrddin, Gladiator''s Shield.'
   slot_scores:
     Book of Thoth:
       total: 0.43
@@ -735,10 +736,10 @@ builds:
   slot_order:
   - Bracer of The Abyss
   - Spear of Desolation
-  - Nimble Ring
   - Spear of the Magus
   - Rod of Tahuti
   - Obsidian Shard
+  - Soul Gem
   flex_slots:
   - Spear of the Magus
   - Bracer of The Abyss
@@ -756,12 +757,12 @@ builds:
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Gluttonous Grimoire, Nimble Ring, Obsidian Shard, Blood-Bound
-    Book, Spear of the Magus, Dreamer''s Idol, Bracer of The Abyss, Chronos'' Pendant,
-    Ancient Signet, Doom Orb, Polynomicon, The World Stone, Bancroft''s Talon, Heartwood
-    Charm, Gem of Focus, The Cosmic Horror, Soul Reaver, Typhon’s Heart, Totem of
-    Death, Bragi''s Harp, Book of Thoth, Jade Scepter, Divine Ruin, Ethereal Staff,
-    Genji''s Guard, Helm of Radiance.'
+    Underrated for this god: Gluttonous Grimoire, Nimble Ring, Obsidian Shard, Spear
+    of the Magus, Bracer of The Abyss, Dreamer''s Idol, Doom Orb, Blood-Bound Book,
+    The World Stone, Chronos'' Pendant, Bragi''s Harp, The Cosmic Horror, Ancient
+    Signet, Soul Reaver, Polynomicon, Bancroft''s Talon, Totem of Death, Heartwood
+    Charm, Gem of Focus, Typhon’s Heart, Divine Ruin, Ethereal Staff, Book of Thoth,
+    Jade Scepter, Staff of Myrddin, Helm of Radiance.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.51
@@ -775,12 +776,6 @@ builds:
       win: 0.56
       pick: 0.25
       fit: 0.63
-    Nimble Ring:
-      total: 0.55
-      efficiency: 0.57
-      win: 0.55
-      pick: 0.09
-      fit: 0.64
     Spear of the Magus:
       total: 0.52
       efficiency: 0.56
@@ -799,11 +794,17 @@ builds:
       win: 0.51
       pick: 0.1
       fit: 0.6
+    Soul Gem:
+      total: 0.6
+      efficiency: 0.58
+      win: 0.57
+      pick: 0.16
+      fit: 0.85
   community_ordered:
   - Spear of Desolation
-  - Nimble Ring
   - Rod of Tahuti
   - Obsidian Shard
+  - Soul Gem
   starter: *id001
   relic: *id002
 ---

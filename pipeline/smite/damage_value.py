@@ -504,6 +504,47 @@ def basic_attack_shares(god, rank_index=0):
     return {"rotation": basic / (basic + per_rotation), "per_second": swings / (swings + per_second)}
 
 
+def power_shares_per_second(god, rank_index=0):
+    """`{"Strength": share, "Intelligence": share}` of a point of power landing
+    per second, basic attack included, or None for an unparsed kit.
+
+    The `per_second` reading of `basic_attack_shares`, split by stat instead of
+    by channel: every ability at its own casts per second off its scraped
+    cooldown, plus the basic attack at the god's base attack speed and the
+    chain's mean multiplier. The basic attack carries 100% Strength + 20%
+    Intelligence on every god on the roster (SMITE 2 unified it), which is why
+    a kit-only read can call a hunter a hybrid scaler: Hou Yi's ABILITIES take
+    51% of their scaling off Intelligence, but at one swing a second his
+    damage does 22%.
+
+    It is the reading that gives both channels full uptime at once, and
+    `item_damage_gain` notes that over-weights the basic channel. Used only in
+    the Intelligence direction of `scoring.off_type_share` (physical gods),
+    where it decides one thing: whether off-type items are admitted at all.
+    Item-free coefficient arithmetic, so no pricing flag reaches it."""
+    components = ability_damage_components(god)
+    if not components:
+        return None
+    totals = {"Strength": 0.0, "Intelligence": 0.0}
+    for component in components:
+        cooldown = _base_cooldown(god, component, rank_index)
+        if not cooldown:
+            continue
+        rate = combat.casts_per_second(cooldown)
+        for stat in totals:
+            totals[stat] += component["scaling"].get(stat, 0.0) * rate
+    chain = combat.attack_chain_multipliers(god)
+    swing = sum(chain) / len(chain) if chain else 1.0
+    basic = _basic_attack_scaling(god)
+    speed = _base_attack_speed(god)
+    for stat in totals:
+        totals[stat] += basic.get(stat, 0.0) * swing * speed
+    whole = sum(totals.values())
+    if not whole:
+        return None
+    return {stat: v / whole for stat, v in totals.items()}
+
+
 def _base_cooldown(god, component, rank_index=0):
     """The scraped cooldown of the ability a component came from, or None.
 

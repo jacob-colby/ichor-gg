@@ -5,6 +5,7 @@ executable form. When one turns red, the negative result it records may no
 longer hold — read §4.33 before "fixing" the test.
 """
 import ast
+import copy
 import inspect
 
 import pytest
@@ -148,12 +149,25 @@ def test_the_derived_overlay_reproduces_the_aspect_kits_own_fit_map():
 
 
 def test_mangetsu_moves_weight_toward_intelligence():
-    god, w = _gods()["Tsukuyomi"], _weights()
+    """The derivation, measured with the Intelligence gate open as it was when
+    this was written. Since 2026-12-14 the shipped gate counts the basic
+    attack and Tsukuyomi is no longer a hybrid scaler (STATE.md §4.35), so
+    his map carries no Intelligence column and the overlay can only move
+    Strength: the second test pins that cost."""
+    god, w = _gods()["Tsukuyomi"], copy.deepcopy(_weights())
+    w["hybrid_scaling"]["count_basic_attacks"] = False
     stats = scoring.derived_aspect_overlay(god, recommend.load_items(), w)["stats"]
     base, _ = scoring.fit_map(god, recommend.load_items(), w)
     assert stats["Intelligence"] > base["Intelligence"]
     assert stats["Strength"] < base["Strength"]
     assert set(stats) == {"Intelligence", "Strength"}
+
+
+def test_mangetsu_cannot_reach_intelligence_once_the_gate_is_shut():
+    god, w = _gods()["Tsukuyomi"], _weights()
+    assert not scoring.is_hybrid_scaler(god, w)
+    stats = scoring.derived_aspect_overlay(god, recommend.load_items(), w)["stats"]
+    assert "Intelligence" not in stats
 
 
 def test_a_hand_overlay_wins_and_the_flag_turns_derivation_off():

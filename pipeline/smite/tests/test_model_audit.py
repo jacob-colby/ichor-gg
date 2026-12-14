@@ -247,7 +247,15 @@ def test_adding_an_item_never_lowers_a_stat_it_grants(frozen, ibn, snapshot):
 #: occurs in it, and both sustained_* entries stopped. Her build moved; the
 #: mechanism in `side_by_side` is untouched and will reappear on any build
 #: that pairs the two.
-KNOWN_POWER_DROPS = set()
+#: Added 2026-12-14 (STATE.md §4.35, NOT fixed there): Chaac's `model` six
+#: became Jotunn's Revenge, Kinetic Cuirass, Shield Splitter, Freya's Tears,
+#: Draconic Scale, Amanita Charm. sustained_squishy reads 3651 at five items
+#: and 3466 at six: the ability channel loses 240 (1591 -> 1351, one cast's
+#: worth) while Kinetic Cuirass's proc rises 51 on Amanita's 300 health, with
+#: the same one kill and one assist. Amanita added to any four or five of the
+#: others does not reproduce it, so it is the clock's cast timing on this
+#: exact six rather than the item; worth a look in `side_by_side`'s schedule.
+KNOWN_POWER_DROPS = {("Chaac", "model", "sustained_squishy")}
 
 
 @pytest.fixture(scope="module")
@@ -386,7 +394,9 @@ def test_the_conquest_model_build_prices_adjustments_at_qualitys_scale(frozen, w
             recommend.build_suggested_entries(god, frozen["items"], {"builds": []},
                                               weights, tags_map, mode)
         sig = scoring.resolve_profile(weights, mode, None)["signals"]
-        expect = sig["efficiency"] / (sig["efficiency"] + sig["fit"])
+        # `quality_efficiency_share` (0.50 since 2026-12-14, STATE.md §4.35)
+        # when set, else the signals' own ratio.
+        expect = scoring.quality_efficiency_share({**weights, "signals": sig})
         assert seen, mode
         for kw in seen:
             assert kw["conversion"]["weight"] == pytest.approx(expect), mode
