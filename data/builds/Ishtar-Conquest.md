@@ -198,8 +198,7 @@ builds:
     this god: Tyrfing, Demon Blade, Lernaean Bow, Golden Blade, Rage, The Reaper,
     Tekko-Kagi, Hydra''s Lament, Bloodforge, Barbed Carver, Musashi''s Dual Swords,
     Riptalon, Transcendence, Runeforged Hammer, Berserker''s Shield, Jotunn''s Revenge,
-    The Crusher, Shield Splitter, Eye of the Storm, Sun Beam Bow, Heartseeker, Arondight,
-    Avenging Blade.'
+    The Crusher, Sun Beam Bow, Heartseeker, Toxic Blade, Sanguine Lash, Avenging Blade.'
   slot_scores:
     Golden Blade:
       total: 0.52
@@ -283,8 +282,8 @@ builds:
     Revenge, Tyrfing, Hydra''s Lament, The Reaper, Heartseeker, Tekko-Kagi, The Crusher,
     Lernaean Bow, Titan''s Bane, Arondight, Rage, Golden Blade, Riptalon, Transcendence,
     Demon Blade, Pendulum Blade, Avatar''s Parashu, Toxic Blade, Genji''s Guard, Runeforged
-    Hammer, Bloodforge, Barbed Carver, Damaru, Shield Splitter, Eye of the Storm,
-    Avenging Blade.'
+    Hammer, Bloodforge, Barbed Carver, Shield Splitter, Musashi''s Dual Swords, Avenging
+    Blade.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.55
@@ -356,9 +355,9 @@ builds:
   rationale: 'Crit / auto-attack skew (efficiency + fit + win/pick). Underrated for
     this god: Tyrfing, Demon Blade, Rage, Lernaean Bow, Golden Blade, The Reaper,
     Hydra''s Lament, Tekko-Kagi, Musashi''s Dual Swords, Bloodforge, Barbed Carver,
-    Riptalon, Berserker''s Shield, Transcendence, Runeforged Hammer, Jotunn''s Revenge,
-    The Crusher, Sun Beam Bow, Shield Splitter, Eye of the Storm, Heartseeker, Toxic
-    Blade, Avenging Blade.'
+    Riptalon, Berserker''s Shield, Transcendence, Runeforged Hammer, The Crusher,
+    Sun Beam Bow, Heartseeker, Toxic Blade, Vital Amplifier, Sanguine Lash, Avenging
+    Blade.'
   slot_scores:
     Rage:
       total: 0.51
@@ -432,9 +431,9 @@ builds:
     this god: Amanita Charm, Berserker''s Shield, Kinetic Cuirass, Tyrfing, Phoenix
     Feather, Shield of the Phoenix, Yogi''s Necklace, Golden Blade, Shield Splitter,
     Runeforged Hammer, Oni Hunter''s Garb, The Reaper, Draconic Scale, Erosion, Pharaoh''s
-    Curse, Shogun''s Ofuda, Bloodforge, Eye of Providence, Genji''s Guard, Midgardian
-    Mail, Shifter''s Shield, Leviathan''s Hide, Hide of the Nemean Lion, Lernaean
-    Bow, Ancile, Stone of Binding, Umbral Link, Riptalon, Avenging Blade.'
+    Curse, Shogun''s Ofuda, Bloodforge, Shifter''s Shield, Lernaean Bow, Umbral Link,
+    Riptalon, Void Stone, Wyrmskin Hide, Demon Blade, Spirit Robe, Glorious Pridwen,
+    Avenging Blade.'
   slot_scores:
     Golden Blade:
       total: 0.52
@@ -505,8 +504,8 @@ builds:
     for this god: Tyrfing, The Reaper, Tekko-Kagi, The Crusher, Riptalon, Heartseeker,
     Titan''s Bane, Jotunn''s Revenge, Toxic Blade, Avatar''s Parashu, Lernaean Bow,
     Golden Blade, Rage, Demon Blade, Hydra''s Lament, Pendulum Blade, Oath-Sworn Spear,
-    Bloodforge, Transcendence, Runeforged Hammer, Barbed Carver, Berserker''s Shield,
-    Shield Splitter, Avenging Blade.'
+    Bloodforge, Runeforged Hammer, Barbed Carver, Berserker''s Shield, Musashi''s
+    Dual Swords, Avenging Blade.'
   slot_scores:
     Tyrfing:
       total: 0.55
@@ -577,9 +576,9 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Tyrfing, Golden Blade, Lernaean Bow, Demon Blade, Rage, Riptalon, Hydra''s
     Lament, Tekko-Kagi, The Reaper, Berserker''s Shield, Sun Beam Bow, Bloodforge,
-    Toxic Blade, Transcendence, Barbed Carver, Runeforged Hammer, Jotunn''s Revenge,
-    Musashi''s Dual Swords, The Crusher, Shield Splitter, Eye of the Storm, Heartseeker,
-    Vital Amplifier, Avenging Blade.'
+    Toxic Blade, Transcendence, Barbed Carver, Runeforged Hammer, Musashi''s Dual
+    Swords, The Crusher, Heartseeker, Vital Amplifier, Hastened Fatalis, Avenging
+    Blade.'
   slot_scores:
     Golden Blade:
       total: 0.52
@@ -654,9 +653,9 @@ builds:
     + fit + win/pick). Underrated for this god: Jotunn''s Revenge, Tyrfing, Hydra''s
     Lament, Arondight, Damaru, Genji''s Guard, Lernaean Bow, Rage, Golden Blade, Demon
     Blade, Breastplate of Valor, Chandra''s Grace, The Reaper, Berserker''s Shield,
-    Transcendence, Bloodforge, Runeforged Hammer, Tekko-Kagi, Barbed Carver, Pendulum
-    Blade, Screeching Gargoyle, Eye of Erebus, Freya''s Tears, Riptalon, Shield of
-    the Phoenix.'
+    Tekko-Kagi, Barbed Carver, Pendulum Blade, Screeching Gargoyle, Freya''s Tears,
+    Riptalon, Shield of the Phoenix, Musashi''s Dual Swords, Heartseeker, Gladiator''s
+    Shield.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.54
@@ -710,15 +709,15 @@ builds:
   - Dominance
   - Demon Blade
   flex_slots:
-  - Golden Blade
+  - Dominance
   - Rage
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -726,11 +725,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Tyrfing, Demon Blade, Lernaean Bow, Golden Blade, Rage,
-    The Reaper, Tekko-Kagi, Hydra''s Lament, Bloodforge, Barbed Carver, Musashi''s
-    Dual Swords, Riptalon, Transcendence, Runeforged Hammer, Berserker''s Shield,
-    Jotunn''s Revenge, The Crusher, Avenging Blade, Shield Splitter, Eye of the Storm,
-    Sun Beam Bow, Heartseeker, Arondight.'
+    Underrated for this god: Tyrfing, Demon Blade, Golden Blade, Lernaean Bow, Rage,
+    Tekko-Kagi, Riptalon, Musashi''s Dual Swords, Barbed Carver, The Reaper, Hydra''s
+    Lament, Bloodforge, Sun Beam Bow, Heartseeker, Runeforged Hammer, Toxic Blade,
+    Berserker''s Shield, The Crusher, Avenging Blade, Sanguine Lash, Transcendence,
+    Jotunn''s Revenge.'
   slot_scores:
     Golden Blade:
       total: 0.52

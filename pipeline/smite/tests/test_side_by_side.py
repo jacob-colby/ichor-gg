@@ -746,7 +746,8 @@ def test_the_shipped_match_count_agrees_with_the_documented_community_sample():
 #: A reason that names a dimension the comparison does not contain.
 ABSENT = ("no movement", "the comparison contains no movement", "no crowd control",
           "the comparison contains no crowd control", "the comparison contains no ally", "no wards",
-          "the active displaces our god", "the knock-up is crowd control")
+          "the active displaces our god", "the knock-up is crowd control",
+          "no enemy shield in the comparison")
 #: Refused for an absent dimension, and NOT a stated zero: the item's text
 #: holds a clause that is damage, mitigation, healing or a stat in the duel.
 #: Each was read against its text when the rule was written
@@ -756,6 +757,9 @@ IN_THE_DUEL_ANYWAY = {
     "Soul Locket", "Damaru", "Circe's Hexstone", "Mantle Of Discord", "Spectral Armor",
     "Ring of Dispel", "Pharaoh's Curse", "War Banner",
 }
+#: An in-duel refusal for the coverage tests below. It was Erosion until
+#: Erosion became a stated zero (2026-12-14).
+IN_DUEL = "Sharpshooter's Arrow"
 
 
 def _absent(reason):
@@ -786,12 +790,20 @@ def test_a_stated_zero_is_only_ever_read_off_a_refused_item():
     assert ps.stated_zero({"name": "Some New Item", "passive": "Does a thing."}) == ()
 
 
+def test_erosion_is_zero_here_because_its_only_trigger_is_an_enemy_shield():
+    """Jacob, 2026-12-14: no enemy applies a shield in the duel, so neither
+    clause of Erosion fires. Pharaoh's Curse names the same absence but also
+    slows and cuts attack speed, so it stays in the duel anyway."""
+    assert ps.stated_zero({"name": "Erosion", "passive": "x"}) == ("enemy shields",)
+    assert "Pharaoh's Curse" not in ps.OUT_OF_SCOPE
+
+
 def _toy(names):
     return {n: {"name": n, "cost": 1000, "passive": "x", "stats": {}} for n in names}
 
 
 def test_the_counted_share_adds_stated_zeros_and_nothing_else(monkeypatch):
-    names = ["Tekko-Kagi", "Erosion", "Deathbringer", "Ragnarok's Wake"]
+    names = ["Tekko-Kagi", IN_DUEL, "Deathbringer", "Ragnarok's Wake"]
     items = _toy(names)
     assert sbs.simulated_share(names, items) == pytest.approx(0.25)       # Deathbringer
     assert sbs.counted_share(names, items) == pytest.approx(0.50)         # and Tekko-Kagi
@@ -801,12 +813,12 @@ def test_the_counted_share_adds_stated_zeros_and_nothing_else(monkeypatch):
 
 def test_one_movement_item_no_longer_withholds_and_one_in_duel_refusal_still_does():
     full = ["Deathbringer"] * 5
-    items = _toy(full + ["Tekko-Kagi", "Erosion"])
+    items = _toy(full + ["Tekko-Kagi", IN_DUEL])
     share = lambda six: sbs.counted_share(six, items)
     assert sbs.coverage_check(share(full + ["Tekko-Kagi"]), share(full + ["Deathbringer"]))[0]
-    assert not sbs.coverage_check(share(full + ["Erosion"]), share(full + ["Deathbringer"]))[0]
+    assert not sbs.coverage_check(share(full + [IN_DUEL]), share(full + ["Deathbringer"]))[0]
     # The pair that used to cancel no longer does: one is zero here, one is not.
-    assert not sbs.coverage_check(share(full + ["Erosion"]), share(full + ["Tekko-Kagi"]))[0]
+    assert not sbs.coverage_check(share(full + [IN_DUEL]), share(full + ["Tekko-Kagi"]))[0]
 
 
 def test_the_words_name_each_item_counted_as_zero_once():
@@ -833,6 +845,6 @@ def test_a_shown_verdict_that_counted_a_stated_zero_is_labelled_damage_only():
 
 
 def test_a_stated_zero_is_not_named_as_unpriced():
-    items = _toy(["Tekko-Kagi", "Erosion", "Deathbringer"])
-    assert [u["item"] for u in sbs.unpriced_items(["Tekko-Kagi", "Erosion", "Deathbringer"], items)] \
-        == ["Erosion"]
+    items = _toy(["Tekko-Kagi", IN_DUEL, "Deathbringer"])
+    assert [u["item"] for u in sbs.unpriced_items(["Tekko-Kagi", IN_DUEL, "Deathbringer"], items)] \
+        == [IN_DUEL]

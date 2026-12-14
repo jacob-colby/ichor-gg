@@ -38,7 +38,7 @@ builds:
       pick: 0.0
       fit: 0.6
     Toxic Blade:
-      total: 0.55
+      total: 0.56
       efficiency: 0.44
       win: 0.5
       pick: 0.0
@@ -513,7 +513,7 @@ builds:
       pick: 0.0
       fit: 0.6
     Toxic Blade:
-      total: 0.55
+      total: 0.56
       efficiency: 0.44
       win: 0.5
       pick: 0.0

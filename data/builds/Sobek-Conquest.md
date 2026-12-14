@@ -214,8 +214,8 @@ builds:
     Grimoire, Shield of the Phoenix, Erosion, Eye of Providence, Soul Gem, Breastplate
     of Valor, Shifter''s Shield, Oni Hunter''s Garb, Helm of Darkness, Midgardian
     Mail, Stone of Binding, Leviathan''s Hide, Phoenix Feather, Mantle Of Discord,
-    Magi''s Cloak, Screeching Gargoyle, Hide of the Nemean Lion, Spear of Desolation,
-    Helm of Radiance, Prophetic Cloak, Gladiator''s Shield, Ancile, Blood-Bound Book.'
+    Magi''s Cloak, Screeching Gargoyle, Hide of the Nemean Lion, Prophetic Cloak,
+    Gladiator''s Shield, Void Stone, Void Shield, Hussar''s Wings, Glorious Pridwen.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.56
@@ -295,12 +295,12 @@ builds:
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Shield of the Phoenix, Kinetic Cuirass, Soul Gem, Rod
-    of Tahuti, Phoenix Feather, Gluttonous Grimoire, Blood-Bound Book, Draconic Scale,
-    Ethereal Staff, Yogi''s Necklace, Erosion, Oni Hunter''s Garb, Eye of Providence,
-    Chandra''s Grace, Breastplate of Valor, Shifter''s Shield, Midgardian Mail, Bancroft''s
-    Talon, Leviathan''s Hide, Regrowth Striders, Glorious Pridwen, Hide of the Nemean
-    Lion, Spear of Desolation, Gladiator''s Shield, Ancile, Helm of Darkness.'
+    this god: Amanita Charm, Shield of the Phoenix, Kinetic Cuirass, Soul Gem, Phoenix
+    Feather, Gluttonous Grimoire, Blood-Bound Book, Draconic Scale, Ethereal Staff,
+    Yogi''s Necklace, Erosion, Oni Hunter''s Garb, Eye of Providence, Chandra''s Grace,
+    Shifter''s Shield, Midgardian Mail, Bancroft''s Talon, Regrowth Striders, Glorious
+    Pridwen, Gladiator''s Shield, Void Stone, Sphere of Negation, Void Shield, Umbral
+    Link, Lifebinder, Spirit Robe, Hussar''s Wings.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.56
@@ -372,9 +372,9 @@ builds:
     for this god: Rod of Tahuti, Amanita Charm, Gluttonous Grimoire, Soul Gem, Kinetic
     Cuirass, Spear of Desolation, Screeching Gargoyle, Stone of Binding, Void Stone,
     Void Shield, Breastplate of Valor, Obsidian Shard, Shield of the Phoenix, Draconic
-    Scale, Spear of the Magus, Oni Hunter''s Garb, Erosion, Eye of Providence, Dreamer''s
-    Idol, Shifter''s Shield, Midgardian Mail, Doom Orb, Helm of Radiance, Leviathan''s
-    Hide, Phoenix Feather, Blood-Bound Book, Helm of Darkness.'
+    Scale, Spear of the Magus, Oni Hunter''s Garb, Erosion, Dreamer''s Idol, Shifter''s
+    Shield, Midgardian Mail, Doom Orb, Helm of Darkness, Mantle Of Discord, The World
+    Stone, Gladiator''s Shield, Prophetic Cloak, Hussar''s Wings.'
   slot_scores:
     Screeching Gargoyle:
       total: 0.52
@@ -444,11 +444,10 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Rod of Tahuti, Amanita Charm, Kinetic Cuirass, Gluttonous Grimoire,
     Breastplate of Valor, Soul Gem, Shield of the Phoenix, Nimble Ring, Oni Hunter''s
-    Garb, Draconic Scale, Erosion, Spear of Desolation, Eye of Providence, Bragi''s
-    Harp, Blood-Bound Book, Midgardian Mail, Helm of Radiance, Shifter''s Shield,
+    Garb, Draconic Scale, Erosion, Bragi''s Harp, Midgardian Mail, Shifter''s Shield,
     Screeching Gargoyle, Leviathan''s Hide, Phoenix Feather, Stone of Binding, Hide
-    of the Nemean Lion, Ancient Signet, Helm of Darkness, Mantle Of Discord, Magi''s
-    Cloak.'
+    of the Nemean Lion, Helm of Darkness, Mantle Of Discord, Magi''s Cloak, Bracer
+    of The Abyss, Void Stone, Void Shield, Gladiator''s Shield, Prophetic Cloak.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.52
@@ -519,10 +518,10 @@ builds:
     + fit + win/pick). Underrated for this god: Rod of Tahuti, Amanita Charm, Soul
     Gem, Kinetic Cuirass, Breastplate of Valor, Shield of the Phoenix, Spear of Desolation,
     Screeching Gargoyle, Gluttonous Grimoire, Chronos'' Pendant, Gladiator''s Shield,
-    Draconic Scale, Prophetic Cloak, Oni Hunter''s Garb, Erosion, Eye of Providence,
-    Helm of Radiance, Blood-Bound Book, Shifter''s Shield, Heartwood Charm, Midgardian
-    Mail, Gem of Focus, Helm of Darkness, Chandra''s Grace, Leviathan''s Hide, Stone
-    of Binding, Phoenix Feather.'
+    Draconic Scale, Prophetic Cloak, Oni Hunter''s Garb, Erosion, Shifter''s Shield,
+    Heartwood Charm, Midgardian Mail, Gem of Focus, Helm of Darkness, Chandra''s Grace,
+    Stone of Binding, Regrowth Striders, Glorious Pridwen, Void Stone, Void Shield,
+    Totem of Death.'
   slot_scores:
     Breastplate of Valor:
       total: 0.53
@@ -569,21 +568,21 @@ builds:
   archetype: model
   slot_order:
   - Kinetic Cuirass
-  - Genji's Guard
-  - Freya's Tears
   - Draconic Scale
+  - Freya's Tears
+  - Shifter's Shield
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Draconic Scale
   - Erosion
+  - Shifter's Shield
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Eye of Providence — magical protection
-    swap_item: Eye of Providence
+    swap: Genji's Guard — magical protection
+    swap_item: Genji's Guard
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -591,13 +590,13 @@ builds:
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Amanita Charm, Kinetic Cuirass, Rod of Tahuti, Draconic
-    Scale, Gluttonous Grimoire, Shield of the Phoenix, Erosion, Eye of Providence,
-    Soul Gem, Breastplate of Valor, Shifter''s Shield, Oni Hunter''s Garb, Helm of
-    Darkness, Midgardian Mail, Stone of Binding, Leviathan''s Hide, Phoenix Feather,
-    Mantle Of Discord, Magi''s Cloak, Screeching Gargoyle, Hide of the Nemean Lion,
-    Spear of Desolation, Helm of Radiance, Gladiator''s Shield, Ancile, Prophetic
-    Cloak, Blood-Bound Book.'
+    Underrated for this god: Kinetic Cuirass, Amanita Charm, Draconic Scale, Erosion,
+    Shifter''s Shield, Gluttonous Grimoire, Shield of the Phoenix, Gladiator''s Shield,
+    Soul Gem, Stone of Binding, Helm of Darkness, Hussar''s Wings, Prophetic Cloak,
+    Eye of Providence, Oni Hunter''s Garb, Breastplate of Valor, Mantle Of Discord,
+    Magi''s Cloak, Void Stone, Void Shield, Screeching Gargoyle, Midgardian Mail,
+    Leviathan''s Hide, Glorious Pridwen, Phoenix Feather, Rod of Tahuti, Hide of the
+    Nemean Lion.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.56
@@ -605,21 +604,21 @@ builds:
       win: 0.53
       pick: 0.0
       fit: 0.74
-    Genji's Guard:
-      total: 0.55
-      efficiency: 0.71
+    Draconic Scale:
+      total: 0.52
+      efficiency: 0.54
       win: 0.53
-      pick: 0.15
-      fit: 0.35
+      pick: 0.0
+      fit: 0.64
     Freya's Tears:
       total: 0.53
       efficiency: 0.6
       win: 0.49
       pick: 0.3
       fit: 0.57
-    Draconic Scale:
-      total: 0.52
-      efficiency: 0.54
+    Shifter's Shield:
+      total: 0.51
+      efficiency: 0.5
       win: 0.53
       pick: 0.0
       fit: 0.64
@@ -636,7 +635,6 @@ builds:
       pick: 0.0
       fit: 0.64
   community_ordered:
-  - Genji's Guard
   - Freya's Tears
   starter: *id001
   relic: *id002

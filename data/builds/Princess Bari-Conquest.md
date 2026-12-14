@@ -206,8 +206,9 @@ builds:
     Tekko-Kagi, Blood-Bound Book, Bracer of The Abyss, Golden Blade, Death Metal,
     Spear of the Magus, Hydra''s Lament, Toxic Blade, Lernaean Bow, Ancient Signet,
     Dominance, Dreamer''s Idol, The Crusher, Polynomicon, Heartseeker, Qin''s Blade,
-    Doom Orb, Eros'' Bow, Titan''s Bane, Bancroft''s Talon, Arondight, Heartwood Charm,
-    Gem of Focus, The World Stone, Pendulum Blade, The Cosmic Horror, Dagger of Frenzy.'
+    Doom Orb, Eros'' Bow, Titan''s Bane, Bancroft''s Talon, Heartwood Charm, Gem of
+    Focus, The World Stone, Pendulum Blade, Dagger of Frenzy, Totem of Death, Sun
+    Beam Bow.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.48
@@ -295,7 +296,7 @@ builds:
     Magus, The Crusher, Bracer of The Abyss, Lernaean Bow, Doom Orb, Silverbranch
     Bow, Golden Blade, Dreamer''s Idol, Riptalon, Bancroft''s Talon, Heartwood Charm,
     Titan''s Bane, The World Stone, Arondight, Gem of Focus, Toxic Blade, Eros'' Bow,
-    Qin''s Blade, Transcendence, Pendulum Blade, Avatar''s Parashu.'
+    Qin''s Blade, Pendulum Blade, Totem of Death, Triton''s Conch.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.49
@@ -372,8 +373,8 @@ builds:
     Heartseeker, Dreamer''s Idol, Death Metal, Toxic Blade, Titan''s Bane, Ancient
     Signet, Doom Orb, Bracer of The Abyss, Golden Blade, Lernaean Bow, Dominance,
     Polynomicon, Pendulum Blade, Arondight, The World Stone, Heartwood Charm, Gem
-    of Focus, Qin''s Blade, Avatar''s Parashu, Bancroft''s Talon, Eros'' Bow, The
-    Cosmic Horror.'
+    of Focus, Qin''s Blade, Avatar''s Parashu, Eros'' Bow, The Cosmic Horror, Totem
+    of Death.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.5
@@ -449,10 +450,10 @@ builds:
     Blood-Bound Book, The Reaper, Gluttonous Grimoire, Kinetic Cuirass, Genji''s Guard,
     Phoenix Feather, Riptalon, Jotunn''s Revenge, Ethereal Staff, Tyrfing, Yogi''s
     Necklace, Golden Blade, Bancroft''s Talon, Nimble Ring, Freya''s Tears, Shield
-    Splitter, Breastplate of Valor, Chandra''s Grace, Rod of Asclepius, Soul Locket,
-    Runeforged Hammer, Lotus Sickle, Toxic Blade, Eros'' Bow, Oni Hunter''s Garb,
-    Bragi''s Harp, Draconic Scale, Helm of Radiance, Sphere of Negation, Ancient Signet,
-    Hydra''s Lament, Regrowth Striders, Pharaoh''s Curse, Bloodforge, Shogun''s Ofuda.'
+    Splitter, Chandra''s Grace, Rod of Asclepius, Soul Locket, Runeforged Hammer,
+    Toxic Blade, Eros'' Bow, Bragi''s Harp, Draconic Scale, Sphere of Negation, Regrowth
+    Striders, Pharaoh''s Curse, Bloodforge, Shogun''s Ofuda, Silverbranch Bow, Tekko-Kagi,
+    Lifebinder, Glorious Pridwen, Umbral Link, Devourer''s Gauntlet, Qin''s Blade.'
   slot_scores:
     Berserker's Shield:
       total: 0.5
@@ -523,14 +524,14 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: Soul Gem, Jotunn''s Revenge, Gluttonous Grimoire, The Reaper, Tyrfing,
-    Silverbranch Bow, Riptalon, Tekko-Kagi, Spear of the Magus, Nimble Ring, The Crusher,
-    Dreamer''s Idol, Toxic Blade, Heartseeker, Bragi''s Harp, Doom Orb, Lotus Sickle,
-    Titan''s Bane, Blood-Bound Book, The World Stone, Hydra''s Lament, Death Metal,
-    Ancient Signet, Bracer of The Abyss, Golden Blade, Polynomicon, Lernaean Bow,
-    Dominance, Pendulum Blade, The Cosmic Horror, Avatar''s Parashu, Avenging Blade,
-    Qin''s Blade, Bancroft''s Talon, Eros'' Bow, Arondight, Heartwood Charm, Gem of
-    Focus.'
+    for this god: Soul Gem, Jotunn''s Revenge, Soul Reaver, Gluttonous Grimoire, The
+    Reaper, Tyrfing, Silverbranch Bow, Riptalon, Tekko-Kagi, Spear of the Magus, Nimble
+    Ring, The Crusher, Dreamer''s Idol, Toxic Blade, Heartseeker, Bragi''s Harp, Doom
+    Orb, Lotus Sickle, Titan''s Bane, Blood-Bound Book, The World Stone, Hydra''s
+    Lament, Death Metal, Ancient Signet, Bracer of The Abyss, Golden Blade, Polynomicon,
+    Lernaean Bow, Dominance, Pendulum Blade, The Cosmic Horror, Avatar''s Parashu,
+    Avenging Blade, Qin''s Blade, Eros'' Bow, The Executioner, Oath-Sworn Spear, Screeching
+    Gargoyle.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.5
@@ -607,8 +608,8 @@ builds:
     Book, Riptalon, Tekko-Kagi, Bracer of The Abyss, Hydra''s Lament, Golden Blade,
     Ancient Signet, Death Metal, Spear of the Magus, Lernaean Bow, Dominance, Toxic
     Blade, Polynomicon, The Crusher, Dreamer''s Idol, Qin''s Blade, Heartseeker, Eros''
-    Bow, Doom Orb, Titan''s Bane, Bancroft''s Talon, Arondight, Heartwood Charm, Gem
-    of Focus, The World Stone, Dagger of Frenzy, Pendulum Blade, The Cosmic Horror.'
+    Bow, Doom Orb, Titan''s Bane, Bancroft''s Talon, Heartwood Charm, Gem of Focus,
+    The World Stone, Dagger of Frenzy, Pendulum Blade, Totem of Death, Sun Beam Bow.'
   slot_scores:
     Tyrfing:
       total: 0.47
@@ -683,9 +684,9 @@ builds:
     Silverbranch Bow, The Reaper, Riptalon, Heartwood Charm, Bragi''s Harp, Gem of
     Focus, Blood-Bound Book, Tekko-Kagi, Pendulum Blade, Golden Blade, Bracer of The
     Abyss, Toxic Blade, Ancient Signet, Spear of the Magus, Lernaean Bow, Damaru,
-    Dominance, Genji''s Guard, The Crusher, Death Metal, Qin''s Blade, Totem of Death,
-    Polynomicon, Heartseeker, Dreamer''s Idol, Titan''s Bane, Doom Orb, Eros'' Bow,
-    Bancroft''s Talon, Breastplate of Valor.'
+    Dominance, Genji''s Guard, The Crusher, Qin''s Blade, Totem of Death, Heartseeker,
+    Dreamer''s Idol, Titan''s Bane, Eros'' Bow, Breastplate of Valor, Chandra''s Grace,
+    Dagger of Frenzy, Screeching Gargoyle, Staff of Myrddin.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.5
@@ -762,8 +763,8 @@ builds:
     Book, Titan''s Bane, Spear of the Magus, Golden Blade, Dreamer''s Idol, Riptalon,
     Silverbranch Bow, Ancient Signet, Arondight, Lernaean Bow, Dominance, Pendulum
     Blade, Polynomicon, Doom Orb, Avatar''s Parashu, Bracer of The Abyss, Toxic Blade,
-    The World Stone, Bancroft''s Talon, Heartwood Charm, Gem of Focus, Bloodforge,
-    Transcendence, Barbed Carver.'
+    The World Stone, Bloodforge, Barbed Carver, Runeforged Hammer, The Cosmic Horror,
+    Qin''s Blade, Triton''s Conch.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.5
@@ -840,8 +841,8 @@ builds:
     Hydra''s Lament, Spear of the Magus, The Crusher, Golden Blade, Bracer of The
     Abyss, Ancient Signet, Lernaean Bow, Dominance, Heartseeker, Dreamer''s Idol,
     Polynomicon, Titan''s Bane, Toxic Blade, Doom Orb, Arondight, Eros'' Bow, Bancroft''s
-    Talon, Qin''s Blade, The World Stone, Heartwood Charm, Gem of Focus, Pendulum
-    Blade, Avatar''s Parashu, The Cosmic Horror.'
+    Talon, Qin''s Blade, The World Stone, Pendulum Blade, Avatar''s Parashu, The Cosmic
+    Horror, Totem of Death, Dagger of Frenzy.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.49
@@ -891,20 +892,20 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Tyrfing
-  - Spear of Desolation
   - Bragi's Harp
   - Rod of Tahuti
+  - Silverbranch Bow
   - Soul Gem
   flex_slots:
-  - Spear of Desolation
-  - Bragi's Harp
+  - Silverbranch Bow
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -912,14 +913,14 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Soul Gem, Tyrfing, Jotunn''s Revenge, Nimble Ring, Bragi''s
-    Harp, Gluttonous Grimoire, The Reaper, Riptalon, Silverbranch Bow, Lotus Sickle,
-    Tekko-Kagi, Blood-Bound Book, Bracer of The Abyss, Golden Blade, Death Metal,
-    Spear of the Magus, Hydra''s Lament, Toxic Blade, Lernaean Bow, Ancient Signet,
-    Dominance, Dreamer''s Idol, The Crusher, Polynomicon, Heartseeker, Qin''s Blade,
-    Doom Orb, Eros'' Bow, Titan''s Bane, Bancroft''s Talon, The World Stone, Arondight,
-    Heartwood Charm, Gem of Focus, Soul Reaver, Dagger of Frenzy, Pendulum Blade,
-    The Cosmic Horror.'
+    Underrated for this god: Tyrfing, Soul Gem, Bragi''s Harp, Riptalon, Nimble Ring,
+    Silverbranch Bow, Gluttonous Grimoire, Jotunn''s Revenge, Tekko-Kagi, Golden Blade,
+    Toxic Blade, Qin''s Blade, Lernaean Bow, Dominance, The Reaper, Bracer of The
+    Abyss, Heartseeker, Lotus Sickle, The Crusher, Eros'' Bow, Death Metal, Hydra''s
+    Lament, Spear of the Magus, Blood-Bound Book, Titan''s Bane, Dreamer''s Idol,
+    Dagger of Frenzy, Doom Orb, Ancient Signet, Pendulum Blade, The World Stone, Soul
+    Reaver, Polynomicon, Sun Beam Bow, Bancroft''s Talon, Totem of Death, Heartwood
+    Charm, Gem of Focus.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.48
@@ -933,12 +934,6 @@ builds:
       win: 0.41
       pick: 0.0
       fit: 0.72
-    Spear of Desolation:
-      total: 0.5
-      efficiency: 0.6
-      win: 0.44
-      pick: 0.49
-      fit: 0.47
     Bragi's Harp:
       total: 0.46
       efficiency: 0.47
@@ -951,6 +946,12 @@ builds:
       win: 0.39
       pick: 0.34
       fit: 0.36
+    Silverbranch Bow:
+      total: 0.45
+      efficiency: 0.49
+      win: 0.41
+      pick: 0.0
+      fit: 0.62
     Soul Gem:
       total: 0.58
       efficiency: 0.58
@@ -958,7 +959,6 @@ builds:
       pick: 0.11
       fit: 0.67
   community_ordered:
-  - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
   starter: *id001

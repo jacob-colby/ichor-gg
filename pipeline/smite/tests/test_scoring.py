@@ -1316,3 +1316,62 @@ def test_fit_map_returns_an_empty_map_for_an_archetype_bypass_flavor():
     assert scoring.fit_map(god, [], weights, {"archetype_bypass": True}) == ({}, ())
     base, _ = scoring.fit_map(god, [], weights, {})
     assert base.get("Strength")
+
+
+def _roster_god(name):
+    from smite import recommend
+    return next(g for g in recommend.load_gods() if g["name"] == name)
+
+
+def test_counting_basic_attacks_shuts_the_intelligence_gate_on_a_hunter():
+    """Hou Yi's abilities take 51% of their scaling off Intelligence, which
+    opened the gate; his basic attack is 100% Strength + 20% Intelligence at
+    about one swing a second, and per second his damage takes 22% off
+    Intelligence (2026-12-14, `off_type_share`)."""
+    hou_yi = _roster_god("Hou Yi")
+    cfg = {"hybrid_scaling": {"enabled": True, "min_off_share": 0.30, "min_abilities": 3}}
+    counted = {"hybrid_scaling": dict(cfg["hybrid_scaling"], count_basic_attacks=True)}
+    assert scoring.off_type_share(hou_yi, cfg) > 0.45
+    assert scoring.off_type_share(hou_yi, counted) < 0.30
+    int_item = {"stats": {"Intelligence": "70"}}
+    assert scoring.passes_damage_filter(int_item, hou_yi, cfg)
+    assert not scoring.passes_damage_filter(int_item, hou_yi, counted)
+
+
+def test_counting_basic_attacks_leaves_the_strength_gate_on_mages_alone():
+    """The magical direction is deliberately unchanged: the same count would
+    RAISE a mage's Strength share and admit Strength items roster-wide."""
+    artio = _roster_god("Artio")
+    cfg = {"hybrid_scaling": {"enabled": True, "min_off_share": 0.30, "min_abilities": 3}}
+    counted = {"hybrid_scaling": dict(cfg["hybrid_scaling"], count_basic_attacks=True)}
+    assert scoring.off_type_share(artio, counted) == scoring.off_type_share(artio, cfg)
+
+
+def test_shipped_weights_count_basic_attacks_for_every_physical_god():
+    """Pins the measured consequence §4.35 records: per second, no physical
+    god on the roster reaches the 0.30 floor, so none buys Intelligence."""
+    from smite import recommend
+    weights = scoring.load_weights(recommend.WEIGHTS_PATH)
+    assert weights["hybrid_scaling"]["count_basic_attacks"] is True
+    physical = [g for g in recommend.load_gods() if g.get("damage_type") == "physical"]
+    assert physical
+    assert not [g["name"] for g in physical if scoring.is_hybrid_scaler(g, weights)]
+
+
+def test_quality_efficiency_share_defaults_to_the_signal_ratio():
+    """Without the key, `quality` weighs efficiency at eff / (eff + fit): 0.70
+    on Conquest's 0.35 / 0.15. The key overrides it, and `signal_score`
+    applies whichever it returns."""
+    base = {"signals": {"efficiency": 0.35, "win": 0.45, "pick": 0.05, "fit": 0.15}}
+    assert scoring.quality_efficiency_share(base) == pytest.approx(0.70)
+    assert scoring.quality_efficiency_share(dict(base, quality_efficiency_share=0.5)) == 0.5
+
+
+def test_shipped_quality_weighs_efficiency_and_fit_evenly():
+    from smite import recommend
+    weights = scoring.load_weights(recommend.WEIGHTS_PATH)
+    assert scoring.quality_efficiency_share(weights) == 0.5
+    god = {"name": "G", "damage_type": "physical", "role": "Solo", "specializations": []}
+    item = {"name": "I", "stats": {"Strength": "40"}}
+    row = scoring.signal_score(item, god, {"builds": []}, eff_score=0.9, weights=weights, item_tags=[])
+    assert row["quality"] == pytest.approx(0.5 * 0.9 + 0.5 * row["fit"])

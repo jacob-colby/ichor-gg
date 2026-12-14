@@ -198,8 +198,8 @@ builds:
     this god: Tyrfing, The Reaper, Tekko-Kagi, Lernaean Bow, Dominance, Silverbranch
     Bow, Riptalon, Demon Blade, Rage, Golden Blade, Arondight, Toxic Blade, Deathbringer,
     Qin''s Blade, Pendulum Blade, Avatar''s Parashu, Bloodforge, Runeforged Hammer,
-    Barbed Carver, Berserker''s Shield, Dagger of Frenzy, Damaru, Genji''s Guard,
-    Musashi''s Dual Swords.'
+    Barbed Carver, Berserker''s Shield, Dagger of Frenzy, Musashi''s Dual Swords,
+    Avenging Blade, Odysseus'' Bow, Sun Beam Bow.'
   slot_scores:
     Transcendence:
       total: 0.48
@@ -285,7 +285,7 @@ builds:
     The Reaper, Dominance, Tekko-Kagi, Lernaean Bow, Arondight, Rage, Silverbranch
     Bow, Golden Blade, Demon Blade, Riptalon, Pendulum Blade, Avatar''s Parashu, Deathbringer,
     Toxic Blade, Genji''s Guard, Runeforged Hammer, Qin''s Blade, Bloodforge, Barbed
-    Carver, Damaru, Avenging Blade, Shield Splitter, Eye of the Storm.'
+    Carver, Avenging Blade, Shield Splitter, Musashi''s Dual Swords, Odysseus'' Bow.'
   slot_scores:
     Transcendence:
       total: 0.49
@@ -360,8 +360,8 @@ builds:
     this god: Tyrfing, The Reaper, Tekko-Kagi, Lernaean Bow, Dominance, Demon Blade,
     Rage, Silverbranch Bow, Riptalon, Golden Blade, Arondight, Toxic Blade, Deathbringer,
     Qin''s Blade, Pendulum Blade, Avatar''s Parashu, Bloodforge, Runeforged Hammer,
-    Berserker''s Shield, Barbed Carver, Musashi''s Dual Swords, Damaru, Genji''s Guard,
-    Dagger of Frenzy.'
+    Berserker''s Shield, Barbed Carver, Musashi''s Dual Swords, Dagger of Frenzy,
+    Avenging Blade, Odysseus'' Bow, Sun Beam Bow.'
   slot_scores:
     Rage:
       total: 0.48
@@ -434,8 +434,8 @@ builds:
     god: The Reaper, Tyrfing, Tekko-Kagi, Silverbranch Bow, Riptalon, Lernaean Bow,
     Dominance, Arondight, Pendulum Blade, Rage, Toxic Blade, Golden Blade, Avatar''s
     Parashu, Demon Blade, Qin''s Blade, Damaru, Deathbringer, Genji''s Guard, Runeforged
-    Hammer, Bloodforge, Barbed Carver, Berserker''s Shield, Avenging Blade, Shield
-    Splitter.'
+    Hammer, Bloodforge, Barbed Carver, Avenging Blade, Dagger of Frenzy, Musashi''s
+    Dual Swords, Odysseus'' Bow.'
   slot_scores:
     Transcendence:
       total: 0.47
@@ -510,10 +510,10 @@ builds:
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, Shield of the Phoenix, The Reaper,
     Kinetic Cuirass, Genji''s Guard, Phoenix Feather, Yogi''s Necklace, Riptalon,
-    Freya''s Tears, Tyrfing, Shield Splitter, Breastplate of Valor, Golden Blade,
-    Chandra''s Grace, Runeforged Hammer, Oni Hunter''s Garb, Draconic Scale, Bloodforge,
-    Regrowth Striders, Pharaoh''s Curse, Erosion, Shogun''s Ofuda, Midgardian Mail,
-    Tekko-Kagi, Toxic Blade, Eye of Providence, Leviathan''s Hide.'
+    Freya''s Tears, Tyrfing, Shield Splitter, Golden Blade, Chandra''s Grace, Runeforged
+    Hammer, Draconic Scale, Bloodforge, Regrowth Striders, Pharaoh''s Curse, Shogun''s
+    Ofuda, Tekko-Kagi, Toxic Blade, Lernaean Bow, Dominance, Glorious Pridwen, Umbral
+    Link, Devourer''s Gauntlet, Spirit Robe.'
   slot_scores:
     Berserker's Shield:
       total: 0.55
@@ -585,8 +585,8 @@ builds:
     for this god: The Reaper, Tekko-Kagi, Tyrfing, Silverbranch Bow, Riptalon, Toxic
     Blade, Lernaean Bow, Dominance, Pendulum Blade, Avenging Blade, Avatar''s Parashu,
     Rage, Demon Blade, Arondight, Golden Blade, Qin''s Blade, Deathbringer, Oath-Sworn
-    Spear, The Executioner, Runeforged Hammer, Bloodforge, Berserker''s Shield, Barbed
-    Carver, Screeching Gargoyle.'
+    Spear, The Executioner, Runeforged Hammer, Bloodforge, Barbed Carver, Screeching
+    Gargoyle, Musashi''s Dual Swords, Odysseus'' Bow.'
   slot_scores:
     Transcendence:
       total: 0.47
@@ -661,8 +661,8 @@ builds:
     this god: Tyrfing, The Reaper, Silverbranch Bow, Riptalon, Tekko-Kagi, Golden
     Blade, Lernaean Bow, Dominance, Toxic Blade, Qin''s Blade, Demon Blade, Rage,
     Arondight, Dagger of Frenzy, Deathbringer, Pendulum Blade, Avatar''s Parashu,
-    Berserker''s Shield, Runeforged Hammer, Bloodforge, Damaru, Genji''s Guard, Barbed
-    Carver, Sun Beam Bow.'
+    Berserker''s Shield, Runeforged Hammer, Bloodforge, Barbed Carver, Sun Beam Bow,
+    Odysseus'' Bow, Musashi''s Dual Swords, Hastened Fatalis.'
   slot_scores:
     Transcendence:
       total: 0.47
@@ -735,8 +735,8 @@ builds:
     + fit + win/pick). Underrated for this god: Tyrfing, The Reaper, Arondight, Tekko-Kagi,
     Silverbranch Bow, Lernaean Bow, Pendulum Blade, Dominance, Damaru, Genji''s Guard,
     Riptalon, Rage, Golden Blade, Demon Blade, Toxic Blade, Qin''s Blade, Breastplate
-    of Valor, Chandra''s Grace, Deathbringer, Avatar''s Parashu, Berserker''s Shield,
-    Runeforged Hammer, Bloodforge, Dagger of Frenzy.'
+    of Valor, Chandra''s Grace, Deathbringer, Avatar''s Parashu, Barbed Carver, Screeching
+    Gargoyle, Odysseus'' Bow, Freya''s Tears, Gladiator''s Shield.'
   slot_scores:
     Transcendence:
       total: 0.47
@@ -785,22 +785,22 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Transcendence
-  - Hydra's Lament
+  - Lernaean Bow
   - Jotunn's Revenge
   - Tyrfing
-  - The Reaper
   - Tekko-Kagi
+  - Riptalon
+  - Demon Blade
   flex_slots:
-  - Hydra's Lament
-  - Transcendence
+  - Riptalon
+  - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -808,24 +808,18 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Tyrfing, The Reaper, Tekko-Kagi, Lernaean Bow, Dominance,
-    Silverbranch Bow, Riptalon, Demon Blade, Rage, Golden Blade, Arondight, Toxic
-    Blade, Deathbringer, Qin''s Blade, Pendulum Blade, Avatar''s Parashu, Bloodforge,
-    Runeforged Hammer, Barbed Carver, Berserker''s Shield, Dagger of Frenzy, Damaru,
-    Genji''s Guard, Musashi''s Dual Swords.'
+    Underrated for this god: Tyrfing, Tekko-Kagi, Demon Blade, Riptalon, Lernaean
+    Bow, Dominance, The Reaper, Silverbranch Bow, Golden Blade, Rage, Qin''s Blade,
+    Toxic Blade, Deathbringer, Pendulum Blade, Arondight, Musashi''s Dual Swords,
+    Avatar''s Parashu, Barbed Carver, Dagger of Frenzy, Bloodforge, Runeforged Hammer,
+    Odysseus'' Bow, Berserker''s Shield, Avenging Blade, Sun Beam Bow.'
   slot_scores:
-    Transcendence:
+    Lernaean Bow:
       total: 0.48
-      efficiency: 0.5
-      win: 0.52
-      pick: 0.89
-      fit: 0.17
-    Hydra's Lament:
-      total: 0.54
-      efficiency: 0.55
+      efficiency: 0.48
       win: 0.54
-      pick: 0.89
-      fit: 0.37
+      pick: 0.0
+      fit: 0.51
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
@@ -838,21 +832,25 @@ builds:
       win: 0.54
       pick: 0.0
       fit: 0.58
-    The Reaper:
-      total: 0.5
-      efficiency: 0.57
-      win: 0.54
-      pick: 0.0
-      fit: 0.41
     Tekko-Kagi:
       total: 0.5
       efficiency: 0.49
       win: 0.54
       pick: 0.0
       fit: 0.56
+    Riptalon:
+      total: 0.48
+      efficiency: 0.45
+      win: 0.54
+      pick: 0.0
+      fit: 0.55
+    Demon Blade:
+      total: 0.48
+      efficiency: 0.39
+      win: 0.54
+      pick: 0.0
+      fit: 0.66
   community_ordered:
-  - Transcendence
-  - Hydra's Lament
   - Jotunn's Revenge
   starter: *id001
   relic: *id002

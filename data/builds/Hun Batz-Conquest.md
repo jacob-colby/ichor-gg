@@ -202,7 +202,7 @@ builds:
     Arondight, Runeforged Hammer, Dominance, Golden Blade, Avenging Blade, Shield
     Splitter, Eye of the Storm, Rage, Lernaean Bow, Silverbranch Bow, Bloodforge,
     Barbed Carver, Toxic Blade, Oath-Sworn Spear, Devourer''s Gauntlet, Riptalon,
-    Deathbringer, Damaru, Genji''s Guard.'
+    Deathbringer, Demon Blade, Sanguine Lash.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.63
@@ -289,8 +289,8 @@ builds:
     Reaper, Arondight, Tyrfing, Pendulum Blade, Avatar''s Parashu, Dominance, Tekko-Kagi,
     Runeforged Hammer, Genji''s Guard, Avenging Blade, Shield Splitter, Eye of the
     Storm, Damaru, Breastplate of Valor, Rage, Chandra''s Grace, Lernaean Bow, Golden
-    Blade, Bloodforge, Barbed Carver, Yogi''s Necklace, Silverbranch Bow, Oath-Sworn
-    Spear, Toxic Blade.'
+    Blade, Bloodforge, Barbed Carver, Silverbranch Bow, Oath-Sworn Spear, Devourer''s
+    Gauntlet, Sanguine Lash.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.59
@@ -366,8 +366,8 @@ builds:
     god: Pendulum Blade, The Reaper, Arondight, Avatar''s Parashu, Tyrfing, Tekko-Kagi,
     Damaru, Genji''s Guard, Runeforged Hammer, Silverbranch Bow, Dominance, Avenging
     Blade, Shield Splitter, Eye of the Storm, Toxic Blade, Breastplate of Valor, Chandra''s
-    Grace, Rage, Golden Blade, Lernaean Bow, Riptalon, Bloodforge, Barbed Carver,
-    Screeching Gargoyle.'
+    Grace, Rage, Golden Blade, Lernaean Bow, Riptalon, Barbed Carver, Screeching Gargoyle,
+    Oath-Sworn Spear.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.6
@@ -441,11 +441,11 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Kinetic Cuirass, Shield of the Phoenix, Phoenix Feather,
-    Berserker''s Shield, Shield Splitter, The Reaper, Genji''s Guard, Runeforged Hammer,
-    Yogi''s Necklace, Draconic Scale, Freya''s Tears, Oni Hunter''s Garb, Erosion,
-    Eye of Providence, Shifter''s Shield, Chandra''s Grace, Midgardian Mail, Breastplate
-    of Valor, Leviathan''s Hide, Wyrmskin Hide, Avenging Blade, Hide of the Nemean
-    Lion, Ancile, Regrowth Striders.'
+    Berserker''s Shield, Shield Splitter, The Reaper, Runeforged Hammer, Yogi''s Necklace,
+    Draconic Scale, Freya''s Tears, Oni Hunter''s Garb, Erosion, Shifter''s Shield,
+    Chandra''s Grace, Midgardian Mail, Wyrmskin Hide, Avenging Blade, Regrowth Striders,
+    Void Stone, Glorious Pridwen, Void Shield, Golden Blade, Gladiator''s Shield,
+    Hussar''s Wings, Spirit Robe.'
   slot_scores:
     Berserker's Shield:
       total: 0.53
@@ -517,8 +517,8 @@ builds:
     for this god: The Reaper, Avatar''s Parashu, Pendulum Blade, Tekko-Kagi, Tyrfing,
     Avenging Blade, Silverbranch Bow, Arondight, Toxic Blade, Riptalon, Oath-Sworn
     Spear, Runeforged Hammer, Dominance, Shield Splitter, Eye of the Storm, Golden
-    Blade, Rage, Lernaean Bow, Bloodforge, Barbed Carver, Screeching Gargoyle, Damaru,
-    Genji''s Guard, Devourer''s Gauntlet.'
+    Blade, Rage, Lernaean Bow, Bloodforge, Barbed Carver, Screeching Gargoyle, Devourer''s
+    Gauntlet, Deathbringer, Sanguine Lash.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.63
@@ -593,7 +593,7 @@ builds:
     Blade, Toxic Blade, Lernaean Bow, Dominance, Qin''s Blade, Dagger of Frenzy, Arondight,
     Avatar''s Parashu, Sun Beam Bow, Berserker''s Shield, Pendulum Blade, Bloodforge,
     Barbed Carver, Runeforged Hammer, Demon Blade, Odysseus'' Bow, Avenging Blade,
-    Shield Splitter, Eye of the Storm.'
+    Vital Amplifier, Hastened Fatalis, The Executioner.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.54
@@ -667,8 +667,8 @@ builds:
     Genji''s Guard, Breastplate of Valor, The Reaper, Chandra''s Grace, Tyrfing, Avatar''s
     Parashu, Screeching Gargoyle, Eye of Erebus, Freya''s Tears, Shield of the Phoenix,
     Tekko-Kagi, Runeforged Hammer, Dominance, Gladiator''s Shield, Avenging Blade,
-    Shield Splitter, Eye of the Storm, Silverbranch Bow, Toxic Blade, Regrowth Striders,
-    Rage.'
+    Silverbranch Bow, Toxic Blade, Regrowth Striders, Prophetic Cloak, Glorious Pridwen,
+    Talisman of Purification, Circe''s Hexstone.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.61
@@ -717,14 +717,14 @@ builds:
   archetype: model
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Heartseeker
   - Titan's Bane
   flex_slots:
-  - Heartseeker
-  - Transcendence
+  - The Reaper
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -739,11 +739,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: The Reaper, Pendulum Blade, Avatar''s Parashu, Tyrfing,
-    Tekko-Kagi, Arondight, Runeforged Hammer, Dominance, Golden Blade, Avenging Blade,
-    Shield Splitter, Eye of the Storm, Rage, Lernaean Bow, Silverbranch Bow, Bloodforge,
-    Barbed Carver, Toxic Blade, Oath-Sworn Spear, Devourer''s Gauntlet, Riptalon,
-    Deathbringer, Damaru, Genji''s Guard.'
+    Underrated for this god: The Reaper, Pendulum Blade, Avatar''s Parashu, Tekko-Kagi,
+    Tyrfing, Arondight, Golden Blade, Runeforged Hammer, Dominance, Avenging Blade,
+    Lernaean Bow, Shield Splitter, Eye of the Storm, Barbed Carver, Silverbranch Bow,
+    Rage, Oath-Sworn Spear, Toxic Blade, Bloodforge, Riptalon, Devourer''s Gauntlet,
+    Sanguine Lash, Deathbringer, Demon Blade.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.63
@@ -751,18 +751,18 @@ builds:
       win: 0.51
       pick: 0.52
       fit: 1.0
-    Transcendence:
-      total: 0.49
-      efficiency: 0.5
-      win: 0.51
-      pick: 0.23
-      fit: 0.52
     The Reaper:
       total: 0.56
       efficiency: 0.52
       win: 0.53
       pick: 0.0
       fit: 0.91
+    Pendulum Blade:
+      total: 0.54
+      efficiency: 0.43
+      win: 0.53
+      pick: 0.0
+      fit: 1.0
     The Crusher:
       total: 0.59
       efficiency: 0.51
@@ -783,7 +783,6 @@ builds:
       fit: 1.0
   community_ordered:
   - Jotunn's Revenge
-  - Transcendence
   - The Crusher
   - Heartseeker
   - Titan's Bane
