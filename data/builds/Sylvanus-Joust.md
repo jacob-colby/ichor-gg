@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.46
-    win_rate: 0.5433
-    matches: 483
+    win_rate: 0.547
+    matches: 560
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.49
     win_rate: 0.53
-    matches: 515
+    matches: 597
     basis: community
     borrowed_from: Conquest
 - source: suggested

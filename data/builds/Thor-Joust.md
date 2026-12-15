@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.55
-    win_rate: 0.5345
-    matches: 1509
+    pick_rate: 0.56
+    win_rate: 0.5325
+    matches: 1791
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.5
-    win_rate: 0.54
-    matches: 1372
+    win_rate: 0.53
+    matches: 1600
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Titan's Bane
     removed: Shield Splitter
-    reason: Conquest community 60% win over 219 matches (vs 53% on this god), taking
+    reason: Conquest community 59% win over 288 matches (vs 52% on this god), taking
       the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001

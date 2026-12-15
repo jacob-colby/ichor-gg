@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.53
-    win_rate: 0.5496
-    matches: 249
+    win_rate: 0.557
+    matches: 293
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Blink Rune
-    pick_rate: 0.34
-    win_rate: 0.52
-    matches: 160
+    pick_rate: 0.35
+    win_rate: 0.55
+    matches: 193
     basis: community
     borrowed_from: Conquest
 - source: suggested

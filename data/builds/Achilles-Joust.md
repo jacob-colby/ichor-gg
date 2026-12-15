@@ -71,15 +71,15 @@ builds:
     base: Warrior's Axe
     upgrade: Sundering Axe
     pick_rate: 0.35
-    win_rate: 0.4789
-    matches: 216
+    win_rate: 0.5011
+    matches: 254
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.4
+    pick_rate: 0.38
     win_rate: 0.49
-    matches: 247
+    matches: 276
     basis: community
     borrowed_from: Conquest
 - source: suggested

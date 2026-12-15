@@ -74,7 +74,7 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "status": "nothing-new",
     "excluded": [],
     "skipped": [
@@ -101,7 +101,7 @@
       {
         "name": "Maman Brigitte",
         "kind": "god",
-        "why": "no page yet (HTTP 404)"
+        "why": "incomplete: base stats read as zero (a placeholder page): ['health', 'attack_speed', 'attack_power', 'move_speed']"
       }
     ],
     "deferred": []

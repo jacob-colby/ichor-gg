@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.77
-    win_rate: 0.5639
-    matches: 1438
+    pick_rate: 0.78
+    win_rate: 0.5646
+    matches: 1681
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.27
-    win_rate: 0.54
-    matches: 504
+    pick_rate: 0.28
+    win_rate: 0.55
+    matches: 603
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -479,7 +479,7 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Tyrfing
-    reason: Conquest community 72% win over 56 matches (vs 56% on this god), taking
+    reason: Conquest community 70% win over 65 matches (vs 56% on this god), taking
       the model's weakest slot from Tyrfing
   borrowed_from: Conquest
   starter: *id001
