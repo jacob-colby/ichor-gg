@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.35
-    win_rate: 0.474
-    matches: 220
+    pick_rate: 0.34
+    win_rate: 0.4912
+    matches: 254
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.37
     win_rate: 0.5
-    matches: 233
+    matches: 277
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Stygian Anchor
-    reason: Conquest community 62% win over 88 matches (vs 50% on this god), taking
+    reason: Conquest community 60% win over 97 matches (vs 50% on this god), taking
       the model's weakest slot from Stygian Anchor
   borrowed_from: Conquest
   starter: *id001

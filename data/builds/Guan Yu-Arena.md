@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.56
-    win_rate: 0.5586
-    matches: 410
+    pick_rate: 0.6
+    win_rate: 0.568
+    matches: 574
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.39
-    win_rate: 0.52
-    matches: 285
+    win_rate: 0.53
+    matches: 373
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,6 +410,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.71
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Golden Blade
+  - Berserker's Shield
+  - Kinetic Cuirass
+  - Shield Splitter
+  - Hide of the Nemean Lion
+  - Amanita Charm
+  flex_slots:
+  - Shield Splitter
+  - Hide of the Nemean Lion
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Golden Blade:
+      total: 0.56
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.62
+    Berserker's Shield:
+      total: 0.55
+      efficiency: 0.72
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
+    Kinetic Cuirass:
+      total: 0.58
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
+    Shield Splitter:
+      total: 0.54
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 0.51
+    Hide of the Nemean Lion:
+      total: 0.42
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.3
+    Amanita Charm:
+      total: 0.69
+      efficiency: 0.68
+      win: 0.5
+      pick: 0.0
+      fit: 0.71
+  swaps:
+  - added: Hide of the Nemean Lion
+    removed: Magi's Cloak
+    reason: Conquest community 75% win over 38 matches (vs 54% on this god), taking
+      the model's weakest slot from Magi's Cloak
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

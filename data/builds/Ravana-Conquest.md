@@ -6,21 +6,21 @@ builds:
 - source: community
   aspect: Aspect of the Rakshasa King
   aspect_pick_rate: 0.15
-  aspect_win_rate: 0.45
+  aspect_win_rate: 0.46
   slot_order:
   - name: Devourer's Gauntlet
     pick_rate: 0.47
-    win_rate: 0.52
+    win_rate: 0.51
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.22
-      win_rate: 0.48
+      win_rate: 0.49
     - name: Shifter's Shield
       pick_rate: 0.07
-      win_rate: 0.47
+      win_rate: 0.46
   - name: Shifter's Shield
     pick_rate: 0.26
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.09
@@ -33,110 +33,110 @@ builds:
     win_rate: 0.52
     alternates:
     - name: Brawler’s Beat Stick
-      pick_rate: 0.14
+      pick_rate: 0.15
       win_rate: 0.53
     - name: Shifter's Shield
       pick_rate: 0.11
       win_rate: 0.48
   - name: Sundering Echo
     pick_rate: 0.14
-    win_rate: 0.51
+    win_rate: 0.52
     alternates:
     - name: Freya's Tears
       pick_rate: 0.14
-      win_rate: 0.56
+      win_rate: 0.54
     - name: Heartseeker
       pick_rate: 0.11
-      win_rate: 0.48
+      win_rate: 0.49
   - name: Heartseeker
     pick_rate: 0.05
-    win_rate: 0.55
+    win_rate: 0.56
     alternates:
     - name: Sundering Echo
       pick_rate: 0.1
-      win_rate: 0.51
+      win_rate: 0.48
     - name: Freya's Tears
       pick_rate: 0.08
-      win_rate: 0.44
+      win_rate: 0.45
   - name: Medal of Defense
-    pick_rate: 0.03
-    win_rate: 0.48
+    pick_rate: 0.04
+    win_rate: 0.45
     alternates:
     - name: Hide of the Nemean Lion
       pick_rate: 0.03
-      win_rate: 0.5
-    - name: Engraved Guard
+      win_rate: 0.48
+    - name: Sage's Ring
       pick_rate: 0.02
-      win_rate: 0.42
+      win_rate: 0.4
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.4
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Bumba's Cudgel
     pick_rate: 0.26
     win_rate: 0.41
   - name: Bluestone Brooch
-    pick_rate: 0.08
-    win_rate: 0.55
+    pick_rate: 0.09
+    win_rate: 0.53
   community_relics:
   - name: Blink Rune
-    pick_rate: 0.35
-    win_rate: 0.48
+    pick_rate: 0.34
+    win_rate: 0.49
   - name: Sundering Arc
-    pick_rate: 0.25
-    win_rate: 0.51
-  - name: Purification Beads
-    pick_rate: 0.16
+    pick_rate: 0.26
+    win_rate: 0.52
+  - name: Aegis of Acceleration
+    pick_rate: 0.15
     win_rate: 0.47
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.4
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Bumba's Cudgel
     pick_rate: 0.26
     win_rate: 0.41
   - name: Bluestone Brooch
-    pick_rate: 0.08
-    win_rate: 0.55
+    pick_rate: 0.09
+    win_rate: 0.53
   - name: Bluestone Pendant
     pick_rate: 0.06
-    win_rate: 0.37
+    win_rate: 0.41
   - name: Hunter's Cowl
     pick_rate: 0.06
     win_rate: 0.58
   - name: Leather Cowl
     pick_rate: 0.05
-    win_rate: 0.48
+    win_rate: 0.47
   - name: Sundering Axe
     pick_rate: 0.02
     win_rate: 0.53
   - name: Death's Embrace
     pick_rate: 0.01
-    win_rate: 0.54
-  - name: Death's Toll
-    pick_rate: 0.01
-    win_rate: 0.19
+    win_rate: 0.55
   - name: Warrior's Axe
     pick_rate: 0.01
-    win_rate: 0.5
+    win_rate: 0.48
+  - name: Death's Toll
+    pick_rate: 0.008
+    win_rate: 0.19
   - name: Archmage's Gem
     pick_rate: 0.007
-    win_rate: 0.55
+    win_rate: 0.46
   - name: Conduit Gem
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.27
   - name: Bumba's Spear
-    pick_rate: 0.003
-    win_rate: 0.6
+    pick_rate: 0.004
+    win_rate: 0.71
+  - name: Blood-soaked Shroud
+    pick_rate: 0.002
+    win_rate: 1.0
   - name: Bumba's Golden Dagger
     pick_rate: 0.002
     win_rate: 0.5
   - name: Vampiric Shroud
     pick_rate: 0.002
     win_rate: 0.0
-  - name: Blood-soaked Shroud
-    pick_rate: 0.001
-    win_rate: 1.0
   - name: Gilded Arrow
     pick_rate: 0.001
     win_rate: 0.0
@@ -163,44 +163,44 @@ builds:
     win_rate: 1.0
   relic_sightings:
   - name: Blink Rune
-    pick_rate: 0.35
-    win_rate: 0.48
+    pick_rate: 0.34
+    win_rate: 0.49
   - name: Sundering Arc
-    pick_rate: 0.25
-    win_rate: 0.51
-  - name: Purification Beads
-    pick_rate: 0.16
-    win_rate: 0.47
+    pick_rate: 0.26
+    win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.14
-    win_rate: 0.48
+    pick_rate: 0.15
+    win_rate: 0.47
+  - name: Purification Beads
+    pick_rate: 0.15
+    win_rate: 0.47
   - name: Phantom Shell
     pick_rate: 0.08
-    win_rate: 0.56
+    win_rate: 0.54
   - name: Agility Relic
-    pick_rate: 0.01
-    win_rate: 0.38
+    pick_rate: 0.02
+    win_rate: 0.42
   source_url: https://smitebrain.com/gods/ravana/
-  last_verified: '2026-12-14'
-  god_win_rate: 0.48835820895522386
-  god_matches_won: 818
-  god_matches_played: 1675
+  last_verified: '2026-12-15'
+  god_win_rate: 0.4921119592875318
+  god_matches_won: 967
+  god_matches_played: 1965
   god_division: obsidian
   god_window_start: '2026-12-01'
-  god_window_end: '2026-12-13'
-  god_matches_analyzed: 21500
+  god_window_end: '2026-12-15'
+  god_matches_analyzed: 24894
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.66
-    win_rate: 0.4888
-    matches: 1106
+    win_rate: 0.4948
+    matches: 1297
     basis: community
   relic:
     name: Blink Rune
-    pick_rate: 0.35
-    win_rate: 0.48
-    matches: 586
+    pick_rate: 0.34
+    win_rate: 0.49
+    matches: 668
     basis: community
 - source: suggested
   archetype: core
@@ -209,21 +209,21 @@ builds:
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Transcendence
-  - Freya's Tears
+  - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Freya's Tears
+  - Heartseeker
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Freya's Tears — magical protection
+    swap_item: Freya's Tears
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -242,9 +242,9 @@ builds:
       pick: 0.0
       fit: 0.24
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.48
+      win: 0.49
       pick: 0.22
       fit: 0.58
     Kinetic Cuirass:
@@ -259,12 +259,12 @@ builds:
       win: 0.51
       pick: 0.0
       fit: 0.27
-    Freya's Tears:
+    Heartseeker:
       total: 0.51
-      efficiency: 0.6
-      win: 0.52
-      pick: 0.23
-      fit: 0.36
+      efficiency: 0.45
+      win: 0.56
+      pick: 0.11
+      fit: 0.65
     Amanita Charm:
       total: 0.53
       efficiency: 0.68
@@ -273,19 +273,19 @@ builds:
       fit: 0.42
   community_ordered:
   - Jotunn's Revenge
-  - Freya's Tears
+  - Heartseeker
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.66
-    win_rate: 0.4888
-    matches: 1106
+    win_rate: 0.4948
+    matches: 1297
     basis: community
   relic: &id002
     name: Blink Rune
-    pick_rate: 0.35
-    win_rate: 0.48
-    matches: 586
+    pick_rate: 0.34
+    win_rate: 0.49
+    matches: 668
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -327,9 +327,9 @@ builds:
       pick: 0.0
       fit: 0.25
     Jotunn's Revenge:
-      total: 0.53
+      total: 0.54
       efficiency: 0.65
-      win: 0.48
+      win: 0.49
       pick: 0.22
       fit: 0.52
     Kinetic Cuirass:
@@ -345,9 +345,9 @@ builds:
       pick: 0.0
       fit: 0.28
     Heartseeker:
-      total: 0.5
+      total: 0.51
       efficiency: 0.45
-      win: 0.55
+      win: 0.56
       pick: 0.11
       fit: 0.62
     Amanita Charm:
@@ -366,20 +366,20 @@ builds:
   slot_order:
   - Genji's Guard
   - Jotunn's Revenge
-  - Kinetic Cuirass
+  - Transcendence
   - Freya's Tears
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
-  - Heartseeker
+  - Freya's Tears
+  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -387,7 +387,7 @@ builds:
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
-    god: Genji''s Guard, Amanita Charm, Kinetic Cuirass, Heartseeker, Berserker''s
+    god: Genji''s Guard, Amanita Charm, Heartseeker, Kinetic Cuirass, Berserker''s
     Shield, Breastplate of Valor, Hydra''s Lament, Shield of the Phoenix, The Crusher,
     Runeforged Hammer, Shield Splitter, Titan''s Bane, The Reaper, Oni Hunter''s Garb,
     Screeching Gargoyle, Pendulum Blade, Arondight, Draconic Scale, Avenging Blade,
@@ -403,15 +403,15 @@ builds:
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.65
-      win: 0.48
+      win: 0.49
       pick: 0.22
       fit: 0.56
-    Kinetic Cuirass:
-      total: 0.5
-      efficiency: 0.61
+    Transcendence:
+      total: 0.43
+      efficiency: 0.5
       win: 0.51
       pick: 0.0
-      fit: 0.39
+      fit: 0.16
     Freya's Tears:
       total: 0.5
       efficiency: 0.6
@@ -419,9 +419,9 @@ builds:
       pick: 0.23
       fit: 0.32
     Heartseeker:
-      total: 0.5
+      total: 0.51
       efficiency: 0.45
-      win: 0.55
+      win: 0.56
       pick: 0.11
       fit: 0.6
     Amanita Charm:
@@ -463,8 +463,8 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield of the Phoenix, Kinetic Cuirass, Phoenix Feather,
-    Genji''s Guard, Berserker''s Shield, The Reaper, Shield Splitter, Runeforged Hammer,
-    Yogi''s Necklace, Heartseeker, Draconic Scale, Chandra''s Grace, Oni Hunter''s
+    Genji''s Guard, Berserker''s Shield, The Reaper, Shield Splitter, Heartseeker,
+    Runeforged Hammer, Yogi''s Necklace, Draconic Scale, Chandra''s Grace, Oni Hunter''s
     Garb, Hydra''s Lament, Erosion, The Crusher, Regrowth Striders, Avenging Blade,
     Wyrmskin Hide, Glorious Pridwen, Titan''s Bane, Gladiator''s Shield, Void Stone,
     Void Shield, Bloodforge, Spirit Robe.'
@@ -478,7 +478,7 @@ builds:
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.65
-      win: 0.48
+      win: 0.49
       pick: 0.22
       fit: 0.49
     Kinetic Cuirass:
@@ -552,7 +552,7 @@ builds:
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.65
-      win: 0.48
+      win: 0.49
       pick: 0.22
       fit: 0.67
     Kinetic Cuirass:
@@ -570,7 +570,7 @@ builds:
     Heartseeker:
       total: 0.53
       efficiency: 0.45
-      win: 0.55
+      win: 0.56
       pick: 0.11
       fit: 0.77
     Amanita Charm:
@@ -636,9 +636,9 @@ builds:
       pick: 0.0
       fit: 0.4
     Jotunn's Revenge:
-      total: 0.5
+      total: 0.51
       efficiency: 0.65
-      win: 0.48
+      win: 0.49
       pick: 0.22
       fit: 0.31
     Tyrfing:
@@ -685,7 +685,7 @@ builds:
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Genji''s Guard, Breastplate of Valor,
     Shield of the Phoenix, Amanita Charm, Hydra''s Lament, Kinetic Cuirass, Berserker''s
-    Shield, Screeching Gargoyle, Arondight, Gladiator''s Shield, Heartseeker, Runeforged
+    Shield, Screeching Gargoyle, Heartseeker, Arondight, Gladiator''s Shield, Runeforged
     Hammer, Chandra''s Grace, Shield Splitter, Oni Hunter''s Garb, Eye of Erebus,
     Pendulum Blade, Draconic Scale, Prophetic Cloak, Damaru, The Crusher, Regrowth
     Striders, Erosion, Avenging Blade, Titan''s Bane, Void Stone, Glorious Pridwen.'
@@ -703,9 +703,9 @@ builds:
       pick: 0.0
       fit: 0.43
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.48
+      win: 0.49
       pick: 0.22
       fit: 0.59
     Shield of the Phoenix:
@@ -766,9 +766,9 @@ builds:
     of Valor, Void Stone, Void Shield.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.48
+      win: 0.49
       pick: 0.22
       fit: 0.58
     Kinetic Cuirass:
@@ -792,7 +792,7 @@ builds:
     Heartseeker:
       total: 0.51
       efficiency: 0.45
-      win: 0.55
+      win: 0.56
       pick: 0.11
       fit: 0.65
     Amanita Charm:
@@ -804,86 +804,6 @@ builds:
   community_ordered:
   - Jotunn's Revenge
   - Heartseeker
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Jotunn's Revenge
-  - Kinetic Cuirass
-  - Shifter's Shield
-  - Runeforged Hammer
-  - Heartseeker
-  - Amanita Charm
-  flex_slots:
-  - Amanita Charm
-  - Shifter's Shield
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
-  rationale: 'The model''s core, corrected where the community is clearly right (efficiency
-    + fit + win/pick). Underrated for this god: Kinetic Cuirass, Runeforged Hammer,
-    Heartseeker, Amanita Charm, Shield Splitter, The Crusher, Hydra''s Lament, Avenging
-    Blade, Titan''s Bane, Wyrmskin Hide, Pendulum Blade, Shield of the Phoenix, The
-    Reaper, Berserker''s Shield, Gladiator''s Shield, Draconic Scale, Golden Blade,
-    Genji''s Guard, Erosion, Tyrfing, Arondight, Avatar''s Parashu, Oni Hunter''s
-    Garb, Tekko-Kagi, Breastplate of Valor, Void Stone, Void Shield.'
-  slot_scores:
-    Jotunn's Revenge:
-      total: 0.54
-      efficiency: 0.65
-      win: 0.48
-      pick: 0.22
-      fit: 0.58
-    Kinetic Cuirass:
-      total: 0.52
-      efficiency: 0.61
-      win: 0.51
-      pick: 0.0
-      fit: 0.52
-    Shifter's Shield:
-      total: 0.5
-      efficiency: 0.5
-      win: 0.54
-      pick: 0.35
-      fit: 0.42
-    Runeforged Hammer:
-      total: 0.51
-      efficiency: 0.55
-      win: 0.51
-      pick: 0.0
-      fit: 0.55
-    Heartseeker:
-      total: 0.51
-      efficiency: 0.45
-      win: 0.55
-      pick: 0.11
-      fit: 0.65
-    Amanita Charm:
-      total: 0.53
-      efficiency: 0.68
-      win: 0.51
-      pick: 0.0
-      fit: 0.42
-  community_ordered:
-  - Jotunn's Revenge
-  - Shifter's Shield
-  - Heartseeker
-  swaps:
-  - added: Shifter's Shield
-    removed: Shield Splitter
-    reason: community 54% win over 436 matches (vs 49% on this god), taking the model's
-      weakest slot from Shield Splitter
   starter: *id001
   relic: *id002
 community_aspects:
@@ -904,68 +824,68 @@ community_aspects:
     patches: OB49
     window_rule: newest
     window_start: '2026-12-01'
-    window_end: '2026-12-13'
-    matches: 219
-    wins: 103
-    win_share: 0.47
+    window_end: '2026-12-15'
+    matches: 254
+    wins: 121
+    win_share: 0.48
     aggregate:
-      aspect_matches: 253
-      aspect_win_rate: 0.455
-      no_aspect_matches: 1422
-      no_aspect_win_rate: 0.494
+      aspect_matches: 297
+      aspect_win_rate: 0.465
+      no_aspect_matches: 1668
+      no_aspect_win_rate: 0.497
     roles:
     - role: Solo
-      matches: 165
-      share: 0.75
+      matches: 192
+      share: 0.76
     - role: Jungle
-      matches: 50
-      share: 0.23
+      matches: 56
+      share: 0.22
     - role: Support
-      matches: 4
+      matches: 6
       share: 0.02
     base_role: Jungle
-    base_role_share: 0.23
+    base_role_share: 0.22
     role_shift:
       role: Solo
-      share: 0.75
-      says: 'most Aspect of the Rakshasa King players do not play Jungle: Solo 75%,
-        Jungle 23%'
+      share: 0.76
+      says: 'most Aspect of the Rakshasa King players do not play Jungle: Solo 76%,
+        Jungle 22%'
     items:
-    - name: Freya's Tears
-      share: 0.56
     - name: Shifter's Shield
+      share: 0.54
+    - name: Freya's Tears
       share: 0.53
     - name: Devourer's Gauntlet
-      share: 0.47
+      share: 0.46
     - name: Brawler’s Beat Stick
-      share: 0.43
+      share: 0.46
     - name: Sundering Echo
-      share: 0.4
+      share: 0.39
     - name: Jotunn's Revenge
-      share: 0.26
-    - name: Eye of Erebus
-      share: 0.2
+      share: 0.25
     - name: Genji's Guard
+      share: 0.22
+    - name: Eye of Erebus
       share: 0.2
     starters:
     - name: Bumba's Hammer
-      share: 0.48
+      share: 0.47
     - name: Bumba's Cudgel
-      share: 0.16
+      share: 0.15
     - name: Bluestone Brooch
-      share: 0.1
+      share: 0.12
     - name: Hunter's Cowl
-      share: 0.08
+      share: 0.07
     - name: Bluestone Pendant
       share: 0.07
     - name: Death's Embrace
       share: 0.02
-    - name: Archmage's Gem
-      share: 0.02
     - name: Sundering Axe
       share: 0.02
+    - name: Archmage's Gem
+      share: 0.02
     - name: Leather Cowl
-      share: 0.01
+      share: 0.02
     - name: Blood-soaked Shroud
       share: 0.01
     - name: Death's Toll
@@ -980,13 +900,13 @@ community_aspects:
       share: 0.0
     relics:
     - name: Blink Rune
-      share: 0.42
+      share: 0.41
     - name: Sundering Arc
-      share: 0.27
+      share: 0.29
     - name: Aegis of Acceleration
-      share: 0.15
+      share: 0.14
     matches_by_window:
-      ob49: 219
+      ob49: 254
       ob48: 53
       ob47: 29
 ---

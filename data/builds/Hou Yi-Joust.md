@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.78
-    win_rate: 0.5067
-    matches: 1303
+    win_rate: 0.5033
+    matches: 1518
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.68
     win_rate: 0.5
-    matches: 1136
+    matches: 1323
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,6 +674,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.79
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Toxic Blade
+  - Tyrfing
+  - The Reaper
+  - Riptalon
+  - Silverbranch Bow
+  - Demon Blade
+  flex_slots:
+  - Toxic Blade
+  - Silverbranch Bow
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Toxic Blade:
+      total: 0.57
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.7
+    Tyrfing:
+      total: 0.62
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.71
+    The Reaper:
+      total: 0.59
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.61
+    Riptalon:
+      total: 0.64
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.84
+    Silverbranch Bow:
+      total: 0.48
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.48
+    Demon Blade:
+      total: 0.59
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
+  swaps:
+  - added: Silverbranch Bow
+    removed: Golden Blade
+    reason: Conquest community 58% win over 214 matches (vs 51% on this god), taking
+      the model's weakest slot from Golden Blade
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

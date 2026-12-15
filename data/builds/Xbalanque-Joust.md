@@ -71,15 +71,15 @@ builds:
     base: Death's Toll
     upgrade: Death's Embrace
     pick_rate: 0.8
-    win_rate: 0.5583
-    matches: 890
+    win_rate: 0.5682
+    matches: 1008
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.55
-    win_rate: 0.54
-    matches: 612
+    pick_rate: 0.56
+    win_rate: 0.55
+    matches: 706
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -743,7 +743,7 @@ builds:
   swaps:
   - added: Silverbranch Bow
     removed: Lernaean Bow
-    reason: Conquest community 64% win over 223 matches (vs 54% on this god), taking
+    reason: Conquest community 65% win over 252 matches (vs 55% on this god), taking
       the model's weakest slot from Lernaean Bow
   borrowed_from: Conquest
   starter: *id001

@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.56
-    win_rate: 0.5764
-    matches: 870
+    win_rate: 0.5664
+    matches: 1010
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.5
-    win_rate: 0.55
-    matches: 777
+    pick_rate: 0.51
+    win_rate: 0.54
+    matches: 920
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -416,14 +416,14 @@ builds:
   archetype: hybrid
   slot_order:
   - Kinetic Cuirass
+  - Magi's Cloak
   - Shield Splitter
-  - Shell of Rebuke
   - Freya's Tears
   - Draconic Scale
   - Amanita Charm
   flex_slots:
+  - Magi's Cloak
   - Draconic Scale
-  - Shell of Rebuke
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -446,18 +446,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.6
+    Magi's Cloak:
+      total: 0.53
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.54
     Shield Splitter:
       total: 0.57
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.56
-    Shell of Rebuke:
-      total: 0.37
-      efficiency: 0.4
-      win: 0.5
-      pick: 0.0
-      fit: 0.34
     Freya's Tears:
       total: 0.55
       efficiency: 0.6
@@ -479,12 +479,8 @@ builds:
   swaps:
   - added: Draconic Scale
     removed: Jotunn's Revenge
-    reason: Conquest community 74% win over 62 matches (vs 55% on this god), taking
+    reason: Conquest community 70% win over 72 matches (vs 55% on this god), taking
       the model's weakest slot from Jotunn's Revenge
-  - added: Shell of Rebuke
-    removed: Magi's Cloak
-    reason: Conquest community 63% win over 186 matches (vs 55% on this god), taking
-      the model's weakest slot from Magi's Cloak
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

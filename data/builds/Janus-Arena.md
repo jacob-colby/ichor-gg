@@ -71,15 +71,15 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.7
-    win_rate: 0.4894
-    matches: 2060
+    win_rate: 0.4831
+    matches: 2451
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.61
     win_rate: 0.48
-    matches: 1795
+    matches: 2136
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Book of Thoth
-    reason: Conquest community 57% win over 589 matches (vs 49% on this god), taking
+    reason: Conquest community 57% win over 700 matches (vs 49% on this god), taking
       the model's weakest slot from Book of Thoth
   borrowed_from: Conquest
   starter: *id001

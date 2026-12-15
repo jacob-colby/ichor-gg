@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.49
-    win_rate: 0.5012
-    matches: 973
+    pick_rate: 0.5
+    win_rate: 0.5082
+    matches: 1156
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.53
     win_rate: 0.5
-    matches: 1053
+    matches: 1225
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -1147,7 +1147,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Doublet of Binding
-    reason: Conquest community 58% win over 318 matches (vs 51% on this god), taking
+    reason: Conquest community 58% win over 370 matches (vs 51% on this god), taking
       the model's weakest slot from Doublet of Binding
   borrowed_from: Conquest
   starter: *id001
