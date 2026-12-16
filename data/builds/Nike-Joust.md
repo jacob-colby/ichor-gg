@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.63
-    win_rate: 0.5087
-    matches: 827
+    pick_rate: 0.52
+    win_rate: 0.5385
+    matches: 26
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Sundering Arc
-    pick_rate: 0.26
-    win_rate: 0.49
-    matches: 341
+    name: Aegis of Acceleration
+    pick_rate: 0.3
+    win_rate: 0.53
+    matches: 15
     basis: community
     borrowed_from: Conquest
 - source: suggested

@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.72
   starter: &id001
-    base: Leather Cowl
-    upgrade: Hunter's Cowl
-    pick_rate: 0.28
-    win_rate: 0.4593
-    matches: 186
+    base: Death's Toll
+    upgrade: Death's Embrace
+    pick_rate: 0.37
+    win_rate: 0.6689
+    matches: 6
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.49
+    pick_rate: 0.38
     win_rate: 0.5
-    matches: 326
+    matches: 6
     basis: community
     borrowed_from: Conquest
 - source: suggested

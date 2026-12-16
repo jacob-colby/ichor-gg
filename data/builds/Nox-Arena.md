@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.87
   starter: &id001
-    base: Conduit Gem
-    upgrade: Archmage's Gem
-    pick_rate: 0.29
-    win_rate: 0.5676
-    matches: 640
+    base: Sands Of Time
+    upgrade: Pendulum of the Ages
+    pick_rate: 0.3
+    win_rate: 0.655
+    matches: 27
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.34
-    win_rate: 0.56
-    matches: 750
+    pick_rate: 0.39
+    win_rate: 0.6
+    matches: 35
     basis: community
     borrowed_from: Conquest
 - source: suggested

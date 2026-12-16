@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.35
-    win_rate: 0.4977
-    matches: 370
+    pick_rate: 0.37
+    win_rate: 0.4703
+    matches: 17
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Purification Beads
+    name: Aegis of Acceleration
     pick_rate: 0.52
-    win_rate: 0.51
-    matches: 549
+    win_rate: 0.46
+    matches: 24
     basis: community
     borrowed_from: Conquest
 - source: suggested

@@ -66,6 +66,7 @@
     "Kumbhakarna": 0.812744,
     "Kuzenbo": 0.812744,
     "Loki": null,
+    "Maman Brigitte": null,
     "Medusa": 0.245544,
     "Mercury": 0.966553,
     "Merlin": null,
@@ -108,7 +109,7 @@
     "Zeus": 0.824768
    },
    "holding": 36,
-   "seats": 104,
+   "seats": 105,
    "share": 0.74054,
    "target": 35,
    "team_size": 3

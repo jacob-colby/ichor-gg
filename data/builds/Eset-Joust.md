@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.51
-    win_rate: 0.5839
-    matches: 452
+    pick_rate: 0.42
+    win_rate: 0.7652
+    matches: 17
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Purification Beads
-    pick_rate: 0.43
-    win_rate: 0.56
-    matches: 381
+    name: Aegis of Acceleration
+    pick_rate: 0.42
+    win_rate: 0.71
+    matches: 17
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,78 +674,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Book of Thoth
-  - Spear of Desolation
-  - Obsidian Shard
-  - Rod of Tahuti
-  - Lotus Sickle
-  - Soul Gem
-  flex_slots:
-  - Lotus Sickle
-  - Book of Thoth
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
-  - vs_tag: magic_heavy
-    swap: Sphere of Negation — magical protection
-    swap_item: Sphere of Negation
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Book of Thoth:
-      total: 0.44
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.41
-    Spear of Desolation:
-      total: 0.8
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 1.0
-    Obsidian Shard:
-      total: 0.7
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.87
-    Rod of Tahuti:
-      total: 0.79
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.77
-    Lotus Sickle:
-      total: 0.67
-      efficiency: 0.57
-      win: 0.5
-      pick: 0.0
-      fit: 0.77
-    Soul Gem:
-      total: 0.77
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 1.0
-  swaps:
-  - added: Book of Thoth
-    removed: Spear of the Magus
-    reason: Conquest community 67% win over 80 matches (vs 56% on this god), taking
-      the model's weakest slot from Spear of the Magus
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
