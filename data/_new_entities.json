@@ -71,11 +71,16 @@
       "name": "Heimdallr",
       "kind": "god",
       "date": "2026-12-10"
+    },
+    {
+      "name": "Maman Brigitte",
+      "kind": "god",
+      "date": "2026-12-16"
     }
   ],
   "last_run": {
-    "date": "2026-12-15",
-    "status": "nothing-new",
+    "date": "2026-12-16",
+    "status": "added",
     "excluded": [],
     "skipped": [
       {
@@ -97,11 +102,6 @@
         "name": "Skadi",
         "kind": "god",
         "why": "no page yet (HTTP 404)"
-      },
-      {
-        "name": "Maman Brigitte",
-        "kind": "god",
-        "why": "incomplete: base stats read as zero (a placeholder page): ['health', 'attack_speed', 'attack_power', 'move_speed']"
       }
     ],
     "deferred": []

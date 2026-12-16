@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.98
   starter: &id001
-    base: Leather Cowl
-    upgrade: Hunter's Cowl
-    pick_rate: 0.34
-    win_rate: 0.5412
-    matches: 564
+    base: Bumba's Cudgel
+    upgrade: Bumba's Hammer
+    pick_rate: 0.3
+    win_rate: 0.304
+    matches: 26
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.43
-    win_rate: 0.48
-    matches: 714
+    pick_rate: 0.4
+    win_rate: 0.51
+    matches: 35
     basis: community
     borrowed_from: Conquest
 - source: suggested

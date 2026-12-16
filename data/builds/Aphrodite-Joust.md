@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.49
-    win_rate: 0.4782
-    matches: 644
+    pick_rate: 0.48
+    win_rate: 0.4394
+    matches: 25
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.41
-    win_rate: 0.48
-    matches: 539
+    pick_rate: 0.44
+    win_rate: 0.52
+    matches: 23
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,78 +674,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.92
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Chandra's Grace
-  - Kinetic Cuirass
-  - Freya's Tears
-  - Spear of Desolation
-  - Rod of Tahuti
-  - Erosion
-  flex_slots:
-  - Chandra's Grace
-  - Erosion
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
-  - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Chandra's Grace:
-      total: 0.51
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
-    Kinetic Cuirass:
-      total: 0.59
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
-    Freya's Tears:
-      total: 0.53
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.45
-    Spear of Desolation:
-      total: 0.53
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.46
-    Rod of Tahuti:
-      total: 0.57
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.33
-    Erosion:
-      total: 0.5
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-  swaps:
-  - added: Chandra's Grace
-    removed: Lotus Sickle
-    reason: Conquest community 55% win over 263 matches (vs 48% on this god), taking
-      the model's weakest slot from Lotus Sickle
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

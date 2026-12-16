@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.82
   starter: &id001
-    base: Conduit Gem
-    upgrade: Archmage's Gem
-    pick_rate: 0.32
-    win_rate: 0.4956
-    matches: 400
+    base: Leather Cowl
+    upgrade: Hunter's Cowl
+    pick_rate: 0.42
+    win_rate: 0.6143
+    matches: 31
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.59
-    win_rate: 0.5
-    matches: 738
+    pick_rate: 0.62
+    win_rate: 0.49
+    matches: 45
     basis: community
     borrowed_from: Conquest
 - source: suggested

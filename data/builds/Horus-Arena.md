@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.56
-    win_rate: 0.5664
-    matches: 1010
+    pick_rate: 0.55
+    win_rate: 0.4765
+    matches: 44
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.51
-    win_rate: 0.54
-    matches: 920
+    pick_rate: 0.56
+    win_rate: 0.44
+    matches: 45
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,78 +410,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.75
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Kinetic Cuirass
-  - Magi's Cloak
-  - Shield Splitter
-  - Freya's Tears
-  - Draconic Scale
-  - Amanita Charm
-  flex_slots:
-  - Magi's Cloak
-  - Draconic Scale
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
-  - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Kinetic Cuirass:
-      total: 0.6
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.6
-    Magi's Cloak:
-      total: 0.53
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
-    Shield Splitter:
-      total: 0.57
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
-    Freya's Tears:
-      total: 0.55
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Draconic Scale:
-      total: 0.52
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.5
-    Amanita Charm:
-      total: 0.71
-      efficiency: 0.68
-      win: 0.5
-      pick: 0.0
-      fit: 0.75
-  swaps:
-  - added: Draconic Scale
-    removed: Jotunn's Revenge
-    reason: Conquest community 70% win over 72 matches (vs 55% on this god), taking
-      the model's weakest slot from Jotunn's Revenge
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

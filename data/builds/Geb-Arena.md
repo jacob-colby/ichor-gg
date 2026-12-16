@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.82
-    win_rate: 0.5554
-    matches: 1706
+    pick_rate: 0.85
+    win_rate: 0.5927
+    matches: 65
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.46
-    win_rate: 0.53
-    matches: 957
+    pick_rate: 0.6
+    win_rate: 0.54
+    matches: 46
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,82 +608,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.55
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Chandra's Grace
-  - Kinetic Cuirass
-  - Magi's Cloak
-  - Shell of Rebuke
-  - Mantle Of Discord
-  - Hussar's Wings
-  flex_slots:
-  - Chandra's Grace
-  - Shell of Rebuke
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
-  - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Chandra's Grace:
-      total: 0.5
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.5
-    Kinetic Cuirass:
-      total: 0.63
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
-    Magi's Cloak:
-      total: 0.56
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
-    Shell of Rebuke:
-      total: 0.4
-      efficiency: 0.4
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
-    Mantle Of Discord:
-      total: 0.56
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
-    Hussar's Wings:
-      total: 0.58
-      efficiency: 0.4
-      win: 0.5
-      pick: 0.0
-      fit: 0.75
-  swaps:
-  - added: Chandra's Grace
-    removed: Erosion
-    reason: Conquest community 60% win over 812 matches (vs 55% on this god), taking
-      the model's weakest slot from Erosion
-  - added: Shell of Rebuke
-    removed: Freya's Tears
-    reason: Conquest community 62% win over 312 matches (vs 55% on this god), taking
-      the model's weakest slot from Freya's Tears
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.6
-    win_rate: 0.568
-    matches: 574
+    pick_rate: 0.88
+    win_rate: 0.6618
+    matches: 53
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.39
-    win_rate: 0.53
-    matches: 373
+    pick_rate: 0.52
+    win_rate: 0.55
+    matches: 31
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,78 +410,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.74
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Toxic Blade
-  - Berserker's Shield
-  - Kinetic Cuirass
-  - Shield Splitter
-  - Hide of the Nemean Lion
-  - Amanita Charm
-  flex_slots:
-  - Toxic Blade
-  - Hide of the Nemean Lion
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
-  - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Toxic Blade:
-      total: 0.53
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
-    Berserker's Shield:
-      total: 0.55
-      efficiency: 0.72
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
-    Kinetic Cuirass:
-      total: 0.58
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
-    Shield Splitter:
-      total: 0.54
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.51
-    Hide of the Nemean Lion:
-      total: 0.42
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.3
-    Amanita Charm:
-      total: 0.71
-      efficiency: 0.68
-      win: 0.5
-      pick: 0.0
-      fit: 0.74
-  swaps:
-  - added: Hide of the Nemean Lion
-    removed: Freya's Tears
-    reason: Conquest community 75% win over 38 matches (vs 54% on this god), taking
-      the model's weakest slot from Freya's Tears
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

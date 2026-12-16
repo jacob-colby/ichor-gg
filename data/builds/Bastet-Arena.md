@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.75
-    win_rate: 0.548
-    matches: 1463
+    win_rate: 0.404
+    matches: 47
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.63
-    win_rate: 0.56
-    matches: 1229
+    pick_rate: 0.48
+    win_rate: 0.4
+    matches: 30
     basis: community
     borrowed_from: Conquest
 - source: suggested
