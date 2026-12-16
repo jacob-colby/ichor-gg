@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.67
-    win_rate: 0.6015
-    matches: 45
+    pick_rate: 0.62
+    win_rate: 0.5694
+    matches: 66
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.6
-    win_rate: 0.55
-    matches: 40
+    pick_rate: 0.49
+    win_rate: 0.6
+    matches: 52
     basis: community
     borrowed_from: Conquest
 - source: suggested

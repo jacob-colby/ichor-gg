@@ -95,7 +95,7 @@ builds:
   god_division: obsidian
   god_window_start: '2026-12-15'
   god_window_end: '2026-12-16'
-  god_matches_analyzed: 888
+  god_matches_analyzed: 1718
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
