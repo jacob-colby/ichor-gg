@@ -128,9 +128,11 @@ def test_plan_produces_a_fully_determined_baseline():
     assert err is None and cases
     base = cases[0]
     assert base["kwargs"] == {}                      # no items, no penetration
-    assert base["raw"] == pytest.approx(100)         # Soul Reap rank 1
+    # Soul Reap rank 1: 100 through Open Beta 49, 85 from Open Beta 50 (wiki,
+    # 2026-12-15). Either is the ability's flat value, which is the point.
+    assert base["raw"] in (pytest.approx(100), pytest.approx(85))
     assert base["protection"] == pytest.approx(20.52, abs=0.01)   # Ymir base physical
-    assert base["predicted"] == pytest.approx(100 * 100 / 120.52, rel=1e-3)
+    assert base["predicted"] == pytest.approx(base["raw"] * 100 / 120.52, rel=1e-3)
 
 
 def test_plan_covers_both_kinds_of_penetration():
