@@ -5,161 +5,170 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Fragmented
-  aspect_pick_rate: 0.31
-  aspect_win_rate: 0.5
+  aspect_pick_rate: 0.23
+  aspect_win_rate: 0.67
   slot_order:
-  - name: Shifter's Shield
-    pick_rate: 0.23
-    win_rate: 0.33
+  - name: Golden Blade
+    pick_rate: 0.19
+    win_rate: 0.2
     alternates:
-    - name: Golden Blade
-      pick_rate: 0.15
-      win_rate: 0.5
+    - name: Shifter's Shield
+      pick_rate: 0.12
+      win_rate: 0.33
     - name: Ancient Signet
       pick_rate: 0.08
-      win_rate: 0.0
+      win_rate: 0.5
   - name: Berserker's Shield
-    pick_rate: 0.31
-    win_rate: 0.25
+    pick_rate: 0.35
+    win_rate: 0.22
     alternates:
-    - name: Kinetic Cuirass
-      pick_rate: 0.15
-      win_rate: 0.5
-    - name: Spear of Desolation
-      pick_rate: 0.15
-      win_rate: 0.5
-  - name: Shogun's Ofuda
-    pick_rate: 0.31
-    win_rate: 0.5
-    alternates:
-    - name: The World Stone
-      pick_rate: 0.15
-      win_rate: 0.5
-    - name: Avenging Blade
+    - name: Brawler’s Beat Stick
       pick_rate: 0.08
-      win_rate: 0.0
-  - name: Kinetic Cuirass
-    pick_rate: 0.15
-    win_rate: 0.5
-    alternates:
-    - name: Rod of Tahuti
-      pick_rate: 0.15
       win_rate: 0.5
-    - name: Berserker's Shield
+    - name: Golden Blade
       pick_rate: 0.08
       win_rate: 1.0
+  - name: Shogun's Ofuda
+    pick_rate: 0.19
+    win_rate: 0.6
+    alternates:
+    - name: Freya's Tears
+      pick_rate: 0.08
+      win_rate: 1.0
+    - name: Hide of the Nemean Lion
+      pick_rate: 0.08
+      win_rate: 0.5
+  - name: Shell of Rebuke
+    pick_rate: 0.12
+    win_rate: 0.67
+    alternates:
+    - name: Golden Blade
+      pick_rate: 0.08
+      win_rate: 0.0
+    - name: Kinetic Cuirass
+      pick_rate: 0.08
+      win_rate: 0.5
   - name: Brawler’s Beat Stick
     pick_rate: 0.08
     win_rate: 1.0
     alternates:
-    - name: Dreamer's Idol
-      pick_rate: 0.08
-      win_rate: 0.0
     - name: Freya's Tears
       pick_rate: 0.08
       win_rate: 1.0
+    - name: Gladiator's Shield
+      pick_rate: 0.08
+      win_rate: 0.5
   - name: Glorious Pridwen
-    pick_rate: 0.15
+    pick_rate: 0.08
     win_rate: 0.5
     alternates:
-    - name: Circe's Hexstone
-      pick_rate: 0.08
-      win_rate: 1.0
-    - name: Dreamer's Idol
+    - name: Void Shield
       pick_rate: 0.08
       win_rate: 0.0
+    - name: Circe's Hexstone
+      pick_rate: 0.04
+      win_rate: 1.0
   community_starters:
   - name: Death's Embrace
-    pick_rate: 0.38
-    win_rate: 0.4
+    pick_rate: 0.46
+    win_rate: 0.58
+  - name: Bluestone Pendant
+    pick_rate: 0.12
+    win_rate: 0.33
   - name: Bluestone Brooch
-    pick_rate: 0.15
-    win_rate: 0.5
-  - name: Archmage's Gem
     pick_rate: 0.08
-    win_rate: 1.0
+    win_rate: 0.5
   community_relics:
   - name: Aegis of Acceleration
-    pick_rate: 0.31
-    win_rate: 0.25
-  - name: Phantom Shell
-    pick_rate: 0.23
-    win_rate: 0.67
-  - name: Purification Beads
-    pick_rate: 0.23
-    win_rate: 0.67
-  starter_sightings:
-  - name: Death's Embrace
     pick_rate: 0.38
     win_rate: 0.4
-  - name: Bluestone Brooch
-    pick_rate: 0.15
+  - name: Phantom Shell
+    pick_rate: 0.23
     win_rate: 0.5
-  - name: Archmage's Gem
-    pick_rate: 0.08
-    win_rate: 1.0
+  - name: Purification Beads
+    pick_rate: 0.19
+    win_rate: 0.8
+  starter_sightings:
+  - name: Death's Embrace
+    pick_rate: 0.46
+    win_rate: 0.58
   - name: Bluestone Pendant
+    pick_rate: 0.12
+    win_rate: 0.33
+  - name: Bluestone Brooch
     pick_rate: 0.08
-    win_rate: 0.0
-  - name: Bumba's Hammer
-    pick_rate: 0.08
-    win_rate: 0.0
-  - name: Conduit Gem
-    pick_rate: 0.08
-    win_rate: 1.0
+    win_rate: 0.5
   - name: Sundering Axe
     pick_rate: 0.08
     win_rate: 1.0
+  - name: Archmage's Gem
+    pick_rate: 0.04
+    win_rate: 1.0
+  - name: Bumba's Hammer
+    pick_rate: 0.04
+    win_rate: 0.0
+  - name: Conduit Gem
+    pick_rate: 0.04
+    win_rate: 1.0
+  - name: Death's Toll
+    pick_rate: 0.04
+    win_rate: 1.0
+  - name: Hunter's Cowl
+    pick_rate: 0.04
+    win_rate: 0.0
+  - name: Leather Cowl
+    pick_rate: 0.04
+    win_rate: 0.0
   - name: Warrior's Axe
-    pick_rate: 0.08
+    pick_rate: 0.04
     win_rate: 0.0
   relic_sightings:
   - name: Aegis of Acceleration
-    pick_rate: 0.31
-    win_rate: 0.25
+    pick_rate: 0.38
+    win_rate: 0.4
   - name: Phantom Shell
     pick_rate: 0.23
-    win_rate: 0.67
+    win_rate: 0.5
   - name: Purification Beads
-    pick_rate: 0.23
-    win_rate: 0.67
+    pick_rate: 0.19
+    win_rate: 0.8
   - name: Sundering Arc
-    pick_rate: 0.23
-    win_rate: 0.33
+    pick_rate: 0.19
+    win_rate: 0.6
   source_url: https://smitebrain.com/gods/osiris/
   last_verified: '2026-12-16'
-  god_win_rate: 0.46153846153846156
-  god_matches_won: 6
-  god_matches_played: 13
+  god_win_rate: 0.5384615384615384
+  god_matches_won: 14
+  god_matches_played: 26
   god_division: obsidian
   god_window_start: '2026-12-15'
   god_window_end: '2026-12-16'
-  god_matches_analyzed: 888
+  god_matches_analyzed: 1718
   starter:
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.38
-    win_rate: 0.4
-    matches: 5
+    pick_rate: 0.5
+    win_rate: 0.6136
+    matches: 13
     basis: community
   relic:
     name: Aegis of Acceleration
-    pick_rate: 0.31
-    win_rate: 0.25
-    matches: 4
+    pick_rate: 0.38
+    win_rate: 0.4
+    matches: 10
     basis: community
 - source: suggested
   archetype: core
   slot_order:
-  - Golden Blade
   - Brawler’s Beat Stick
   - Kinetic Cuirass
   - Freya's Tears
   - Circe's Hexstone
   - Amanita Charm
+  - Shogun's Ofuda
   flex_slots:
   - Amanita Charm
-  - Golden Blade
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -174,18 +183,12 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Golden Blade, Jotunn''s Revenge, Tyrfing, Genji''s Guard,
-    Runeforged Hammer, Shield Splitter, The Reaper, Hydra''s Lament, Oni Hunter''s
+    this god: Amanita Charm, Kinetic Cuirass, Jotunn''s Revenge, Tyrfing, Genji''s
+    Guard, Runeforged Hammer, Shield Splitter, The Reaper, Hydra''s Lament, Oni Hunter''s
     Garb, Shield of the Phoenix, Lernaean Bow, Dominance, Draconic Scale, Tekko-Kagi,
-    Pharaoh''s Curse, The Crusher, Erosion, Toxic Blade, Heartseeker, Rage, Wyrmskin
-    Hide, Demon Blade, Riptalon, Sanguine Lash, Qin''s Blade, Avenging Blade.'
+    Avenging Blade, Pharaoh''s Curse, The Crusher, Erosion, Toxic Blade, Heartseeker,
+    Rage, Wyrmskin Hide, Demon Blade, Riptalon, Sanguine Lash, Qin''s Blade.'
   slot_scores:
-    Golden Blade:
-      total: 0.5
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.15
-      fit: 0.58
     Brawler’s Beat Stick:
       total: 0.64
       efficiency: 0.45
@@ -196,7 +199,7 @@ builds:
       total: 0.51
       efficiency: 0.61
       win: 0.5
-      pick: 0.25
+      pick: 0.13
       fit: 0.42
     Freya's Tears:
       total: 0.7
@@ -208,7 +211,7 @@ builds:
       total: 0.57
       efficiency: 0.24
       win: 1.0
-      pick: 0.25
+      pick: 0.12
       fit: 0.17
     Amanita Charm:
       total: 0.51
@@ -216,37 +219,43 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.32
+    Shogun's Ofuda:
+      total: 0.52
+      efficiency: 0.49
+      win: 0.6
+      pick: 0.3
+      fit: 0.41
   community_ordered:
-  - Golden Blade
   - Brawler’s Beat Stick
   - Kinetic Cuirass
   - Freya's Tears
   - Circe's Hexstone
+  - Shogun's Ofuda
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.38
-    win_rate: 0.4
-    matches: 5
+    pick_rate: 0.5
+    win_rate: 0.6136
+    matches: 13
     basis: community
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.31
-    win_rate: 0.25
-    matches: 4
+    pick_rate: 0.38
+    win_rate: 0.4
+    matches: 10
     basis: community
 - source: suggested
   archetype: bruiser
   slot_order:
   - Brawler’s Beat Stick
   - Kinetic Cuirass
-  - Shield of the Phoenix
   - Freya's Tears
   - Circe's Hexstone
   - Amanita Charm
+  - Shogun's Ofuda
   flex_slots:
   - Kinetic Cuirass
-  - Shield of the Phoenix
+  - Shogun's Ofuda
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -255,17 +264,17 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Shield of the Phoenix, The Reaper, Phoenix Feather, Golden
-    Blade, Shield Splitter, Jotunn''s Revenge, Yogi''s Necklace, Tyrfing, Runeforged
+    this god: Amanita Charm, Kinetic Cuirass, Shield of the Phoenix, The Reaper, Phoenix
+    Feather, Shield Splitter, Jotunn''s Revenge, Yogi''s Necklace, Tyrfing, Runeforged
     Hammer, Riptalon, Draconic Scale, Bloodforge, Chandra''s Grace, Erosion, Pharaoh''s
-    Curse, Lernaean Bow, Dominance, Regrowth Striders, Wyrmskin Hide, Umbral Link,
-    Devourer''s Gauntlet, Spirit Robe, Avenging Blade.'
+    Curse, Avenging Blade, Lernaean Bow, Dominance, Regrowth Striders, Wyrmskin Hide,
+    Umbral Link, Devourer''s Gauntlet, Spirit Robe, Shifter''s Shield.'
   slot_scores:
     Brawler’s Beat Stick:
       total: 0.65
@@ -274,17 +283,11 @@ builds:
       pick: 0.17
       fit: 0.25
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
       win: 0.5
-      pick: 0.25
+      pick: 0.13
       fit: 0.5
-    Shield of the Phoenix:
-      total: 0.52
-      efficiency: 0.57
-      win: 0.5
-      pick: 0.0
-      fit: 0.61
     Freya's Tears:
       total: 0.71
       efficiency: 0.6
@@ -292,10 +295,10 @@ builds:
       pick: 0.17
       fit: 0.28
     Circe's Hexstone:
-      total: 0.58
+      total: 0.57
       efficiency: 0.24
       win: 1.0
-      pick: 0.25
+      pick: 0.12
       fit: 0.18
     Amanita Charm:
       total: 0.57
@@ -303,11 +306,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.7
+    Shogun's Ofuda:
+      total: 0.52
+      efficiency: 0.49
+      win: 0.6
+      pick: 0.3
+      fit: 0.43
   community_ordered:
   - Brawler’s Beat Stick
   - Kinetic Cuirass
   - Freya's Tears
   - Circe's Hexstone
+  - Shogun's Ofuda
   starter: *id001
   relic: *id002
 - source: suggested
@@ -315,20 +325,20 @@ builds:
   slot_order:
   - Brawler’s Beat Stick
   - Jotunn's Revenge
-  - Kinetic Cuirass
   - Freya's Tears
   - Circe's Hexstone
   - Amanita Charm
+  - Shogun's Ofuda
   flex_slots:
-  - Kinetic Cuirass
+  - Shogun's Ofuda
   - Amanita Charm
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Stone of Binding — physical protection
     swap_item: Stone of Binding
@@ -336,12 +346,12 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: Jotunn''s Revenge, Amanita Charm, The Reaper, Genji''s Guard, Screeching
-    Gargoyle, The Crusher, Tekko-Kagi, Golden Blade, Tyrfing, Stone of Binding, Heartseeker,
-    Void Stone, Void Shield, Toxic Blade, Runeforged Hammer, Shield Splitter, Titan''s
-    Bane, Silverbranch Bow, Riptalon, Hydra''s Lament, Lernaean Bow, Dominance, Avatar''s
-    Parashu, Pharaoh''s Curse, Pendulum Blade, Oath-Sworn Spear, The Executioner,
-    Avenging Blade.'
+    for this god: Jotunn''s Revenge, Amanita Charm, The Reaper, Kinetic Cuirass, Avenging
+    Blade, Genji''s Guard, Screeching Gargoyle, The Crusher, Tekko-Kagi, Tyrfing,
+    Stone of Binding, Heartseeker, Void Stone, Toxic Blade, Runeforged Hammer, Shield
+    Splitter, Titan''s Bane, Silverbranch Bow, Riptalon, Hydra''s Lament, Lernaean
+    Bow, Dominance, Avatar''s Parashu, Pharaoh''s Curse, Pendulum Blade, Oath-Sworn
+    Spear, The Executioner.'
   slot_scores:
     Brawler’s Beat Stick:
       total: 0.64
@@ -355,12 +365,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.45
-    Kinetic Cuirass:
-      total: 0.5
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.25
-      fit: 0.34
     Freya's Tears:
       total: 0.69
       efficiency: 0.6
@@ -368,10 +372,10 @@ builds:
       pick: 0.17
       fit: 0.16
     Circe's Hexstone:
-      total: 0.57
+      total: 0.56
       efficiency: 0.24
       win: 1.0
-      pick: 0.25
+      pick: 0.12
       fit: 0.13
     Amanita Charm:
       total: 0.5
@@ -379,57 +383,63 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.24
+    Shogun's Ofuda:
+      total: 0.5
+      efficiency: 0.49
+      win: 0.6
+      pick: 0.3
+      fit: 0.31
   community_ordered:
   - Brawler’s Beat Stick
-  - Kinetic Cuirass
   - Freya's Tears
   - Circe's Hexstone
+  - Shogun's Ofuda
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Golden Blade
   - Brawler’s Beat Stick
+  - Toxic Blade
   - Tyrfing
   - Freya's Tears
   - Shogun's Ofuda
   - Circe's Hexstone
   flex_slots:
   - Tyrfing
-  - Shogun's Ofuda
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
-  - vs_tag: physical_heavy
-    swap: Amanita Charm — physical protection
+    swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Kinetic Cuirass — physical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Golden Blade, Tyrfing, Genji''s Guard, Jotunn''s Revenge,
+    this god: Amanita Charm, Kinetic Cuirass, Tyrfing, Genji''s Guard, Jotunn''s Revenge,
     Runeforged Hammer, Shield Splitter, Toxic Blade, Oni Hunter''s Garb, The Reaper,
     Shield of the Phoenix, Pharaoh''s Curse, Lernaean Bow, Dominance, Silverbranch
     Bow, Hydra''s Lament, Tekko-Kagi, Riptalon, Draconic Scale, Qin''s Blade, Erosion,
-    Heartseeker, Demon Blade, Vital Amplifier, Dagger of Frenzy, Avenging Blade.'
+    Avenging Blade, Heartseeker, Demon Blade, Vital Amplifier, Dagger of Frenzy.'
   slot_scores:
-    Golden Blade:
-      total: 0.5
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.15
-      fit: 0.6
     Brawler’s Beat Stick:
       total: 0.64
       efficiency: 0.45
       win: 1.0
       pick: 0.17
       fit: 0.15
+    Toxic Blade:
+      total: 0.47
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
     Tyrfing:
       total: 0.5
       efficiency: 0.54
@@ -443,19 +453,18 @@ builds:
       pick: 0.17
       fit: 0.17
     Shogun's Ofuda:
-      total: 0.48
+      total: 0.52
       efficiency: 0.49
-      win: 0.5
-      pick: 0.48
+      win: 0.6
+      pick: 0.3
       fit: 0.41
     Circe's Hexstone:
-      total: 0.57
+      total: 0.56
       efficiency: 0.24
       win: 1.0
-      pick: 0.25
+      pick: 0.12
       fit: 0.14
   community_ordered:
-  - Golden Blade
   - Brawler’s Beat Stick
   - Freya's Tears
   - Shogun's Ofuda
@@ -468,12 +477,12 @@ builds:
   - Brawler’s Beat Stick
   - Genji's Guard
   - Jotunn's Revenge
-  - Kinetic Cuirass
   - Freya's Tears
+  - Shogun's Ofuda
   - Circe's Hexstone
   flex_slots:
   - Jotunn's Revenge
-  - Kinetic Cuirass
+  - Shogun's Ofuda
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -482,18 +491,18 @@ builds:
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Kinetic Cuirass — physical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Genji''s Guard, Jotunn''s Revenge,
-    Amanita Charm, Breastplate of Valor, Shield of the Phoenix, Hydra''s Lament, Screeching
-    Gargoyle, Golden Blade, Tyrfing, Arondight, Runeforged Hammer, Shield Splitter,
-    Oni Hunter''s Garb, Gladiator''s Shield, Chandra''s Grace, Draconic Scale, Damaru,
-    Pharaoh''s Curse, Prophetic Cloak, Lernaean Bow, Dominance, Regrowth Striders,
-    Toxic Blade, Pendulum Blade, Qin''s Blade.'
+    Amanita Charm, Kinetic Cuirass, Breastplate of Valor, Shield of the Phoenix, Hydra''s
+    Lament, Screeching Gargoyle, Tyrfing, Arondight, Runeforged Hammer, Shield Splitter,
+    Oni Hunter''s Garb, Chandra''s Grace, Draconic Scale, Damaru, Pharaoh''s Curse,
+    Prophetic Cloak, Lernaean Bow, Dominance, Regrowth Striders, Toxic Blade, Pendulum
+    Blade, Qin''s Blade.'
   slot_scores:
     Brawler’s Beat Stick:
       total: 0.64
@@ -513,28 +522,28 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.38
-    Kinetic Cuirass:
-      total: 0.5
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.25
-      fit: 0.34
     Freya's Tears:
       total: 0.73
       efficiency: 0.6
       win: 1.0
       pick: 0.17
       fit: 0.4
+    Shogun's Ofuda:
+      total: 0.5
+      efficiency: 0.49
+      win: 0.6
+      pick: 0.3
+      fit: 0.3
     Circe's Hexstone:
       total: 0.6
       efficiency: 0.24
       win: 1.0
-      pick: 0.25
+      pick: 0.12
       fit: 0.37
   community_ordered:
   - Brawler’s Beat Stick
-  - Kinetic Cuirass
   - Freya's Tears
+  - Shogun's Ofuda
   - Circe's Hexstone
   starter: *id001
   relic: *id002
@@ -564,7 +573,7 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Golden Blade, Tyrfing, Amanita Charm, Runeforged Hammer,
+    Underrated for this god: Tyrfing, Kinetic Cuirass, Amanita Charm, Runeforged Hammer,
     Shield Splitter, Lernaean Bow, Dominance, Jotunn''s Revenge, Avenging Blade, Demon
     Blade, Tekko-Kagi, The Reaper, Pharaoh''s Curse, Heartseeker, Toxic Blade, Hydra''s
     Lament, Sanguine Lash, Wyrmskin Hide, Draconic Scale, The Crusher, Qin''s Blade,
@@ -572,22 +581,22 @@ builds:
     Garb.'
   slot_scores:
     Golden Blade:
-      total: 0.5
+      total: 0.37
       efficiency: 0.51
-      win: 0.5
-      pick: 0.15
+      win: 0.2
+      pick: 0.19
       fit: 0.58
     Berserker's Shield:
-      total: 0.45
+      total: 0.44
       efficiency: 0.72
-      win: 0.25
-      pick: 0.42
+      win: 0.22
+      pick: 0.48
       fit: 0.41
     Kinetic Cuirass:
       total: 0.51
       efficiency: 0.61
       win: 0.5
-      pick: 0.25
+      pick: 0.13
       fit: 0.42
     Tyrfing:
       total: 0.49
