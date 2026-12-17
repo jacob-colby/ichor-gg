@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.41
-    win_rate: 0.552
-    matches: 58
+    pick_rate: 0.42
+    win_rate: 0.5219
+    matches: 86
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.58
-    win_rate: 0.51
-    matches: 82
+    pick_rate: 0.53
+    win_rate: 0.54
+    matches: 109
     basis: community
     borrowed_from: Conquest
 - source: suggested

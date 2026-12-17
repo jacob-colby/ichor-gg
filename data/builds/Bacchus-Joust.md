@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.31
-    win_rate: 0.6894
-    matches: 35
+    pick_rate: 0.33
+    win_rate: 0.6018
+    matches: 58
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.46
+    pick_rate: 0.4
     win_rate: 0.5
-    matches: 52
+    matches: 71
     basis: community
     borrowed_from: Conquest
 - source: suggested
