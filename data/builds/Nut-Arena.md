@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.52
-    win_rate: 0.5325
-    matches: 43
+    pick_rate: 0.56
+    win_rate: 0.5154
+    matches: 74
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
-    pick_rate: 0.51
-    win_rate: 0.55
-    matches: 42
+    name: Purification Beads
+    pick_rate: 0.55
+    win_rate: 0.45
+    matches: 73
     basis: community
     borrowed_from: Conquest
 - source: suggested

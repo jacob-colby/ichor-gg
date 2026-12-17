@@ -5,105 +5,105 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Valor
-  aspect_pick_rate: 0.03
+  aspect_pick_rate: 0.02
   aspect_win_rate: 0.5
   slot_order:
   - name: Golden Blade
-    pick_rate: 0.49
-    win_rate: 0.57
+    pick_rate: 0.53
+    win_rate: 0.61
     alternates:
     - name: Berserker's Shield
-      pick_rate: 0.13
-      win_rate: 0.78
+      pick_rate: 0.11
+      win_rate: 0.64
     - name: Devourer's Gauntlet
-      pick_rate: 0.1
-      win_rate: 0.43
+      pick_rate: 0.11
+      win_rate: 0.64
   - name: Berserker's Shield
-    pick_rate: 0.34
-    win_rate: 0.46
+    pick_rate: 0.38
+    win_rate: 0.53
     alternates:
     - name: Shogun's Ofuda
-      pick_rate: 0.18
-      win_rate: 0.62
+      pick_rate: 0.21
+      win_rate: 0.71
     - name: Golden Blade
-      pick_rate: 0.17
-      win_rate: 0.58
+      pick_rate: 0.16
+      win_rate: 0.5
   - name: Kinetic Cuirass
-    pick_rate: 0.18
-    win_rate: 0.38
+    pick_rate: 0.16
+    win_rate: 0.44
     alternates:
     - name: Berserker's Shield
-      pick_rate: 0.24
-      win_rate: 0.65
+      pick_rate: 0.25
+      win_rate: 0.64
     - name: Shogun's Ofuda
-      pick_rate: 0.13
-      win_rate: 0.56
+      pick_rate: 0.11
+      win_rate: 0.64
   - name: Shogun's Ofuda
     pick_rate: 0.17
-    win_rate: 0.67
-    alternates:
-    - name: Freya's Tears
-      pick_rate: 0.1
-      win_rate: 0.57
-    - name: Hussar's Wings
-      pick_rate: 0.07
-      win_rate: 0.6
-  - name: Freya's Tears
-    pick_rate: 0.08
-    win_rate: 0.5
+    win_rate: 0.65
     alternates:
     - name: Kinetic Cuirass
-      pick_rate: 0.14
-      win_rate: 0.7
-    - name: Hide of the Nemean Lion
-      pick_rate: 0.06
-      win_rate: 0.25
-  - name: Sage's Ring
-    pick_rate: 0.08
-    win_rate: 0.17
+      pick_rate: 0.11
+      win_rate: 0.36
+    - name: Freya's Tears
+      pick_rate: 0.1
+      win_rate: 0.6
+  - name: Freya's Tears
+    pick_rate: 0.09
+    win_rate: 0.67
     alternates:
-    - name: Hide of the Nemean Lion
-      pick_rate: 0.06
-      win_rate: 0.75
+    - name: Kinetic Cuirass
+      pick_rate: 0.12
+      win_rate: 0.67
+    - name: Qin's Blade
+      pick_rate: 0.07
+      win_rate: 0.86
+  - name: Hide of the Nemean Lion
+    pick_rate: 0.07
+    win_rate: 0.71
+    alternates:
     - name: Hussar's Wings
+      pick_rate: 0.07
+      win_rate: 0.86
+    - name: Sage's Ring
       pick_rate: 0.06
-      win_rate: 1.0
+      win_rate: 0.17
   community_starters:
   - name: Death's Embrace
     pick_rate: 0.34
-    win_rate: 0.75
+    win_rate: 0.74
   - name: Death's Toll
-    pick_rate: 0.24
-    win_rate: 0.47
+    pick_rate: 0.23
+    win_rate: 0.52
   - name: Hunter's Cowl
     pick_rate: 0.21
-    win_rate: 0.53
+    win_rate: 0.52
   community_relics:
   - name: Agility Relic
-    pick_rate: 0.31
-    win_rate: 0.64
-  - name: Phantom Shell
-    pick_rate: 0.24
-    win_rate: 0.71
+    pick_rate: 0.27
+    win_rate: 0.63
   - name: Sundering Arc
-    pick_rate: 0.23
-    win_rate: 0.44
+    pick_rate: 0.27
+    win_rate: 0.56
+  - name: Phantom Shell
+    pick_rate: 0.25
+    win_rate: 0.72
   starter_sightings:
   - name: Death's Embrace
     pick_rate: 0.34
-    win_rate: 0.75
+    win_rate: 0.74
   - name: Death's Toll
-    pick_rate: 0.24
-    win_rate: 0.47
+    pick_rate: 0.23
+    win_rate: 0.52
   - name: Hunter's Cowl
     pick_rate: 0.21
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Leather Cowl
-    pick_rate: 0.15
-    win_rate: 0.55
+    pick_rate: 0.18
+    win_rate: 0.61
   - name: Sundering Axe
     pick_rate: 0.03
-    win_rate: 0.5
+    win_rate: 0.67
   - name: Bluestone Pendant
     pick_rate: 0.01
     win_rate: 0.0
@@ -112,67 +112,67 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Agility Relic
-    pick_rate: 0.31
-    win_rate: 0.64
-  - name: Phantom Shell
-    pick_rate: 0.24
-    win_rate: 0.71
+    pick_rate: 0.27
+    win_rate: 0.63
   - name: Sundering Arc
-    pick_rate: 0.23
-    win_rate: 0.44
-  - name: Purification Beads
-    pick_rate: 0.13
+    pick_rate: 0.27
     win_rate: 0.56
+  - name: Phantom Shell
+    pick_rate: 0.25
+    win_rate: 0.72
+  - name: Purification Beads
+    pick_rate: 0.11
+    win_rate: 0.55
   - name: Aegis of Acceleration
-    pick_rate: 0.07
-    win_rate: 0.2
+    pick_rate: 0.08
+    win_rate: 0.25
   - name: Blink Rune
-    pick_rate: 0.01
+    pick_rate: 0.02
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/amaterasu/
-  last_verified: '2026-12-16'
-  god_win_rate: 0.5774647887323944
-  god_matches_won: 41
-  god_matches_played: 71
+  last_verified: '2026-12-17'
+  god_win_rate: 0.6039603960396039
+  god_matches_won: 61
+  god_matches_played: 101
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-16'
-  god_matches_analyzed: 1718
+  god_window_end: '2026-12-17'
+  god_matches_analyzed: 2642
   starter:
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.58
-    win_rate: 0.6341
-    matches: 41
+    pick_rate: 0.57
+    win_rate: 0.6512
+    matches: 58
     basis: community
   relic:
     name: Agility Relic
-    pick_rate: 0.31
-    win_rate: 0.64
-    matches: 22
+    pick_rate: 0.27
+    win_rate: 0.63
+    matches: 27
     basis: community
 - source: suggested
   archetype: core
   slot_order:
   - Genji's Guard
-  - Hide of the Nemean Lion
+  - Jotunn's Revenge
+  - Shield Splitter
   - Freya's Tears
-  - Shogun's Ofuda
   - Hussar's Wings
   - Amanita Charm
   flex_slots:
-  - Freya's Tears
-  - Genji's Guard
+  - Shield Splitter
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Draconic Scale — magical protection
+    swap_item: Draconic Scale
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Hide of the Nemean Lion — physical protection
+    swap_item: Hide of the Nemean Lion
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -185,71 +185,69 @@ builds:
     Void Stone, Void Shield, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
-      total: 0.52
+      total: 0.58
       efficiency: 0.71
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.31
-    Hide of the Nemean Lion:
-      total: 0.59
-      efficiency: 0.54
-      win: 0.75
-      pick: 0.18
-      fit: 0.35
+    Jotunn's Revenge:
+      total: 0.57
+      efficiency: 0.65
+      win: 0.65
+      pick: 0.0
+      fit: 0.36
+    Shield Splitter:
+      total: 0.58
+      efficiency: 0.58
+      win: 0.65
+      pick: 0.0
+      fit: 0.58
     Freya's Tears:
-      total: 0.52
+      total: 0.6
       efficiency: 0.6
-      win: 0.5
-      pick: 0.17
-      fit: 0.5
-    Shogun's Ofuda:
-      total: 0.52
-      efficiency: 0.44
       win: 0.67
-      pick: 0.28
-      fit: 0.35
+      pick: 0.19
+      fit: 0.5
     Hussar's Wings:
-      total: 0.68
+      total: 0.62
       efficiency: 0.4
-      win: 1.0
-      pick: 0.18
+      win: 0.86
+      pick: 0.22
       fit: 0.54
     Amanita Charm:
-      total: 0.54
+      total: 0.61
       efficiency: 0.68
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.54
   community_ordered:
-  - Hide of the Nemean Lion
   - Freya's Tears
-  - Shogun's Ofuda
   - Hussar's Wings
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.58
-    win_rate: 0.6341
-    matches: 41
+    pick_rate: 0.57
+    win_rate: 0.6512
+    matches: 58
     basis: community
   relic: &id002
     name: Agility Relic
-    pick_rate: 0.31
-    win_rate: 0.64
-    matches: 22
+    pick_rate: 0.27
+    win_rate: 0.63
+    matches: 27
     basis: community
 - source: suggested
   archetype: bruiser
   slot_order:
   - Genji's Guard
+  - Jotunn's Revenge
   - Shield of the Phoenix
-  - Hide of the Nemean Lion
-  - Shogun's Ofuda
+  - Freya's Tears
   - Hussar's Wings
   - Amanita Charm
   flex_slots:
-  - Shogun's Ofuda
   - Genji's Guard
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -258,8 +256,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Hide of the Nemean Lion — physical protection
+    swap_item: Hide of the Nemean Lion
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -268,73 +266,72 @@ builds:
     Feather, Jotunn''s Revenge, Shield Splitter, Yogi''s Necklace, Runeforged Hammer,
     Draconic Scale, Chandra''s Grace, Oni Hunter''s Garb, Erosion, Hydra''s Lament,
     Bloodforge, Shifter''s Shield, Regrowth Striders, Glorious Pridwen, Avenging Blade,
-    Wyrmskin Hide, Gladiator''s Shield, Void Stone, Umbral Link, Sanguine Lash, Spirit
-    Robe, Devourer''s Gauntlet.'
+    Wyrmskin Hide, Gladiator''s Shield, Devourer''s Gauntlet, Void Stone, Umbral Link,
+    Sanguine Lash, Spirit Robe.'
   slot_scores:
     Genji's Guard:
-      total: 0.52
+      total: 0.58
       efficiency: 0.71
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.28
+    Jotunn's Revenge:
+      total: 0.58
+      efficiency: 0.65
+      win: 0.65
+      pick: 0.0
+      fit: 0.37
     Shield of the Phoenix:
-      total: 0.54
+      total: 0.61
       efficiency: 0.57
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.78
-    Hide of the Nemean Lion:
+    Freya's Tears:
       total: 0.59
-      efficiency: 0.54
-      win: 0.75
-      pick: 0.18
-      fit: 0.36
-    Shogun's Ofuda:
-      total: 0.52
-      efficiency: 0.44
+      efficiency: 0.6
       win: 0.67
-      pick: 0.28
-      fit: 0.36
+      pick: 0.19
+      fit: 0.44
     Hussar's Wings:
-      total: 0.68
+      total: 0.62
       efficiency: 0.4
-      win: 1.0
-      pick: 0.18
+      win: 0.86
+      pick: 0.22
       fit: 0.52
     Amanita Charm:
-      total: 0.59
+      total: 0.65
       efficiency: 0.68
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.82
   community_ordered:
-  - Hide of the Nemean Lion
-  - Shogun's Ofuda
+  - Freya's Tears
   - Hussar's Wings
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: anti-tank
   slot_order:
+  - Screeching Gargoyle
   - Genji's Guard
   - Jotunn's Revenge
-  - Hide of the Nemean Lion
-  - Shogun's Ofuda
+  - Freya's Tears
   - Hussar's Wings
   - Amanita Charm
   flex_slots:
-  - Shogun's Ofuda
   - Genji's Guard
+  - Screeching Gargoyle
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Screeching Gargoyle — magical protection
-    swap_item: Screeching Gargoyle
+    swap: Stone of Binding — magical protection
+    swap_item: Stone of Binding
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Hide of the Nemean Lion — physical protection
+    swap_item: Hide of the Nemean Lion
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -346,45 +343,44 @@ builds:
     Shield, Pendulum Blade, Avatar''s Parashu, Gladiator''s Shield, Tekko-Kagi, Toxic
     Blade, Sanguine Lash, Oath-Sworn Spear.'
   slot_scores:
+    Screeching Gargoyle:
+      total: 0.57
+      efficiency: 0.52
+      win: 0.65
+      pick: 0.0
+      fit: 0.63
     Genji's Guard:
-      total: 0.51
+      total: 0.57
       efficiency: 0.71
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.23
     Jotunn's Revenge:
-      total: 0.53
+      total: 0.6
       efficiency: 0.65
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.52
-    Hide of the Nemean Lion:
-      total: 0.57
-      efficiency: 0.54
-      win: 0.75
-      pick: 0.18
-      fit: 0.26
-    Shogun's Ofuda:
-      total: 0.51
-      efficiency: 0.44
+    Freya's Tears:
+      total: 0.58
+      efficiency: 0.6
       win: 0.67
-      pick: 0.28
-      fit: 0.26
+      pick: 0.19
+      fit: 0.37
     Hussar's Wings:
-      total: 0.66
+      total: 0.6
       efficiency: 0.4
-      win: 1.0
-      pick: 0.18
+      win: 0.86
+      pick: 0.22
       fit: 0.4
     Amanita Charm:
-      total: 0.52
+      total: 0.59
       efficiency: 0.68
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.4
   community_ordered:
-  - Hide of the Nemean Lion
-  - Shogun's Ofuda
+  - Freya's Tears
   - Hussar's Wings
   starter: *id001
   relic: *id002
@@ -393,13 +389,13 @@ builds:
   slot_order:
   - Golden Blade
   - Berserker's Shield
-  - Hide of the Nemean Lion
-  - Shogun's Ofuda
+  - Freya's Tears
+  - Qin's Blade
   - Hussar's Wings
   - Amanita Charm
   flex_slots:
+  - Freya's Tears
   - Golden Blade
-  - Amanita Charm
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -408,8 +404,8 @@ builds:
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Hide of the Nemean Lion — physical protection
+    swap_item: Hide of the Nemean Lion
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -418,49 +414,49 @@ builds:
     Breastplate of Valor, Shield of the Phoenix, Draconic Scale, Oni Hunter''s Garb,
     Runeforged Hammer, Pharaoh''s Curse, Erosion, Hydra''s Lament, Toxic Blade, Shifter''s
     Shield, Screeching Gargoyle, Lernaean Bow, Dominance, Stone of Binding, Silverbranch
-    Bow, Tekko-Kagi, Riptalon, Qin''s Blade, Void Stone, Gladiator''s Shield.'
+    Bow, Tekko-Kagi, Riptalon, Void Stone, Gladiator''s Shield.'
   slot_scores:
     Golden Blade:
-      total: 0.54
+      total: 0.56
       efficiency: 0.51
-      win: 0.57
-      pick: 0.49
+      win: 0.61
+      pick: 0.53
       fit: 0.55
     Berserker's Shield:
-      total: 0.55
+      total: 0.58
       efficiency: 0.72
-      win: 0.46
-      pick: 0.46
+      win: 0.53
+      pick: 0.52
       fit: 0.44
-    Hide of the Nemean Lion:
-      total: 0.57
-      efficiency: 0.54
-      win: 0.75
-      pick: 0.18
-      fit: 0.24
-    Shogun's Ofuda:
-      total: 0.55
-      efficiency: 0.49
+    Freya's Tears:
+      total: 0.58
+      efficiency: 0.6
       win: 0.67
-      pick: 0.28
-      fit: 0.44
+      pick: 0.19
+      fit: 0.35
+    Qin's Blade:
+      total: 0.61
+      efficiency: 0.39
+      win: 0.86
+      pick: 0.15
+      fit: 0.54
     Hussar's Wings:
-      total: 0.66
+      total: 0.59
       efficiency: 0.4
-      win: 1.0
-      pick: 0.18
+      win: 0.86
+      pick: 0.22
       fit: 0.38
     Amanita Charm:
-      total: 0.52
+      total: 0.59
       efficiency: 0.68
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.38
   community_ordered:
   - Golden Blade
   - Berserker's Shield
-  - Hide of the Nemean Lion
-  - Shogun's Ofuda
+  - Freya's Tears
+  - Qin's Blade
   - Hussar's Wings
   starter: *id001
   relic: *id002
@@ -468,24 +464,24 @@ builds:
   archetype: cooldown
   slot_order:
   - Genji's Guard
+  - Breastplate of Valor
   - Jotunn's Revenge
-  - Hide of the Nemean Lion
   - Freya's Tears
   - Hussar's Wings
   - Amanita Charm
   flex_slots:
-  - Amanita Charm
   - Jotunn's Revenge
+  - Breastplate of Valor
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Shogun's Ofuda — magical protection
-    swap_item: Shogun's Ofuda
+    swap: Screeching Gargoyle — magical protection
+    swap_item: Screeching Gargoyle
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -499,43 +495,42 @@ builds:
     Blade.'
   slot_scores:
     Genji's Guard:
-      total: 0.54
+      total: 0.6
       efficiency: 0.71
-      win: 0.5
+      win: 0.65
+      pick: 0.0
+      fit: 0.44
+    Breastplate of Valor:
+      total: 0.58
+      efficiency: 0.63
+      win: 0.65
       pick: 0.0
       fit: 0.44
     Jotunn's Revenge:
-      total: 0.52
+      total: 0.58
       efficiency: 0.65
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.42
-    Hide of the Nemean Lion:
-      total: 0.58
-      efficiency: 0.54
-      win: 0.75
-      pick: 0.18
-      fit: 0.27
     Freya's Tears:
-      total: 0.53
+      total: 0.61
       efficiency: 0.6
-      win: 0.5
-      pick: 0.17
+      win: 0.67
+      pick: 0.19
       fit: 0.59
     Hussar's Wings:
-      total: 0.66
+      total: 0.6
       efficiency: 0.4
-      win: 1.0
-      pick: 0.18
+      win: 0.86
+      pick: 0.22
       fit: 0.41
     Amanita Charm:
-      total: 0.53
+      total: 0.59
       efficiency: 0.68
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.41
   community_ordered:
-  - Hide of the Nemean Lion
   - Freya's Tears
   - Hussar's Wings
   starter: *id001
@@ -545,13 +540,13 @@ builds:
   slot_order:
   - Genji's Guard
   - Jotunn's Revenge
-  - Shogun's Ofuda
-  - Hide of the Nemean Lion
+  - Freya's Tears
+  - Spear of Desolation
   - Hussar's Wings
   - Soul Gem
   flex_slots:
   - Genji's Guard
-  - Shogun's Ofuda
+  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -560,8 +555,8 @@ builds:
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Hide of the Nemean Lion — physical protection
+    swap_item: Hide of the Nemean Lion
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -577,44 +572,43 @@ builds:
     Gladiator''s Shield.'
   slot_scores:
     Genji's Guard:
-      total: 0.51
+      total: 0.57
       efficiency: 0.71
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.24
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.57
       efficiency: 0.65
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.37
-    Shogun's Ofuda:
-      total: 0.51
-      efficiency: 0.44
+    Freya's Tears:
+      total: 0.58
+      efficiency: 0.6
       win: 0.67
-      pick: 0.28
-      fit: 0.24
-    Hide of the Nemean Lion:
+      pick: 0.19
+      fit: 0.37
+    Spear of Desolation:
       total: 0.57
-      efficiency: 0.54
-      win: 0.75
-      pick: 0.18
-      fit: 0.24
+      efficiency: 0.6
+      win: 0.65
+      pick: 0.0
+      fit: 0.43
     Hussar's Wings:
-      total: 0.65
+      total: 0.59
       efficiency: 0.4
-      win: 1.0
-      pick: 0.18
+      win: 0.86
+      pick: 0.22
       fit: 0.37
     Soul Gem:
-      total: 0.52
+      total: 0.58
       efficiency: 0.58
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.6
   community_ordered:
-  - Shogun's Ofuda
-  - Hide of the Nemean Lion
+  - Freya's Tears
   - Hussar's Wings
   starter: *id001
   relic: *id002
@@ -623,23 +617,23 @@ builds:
   slot_order:
   - Genji's Guard
   - Jotunn's Revenge
-  - Hide of the Nemean Lion
-  - Shogun's Ofuda
+  - Freya's Tears
+  - Spear of Desolation
   - Hussar's Wings
   - Amanita Charm
   flex_slots:
-  - Shogun's Ofuda
   - Genji's Guard
+  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Freya's Tears — magical protection
-    swap_item: Freya's Tears
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Hide of the Nemean Lion — physical protection
+    swap_item: Hide of the Nemean Lion
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -655,44 +649,43 @@ builds:
     Shield, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
-      total: 0.51
+      total: 0.57
       efficiency: 0.71
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.22
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.58
       efficiency: 0.65
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.38
-    Hide of the Nemean Lion:
-      total: 0.57
-      efficiency: 0.54
-      win: 0.75
-      pick: 0.18
-      fit: 0.25
-    Shogun's Ofuda:
-      total: 0.51
-      efficiency: 0.44
+    Freya's Tears:
+      total: 0.58
+      efficiency: 0.6
       win: 0.67
-      pick: 0.28
-      fit: 0.25
+      pick: 0.19
+      fit: 0.36
+    Spear of Desolation:
+      total: 0.56
+      efficiency: 0.6
+      win: 0.65
+      pick: 0.0
+      fit: 0.38
     Hussar's Wings:
-      total: 0.66
+      total: 0.6
       efficiency: 0.4
-      win: 1.0
-      pick: 0.18
+      win: 0.86
+      pick: 0.22
       fit: 0.38
     Amanita Charm:
-      total: 0.52
+      total: 0.59
       efficiency: 0.68
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.38
   community_ordered:
-  - Hide of the Nemean Lion
-  - Shogun's Ofuda
+  - Freya's Tears
   - Hussar's Wings
   starter: *id001
   relic: *id002
@@ -730,39 +723,39 @@ builds:
     Magi''s Cloak, Eye of Providence, Midgardian Mail.'
   slot_scores:
     Shield Splitter:
-      total: 0.51
+      total: 0.58
       efficiency: 0.58
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.58
     Kinetic Cuirass:
-      total: 0.5
+      total: 0.52
       efficiency: 0.61
-      win: 0.38
-      pick: 0.28
+      win: 0.44
+      pick: 0.25
       fit: 0.64
     Freya's Tears:
-      total: 0.52
+      total: 0.6
       efficiency: 0.6
-      win: 0.5
-      pick: 0.17
+      win: 0.67
+      pick: 0.19
       fit: 0.5
     Draconic Scale:
-      total: 0.49
+      total: 0.56
       efficiency: 0.54
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.54
     Amanita Charm:
-      total: 0.54
+      total: 0.61
       efficiency: 0.68
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.54
     Erosion:
-      total: 0.49
+      total: 0.55
       efficiency: 0.52
-      win: 0.5
+      win: 0.65
       pick: 0.0
       fit: 0.54
   community_ordered:
@@ -854,7 +847,7 @@ community_aspects:
     - name: Aegis of Acceleration
       share: 0.17
     matches_by_window:
-      ob50: 1
+      ob50: 3
       ob49: 54
       ob48: 36
 ---
