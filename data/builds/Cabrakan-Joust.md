@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.56
-    win_rate: 0.6175
-    matches: 61
+    win_rate: 0.5375
+    matches: 121
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Phantom Shell
-    pick_rate: 0.26
-    win_rate: 0.68
-    matches: 28
+    name: Sundering Arc
+    pick_rate: 0.28
+    win_rate: 0.61
+    matches: 60
     basis: community
     borrowed_from: Conquest
 - source: suggested

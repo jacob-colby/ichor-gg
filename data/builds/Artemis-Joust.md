@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.68
-    win_rate: 0.5606
-    matches: 121
+    pick_rate: 0.58
+    win_rate: 0.5702
+    matches: 227
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.51
-    win_rate: 0.55
-    matches: 91
+    pick_rate: 0.52
+    win_rate: 0.53
+    matches: 204
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -548,13 +548,13 @@ builds:
   archetype: hybrid
   slot_order:
   - The Executioner
-  - Toxic Blade
   - Tyrfing
   - The Reaper
   - Riptalon
+  - Silverbranch Bow
   - Demon Blade
   flex_slots:
-  - Toxic Blade
+  - Silverbranch Bow
   - The Executioner
   situational_swaps:
   - vs_tag: heavy_cc
@@ -567,8 +567,8 @@ builds:
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
   - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
@@ -578,12 +578,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.39
-    Toxic Blade:
-      total: 0.56
-      efficiency: 0.44
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
     Tyrfing:
       total: 0.62
       efficiency: 0.54
@@ -602,6 +596,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.81
+    Silverbranch Bow:
+      total: 0.47
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
     Demon Blade:
       total: 0.59
       efficiency: 0.39
@@ -611,8 +611,12 @@ builds:
   swaps:
   - added: The Executioner
     removed: Lernaean Bow
-    reason: Conquest community 71% win over 52 matches (vs 57% on this god), taking
+    reason: Conquest community 68% win over 90 matches (vs 56% on this god), taking
       the model's weakest slot from Lernaean Bow
+  - added: Silverbranch Bow
+    removed: Toxic Blade
+    reason: Conquest community 66% win over 129 matches (vs 56% on this god), taking
+      the model's weakest slot from Toxic Blade
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

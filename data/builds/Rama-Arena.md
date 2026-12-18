@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.75
-    win_rate: 0.5067
-    matches: 142
+    pick_rate: 0.77
+    win_rate: 0.5323
+    matches: 260
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.66
-    win_rate: 0.51
-    matches: 125
+    pick_rate: 0.65
+    win_rate: 0.52
+    matches: 220
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -618,10 +618,10 @@ builds:
   - Dominance
   - The Reaper
   - Riptalon
-  - Silverbranch Bow
+  - Demon Blade
   flex_slots:
+  - Demon Blade
   - Dominance
-  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -668,20 +668,20 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.87
-    Silverbranch Bow:
-      total: 0.51
-      efficiency: 0.49
+    Demon Blade:
+      total: 0.55
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
-      fit: 0.52
+      fit: 0.7
   swaps:
   - added: Dominance
     removed: Golden Blade
-    reason: Conquest community 66% win over 66 matches (vs 52% on this god), taking
+    reason: Conquest community 67% win over 118 matches (vs 54% on this god), taking
       the model's weakest slot from Golden Blade
-  - added: Silverbranch Bow
+  - added: Demon Blade
     removed: Lernaean Bow
-    reason: Conquest community 67% win over 48 matches (vs 52% on this god), taking
+    reason: Conquest community 70% win over 37 matches (vs 54% on this god), taking
       the model's weakest slot from Lernaean Bow
   borrowed_from: Conquest
   starter: *id001

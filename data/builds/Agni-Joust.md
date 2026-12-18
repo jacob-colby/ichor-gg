@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 1.0
   starter: &id001
-    base: Conduit Gem
-    upgrade: Archmage's Gem
+    base: Bluestone Pendant
+    upgrade: Bluestone Brooch
     pick_rate: 0.42
-    win_rate: 0.5219
-    matches: 86
+    win_rate: 0.4674
+    matches: 168
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.53
-    win_rate: 0.54
-    matches: 109
+    pick_rate: 0.58
+    win_rate: 0.5
+    matches: 231
     basis: community
     borrowed_from: Conquest
 - source: suggested
