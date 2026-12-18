@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.33
-    win_rate: 0.6018
-    matches: 58
+    pick_rate: 0.35
+    win_rate: 0.5854
+    matches: 120
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.4
-    win_rate: 0.5
-    matches: 71
+    win_rate: 0.52
+    matches: 137
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.64
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Kinetic Cuirass
+  - Freya's Tears
+  - Draconic Scale
+  - Amanita Charm
+  - Erosion
+  - Shogun's Ofuda
+  flex_slots:
+  - Draconic Scale
+  - Shogun's Ofuda
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Kinetic Cuirass:
+      total: 0.66
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.71
+    Freya's Tears:
+      total: 0.58
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
+    Draconic Scale:
+      total: 0.57
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.61
+    Amanita Charm:
+      total: 0.79
+      efficiency: 0.68
+      win: 0.5
+      pick: 0.0
+      fit: 0.89
+    Erosion:
+      total: 0.58
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
+    Shogun's Ofuda:
+      total: 0.43
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+  swaps:
+  - added: Shogun's Ofuda
+    removed: Brawler’s Beat Stick
+    reason: Conquest community 68% win over 41 matches (vs 52% on this god), taking
+      the model's weakest slot from Brawler’s Beat Stick
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

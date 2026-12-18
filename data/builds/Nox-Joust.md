@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.29
-    win_rate: 0.6421
-    matches: 69
+    pick_rate: 0.32
+    win_rate: 0.6344
+    matches: 143
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
-    pick_rate: 0.33
-    win_rate: 0.58
-    matches: 79
+    name: Phantom Shell
+    pick_rate: 0.32
+    win_rate: 0.59
+    matches: 143
     basis: community
     borrowed_from: Conquest
 - source: suggested

@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 1.0
   starter: &id001
-    base: Sands Of Time
-    upgrade: Pendulum of the Ages
-    pick_rate: 0.35
-    win_rate: 0.2157
-    matches: 43
+    base: Conduit Gem
+    upgrade: Archmage's Gem
+    pick_rate: 0.27
+    win_rate: 0.2633
+    matches: 123
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.61
-    win_rate: 0.32
-    matches: 74
+    pick_rate: 0.56
+    win_rate: 0.3
+    matches: 256
     basis: community
     borrowed_from: Conquest
 - source: suggested

@@ -5,180 +5,189 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Gilded Victor
-  aspect_pick_rate: 0.05
+  aspect_pick_rate: 0.04
   aspect_win_rate: 0.5
   slot_order:
-  - name: Spear of Desolation
-    pick_rate: 0.3
-    win_rate: 0.45
-    alternates:
-    - name: Book of Thoth
-      pick_rate: 0.24
-      win_rate: 0.6
-    - name: Chronos' Pendant
-      pick_rate: 0.22
-      win_rate: 0.41
-  - name: Chronos' Pendant
-    pick_rate: 0.18
-    win_rate: 0.61
+  - name: Book of Thoth
+    pick_rate: 0.27
+    win_rate: 0.5
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.24
-      win_rate: 0.58
+      pick_rate: 0.26
+      win_rate: 0.46
+    - name: Chronos' Pendant
+      pick_rate: 0.19
+      win_rate: 0.47
+  - name: Spear of Desolation
+    pick_rate: 0.26
+    win_rate: 0.51
+    alternates:
+    - name: Chronos' Pendant
+      pick_rate: 0.2
+      win_rate: 0.53
     - name: Soul Reaver
       pick_rate: 0.13
-      win_rate: 0.33
+      win_rate: 0.46
   - name: Rod of Tahuti
-    pick_rate: 0.23
-    win_rate: 0.43
+    pick_rate: 0.21
+    win_rate: 0.49
     alternates:
     - name: Soul Gem
       pick_rate: 0.18
-      win_rate: 0.44
-    - name: Soul Reaver
+      win_rate: 0.49
+    - name: Spear of Desolation
       pick_rate: 0.11
-      win_rate: 0.68
+      win_rate: 0.46
   - name: Obsidian Shard
-    pick_rate: 0.13
-    win_rate: 0.3
+    pick_rate: 0.14
+    win_rate: 0.36
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.26
-      win_rate: 0.54
+      pick_rate: 0.28
+      win_rate: 0.52
     - name: Soul Reaver
-      pick_rate: 0.13
+      pick_rate: 0.1
       win_rate: 0.5
   - name: Soul Reaver
     pick_rate: 0.09
-    win_rate: 0.63
+    win_rate: 0.5
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.16
-      win_rate: 0.66
+      win_rate: 0.58
     - name: Evil Eye
-      pick_rate: 0.08
-      win_rate: 0.44
-  - name: Evil Eye
-    pick_rate: 0.07
-    win_rate: 0.43
+      pick_rate: 0.09
+      win_rate: 0.43
+  - name: Oracle Staff
+    pick_rate: 0.05
+    win_rate: 0.41
     alternates:
     - name: Obsidian Shard
-      pick_rate: 0.06
-      win_rate: 0.75
-    - name: Oracle Staff
-      pick_rate: 0.06
+      pick_rate: 0.05
+      win_rate: 0.62
+    - name: Evil Eye
+      pick_rate: 0.05
       win_rate: 0.5
   community_starters:
   - name: Archmage's Gem
-    pick_rate: 0.31
-    win_rate: 0.63
+    pick_rate: 0.29
+    win_rate: 0.55
   - name: Conduit Gem
     pick_rate: 0.29
-    win_rate: 0.39
-  - name: Pendulum of the Ages
-    pick_rate: 0.12
     win_rate: 0.46
+  - name: Pendulum of the Ages
+    pick_rate: 0.13
+    win_rate: 0.49
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.58
-    win_rate: 0.48
-  - name: Aegis of Acceleration
-    pick_rate: 0.41
+    pick_rate: 0.54
     win_rate: 0.5
+  - name: Aegis of Acceleration
+    pick_rate: 0.45
+    win_rate: 0.47
   - name: Agility Relic
-    pick_rate: 0.005
+    pick_rate: 0.002
     win_rate: 1.0
   starter_sightings:
   - name: Archmage's Gem
-    pick_rate: 0.31
-    win_rate: 0.63
+    pick_rate: 0.29
+    win_rate: 0.55
   - name: Conduit Gem
     pick_rate: 0.29
-    win_rate: 0.39
-  - name: Pendulum of the Ages
-    pick_rate: 0.12
     win_rate: 0.46
+  - name: Pendulum of the Ages
+    pick_rate: 0.13
+    win_rate: 0.49
+  - name: Bluestone Brooch
+    pick_rate: 0.1
+    win_rate: 0.57
   - name: Sands Of Time
     pick_rate: 0.09
-    win_rate: 0.44
-  - name: Bluestone Brooch
-    pick_rate: 0.08
-    win_rate: 0.47
+    win_rate: 0.37
   - name: Bluestone Pendant
     pick_rate: 0.06
-    win_rate: 0.42
-  - name: Gilded Arrow
-    pick_rate: 0.01
-    win_rate: 0.0
-  - name: Leather Cowl
-    pick_rate: 0.01
-    win_rate: 0.0
+    win_rate: 0.44
   - name: Sharpshooter's Arrow
     pick_rate: 0.01
-    win_rate: 1.0
+    win_rate: 0.5
   - name: Bumba's Hammer
+    pick_rate: 0.007
+    win_rate: 1.0
+  - name: Leather Cowl
+    pick_rate: 0.007
+    win_rate: 0.0
+  - name: Gilded Arrow
     pick_rate: 0.005
+    win_rate: 0.0
+  - name: Bumba's Golden Dagger
+    pick_rate: 0.002
     win_rate: 1.0
   - name: Death's Embrace
-    pick_rate: 0.005
+    pick_rate: 0.002
     win_rate: 1.0
+  - name: Death's Toll
+    pick_rate: 0.002
+    win_rate: 0.0
   - name: Hunter's Cowl
-    pick_rate: 0.005
+    pick_rate: 0.002
     win_rate: 1.0
   - name: Warrior's Axe
-    pick_rate: 0.005
+    pick_rate: 0.002
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.58
-    win_rate: 0.48
-  - name: Aegis of Acceleration
-    pick_rate: 0.41
+    pick_rate: 0.54
     win_rate: 0.5
+  - name: Aegis of Acceleration
+    pick_rate: 0.45
+    win_rate: 0.47
   - name: Agility Relic
-    pick_rate: 0.005
+    pick_rate: 0.002
+    win_rate: 1.0
+  - name: Blink Rune
+    pick_rate: 0.002
     win_rate: 1.0
   - name: Phantom Shell
-    pick_rate: 0.005
+    pick_rate: 0.002
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/discordia/
-  last_verified: '2026-12-17'
-  god_win_rate: 0.4876847290640394
-  god_matches_won: 99
-  god_matches_played: 203
+  last_verified: '2026-12-18'
+  god_win_rate: 0.4900497512437811
+  god_matches_won: 197
+  god_matches_played: 402
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-17'
-  god_matches_analyzed: 2642
+  god_window_end: '2026-12-18'
+  god_matches_analyzed: 5427
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.6
-    win_rate: 0.514
-    matches: 122
+    pick_rate: 0.58
+    win_rate: 0.505
+    matches: 233
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.58
-    win_rate: 0.48
-    matches: 118
+    pick_rate: 0.54
+    win_rate: 0.5
+    matches: 217
     basis: community
 - source: suggested
   archetype: core
   slot_order:
-  - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
+  - Spear of the Magus
   - Rod of Tahuti
+  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Soul Reaver
-  - Book of Thoth
+  - Spear of the Magus
+  - Dreamer's Idol
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
@@ -195,61 +204,59 @@ builds:
     Divine Ruin, Ethereal Staff, Helm of Radiance, Bracer of The Abyss, Death Metal,
     Staff of Myrddin, Alchemist Coat, Typhon’s Heart.'
   slot_scores:
-    Book of Thoth:
-      total: 0.51
-      efficiency: 0.48
-      win: 0.6
-      pick: 0.24
-      fit: 0.42
     Chronos' Pendant:
-      total: 0.58
+      total: 0.54
       efficiency: 0.56
-      win: 0.61
-      pick: 0.25
+      win: 0.53
+      pick: 0.27
       fit: 0.63
     Spear of Desolation:
-      total: 0.58
+      total: 0.61
       efficiency: 0.6
-      win: 0.45
-      pick: 0.3
+      win: 0.51
+      pick: 0.35
       fit: 1.0
-    Soul Reaver:
-      total: 0.55
-      efficiency: 0.46
-      win: 0.63
-      pick: 0.19
-      fit: 0.62
+    Spear of the Magus:
+      total: 0.53
+      efficiency: 0.56
+      win: 0.49
+      pick: 0.0
+      fit: 0.79
     Rod of Tahuti:
-      total: 0.62
+      total: 0.64
       efficiency: 0.82
-      win: 0.43
-      pick: 0.36
+      win: 0.49
+      pick: 0.33
+      fit: 0.79
+    Dreamer's Idol:
+      total: 0.53
+      efficiency: 0.54
+      win: 0.49
+      pick: 0.0
       fit: 0.79
     Soul Gem:
-      total: 0.55
+      total: 0.57
       efficiency: 0.53
-      win: 0.44
+      win: 0.49
       pick: 0.28
       fit: 1.0
   community_ordered:
-  - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
   - Rod of Tahuti
   - Soul Gem
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.6
-    win_rate: 0.514
-    matches: 122
+    pick_rate: 0.58
+    win_rate: 0.505
+    matches: 233
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.58
-    win_rate: 0.48
-    matches: 118
+    pick_rate: 0.54
+    win_rate: 0.5
+    matches: 217
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -257,12 +264,12 @@ builds:
   - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
+  - Ancient Signet
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
+  - Ancient Signet
   - Book of Thoth
-  - Soul Gem
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -284,46 +291,45 @@ builds:
     Pearl, Staff of Myrddin.'
   slot_scores:
     Book of Thoth:
-      total: 0.51
+      total: 0.46
       efficiency: 0.48
-      win: 0.6
-      pick: 0.24
+      win: 0.5
+      pick: 0.27
       fit: 0.39
     Chronos' Pendant:
-      total: 0.55
+      total: 0.51
       efficiency: 0.56
-      win: 0.61
-      pick: 0.25
+      win: 0.53
+      pick: 0.27
       fit: 0.43
     Spear of Desolation:
-      total: 0.52
+      total: 0.55
       efficiency: 0.6
-      win: 0.45
-      pick: 0.3
+      win: 0.51
+      pick: 0.35
       fit: 0.61
-    Soul Reaver:
-      total: 0.54
-      efficiency: 0.46
-      win: 0.63
-      pick: 0.19
-      fit: 0.59
+    Ancient Signet:
+      total: 0.49
+      efficiency: 0.57
+      win: 0.49
+      pick: 0.0
+      fit: 0.49
     Rod of Tahuti:
-      total: 0.58
+      total: 0.61
       efficiency: 0.82
-      win: 0.43
-      pick: 0.36
+      win: 0.49
+      pick: 0.33
       fit: 0.57
     Soul Gem:
-      total: 0.5
+      total: 0.53
       efficiency: 0.53
-      win: 0.44
+      win: 0.49
       pick: 0.28
       fit: 0.71
   community_ordered:
   - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -331,19 +337,19 @@ builds:
 - source: suggested
   archetype: burst
   slot_order:
-  - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
+  - Spear of the Magus
   - Rod of Tahuti
+  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Soul Reaver
-  - Book of Thoth
+  - Spear of the Magus
+  - Dreamer's Idol
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
@@ -360,47 +366,45 @@ builds:
     Guard, Triton''s Conch, Jade Scepter, Bancroft''s Talon, Divine Ruin, Ethereal
     Staff, Staff of Myrddin.'
   slot_scores:
-    Book of Thoth:
-      total: 0.48
-      efficiency: 0.48
-      win: 0.6
-      pick: 0.24
-      fit: 0.22
     Chronos' Pendant:
-      total: 0.55
+      total: 0.52
       efficiency: 0.56
-      win: 0.61
-      pick: 0.25
+      win: 0.53
+      pick: 0.27
       fit: 0.44
     Spear of Desolation:
-      total: 0.55
-      efficiency: 0.6
-      win: 0.45
-      pick: 0.3
-      fit: 0.78
-    Soul Reaver:
-      total: 0.52
-      efficiency: 0.46
-      win: 0.63
-      pick: 0.19
-      fit: 0.42
-    Rod of Tahuti:
       total: 0.58
+      efficiency: 0.6
+      win: 0.51
+      pick: 0.35
+      fit: 0.78
+    Spear of the Magus:
+      total: 0.5
+      efficiency: 0.56
+      win: 0.49
+      pick: 0.0
+      fit: 0.56
+    Rod of Tahuti:
+      total: 0.61
       efficiency: 0.82
-      win: 0.43
-      pick: 0.36
+      win: 0.49
+      pick: 0.33
+      fit: 0.56
+    Dreamer's Idol:
+      total: 0.49
+      efficiency: 0.54
+      win: 0.49
+      pick: 0.0
       fit: 0.56
     Soul Gem:
-      total: 0.53
+      total: 0.55
       efficiency: 0.53
-      win: 0.44
+      win: 0.49
       pick: 0.28
       fit: 0.88
   community_ordered:
-  - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -408,22 +412,22 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Book of Thoth
-  - Chronos' Pendant
-  - Soul Reaver
+  - Genji's Guard
+  - Kinetic Cuirass
+  - Spear of Desolation
   - Rod of Tahuti
   - Amanita Charm
   - Soul Gem
   flex_slots:
-  - Soul Reaver
-  - Book of Thoth
+  - Kinetic Cuirass
+  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -438,46 +442,44 @@ builds:
     Shield, Jade Scepter, Lifebinder, Regrowth Striders, Glorious Pridwen, Bancroft''s
     Talon, Gladiator''s Shield, Spirit Robe.'
   slot_scores:
-    Book of Thoth:
-      total: 0.48
-      efficiency: 0.48
-      win: 0.6
-      pick: 0.24
-      fit: 0.21
-    Chronos' Pendant:
-      total: 0.53
-      efficiency: 0.56
-      win: 0.61
-      pick: 0.25
-      fit: 0.31
-    Soul Reaver:
+    Genji's Guard:
       total: 0.51
-      efficiency: 0.46
-      win: 0.63
-      pick: 0.19
-      fit: 0.41
+      efficiency: 0.71
+      win: 0.49
+      pick: 0.0
+      fit: 0.26
+    Kinetic Cuirass:
+      total: 0.53
+      efficiency: 0.61
+      win: 0.49
+      pick: 0.0
+      fit: 0.61
+    Spear of Desolation:
+      total: 0.53
+      efficiency: 0.6
+      win: 0.51
+      pick: 0.35
+      fit: 0.49
     Rod of Tahuti:
-      total: 0.56
+      total: 0.58
       efficiency: 0.82
-      win: 0.43
-      pick: 0.36
+      win: 0.49
+      pick: 0.33
       fit: 0.39
     Amanita Charm:
-      total: 0.56
+      total: 0.58
       efficiency: 0.68
-      win: 0.45
+      win: 0.49
       pick: 0.0
       fit: 0.81
     Soul Gem:
-      total: 0.53
+      total: 0.55
       efficiency: 0.53
-      win: 0.44
+      win: 0.49
       pick: 0.28
       fit: 0.89
   community_ordered:
-  - Book of Thoth
-  - Chronos' Pendant
-  - Soul Reaver
+  - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -485,19 +487,19 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
-  - Book of Thoth
-  - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
+  - Doom Orb
+  - Spear of the Magus
   - Rod of Tahuti
+  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Soul Reaver
-  - Book of Thoth
+  - Dreamer's Idol
+  - Doom Orb
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Screeching Gargoyle — magical protection
     swap_item: Screeching Gargoyle
@@ -514,47 +516,44 @@ builds:
     Divine Ruin, Ethereal Staff, Screeching Gargoyle, Helm of Radiance, Bracer of
     The Abyss, Death Metal, Alchemist Coat, Staff of Myrddin.'
   slot_scores:
-    Book of Thoth:
-      total: 0.49
-      efficiency: 0.48
-      win: 0.6
-      pick: 0.24
-      fit: 0.3
-    Chronos' Pendant:
-      total: 0.55
-      efficiency: 0.56
-      win: 0.61
-      pick: 0.25
-      fit: 0.44
     Spear of Desolation:
-      total: 0.58
+      total: 0.61
       efficiency: 0.6
-      win: 0.45
-      pick: 0.3
+      win: 0.51
+      pick: 0.35
       fit: 1.0
-    Soul Reaver:
+    Doom Orb:
       total: 0.53
-      efficiency: 0.46
-      win: 0.63
-      pick: 0.19
-      fit: 0.5
+      efficiency: 0.51
+      win: 0.49
+      pick: 0.0
+      fit: 0.85
+    Spear of the Magus:
+      total: 0.54
+      efficiency: 0.56
+      win: 0.49
+      pick: 0.0
+      fit: 0.85
     Rod of Tahuti:
-      total: 0.62
+      total: 0.65
       efficiency: 0.82
-      win: 0.43
-      pick: 0.36
+      win: 0.49
+      pick: 0.33
+      fit: 0.85
+    Dreamer's Idol:
+      total: 0.54
+      efficiency: 0.54
+      win: 0.49
+      pick: 0.0
       fit: 0.85
     Soul Gem:
-      total: 0.55
+      total: 0.57
       efficiency: 0.53
-      win: 0.44
+      win: 0.49
       pick: 0.28
       fit: 1.0
   community_ordered:
-  - Book of Thoth
-  - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -562,12 +561,12 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Book of Thoth
-  - Chronos' Pendant
   - Bracer of The Abyss
   - Nimble Ring
-  - Rod of Tahuti
+  - Spear of Desolation
   - Bragi's Harp
+  - Rod of Tahuti
+  - Soul Gem
   flex_slots:
   - Bragi's Harp
   - Bracer of The Abyss
@@ -591,46 +590,46 @@ builds:
     of Focus, The Cosmic Horror, Typhon’s Heart, Totem of Death, Jade Scepter, Divine
     Ruin, Ethereal Staff, Triton''s Conch.'
   slot_scores:
-    Book of Thoth:
-      total: 0.47
-      efficiency: 0.48
-      win: 0.6
-      pick: 0.24
-      fit: 0.17
-    Chronos' Pendant:
-      total: 0.52
-      efficiency: 0.56
-      win: 0.61
-      pick: 0.25
-      fit: 0.25
     Bracer of The Abyss:
-      total: 0.45
+      total: 0.46
       efficiency: 0.52
-      win: 0.45
+      win: 0.49
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.47
+      total: 0.49
       efficiency: 0.57
-      win: 0.45
+      win: 0.49
       pick: 0.0
       fit: 0.48
-    Rod of Tahuti:
-      total: 0.54
-      efficiency: 0.82
-      win: 0.43
-      pick: 0.36
-      fit: 0.32
+    Spear of Desolation:
+      total: 0.52
+      efficiency: 0.6
+      win: 0.51
+      pick: 0.35
+      fit: 0.4
     Bragi's Harp:
-      total: 0.46
+      total: 0.48
       efficiency: 0.47
-      win: 0.45
+      win: 0.49
       pick: 0.0
       fit: 0.63
+    Rod of Tahuti:
+      total: 0.57
+      efficiency: 0.82
+      win: 0.49
+      pick: 0.33
+      fit: 0.32
+    Soul Gem:
+      total: 0.53
+      efficiency: 0.58
+      win: 0.49
+      pick: 0.28
+      fit: 0.58
   community_ordered:
-  - Book of Thoth
-  - Chronos' Pendant
+  - Spear of Desolation
   - Rod of Tahuti
+  - Soul Gem
   starter: *id001
   relic: *id002
 - source: suggested
@@ -639,11 +638,11 @@ builds:
   - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
+  - Heartwood Charm
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Soul Reaver
+  - Heartwood Charm
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -667,46 +666,45 @@ builds:
     Gladiator''s Shield.'
   slot_scores:
     Book of Thoth:
-      total: 0.47
+      total: 0.43
       efficiency: 0.48
-      win: 0.6
-      pick: 0.24
+      win: 0.5
+      pick: 0.27
       fit: 0.14
     Chronos' Pendant:
-      total: 0.58
+      total: 0.54
       efficiency: 0.56
-      win: 0.61
-      pick: 0.25
+      win: 0.53
+      pick: 0.27
       fit: 0.63
     Spear of Desolation:
-      total: 0.56
+      total: 0.59
       efficiency: 0.6
-      win: 0.45
-      pick: 0.3
+      win: 0.51
+      pick: 0.35
       fit: 0.86
-    Soul Reaver:
-      total: 0.51
-      efficiency: 0.46
-      win: 0.63
-      pick: 0.19
-      fit: 0.34
+    Heartwood Charm:
+      total: 0.49
+      efficiency: 0.51
+      win: 0.49
+      pick: 0.0
+      fit: 0.63
     Rod of Tahuti:
-      total: 0.55
+      total: 0.58
       efficiency: 0.82
-      win: 0.43
-      pick: 0.36
+      win: 0.49
+      pick: 0.33
       fit: 0.37
     Soul Gem:
-      total: 0.54
+      total: 0.56
       efficiency: 0.53
-      win: 0.44
+      win: 0.49
       pick: 0.28
       fit: 0.96
   community_ordered:
   - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
-  - Soul Reaver
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -744,39 +742,39 @@ builds:
     Bracer of The Abyss, Death Metal, Alchemist Coat, Typhon’s Heart.'
   slot_scores:
     Spear of Desolation:
-      total: 0.58
+      total: 0.61
       efficiency: 0.6
-      win: 0.45
-      pick: 0.3
+      win: 0.51
+      pick: 0.35
       fit: 1.0
     Doom Orb:
-      total: 0.5
+      total: 0.52
       efficiency: 0.51
-      win: 0.45
+      win: 0.49
       pick: 0.0
       fit: 0.79
     Spear of the Magus:
-      total: 0.52
+      total: 0.53
       efficiency: 0.56
-      win: 0.45
+      win: 0.49
       pick: 0.0
       fit: 0.79
     Rod of Tahuti:
-      total: 0.62
+      total: 0.64
       efficiency: 0.82
-      win: 0.43
-      pick: 0.36
+      win: 0.49
+      pick: 0.33
       fit: 0.79
     Obsidian Shard:
-      total: 0.47
+      total: 0.49
       efficiency: 0.53
-      win: 0.3
-      pick: 0.22
+      win: 0.36
+      pick: 0.23
       fit: 0.89
     Soul Gem:
-      total: 0.55
+      total: 0.57
       efficiency: 0.53
-      win: 0.44
+      win: 0.49
       pick: 0.28
       fit: 1.0
   community_ordered:
