@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Love
-  aspect_pick_rate: 0.02
+  aspect_pick_rate: 0.01
   aspect_win_rate: 0.29
   slot_order:
   - name: Devourer's Gauntlet
@@ -14,7 +14,7 @@ builds:
     alternates:
     - name: Tyrfing
       pick_rate: 0.1
-      win_rate: 0.47
+      win_rate: 0.48
     - name: Bloodforge
       pick_rate: 0.01
       win_rate: 0.83
@@ -24,17 +24,17 @@ builds:
     alternates:
     - name: Tyrfing
       pick_rate: 0.19
-      win_rate: 0.62
+      win_rate: 0.61
     - name: Odysseus' Bow
       pick_rate: 0.12
       win_rate: 0.55
   - name: Dominance
-    pick_rate: 0.25
-    win_rate: 0.5
+    pick_rate: 0.26
+    win_rate: 0.49
     alternates:
     - name: The Executioner
       pick_rate: 0.2
-      win_rate: 0.58
+      win_rate: 0.59
     - name: Odysseus' Bow
       pick_rate: 0.16
       win_rate: 0.53
@@ -44,7 +44,7 @@ builds:
     alternates:
     - name: The Executioner
       pick_rate: 0.16
-      win_rate: 0.52
+      win_rate: 0.51
     - name: Dominance
       pick_rate: 0.1
       win_rate: 0.47
@@ -57,7 +57,7 @@ builds:
       win_rate: 0.59
     - name: Deathbringer
       pick_rate: 0.09
-      win_rate: 0.58
+      win_rate: 0.57
   - name: Deathbringer
     pick_rate: 0.07
     win_rate: 0.71
@@ -73,15 +73,15 @@ builds:
     pick_rate: 0.45
     win_rate: 0.57
   - name: Gilded Arrow
-    pick_rate: 0.21
+    pick_rate: 0.22
     win_rate: 0.42
   - name: Hunter's Cowl
     pick_rate: 0.16
-    win_rate: 0.61
+    win_rate: 0.62
   community_relics:
   - name: Purification Beads
     pick_rate: 0.69
-    win_rate: 0.55
+    win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.29
     win_rate: 0.49
@@ -93,20 +93,20 @@ builds:
     pick_rate: 0.45
     win_rate: 0.57
   - name: Gilded Arrow
-    pick_rate: 0.21
+    pick_rate: 0.22
     win_rate: 0.42
   - name: Hunter's Cowl
     pick_rate: 0.16
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Leather Cowl
     pick_rate: 0.09
-    win_rate: 0.38
+    win_rate: 0.39
   - name: Death's Embrace
     pick_rate: 0.04
     win_rate: 0.65
   - name: Death's Toll
-    pick_rate: 0.03
-    win_rate: 0.5
+    pick_rate: 0.04
+    win_rate: 0.47
   - name: Bumba's Spear
     pick_rate: 0.006
     win_rate: 0.67
@@ -125,7 +125,7 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.69
-    win_rate: 0.55
+    win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.29
     win_rate: 0.49
@@ -139,26 +139,26 @@ builds:
     pick_rate: 0.002
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/cupid/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5280172413793104
-  god_matches_won: 245
-  god_matches_played: 464
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5266524520255863
+  god_matches_won: 247
+  god_matches_played: 469
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.66
-    win_rate: 0.5223
-    matches: 306
+    pick_rate: 0.67
+    win_rate: 0.5207
+    matches: 314
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.69
-    win_rate: 0.55
-    matches: 320
+    win_rate: 0.54
+    matches: 324
     basis: community
 - source: suggested
   archetype: core
@@ -201,7 +201,7 @@ builds:
     Tyrfing:
       total: 0.56
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.55
     Bloodforge:
@@ -236,15 +236,15 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.66
-    win_rate: 0.5223
-    matches: 306
+    pick_rate: 0.67
+    win_rate: 0.5207
+    matches: 314
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.69
-    win_rate: 0.55
-    matches: 320
+    win_rate: 0.54
+    matches: 324
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -293,7 +293,7 @@ builds:
     Tyrfing:
       total: 0.55
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.48
     Hydra's Lament:
@@ -365,9 +365,9 @@ builds:
       pick: 0.0
       fit: 0.44
     Tyrfing:
-      total: 0.56
+      total: 0.55
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.52
     Bloodforge:
@@ -433,9 +433,9 @@ builds:
       pick: 0.0
       fit: 0.46
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.45
     Hydra's Lament:
@@ -523,7 +523,7 @@ builds:
     Tyrfing:
       total: 0.54
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.41
     Bloodforge:
@@ -584,7 +584,7 @@ builds:
     Tyrfing:
       total: 0.55
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.48
     Bloodforge:
@@ -657,9 +657,9 @@ builds:
       pick: 0.0
       fit: 0.37
     Tyrfing:
-      total: 0.57
+      total: 0.56
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.59
     Bloodforge:
@@ -734,7 +734,7 @@ builds:
     Tyrfing:
       total: 0.54
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.41
     Hydra's Lament:
@@ -809,9 +809,9 @@ builds:
       pick: 0.0
       fit: 0.36
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.45
     Death Metal:
@@ -887,7 +887,7 @@ builds:
     Tyrfing:
       total: 0.55
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.5
     Death Metal:
@@ -961,7 +961,7 @@ builds:
     Tyrfing:
       total: 0.56
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.26
       fit: 0.55
     The Reaper:
@@ -990,84 +990,6 @@ builds:
       fit: 0.61
   community_ordered:
   - Tyrfing
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Jotunn's Revenge
-  - Tyrfing
-  - Tekko-Kagi
-  - Riptalon
-  - Demon Blade
-  - Deathbringer
-  flex_slots:
-  - Riptalon
-  - Deathbringer
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
-  - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
-  - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
-  rationale: 'The model''s core, corrected where the community is clearly right (efficiency
-    + fit + win/pick). Underrated for this god: Jotunn''s Revenge, Tekko-Kagi, Demon
-    Blade, Riptalon, The Reaper, Heartseeker, Lernaean Bow, Hydra''s Lament, The Crusher,
-    Toxic Blade, Golden Blade, Titan''s Bane, Pendulum Blade, Rage, Arondight, Avatar''s
-    Parashu, Musashi''s Dual Swords, Barbed Carver, Runeforged Hammer, Bloodforge,
-    Berserker''s Shield, Sun Beam Bow, Avenging Blade.'
-  slot_scores:
-    Jotunn's Revenge:
-      total: 0.55
-      efficiency: 0.65
-      win: 0.55
-      pick: 0.0
-      fit: 0.45
-    Tyrfing:
-      total: 0.56
-      efficiency: 0.54
-      win: 0.62
-      pick: 0.26
-      fit: 0.55
-    Tekko-Kagi:
-      total: 0.5
-      efficiency: 0.49
-      win: 0.55
-      pick: 0.0
-      fit: 0.55
-    Riptalon:
-      total: 0.49
-      efficiency: 0.45
-      win: 0.55
-      pick: 0.0
-      fit: 0.55
-    Demon Blade:
-      total: 0.48
-      efficiency: 0.39
-      win: 0.55
-      pick: 0.0
-      fit: 0.61
-    Deathbringer:
-      total: 0.54
-      efficiency: 0.44
-      win: 0.71
-      pick: 0.22
-      fit: 0.38
-  community_ordered:
-  - Tyrfing
-  - Deathbringer
-  swaps:
-  - added: Deathbringer
-    removed: The Reaper
-    reason: community 71% win over 32 matches (vs 53% on this god), taking the model's
-      weakest slot from The Reaper
   starter: *id001
   relic: *id002
 community_aspects:

@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.69
-    win_rate: 0.5333
-    matches: 99
+    win_rate: 0.54
+    matches: 100
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.45
     win_rate: 0.54
-    matches: 64
+    matches: 65
     basis: community
     borrowed_from: Conquest
 - source: suggested

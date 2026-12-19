@@ -17,17 +17,17 @@ builds:
       win_rate: 0.46
     - name: Chronos' Pendant
       pick_rate: 0.19
-      win_rate: 0.47
+      win_rate: 0.46
   - name: Spear of Desolation
     pick_rate: 0.26
     win_rate: 0.51
     alternates:
     - name: Chronos' Pendant
       pick_rate: 0.2
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Soul Reaver
       pick_rate: 0.13
-      win_rate: 0.46
+      win_rate: 0.44
   - name: Rod of Tahuti
     pick_rate: 0.21
     win_rate: 0.49
@@ -40,10 +40,10 @@ builds:
       win_rate: 0.46
   - name: Obsidian Shard
     pick_rate: 0.14
-    win_rate: 0.36
+    win_rate: 0.35
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.28
+      pick_rate: 0.27
       win_rate: 0.52
     - name: Soul Reaver
       pick_rate: 0.1
@@ -57,7 +57,7 @@ builds:
       win_rate: 0.58
     - name: Evil Eye
       pick_rate: 0.09
-      win_rate: 0.43
+      win_rate: 0.42
   - name: Oracle Staff
     pick_rate: 0.05
     win_rate: 0.41
@@ -69,14 +69,14 @@ builds:
       pick_rate: 0.05
       win_rate: 0.5
   community_starters:
-  - name: Archmage's Gem
-    pick_rate: 0.29
-    win_rate: 0.55
   - name: Conduit Gem
     pick_rate: 0.29
     win_rate: 0.46
+  - name: Archmage's Gem
+    pick_rate: 0.28
+    win_rate: 0.54
   - name: Pendulum of the Ages
-    pick_rate: 0.13
+    pick_rate: 0.12
     win_rate: 0.49
   community_relics:
   - name: Purification Beads
@@ -84,26 +84,26 @@ builds:
     win_rate: 0.5
   - name: Aegis of Acceleration
     pick_rate: 0.45
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Agility Relic
     pick_rate: 0.002
     win_rate: 1.0
   starter_sightings:
-  - name: Archmage's Gem
-    pick_rate: 0.29
-    win_rate: 0.55
   - name: Conduit Gem
     pick_rate: 0.29
     win_rate: 0.46
+  - name: Archmage's Gem
+    pick_rate: 0.28
+    win_rate: 0.54
   - name: Pendulum of the Ages
-    pick_rate: 0.13
+    pick_rate: 0.12
     win_rate: 0.49
   - name: Bluestone Brooch
     pick_rate: 0.1
-    win_rate: 0.57
+    win_rate: 0.56
   - name: Sands Of Time
-    pick_rate: 0.09
-    win_rate: 0.37
+    pick_rate: 0.1
+    win_rate: 0.35
   - name: Bluestone Pendant
     pick_rate: 0.06
     win_rate: 0.44
@@ -140,7 +140,7 @@ builds:
     win_rate: 0.5
   - name: Aegis of Acceleration
     pick_rate: 0.45
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Agility Relic
     pick_rate: 0.002
     win_rate: 1.0
@@ -151,26 +151,26 @@ builds:
     pick_rate: 0.002
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/discordia/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.4900497512437811
-  god_matches_won: 197
-  god_matches_played: 402
+  last_verified: '2026-12-19'
+  god_win_rate: 0.4852941176470588
+  god_matches_won: 198
+  god_matches_played: 408
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.58
-    win_rate: 0.505
+    pick_rate: 0.57
+    win_rate: 0.4993
     matches: 233
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.54
     win_rate: 0.5
-    matches: 217
+    matches: 220
     basis: community
 - source: suggested
   archetype: core
@@ -207,7 +207,7 @@ builds:
     Chronos' Pendant:
       total: 0.54
       efficiency: 0.56
-      win: 0.53
+      win: 0.52
       pick: 0.27
       fit: 0.63
     Spear of Desolation:
@@ -248,15 +248,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.58
-    win_rate: 0.505
+    pick_rate: 0.57
+    win_rate: 0.4993
     matches: 233
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.54
     win_rate: 0.5
-    matches: 217
+    matches: 220
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -299,7 +299,7 @@ builds:
     Chronos' Pendant:
       total: 0.51
       efficiency: 0.56
-      win: 0.53
+      win: 0.52
       pick: 0.27
       fit: 0.43
     Spear of Desolation:
@@ -367,9 +367,9 @@ builds:
     Staff, Staff of Myrddin.'
   slot_scores:
     Chronos' Pendant:
-      total: 0.52
+      total: 0.51
       efficiency: 0.56
-      win: 0.53
+      win: 0.52
       pick: 0.27
       fit: 0.44
     Spear of Desolation:
@@ -674,7 +674,7 @@ builds:
     Chronos' Pendant:
       total: 0.54
       efficiency: 0.56
-      win: 0.53
+      win: 0.52
       pick: 0.27
       fit: 0.63
     Spear of Desolation:
@@ -768,7 +768,7 @@ builds:
     Obsidian Shard:
       total: 0.49
       efficiency: 0.53
-      win: 0.36
+      win: 0.35
       pick: 0.23
       fit: 0.89
     Soul Gem:

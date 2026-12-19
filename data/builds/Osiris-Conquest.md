@@ -148,14 +148,14 @@ builds:
     pick_rate: 0.04
     win_rate: 0.33
   source_url: https://smitebrain.com/gods/osiris/
-  last_verified: '2026-12-18'
+  last_verified: '2026-12-19'
   god_win_rate: 0.44594594594594594
   god_matches_won: 33
   god_matches_played: 74
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Death's Toll
     upgrade: Death's Embrace

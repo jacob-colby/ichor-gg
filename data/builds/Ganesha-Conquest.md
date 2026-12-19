@@ -9,8 +9,8 @@ builds:
   aspect_win_rate: 0.62
   slot_order:
   - name: Gauntlet of Thebes
-    pick_rate: 0.4
-    win_rate: 0.45
+    pick_rate: 0.41
+    win_rate: 0.46
     alternates:
     - name: Stampede
       pick_rate: 0.13
@@ -24,7 +24,7 @@ builds:
     alternates:
     - name: Stampede
       pick_rate: 0.17
-      win_rate: 0.47
+      win_rate: 0.48
     - name: Freya's Tears
       pick_rate: 0.07
       win_rate: 0.44
@@ -106,7 +106,7 @@ builds:
     win_rate: 0.6
   - name: War Banner
     pick_rate: 0.03
-    win_rate: 0.62
+    win_rate: 0.67
   - name: Bluestone Pendant
     pick_rate: 0.02
     win_rate: 0.5
@@ -151,20 +151,20 @@ builds:
     pick_rate: 0.004
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/ganesha/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5285171102661597
-  god_matches_won: 139
-  god_matches_played: 263
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5303030303030303
+  god_matches_won: 140
+  god_matches_played: 264
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.61
     win_rate: 0.4793
-    matches: 160
+    matches: 161
     basis: community
   relic:
     name: Phantom Shell
@@ -251,7 +251,7 @@ builds:
     upgrade: Heroism
     pick_rate: 0.61
     win_rate: 0.4793
-    matches: 160
+    matches: 161
     basis: community
   relic: &id002
     name: Phantom Shell

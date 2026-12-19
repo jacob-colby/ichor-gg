@@ -71,13 +71,13 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.57
-    win_rate: 0.5753
-    matches: 86
+    win_rate: 0.5695
+    matches: 87
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.53
+    pick_rate: 0.52
     win_rate: 0.62
     matches: 80
     basis: community

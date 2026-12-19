@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.58
-    win_rate: 0.5702
-    matches: 227
+    pick_rate: 0.59
+    win_rate: 0.569
+    matches: 234
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
-    win_rate: 0.53
-    matches: 204
+    win_rate: 0.54
+    matches: 206
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -609,13 +609,13 @@ builds:
       pick: 0.0
       fit: 0.79
   swaps:
-  - added: The Executioner
-    removed: Lernaean Bow
-    reason: Conquest community 68% win over 90 matches (vs 56% on this god), taking
-      the model's weakest slot from Lernaean Bow
   - added: Silverbranch Bow
+    removed: Lernaean Bow
+    reason: Conquest community 66% win over 131 matches (vs 56% on this god), taking
+      the model's weakest slot from Lernaean Bow
+  - added: The Executioner
     removed: Toxic Blade
-    reason: Conquest community 66% win over 129 matches (vs 56% on this god), taking
+    reason: Conquest community 67% win over 91 matches (vs 56% on this god), taking
       the model's weakest slot from Toxic Blade
   borrowed_from: Conquest
   starter: *id001

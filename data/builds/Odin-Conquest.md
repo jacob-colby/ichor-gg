@@ -9,14 +9,14 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Jotunn's Revenge
-    pick_rate: 0.54
+    pick_rate: 0.53
     win_rate: 0.54
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.15
       win_rate: 0.61
     - name: Eye of Erebus
-      pick_rate: 0.05
+      pick_rate: 0.04
       win_rate: 0.71
   - name: Shifter's Shield
     pick_rate: 0.21
@@ -26,8 +26,8 @@ builds:
       pick_rate: 0.15
       win_rate: 0.62
     - name: Genji's Guard
-      pick_rate: 0.08
-      win_rate: 0.46
+      pick_rate: 0.09
+      win_rate: 0.5
   - name: Genji's Guard
     pick_rate: 0.13
     win_rate: 0.75
@@ -56,7 +56,7 @@ builds:
       pick_rate: 0.1
       win_rate: 0.47
     - name: Heartseeker
-      pick_rate: 0.05
+      pick_rate: 0.04
       win_rate: 0.86
   - name: Sage's Ring
     pick_rate: 0.04
@@ -73,7 +73,7 @@ builds:
     pick_rate: 0.31
     win_rate: 0.56
   - name: Bumba's Hammer
-    pick_rate: 0.3
+    pick_rate: 0.29
     win_rate: 0.61
   - name: Bluestone Brooch
     pick_rate: 0.13
@@ -81,7 +81,7 @@ builds:
   community_relics:
   - name: Blink Rune
     pick_rate: 0.42
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Sundering Arc
     pick_rate: 0.22
     win_rate: 0.56
@@ -93,7 +93,7 @@ builds:
     pick_rate: 0.31
     win_rate: 0.56
   - name: Bumba's Hammer
-    pick_rate: 0.3
+    pick_rate: 0.29
     win_rate: 0.61
   - name: Bluestone Brooch
     pick_rate: 0.13
@@ -113,6 +113,9 @@ builds:
   - name: Conduit Gem
     pick_rate: 0.02
     win_rate: 1.0
+  - name: Blood-soaked Shroud
+    pick_rate: 0.01
+    win_rate: 1.0
   - name: Bumba's Spear
     pick_rate: 0.01
     win_rate: 0.0
@@ -121,9 +124,6 @@ builds:
     win_rate: 0.0
   - name: Pendulum of the Ages
     pick_rate: 0.01
-    win_rate: 1.0
-  - name: Blood-soaked Shroud
-    pick_rate: 0.006
     win_rate: 1.0
   - name: Leather Cowl
     pick_rate: 0.006
@@ -134,7 +134,7 @@ builds:
   relic_sightings:
   - name: Blink Rune
     pick_rate: 0.42
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Sundering Arc
     pick_rate: 0.22
     win_rate: 0.56
@@ -151,46 +151,46 @@ builds:
     pick_rate: 0.006
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/odin/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5741935483870968
-  god_matches_won: 89
-  god_matches_played: 155
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5769230769230769
+  god_matches_won: 90
+  god_matches_played: 156
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.61
-    win_rate: 0.5846
-    matches: 95
+    pick_rate: 0.6
+    win_rate: 0.5842
+    matches: 94
     basis: community
   relic:
     name: Blink Rune
     pick_rate: 0.42
-    win_rate: 0.51
-    matches: 65
+    win_rate: 0.52
+    matches: 66
     basis: community
 - source: suggested
   archetype: core
   slot_order:
-  - Jotunn's Revenge
-  - Genji's Guard
   - Kinetic Cuirass
+  - Genji's Guard
+  - Shield Splitter
   - Freya's Tears
   - Heartseeker
   - Amanita Charm
   flex_slots:
   - Freya's Tears
-  - Jotunn's Revenge
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Draconic Scale — magical protection
+    swap_item: Draconic Scale
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -204,24 +204,24 @@ builds:
     Gargoyle, Mantle Of Discord, Wyrmskin Hide, Avenging Blade, Titan''s Bane, Gladiator''s
     Shield, Void Stone, Void Shield, Prophetic Cloak, Sanguine Lash, Hussar''s Wings.'
   slot_scores:
-    Jotunn's Revenge:
-      total: 0.56
-      efficiency: 0.65
-      win: 0.54
-      pick: 0.54
-      fit: 0.42
-    Genji's Guard:
-      total: 0.64
-      efficiency: 0.71
-      win: 0.75
-      pick: 0.2
-      fit: 0.27
     Kinetic Cuirass:
       total: 0.58
       efficiency: 0.61
       win: 0.62
       pick: 0.0
       fit: 0.59
+    Genji's Guard:
+      total: 0.64
+      efficiency: 0.71
+      win: 0.75
+      pick: 0.2
+      fit: 0.27
+    Shield Splitter:
+      total: 0.56
+      efficiency: 0.58
+      win: 0.62
+      pick: 0.0
+      fit: 0.54
     Freya's Tears:
       total: 0.58
       efficiency: 0.6
@@ -232,7 +232,7 @@ builds:
       total: 0.63
       efficiency: 0.45
       win: 0.86
-      pick: 0.11
+      pick: 0.09
       fit: 0.53
     Amanita Charm:
       total: 0.59
@@ -241,22 +241,21 @@ builds:
       pick: 0.0
       fit: 0.49
   community_ordered:
-  - Jotunn's Revenge
   - Genji's Guard
   - Freya's Tears
   - Heartseeker
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.61
-    win_rate: 0.5846
-    matches: 95
+    pick_rate: 0.6
+    win_rate: 0.5842
+    matches: 94
     basis: community
   relic: &id002
     name: Blink Rune
     pick_rate: 0.42
-    win_rate: 0.51
-    matches: 65
+    win_rate: 0.52
+    matches: 66
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -268,7 +267,7 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Freya's Tears
+  - Jotunn's Revenge
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -294,7 +293,7 @@ builds:
       total: 0.56
       efficiency: 0.65
       win: 0.54
-      pick: 0.54
+      pick: 0.53
       fit: 0.43
     Genji's Guard:
       total: 0.64
@@ -318,7 +317,7 @@ builds:
       total: 0.63
       efficiency: 0.45
       win: 0.86
-      pick: 0.11
+      pick: 0.09
       fit: 0.54
     Amanita Charm:
       total: 0.57
@@ -393,7 +392,7 @@ builds:
       total: 0.63
       efficiency: 0.45
       win: 0.86
-      pick: 0.11
+      pick: 0.09
       fit: 0.54
     Amanita Charm:
       total: 0.63
@@ -444,7 +443,7 @@ builds:
       total: 0.58
       efficiency: 0.65
       win: 0.54
-      pick: 0.54
+      pick: 0.53
       fit: 0.52
     Genji's Guard:
       total: 0.63
@@ -468,7 +467,7 @@ builds:
       total: 0.65
       efficiency: 0.45
       win: 0.86
-      pick: 0.11
+      pick: 0.09
       fit: 0.64
     Amanita Charm:
       total: 0.58
@@ -543,7 +542,7 @@ builds:
       total: 0.61
       efficiency: 0.45
       win: 0.86
-      pick: 0.11
+      pick: 0.09
       fit: 0.4
     Amanita Charm:
       total: 0.57
@@ -593,7 +592,7 @@ builds:
       total: 0.57
       efficiency: 0.65
       win: 0.54
-      pick: 0.54
+      pick: 0.53
       fit: 0.46
     Breastplate of Valor:
       total: 0.57
@@ -617,7 +616,7 @@ builds:
       total: 0.61
       efficiency: 0.45
       win: 0.86
-      pick: 0.11
+      pick: 0.09
       fit: 0.39
     Amanita Charm:
       total: 0.57
@@ -670,7 +669,7 @@ builds:
       total: 0.56
       efficiency: 0.65
       win: 0.54
-      pick: 0.54
+      pick: 0.53
       fit: 0.42
     Kinetic Cuirass:
       total: 0.58

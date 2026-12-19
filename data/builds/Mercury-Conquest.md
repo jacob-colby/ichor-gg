@@ -14,7 +14,7 @@ builds:
     alternates:
     - name: Devourer's Gauntlet
       pick_rate: 0.17
-      win_rate: 0.52
+      win_rate: 0.53
     - name: Bloodforge
       pick_rate: 0.04
       win_rate: 0.53
@@ -22,35 +22,35 @@ builds:
     pick_rate: 0.62
     win_rate: 0.61
     alternates:
+    - name: Deathbringer
+      pick_rate: 0.08
+      win_rate: 0.59
     - name: Rage
       pick_rate: 0.08
       win_rate: 0.62
-    - name: Deathbringer
-      pick_rate: 0.08
-      win_rate: 0.57
   - name: Deathbringer
     pick_rate: 0.66
     win_rate: 0.59
     alternates:
     - name: Dagger of Frenzy
       pick_rate: 0.08
-      win_rate: 0.57
+      win_rate: 0.58
     - name: Musashi's Dual Swords
       pick_rate: 0.06
       win_rate: 0.76
   - name: Musashi's Dual Swords
     pick_rate: 0.18
-    win_rate: 0.49
+    win_rate: 0.48
     alternates:
     - name: Deathbringer
-      pick_rate: 0.12
+      pick_rate: 0.11
       win_rate: 0.6
     - name: Dominance
       pick_rate: 0.08
       win_rate: 0.81
   - name: Dominance
-    pick_rate: 0.09
-    win_rate: 0.54
+    pick_rate: 0.1
+    win_rate: 0.56
     alternates:
     - name: Avatar's Parashu
       pick_rate: 0.09
@@ -67,10 +67,10 @@ builds:
       win_rate: 0.59
     - name: Dominance
       pick_rate: 0.04
-      win_rate: 0.5
+      win_rate: 0.47
   community_starters:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.44
+    pick_rate: 0.43
     win_rate: 0.6
   - name: Gilded Arrow
     pick_rate: 0.21
@@ -90,7 +90,7 @@ builds:
     win_rate: 0.59
   starter_sightings:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.44
+    pick_rate: 0.43
     win_rate: 0.6
   - name: Gilded Arrow
     pick_rate: 0.21
@@ -142,26 +142,26 @@ builds:
     pick_rate: 0.003
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/mercury/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5660377358490566
-  god_matches_won: 210
-  god_matches_played: 371
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5668449197860963
+  god_matches_won: 212
+  god_matches_played: 374
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.65
-    win_rate: 0.5548
-    matches: 241
+    pick_rate: 0.64
+    win_rate: 0.5541
+    matches: 239
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.68
     win_rate: 0.55
-    matches: 252
+    matches: 254
     basis: community
 - source: suggested
   archetype: core
@@ -236,15 +236,15 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.65
-    win_rate: 0.5548
-    matches: 241
+    pick_rate: 0.64
+    win_rate: 0.5541
+    matches: 239
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.68
     win_rate: 0.55
-    matches: 252
+    matches: 254
     basis: community
 - source: suggested
   archetype: mana-stack

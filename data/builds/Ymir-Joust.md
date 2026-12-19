@@ -72,14 +72,14 @@ builds:
     upgrade: Hunter's Cowl
     pick_rate: 0.5
     win_rate: 0.6164
-    matches: 261
+    matches: 264
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Agility Relic
     pick_rate: 0.48
-    win_rate: 0.61
-    matches: 251
+    win_rate: 0.62
+    matches: 253
     basis: community
     borrowed_from: Conquest
 - source: suggested

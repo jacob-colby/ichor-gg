@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Vigilance
   aspect_pick_rate: 0.43
-  aspect_win_rate: 0.56
+  aspect_win_rate: 0.55
   slot_order:
   - name: Devourer's Gauntlet
     pick_rate: 0.54
@@ -17,14 +17,14 @@ builds:
       win_rate: 0.62
     - name: Shifter's Shield
       pick_rate: 0.05
-      win_rate: 0.43
+      win_rate: 0.42
   - name: Dagger of Frenzy
     pick_rate: 0.4
-    win_rate: 0.44
+    win_rate: 0.45
     alternates:
     - name: Brawler’s Beat Stick
       pick_rate: 0.09
-      win_rate: 0.61
+      win_rate: 0.59
     - name: Shifter's Shield
       pick_rate: 0.09
       win_rate: 0.58
@@ -34,7 +34,7 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.12
-      win_rate: 0.62
+      win_rate: 0.61
     - name: The Executioner
       pick_rate: 0.09
       win_rate: 0.49
@@ -43,10 +43,10 @@ builds:
     win_rate: 0.48
     alternates:
     - name: Dominance
-      pick_rate: 0.1
+      pick_rate: 0.09
       win_rate: 0.49
     - name: Demon Blade
-      pick_rate: 0.07
+      pick_rate: 0.08
       win_rate: 0.34
   - name: Demon Blade
     pick_rate: 0.07
@@ -59,7 +59,7 @@ builds:
       pick_rate: 0.04
       win_rate: 0.62
   - name: Skeggox
-    pick_rate: 0.04
+    pick_rate: 0.03
     win_rate: 0.37
     alternates:
     - name: Deathbringer
@@ -70,7 +70,7 @@ builds:
       win_rate: 0.4
   community_starters:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.31
+    pick_rate: 0.3
     win_rate: 0.51
   - name: Bluestone Brooch
     pick_rate: 0.15
@@ -87,10 +87,10 @@ builds:
     win_rate: 0.43
   - name: Sundering Arc
     pick_rate: 0.15
-    win_rate: 0.66
+    win_rate: 0.65
   starter_sightings:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.31
+    pick_rate: 0.3
     win_rate: 0.51
   - name: Bluestone Brooch
     pick_rate: 0.15
@@ -103,13 +103,13 @@ builds:
     win_rate: 0.5
   - name: Hunter's Cowl
     pick_rate: 0.09
-    win_rate: 0.61
+    win_rate: 0.6
   - name: Sundering Axe
-    pick_rate: 0.05
-    win_rate: 0.51
+    pick_rate: 0.06
+    win_rate: 0.5
   - name: Leather Cowl
-    pick_rate: 0.04
-    win_rate: 0.36
+    pick_rate: 0.05
+    win_rate: 0.34
   - name: Death's Embrace
     pick_rate: 0.03
     win_rate: 0.5
@@ -120,7 +120,7 @@ builds:
     pick_rate: 0.02
     win_rate: 0.46
   - name: Selflessness
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.2
   - name: Archmage's Gem
     pick_rate: 0.005
@@ -158,37 +158,37 @@ builds:
     win_rate: 0.43
   - name: Sundering Arc
     pick_rate: 0.15
-    win_rate: 0.66
+    win_rate: 0.65
   - name: Phantom Shell
     pick_rate: 0.07
     win_rate: 0.55
   - name: Blink Rune
     pick_rate: 0.06
-    win_rate: 0.41
+    win_rate: 0.42
   - name: Agility Relic
     pick_rate: 0.03
     win_rate: 0.57
   source_url: https://smitebrain.com/gods/heimdallr/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5013123359580053
-  god_matches_won: 382
-  god_matches_played: 762
+  last_verified: '2026-12-19'
+  god_win_rate: 0.500646830530401
+  god_matches_won: 387
+  god_matches_played: 773
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.43
-    win_rate: 0.4486
-    matches: 328
+    pick_rate: 0.42
+    win_rate: 0.4471
+    matches: 325
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.43
     win_rate: 0.49
-    matches: 328
+    matches: 332
     basis: community
 - source: suggested
   archetype: core
@@ -263,15 +263,15 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.43
-    win_rate: 0.4486
-    matches: 328
+    pick_rate: 0.42
+    win_rate: 0.4471
+    matches: 325
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.43
     win_rate: 0.49
-    matches: 328
+    matches: 332
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -467,9 +467,9 @@ builds:
       pick: 0.0
       fit: 0.58
     Freya's Tears:
-      total: 0.54
+      total: 0.53
       efficiency: 0.6
-      win: 0.62
+      win: 0.61
       pick: 0.19
       fit: 0.25
     Shifter's Shield:
@@ -641,8 +641,8 @@ builds:
   - Eye of Erebus
   - Freya's Tears
   flex_slots:
-  - Eye of Erebus
   - Arondight
+  - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -694,9 +694,9 @@ builds:
       pick: 0.17
       fit: 0.16
     Freya's Tears:
-      total: 0.47
+      total: 0.46
       efficiency: 0.37
-      win: 0.62
+      win: 0.61
       pick: 0.19
       fit: 0.31
   community_ordered:

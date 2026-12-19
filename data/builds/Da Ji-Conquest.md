@@ -17,29 +17,29 @@ builds:
       win_rate: 0.42
     - name: Barbed Carver
       pick_rate: 0.08
-      win_rate: 0.35
+      win_rate: 0.39
   - name: Hydra's Lament
     pick_rate: 0.42
     win_rate: 0.55
     alternates:
     - name: Jotunn's Revenge
-      pick_rate: 0.17
+      pick_rate: 0.16
       win_rate: 0.42
     - name: Barbed Carver
       pick_rate: 0.12
-      win_rate: 0.54
+      win_rate: 0.56
   - name: Barbed Carver
     pick_rate: 0.23
     win_rate: 0.44
     alternates:
     - name: Hydra's Lament
-      pick_rate: 0.13
-      win_rate: 0.52
+      pick_rate: 0.14
+      win_rate: 0.53
     - name: The Crusher
-      pick_rate: 0.13
-      win_rate: 0.48
+      pick_rate: 0.14
+      win_rate: 0.47
   - name: Heartseeker
-    pick_rate: 0.36
+    pick_rate: 0.37
     win_rate: 0.42
     alternates:
     - name: The Crusher
@@ -56,14 +56,14 @@ builds:
       pick_rate: 0.13
       win_rate: 0.66
     - name: Lucerne Hammer
-      pick_rate: 0.06
+      pick_rate: 0.05
       win_rate: 0.58
   - name: Skeggox
     pick_rate: 0.05
     win_rate: 0.73
     alternates:
     - name: Titan's Bane
-      pick_rate: 0.06
+      pick_rate: 0.05
       win_rate: 0.5
     - name: Lucerne Hammer
       pick_rate: 0.04
@@ -74,7 +74,7 @@ builds:
     win_rate: 0.55
   - name: Bumba's Cudgel
     pick_rate: 0.31
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Bluestone Brooch
     pick_rate: 0.04
     win_rate: 0.38
@@ -84,9 +84,9 @@ builds:
     win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.39
-    win_rate: 0.4
+    win_rate: 0.41
   - name: Blink Rune
-    pick_rate: 0.06
+    pick_rate: 0.05
     win_rate: 0.42
   starter_sightings:
   - name: Bumba's Hammer
@@ -94,7 +94,7 @@ builds:
     win_rate: 0.55
   - name: Bumba's Cudgel
     pick_rate: 0.31
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Bluestone Brooch
     pick_rate: 0.04
     win_rate: 0.38
@@ -131,9 +131,9 @@ builds:
     win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.39
-    win_rate: 0.4
+    win_rate: 0.41
   - name: Blink Rune
-    pick_rate: 0.06
+    pick_rate: 0.05
     win_rate: 0.42
   - name: Agility Relic
     pick_rate: 0.01
@@ -142,26 +142,26 @@ builds:
     pick_rate: 0.009
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/da-ji/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.49537037037037035
-  god_matches_won: 107
-  god_matches_played: 216
+  last_verified: '2026-12-19'
+  god_win_rate: 0.4977168949771689
+  god_matches_won: 109
+  god_matches_played: 219
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.81
-    win_rate: 0.5232
-    matches: 175
+    win_rate: 0.527
+    matches: 177
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.53
     win_rate: 0.56
-    matches: 114
+    matches: 116
     basis: community
 - source: suggested
   archetype: core
@@ -173,8 +173,8 @@ builds:
   - The Crusher
   - Titan's Bane
   flex_slots:
+  - Pendulum Blade
   - The Reaper
-  - Titan's Bane
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -208,15 +208,15 @@ builds:
       pick: 0.57
       fit: 0.77
     The Reaper:
-      total: 0.55
+      total: 0.54
       efficiency: 0.52
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.78
     Pendulum Blade:
-      total: 0.55
+      total: 0.54
       efficiency: 0.43
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 1.0
     The Crusher:
@@ -240,14 +240,14 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.81
-    win_rate: 0.5232
-    matches: 175
+    win_rate: 0.527
+    matches: 177
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.53
     win_rate: 0.56
-    matches: 114
+    matches: 116
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -255,11 +255,11 @@ builds:
   - Jotunn's Revenge
   - Hydra's Lament
   - Transcendence
-  - The Reaper
   - The Crusher
+  - Heartseeker
   - Titan's Bane
   flex_slots:
-  - Titan's Bane
+  - Heartseeker
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -294,23 +294,23 @@ builds:
       pick: 0.57
       fit: 0.63
     Transcendence:
-      total: 0.48
+      total: 0.47
       efficiency: 0.5
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.39
-    The Reaper:
-      total: 0.5
-      efficiency: 0.52
-      win: 0.56
-      pick: 0.0
-      fit: 0.47
     The Crusher:
       total: 0.53
       efficiency: 0.51
       win: 0.56
       pick: 0.33
       fit: 0.57
+    Heartseeker:
+      total: 0.49
+      efficiency: 0.45
+      win: 0.42
+      pick: 0.62
+      fit: 0.77
     Titan's Bane:
       total: 0.5
       efficiency: 0.48
@@ -321,6 +321,7 @@ builds:
   - Jotunn's Revenge
   - Hydra's Lament
   - The Crusher
+  - Heartseeker
   - Titan's Bane
   starter: *id001
   relic: *id002
@@ -334,8 +335,8 @@ builds:
   - The Crusher
   - Titan's Bane
   flex_slots:
+  - Pendulum Blade
   - The Reaper
-  - Titan's Bane
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -371,13 +372,13 @@ builds:
     The Reaper:
       total: 0.51
       efficiency: 0.52
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.56
     Pendulum Blade:
-      total: 0.52
+      total: 0.51
       efficiency: 0.43
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.78
     The Crusher:
@@ -404,13 +405,13 @@ builds:
   slot_order:
   - Genji's Guard
   - Jotunn's Revenge
-  - Berserker's Shield
+  - Hydra's Lament
   - Kinetic Cuirass
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
+  - Hydra's Lament
   - Genji's Guard
-  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -419,8 +420,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -433,9 +434,9 @@ builds:
     Spirit Robe.'
   slot_scores:
     Genji's Guard:
-      total: 0.54
+      total: 0.53
       efficiency: 0.71
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.27
     Jotunn's Revenge:
@@ -444,32 +445,33 @@ builds:
       win: 0.56
       pick: 0.53
       fit: 0.48
-    Berserker's Shield:
+    Hydra's Lament:
       total: 0.53
-      efficiency: 0.66
-      win: 0.56
-      pick: 0.0
-      fit: 0.36
+      efficiency: 0.55
+      win: 0.55
+      pick: 0.57
+      fit: 0.42
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.55
       efficiency: 0.61
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.62
     Shield of the Phoenix:
-      total: 0.57
+      total: 0.56
       efficiency: 0.57
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.77
     Amanita Charm:
-      total: 0.61
+      total: 0.6
       efficiency: 0.68
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.82
   community_ordered:
   - Jotunn's Revenge
+  - Hydra's Lament
   starter: *id001
   relic: *id002
 - source: suggested
@@ -482,7 +484,7 @@ builds:
   - The Crusher
   - Titan's Bane
   flex_slots:
-  - Hydra's Lament
+  - The Reaper
   - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -517,15 +519,15 @@ builds:
       pick: 0.57
       fit: 0.54
     The Reaper:
-      total: 0.56
+      total: 0.55
       efficiency: 0.52
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.85
     Pendulum Blade:
-      total: 0.55
+      total: 0.54
       efficiency: 0.43
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 1.0
     The Crusher:
@@ -553,12 +555,12 @@ builds:
   - Jotunn's Revenge
   - Hydra's Lament
   - Tyrfing
-  - Tekko-Kagi
   - Riptalon
+  - The Crusher
   - Silverbranch Bow
   flex_slots:
+  - Riptalon
   - Silverbranch Bow
-  - Tekko-Kagi
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -592,32 +594,33 @@ builds:
       pick: 0.57
       fit: 0.36
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.74
-    Tekko-Kagi:
+    Riptalon:
+      total: 0.51
+      efficiency: 0.45
+      win: 0.54
+      pick: 0.0
+      fit: 0.74
+    The Crusher:
+      total: 0.51
+      efficiency: 0.51
+      win: 0.56
+      pick: 0.33
+      fit: 0.41
+    Silverbranch Bow:
       total: 0.51
       efficiency: 0.49
-      win: 0.56
-      pick: 0.0
-      fit: 0.6
-    Riptalon:
-      total: 0.52
-      efficiency: 0.45
-      win: 0.56
-      pick: 0.0
-      fit: 0.74
-    Silverbranch Bow:
-      total: 0.52
-      efficiency: 0.49
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.64
   community_ordered:
   - Jotunn's Revenge
   - Hydra's Lament
+  - The Crusher
   starter: *id001
   relic: *id002
 - source: suggested
@@ -666,15 +669,15 @@ builds:
       pick: 0.57
       fit: 0.75
     Damaru:
-      total: 0.5
+      total: 0.49
       efficiency: 0.51
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.5
     Arondight:
-      total: 0.53
+      total: 0.52
       efficiency: 0.53
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.65
     The Crusher:
@@ -684,9 +687,9 @@ builds:
       pick: 0.33
       fit: 0.45
     Pendulum Blade:
-      total: 0.53
+      total: 0.52
       efficiency: 0.43
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 0.85
   community_ordered:
@@ -740,9 +743,9 @@ builds:
       pick: 0.57
       fit: 0.77
     Pendulum Blade:
-      total: 0.55
+      total: 0.54
       efficiency: 0.43
-      win: 0.56
+      win: 0.54
       pick: 0.0
       fit: 1.0
     The Crusher:
@@ -755,7 +758,7 @@ builds:
       total: 0.52
       efficiency: 0.45
       win: 0.42
-      pick: 0.6
+      pick: 0.62
       fit: 0.98
     Titan's Bane:
       total: 0.55

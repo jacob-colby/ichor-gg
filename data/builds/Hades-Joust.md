@@ -71,8 +71,8 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.78
-    win_rate: 0.5269
-    matches: 108
+    win_rate: 0.5318
+    matches: 109
     basis: community
     borrowed_from: Conquest
   relic: &id002

@@ -10,7 +10,7 @@ builds:
   slot_order:
   - name: Spear of Desolation
     pick_rate: 0.32
-    win_rate: 0.56
+    win_rate: 0.57
     alternates:
     - name: Doom Orb
       pick_rate: 0.21
@@ -30,21 +30,21 @@ builds:
       win_rate: 0.44
   - name: Nimble Ring
     pick_rate: 0.25
-    win_rate: 0.56
+    win_rate: 0.57
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.25
       win_rate: 0.55
     - name: Spear of Desolation
       pick_rate: 0.05
-      win_rate: 0.58
+      win_rate: 0.6
   - name: Obsidian Shard
     pick_rate: 0.07
     win_rate: 0.74
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.24
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Nimble Ring
       pick_rate: 0.21
       win_rate: 0.56
@@ -53,18 +53,18 @@ builds:
     win_rate: 0.57
     alternates:
     - name: Obsidian Shard
-      pick_rate: 0.17
-      win_rate: 0.59
+      pick_rate: 0.18
+      win_rate: 0.6
     - name: Rod of Tahuti
       pick_rate: 0.07
-      win_rate: 0.65
+      win_rate: 0.66
   - name: Blinking Abyss
-    pick_rate: 0.04
-    win_rate: 0.71
+    pick_rate: 0.05
+    win_rate: 0.73
     alternates:
     - name: Obsidian Shard
-      pick_rate: 0.04
-      win_rate: 0.52
+      pick_rate: 0.05
+      win_rate: 0.55
     - name: Void Shard
       pick_rate: 0.04
       win_rate: 0.53
@@ -74,17 +74,17 @@ builds:
     win_rate: 0.6
   - name: Sands Of Time
     pick_rate: 0.19
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Archmage's Gem
     pick_rate: 0.13
-    win_rate: 0.68
+    win_rate: 0.69
   community_relics:
   - name: Purification Beads
     pick_rate: 0.57
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Aegis of Acceleration
-    pick_rate: 0.41
-    win_rate: 0.61
+    pick_rate: 0.4
+    win_rate: 0.62
   - name: Agility Relic
     pick_rate: 0.01
     win_rate: 0.71
@@ -94,16 +94,16 @@ builds:
     win_rate: 0.6
   - name: Sands Of Time
     pick_rate: 0.19
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Archmage's Gem
     pick_rate: 0.13
-    win_rate: 0.68
+    win_rate: 0.69
   - name: Conduit Gem
     pick_rate: 0.1
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Hunter's Cowl
     pick_rate: 0.05
-    win_rate: 0.52
+    win_rate: 0.54
   - name: Sharpshooter's Arrow
     pick_rate: 0.05
     win_rate: 0.68
@@ -143,10 +143,10 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.57
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Aegis of Acceleration
-    pick_rate: 0.41
-    win_rate: 0.61
+    pick_rate: 0.4
+    win_rate: 0.62
   - name: Agility Relic
     pick_rate: 0.01
     win_rate: 0.71
@@ -160,26 +160,26 @@ builds:
     pick_rate: 0.002
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/poseidon/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5750528541226215
-  god_matches_won: 272
-  god_matches_played: 473
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5791666666666667
+  god_matches_won: 278
+  god_matches_played: 480
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.55
-    win_rate: 0.5551
-    matches: 260
+    win_rate: 0.5516
+    matches: 264
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.57
-    win_rate: 0.54
-    matches: 270
+    win_rate: 0.55
+    matches: 274
     basis: community
 - source: suggested
   archetype: core
@@ -217,7 +217,7 @@ builds:
     Spear of Desolation:
       total: 0.63
       efficiency: 0.6
-      win: 0.56
+      win: 0.57
       pick: 0.32
       fit: 1.0
     Doom Orb:
@@ -259,14 +259,14 @@ builds:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.55
-    win_rate: 0.5551
-    matches: 260
+    win_rate: 0.5516
+    matches: 264
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.57
-    win_rate: 0.54
-    matches: 270
+    win_rate: 0.55
+    matches: 274
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -308,9 +308,9 @@ builds:
       pick: 0.15
       fit: 0.39
     Spear of Desolation:
-      total: 0.57
+      total: 0.58
       efficiency: 0.6
-      win: 0.56
+      win: 0.57
       pick: 0.32
       fit: 0.61
     Doom Orb:
@@ -381,7 +381,7 @@ builds:
     Spear of Desolation:
       total: 0.6
       efficiency: 0.6
-      win: 0.56
+      win: 0.57
       pick: 0.32
       fit: 0.78
     Doom Orb:
@@ -461,9 +461,9 @@ builds:
       pick: 0.0
       fit: 0.61
     Spear of Desolation:
-      total: 0.55
+      total: 0.56
       efficiency: 0.6
-      win: 0.56
+      win: 0.57
       pick: 0.32
       fit: 0.49
     Rod of Tahuti:
@@ -532,7 +532,7 @@ builds:
     Spear of Desolation:
       total: 0.63
       efficiency: 0.6
-      win: 0.56
+      win: 0.57
       pick: 0.32
       fit: 1.0
     Doom Orb:
@@ -618,9 +618,9 @@ builds:
       pick: 0.0
       fit: 0.63
     Nimble Ring:
-      total: 0.54
+      total: 0.55
       efficiency: 0.57
-      win: 0.56
+      win: 0.57
       pick: 0.39
       fit: 0.48
     Rod of Tahuti:
@@ -690,7 +690,7 @@ builds:
     Spear of Desolation:
       total: 0.61
       efficiency: 0.6
-      win: 0.56
+      win: 0.57
       pick: 0.32
       fit: 0.86
     Doom Orb:
@@ -772,9 +772,9 @@ builds:
       pick: 0.0
       fit: 0.65
     Spear of Desolation:
-      total: 0.56
+      total: 0.57
       efficiency: 0.6
-      win: 0.56
+      win: 0.57
       pick: 0.32
       fit: 0.55
     Transcendence:
@@ -850,9 +850,9 @@ builds:
       pick: 0.0
       fit: 0.69
     Spear of Desolation:
-      total: 0.58
+      total: 0.59
       efficiency: 0.6
-      win: 0.56
+      win: 0.57
       pick: 0.32
       fit: 0.69
     Transcendence:
@@ -916,7 +916,7 @@ builds:
     Spear of Desolation:
       total: 0.63
       efficiency: 0.6
-      win: 0.56
+      win: 0.57
       pick: 0.32
       fit: 1.0
     Doom Orb:

@@ -72,14 +72,14 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.76
     win_rate: 0.5308
-    matches: 407
+    matches: 410
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.35
-    win_rate: 0.47
-    matches: 188
+    win_rate: 0.46
+    matches: 189
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -479,7 +479,7 @@ builds:
   swaps:
   - added: Shifter's Shield
     removed: Tyrfing
-    reason: Conquest community 60% win over 129 matches (vs 49% on this god), taking
+    reason: Conquest community 60% win over 130 matches (vs 49% on this god), taking
       the model's weakest slot from Tyrfing
   borrowed_from: Conquest
   starter: *id001

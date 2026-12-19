@@ -5,12 +5,12 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Loyalty
-  aspect_pick_rate: 0.07
+  aspect_pick_rate: 0.06
   aspect_win_rate: 0.43
   slot_order:
   - name: Tyrfing
     pick_rate: 0.29
-    win_rate: 0.58
+    win_rate: 0.59
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.27
@@ -19,7 +19,7 @@ builds:
       pick_rate: 0.08
       win_rate: 0.59
   - name: Bragi's Harp
-    pick_rate: 0.21
+    pick_rate: 0.22
     win_rate: 0.57
     alternates:
     - name: Berserker's Shield
@@ -29,8 +29,8 @@ builds:
       pick_rate: 0.1
       win_rate: 0.45
   - name: Berserker's Shield
-    pick_rate: 0.14
-    win_rate: 0.48
+    pick_rate: 0.15
+    win_rate: 0.5
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.1
@@ -73,7 +73,7 @@ builds:
     pick_rate: 0.31
     win_rate: 0.46
   - name: Hunter's Cowl
-    pick_rate: 0.18
+    pick_rate: 0.19
     win_rate: 0.62
   - name: Bumba's Cudgel
     pick_rate: 0.13
@@ -84,7 +84,7 @@ builds:
     win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.21
-    win_rate: 0.4
+    win_rate: 0.41
   - name: Sundering Arc
     pick_rate: 0.16
     win_rate: 0.44
@@ -93,7 +93,7 @@ builds:
     pick_rate: 0.31
     win_rate: 0.46
   - name: Hunter's Cowl
-    pick_rate: 0.18
+    pick_rate: 0.19
     win_rate: 0.62
   - name: Bumba's Cudgel
     pick_rate: 0.13
@@ -152,7 +152,7 @@ builds:
     win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.21
-    win_rate: 0.4
+    win_rate: 0.41
   - name: Sundering Arc
     pick_rate: 0.16
     win_rate: 0.44
@@ -163,14 +163,14 @@ builds:
     pick_rate: 0.05
     win_rate: 0.7
   source_url: https://smitebrain.com/gods/fenrir/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.49767441860465117
-  god_matches_won: 107
-  god_matches_played: 215
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5
+  god_matches_won: 108
+  god_matches_played: 216
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
@@ -226,7 +226,7 @@ builds:
     Tyrfing:
       total: 0.57
       efficiency: 0.5
-      win: 0.58
+      win: 0.59
       pick: 0.29
       fit: 0.77
     The Reaper:
@@ -591,8 +591,8 @@ builds:
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
   - vs_tag: physical_heavy
-    swap: Kinetic Cuirass — physical protection
-    swap_item: Kinetic Cuirass
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -616,9 +616,9 @@ builds:
       pick: 0.27
       fit: 0.37
     Tyrfing:
-      total: 0.58
+      total: 0.59
       efficiency: 0.54
-      win: 0.58
+      win: 0.59
       pick: 0.29
       fit: 0.79
     Riptalon:

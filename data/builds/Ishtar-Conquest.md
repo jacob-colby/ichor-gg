@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Passionate Storm
-  aspect_pick_rate: 0.34
+  aspect_pick_rate: 0.35
   aspect_win_rate: 0.67
   slot_order:
   - name: Devourer's Gauntlet
@@ -39,14 +39,14 @@ builds:
       pick_rate: 0.14
       win_rate: 0.65
   - name: Deathbringer
-    pick_rate: 0.19
+    pick_rate: 0.2
     win_rate: 0.75
     alternates:
     - name: Silverbranch Bow
       pick_rate: 0.18
       win_rate: 0.45
     - name: The Executioner
-      pick_rate: 0.15
+      pick_rate: 0.14
       win_rate: 0.67
   - name: Silverbranch Bow
     pick_rate: 0.13
@@ -74,14 +74,14 @@ builds:
     win_rate: 0.65
   - name: Gilded Arrow
     pick_rate: 0.19
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Hunter's Cowl
     pick_rate: 0.17
     win_rate: 0.62
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.57
-    win_rate: 0.6
+    pick_rate: 0.58
+    win_rate: 0.61
   - name: Aegis of Acceleration
     pick_rate: 0.39
     win_rate: 0.6
@@ -94,7 +94,7 @@ builds:
     win_rate: 0.65
   - name: Gilded Arrow
     pick_rate: 0.19
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Hunter's Cowl
     pick_rate: 0.17
     win_rate: 0.62
@@ -118,8 +118,8 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.57
-    win_rate: 0.6
+    pick_rate: 0.58
+    win_rate: 0.61
   - name: Aegis of Acceleration
     pick_rate: 0.39
     win_rate: 0.6
@@ -130,26 +130,26 @@ builds:
     pick_rate: 0.003
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/ishtar/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.6
-  god_matches_won: 210
-  god_matches_played: 350
+  last_verified: '2026-12-19'
+  god_win_rate: 0.6022727272727273
+  god_matches_won: 212
+  god_matches_played: 352
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.65
-    win_rate: 0.6032
-    matches: 228
+    win_rate: 0.6062
+    matches: 229
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.57
-    win_rate: 0.6
-    matches: 199
+    pick_rate: 0.58
+    win_rate: 0.61
+    matches: 204
     basis: community
 - source: suggested
   archetype: core
@@ -216,7 +216,7 @@ builds:
       total: 0.59
       efficiency: 0.44
       win: 0.75
-      pick: 0.32
+      pick: 0.33
       fit: 0.55
   community_ordered:
   - Tyrfing
@@ -228,14 +228,14 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.65
-    win_rate: 0.6032
-    matches: 228
+    win_rate: 0.6062
+    matches: 229
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.57
-    win_rate: 0.6
-    matches: 199
+    pick_rate: 0.58
+    win_rate: 0.61
+    matches: 204
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -303,7 +303,7 @@ builds:
       total: 0.56
       efficiency: 0.44
       win: 0.75
-      pick: 0.32
+      pick: 0.33
       fit: 0.33
   community_ordered:
   - Silverbranch Bow
@@ -376,7 +376,7 @@ builds:
       total: 0.59
       efficiency: 0.44
       win: 0.75
-      pick: 0.32
+      pick: 0.33
       fit: 0.57
   community_ordered:
   - Tyrfing
@@ -443,10 +443,10 @@ builds:
       pick: 0.12
       fit: 0.51
     Deathbringer:
-      total: 0.55
+      total: 0.56
       efficiency: 0.44
       win: 0.75
-      pick: 0.32
+      pick: 0.33
       fit: 0.33
     Amanita Charm:
       total: 0.63
@@ -525,7 +525,7 @@ builds:
       total: 0.56
       efficiency: 0.44
       win: 0.75
-      pick: 0.32
+      pick: 0.33
       fit: 0.36
   community_ordered:
   - Qin's Blade
@@ -599,7 +599,7 @@ builds:
       total: 0.57
       efficiency: 0.44
       win: 0.75
-      pick: 0.32
+      pick: 0.33
       fit: 0.4
   community_ordered:
   - Tyrfing
@@ -675,7 +675,7 @@ builds:
       total: 0.55
       efficiency: 0.44
       win: 0.75
-      pick: 0.32
+      pick: 0.33
       fit: 0.29
   community_ordered:
   - Qin's Blade
@@ -822,7 +822,7 @@ builds:
       total: 0.59
       efficiency: 0.44
       win: 0.75
-      pick: 0.32
+      pick: 0.33
       fit: 0.55
   community_ordered:
   - Tyrfing
@@ -836,7 +836,7 @@ builds:
       weakest slot from Rage
   - added: Deathbringer
     removed: Dominance
-    reason: community 75% win over 66 matches (vs 60% on this god), taking the model's
+    reason: community 75% win over 70 matches (vs 60% on this god), taking the model's
       weakest slot from Dominance
   starter: *id001
   relic: *id002

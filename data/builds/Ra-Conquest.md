@@ -10,13 +10,13 @@ builds:
   slot_order:
   - name: Spear of Desolation
     pick_rate: 0.37
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Book of Thoth
       pick_rate: 0.27
       win_rate: 0.6
     - name: Doom Orb
-      pick_rate: 0.1
+      pick_rate: 0.09
       win_rate: 0.53
   - name: The World Stone
     pick_rate: 0.1
@@ -27,16 +27,16 @@ builds:
       win_rate: 0.57
     - name: Book of Thoth
       pick_rate: 0.09
-      win_rate: 0.47
+      win_rate: 0.48
   - name: Rod of Tahuti
     pick_rate: 0.27
     win_rate: 0.59
     alternates:
     - name: Nimble Ring
-      pick_rate: 0.14
+      pick_rate: 0.15
       win_rate: 0.56
     - name: The World Stone
-      pick_rate: 0.13
+      pick_rate: 0.14
       win_rate: 0.55
   - name: Nimble Ring
     pick_rate: 0.19
@@ -54,30 +54,30 @@ builds:
     alternates:
     - name: Nimble Ring
       pick_rate: 0.09
-      win_rate: 0.48
+      win_rate: 0.49
     - name: Rod of Tahuti
-      pick_rate: 0.09
+      pick_rate: 0.08
       win_rate: 0.67
   - name: Blinking Abyss
     pick_rate: 0.05
-    win_rate: 0.67
+    win_rate: 0.65
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.07
       win_rate: 0.71
     - name: Evil Eye
       pick_rate: 0.04
-      win_rate: 0.45
+      win_rate: 0.48
   community_starters:
   - name: Pendulum of the Ages
-    pick_rate: 0.34
-    win_rate: 0.64
+    pick_rate: 0.33
+    win_rate: 0.63
   - name: Archmage's Gem
     pick_rate: 0.22
-    win_rate: 0.59
+    win_rate: 0.6
   - name: Conduit Gem
     pick_rate: 0.19
-    win_rate: 0.53
+    win_rate: 0.52
   community_relics:
   - name: Purification Beads
     pick_rate: 0.47
@@ -90,14 +90,14 @@ builds:
     win_rate: 0.64
   starter_sightings:
   - name: Pendulum of the Ages
-    pick_rate: 0.34
-    win_rate: 0.64
+    pick_rate: 0.33
+    win_rate: 0.63
   - name: Archmage's Gem
     pick_rate: 0.22
-    win_rate: 0.59
+    win_rate: 0.6
   - name: Conduit Gem
     pick_rate: 0.19
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Sands Of Time
     pick_rate: 0.18
     win_rate: 0.46
@@ -151,26 +151,26 @@ builds:
     pick_rate: 0.003
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/ra/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5697674418604651
-  god_matches_won: 343
-  god_matches_played: 602
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5686274509803921
+  god_matches_won: 348
+  god_matches_played: 612
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.52
-    win_rate: 0.5777
-    matches: 313
+    pick_rate: 0.51
+    win_rate: 0.57
+    matches: 312
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.47
     win_rate: 0.56
-    matches: 283
+    matches: 288
     basis: community
 - source: suggested
   archetype: core
@@ -214,7 +214,7 @@ builds:
     Spear of Desolation:
       total: 0.62
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 1.0
     Rod of Tahuti:
@@ -249,15 +249,15 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.52
-    win_rate: 0.5777
-    matches: 313
+    pick_rate: 0.51
+    win_rate: 0.57
+    matches: 312
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.47
     win_rate: 0.56
-    matches: 283
+    matches: 288
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -300,7 +300,7 @@ builds:
     Spear of Desolation:
       total: 0.56
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 0.61
     Rod of Tahuti:
@@ -373,9 +373,9 @@ builds:
       pick: 0.27
       fit: 0.22
     Spear of Desolation:
-      total: 0.59
+      total: 0.58
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 0.78
     Rod of Tahuti:
@@ -519,7 +519,7 @@ builds:
     Spear of Desolation:
       total: 0.62
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 1.0
     Spear of the Magus:
@@ -588,8 +588,8 @@ builds:
     this god: Soul Gem, Bragi''s Harp, Gluttonous Grimoire, Lotus Sickle, Blood-Bound
     Book, Bracer of The Abyss, Ancient Signet, Death Metal, Chronos'' Pendant, Spear
     of the Magus, Polynomicon, Dreamer''s Idol, The World Stone, Eros'' Bow, Bancroft''s
-    Talon, Heartwood Charm, Gem of Focus, Soul Reaver, The Cosmic Horror, Doom Orb,
-    Totem of Death, Typhon’s Heart, Divine Ruin, Ethereal Staff, Triton''s Conch.'
+    Talon, Heartwood Charm, Gem of Focus, Soul Reaver, The Cosmic Horror, Totem of
+    Death, Doom Orb, Typhon’s Heart, Divine Ruin, Ethereal Staff, Triton''s Conch.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.51
@@ -663,8 +663,8 @@ builds:
     Pendant, Heartwood Charm, Gem of Focus, Totem of Death, Damaru, Genji''s Guard,
     Spear of the Magus, Death Metal, Dreamer''s Idol, Ancient Signet, Gluttonous Grimoire,
     Breastplate of Valor, The World Stone, Polynomicon, Chandra''s Grace, Staff of
-    Myrddin, Bragi''s Harp, Soul Reaver, The Cosmic Horror, Doom Orb, Screeching Gargoyle,
-    Eye of Erebus, Freya''s Tears, Shield of the Phoenix, Gladiator''s Shield.'
+    Myrddin, Bragi''s Harp, Soul Reaver, The Cosmic Horror, Screeching Gargoyle, Doom
+    Orb, Eye of Erebus, Freya''s Tears, Shield of the Phoenix, Gladiator''s Shield.'
   slot_scores:
     Chronos' Pendant:
       total: 0.56
@@ -675,7 +675,7 @@ builds:
     Spear of Desolation:
       total: 0.6
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 0.85
     Rod of Tahuti:
@@ -744,7 +744,7 @@ builds:
     Spear of Desolation:
       total: 0.62
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 1.0
     Spear of the Magus:
@@ -825,7 +825,7 @@ builds:
     Spear of Desolation:
       total: 0.62
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 1.0
     Nimble Ring:
@@ -860,7 +860,7 @@ builds:
   swaps:
   - added: Nimble Ring
     removed: Spear of the Magus
-    reason: community 68% win over 114 matches (vs 57% on this god), taking the model's
+    reason: community 68% win over 116 matches (vs 57% on this god), taking the model's
       weakest slot from Spear of the Magus
   starter: *id001
   relic: *id002
@@ -1056,9 +1056,9 @@ builds:
       pick: 0.27
       fit: 0.18
     Spear of Desolation:
-      total: 0.57
+      total: 0.56
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 0.62
     Rod of Tahuti:
@@ -1209,7 +1209,7 @@ builds:
     Spear of Desolation:
       total: 0.58
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 0.74
     Rod of Tahuti:
@@ -1361,7 +1361,7 @@ builds:
     Spear of Desolation:
       total: 0.57
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 0.67
     Rod of Tahuti:
@@ -1435,9 +1435,9 @@ builds:
       pick: 0.0
       fit: 0.75
     Spear of Desolation:
-      total: 0.57
+      total: 0.56
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 0.65
     Rod of Tahuti:
@@ -1510,9 +1510,9 @@ builds:
       pick: 0.0
       fit: 0.42
     Spear of Desolation:
-      total: 0.57
+      total: 0.56
       efficiency: 0.6
-      win: 0.54
+      win: 0.53
       pick: 0.37
       fit: 0.65
     Void Stone:
@@ -1546,11 +1546,11 @@ builds:
   swaps:
   - added: Nimble Ring
     removed: Doublet of Binding
-    reason: community 68% win over 114 matches (vs 57% on this god), taking the model's
+    reason: community 68% win over 116 matches (vs 57% on this god), taking the model's
       weakest slot from Doublet of Binding
   - added: Obsidian Shard
     removed: Rod of Tahuti
-    reason: community 68% win over 102 matches (vs 57% on this god), taking the model's
+    reason: community 68% win over 104 matches (vs 57% on this god), taking the model's
       weakest slot from Rod of Tahuti
   starter: *id001
   relic: *id002

@@ -13,11 +13,11 @@ builds:
     win_rate: 0.55
     alternates:
     - name: Odysseus' Bow
-      pick_rate: 0.11
+      pick_rate: 0.1
       win_rate: 0.55
     - name: Jotunn's Revenge
-      pick_rate: 0.06
-      win_rate: 0.67
+      pick_rate: 0.07
+      win_rate: 0.57
   - name: Hastened Fatalis
     pick_rate: 0.22
     win_rate: 0.52
@@ -33,7 +33,7 @@ builds:
     win_rate: 0.6
     alternates:
     - name: The Executioner
-      pick_rate: 0.12
+      pick_rate: 0.11
       win_rate: 0.75
     - name: Hastened Fatalis
       pick_rate: 0.1
@@ -75,15 +75,15 @@ builds:
   - name: Leather Cowl
     pick_rate: 0.17
     win_rate: 0.61
-  - name: Archmage's Gem
+  - name: Death's Embrace
     pick_rate: 0.12
-    win_rate: 0.5
+    win_rate: 0.69
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.48
-    win_rate: 0.54
+    pick_rate: 0.49
+    win_rate: 0.53
   - name: Blink Rune
-    pick_rate: 0.31
+    pick_rate: 0.3
     win_rate: 0.31
   - name: Aegis of Acceleration
     pick_rate: 0.17
@@ -95,12 +95,12 @@ builds:
   - name: Leather Cowl
     pick_rate: 0.17
     win_rate: 0.61
-  - name: Archmage's Gem
-    pick_rate: 0.12
-    win_rate: 0.5
   - name: Death's Embrace
     pick_rate: 0.12
     win_rate: 0.69
+  - name: Archmage's Gem
+    pick_rate: 0.11
+    win_rate: 0.5
   - name: Death's Toll
     pick_rate: 0.08
     win_rate: 0.5
@@ -108,8 +108,8 @@ builds:
     pick_rate: 0.06
     win_rate: 0.33
   - name: Bumba's Hammer
-    pick_rate: 0.05
-    win_rate: 0.4
+    pick_rate: 0.06
+    win_rate: 0.33
   - name: Conduit Gem
     pick_rate: 0.05
     win_rate: 0.4
@@ -136,10 +136,10 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.48
-    win_rate: 0.54
+    pick_rate: 0.49
+    win_rate: 0.53
   - name: Blink Rune
-    pick_rate: 0.31
+    pick_rate: 0.3
     win_rate: 0.31
   - name: Aegis of Acceleration
     pick_rate: 0.17
@@ -151,14 +151,14 @@ builds:
     pick_rate: 0.01
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/kali/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5096153846153846
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5047619047619047
   god_matches_won: 53
-  god_matches_played: 104
+  god_matches_played: 105
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
@@ -168,9 +168,9 @@ builds:
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.48
-    win_rate: 0.54
-    matches: 50
+    pick_rate: 0.49
+    win_rate: 0.53
+    matches: 51
     basis: community
 - source: suggested
   archetype: core
@@ -211,10 +211,10 @@ builds:
       pick: 0.0
       fit: 0.63
     Jotunn's Revenge:
-      total: 0.61
+      total: 0.57
       efficiency: 0.65
-      win: 0.67
-      pick: 0.06
+      win: 0.57
+      pick: 0.07
       fit: 0.52
     Tyrfing:
       total: 0.57
@@ -252,9 +252,9 @@ builds:
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.48
-    win_rate: 0.54
-    matches: 50
+    pick_rate: 0.49
+    win_rate: 0.53
+    matches: 51
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -289,10 +289,10 @@ builds:
     Blade, Musashi''s Dual Swords, Barbed Carver, Oath-Sworn Spear.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.61
+      total: 0.57
       efficiency: 0.65
-      win: 0.67
-      pick: 0.06
+      win: 0.57
+      pick: 0.07
       fit: 0.52
     Transcendence:
       total: 0.47
@@ -339,7 +339,7 @@ builds:
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
+  - Jotunn's Revenge
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
@@ -355,12 +355,12 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Jotunn''s Revenge, Berserker''s Shield, Shield of the
-    Phoenix, Kinetic Cuirass, Phoenix Feather, The Reaper, Yogi''s Necklace, Shield
-    Splitter, Golden Blade, Runeforged Hammer, Draconic Scale, Chandra''s Grace, Erosion,
-    Toxic Blade, Pharaoh''s Curse, Tekko-Kagi, Shogun''s Ofuda, Shifter''s Shield,
-    The Crusher, Riptalon, Regrowth Striders, Heartseeker, Avenging Blade, Lernaean
-    Bow, Dominance, Wyrmskin Hide, Glorious Pridwen, Spirit Robe.'
+    this god: Amanita Charm, Berserker''s Shield, Shield of the Phoenix, Kinetic Cuirass,
+    Jotunn''s Revenge, Phoenix Feather, The Reaper, Yogi''s Necklace, Shield Splitter,
+    Golden Blade, Runeforged Hammer, Draconic Scale, Chandra''s Grace, Erosion, Toxic
+    Blade, Pharaoh''s Curse, Tekko-Kagi, Shogun''s Ofuda, Shifter''s Shield, The Crusher,
+    Riptalon, Regrowth Striders, Heartseeker, Avenging Blade, Lernaean Bow, Dominance,
+    Wyrmskin Hide, Glorious Pridwen, Spirit Robe.'
   slot_scores:
     Berserker's Shield:
       total: 0.57
@@ -369,10 +369,10 @@ builds:
       pick: 0.0
       fit: 0.44
     Jotunn's Revenge:
-      total: 0.58
+      total: 0.54
       efficiency: 0.65
-      win: 0.67
-      pick: 0.06
+      win: 0.57
+      pick: 0.07
       fit: 0.31
     Kinetic Cuirass:
       total: 0.55
@@ -439,13 +439,13 @@ builds:
       total: 0.54
       efficiency: 0.3
       win: 0.75
-      pick: 0.19
+      pick: 0.17
       fit: 0.6
     Jotunn's Revenge:
-      total: 0.63
+      total: 0.58
       efficiency: 0.65
-      win: 0.67
-      pick: 0.06
+      win: 0.57
+      pick: 0.07
       fit: 0.64
     Tyrfing:
       total: 0.54
@@ -510,10 +510,10 @@ builds:
     Hammer, Barbed Carver.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.58
+      total: 0.54
       efficiency: 0.65
-      win: 0.67
-      pick: 0.06
+      win: 0.57
+      pick: 0.07
       fit: 0.32
     Tyrfing:
       total: 0.56
@@ -588,13 +588,13 @@ builds:
       total: 0.49
       efficiency: 0.3
       win: 0.75
-      pick: 0.19
+      pick: 0.17
       fit: 0.27
     Jotunn's Revenge:
-      total: 0.62
+      total: 0.58
       efficiency: 0.65
-      win: 0.67
-      pick: 0.06
+      win: 0.57
+      pick: 0.07
       fit: 0.59
     Tyrfing:
       total: 0.52
@@ -665,10 +665,10 @@ builds:
       pick: 0.0
       fit: 0.63
     Jotunn's Revenge:
-      total: 0.61
+      total: 0.57
       efficiency: 0.65
-      win: 0.67
-      pick: 0.06
+      win: 0.57
+      pick: 0.07
       fit: 0.52
     Tyrfing:
       total: 0.57

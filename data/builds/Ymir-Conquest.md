@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Shattering
-  aspect_pick_rate: 0.01
+  aspect_pick_rate: 0.009
   aspect_win_rate: 0.2
   slot_order:
   - name: Devourer's Gauntlet
@@ -14,19 +14,19 @@ builds:
     alternates:
     - name: Gauntlet of Thebes
       pick_rate: 0.16
-      win_rate: 0.41
+      win_rate: 0.42
     - name: Berserker's Shield
       pick_rate: 0.09
       win_rate: 0.58
   - name: Berserker's Shield
     pick_rate: 0.31
-    win_rate: 0.66
+    win_rate: 0.67
     alternates:
     - name: Shogun's Ofuda
       pick_rate: 0.14
       win_rate: 0.51
     - name: Stampede
-      pick_rate: 0.1
+      pick_rate: 0.11
       win_rate: 0.46
   - name: Shogun's Ofuda
     pick_rate: 0.17
@@ -39,12 +39,12 @@ builds:
       pick_rate: 0.08
       win_rate: 0.52
   - name: Freya's Tears
-    pick_rate: 0.16
-    win_rate: 0.51
+    pick_rate: 0.17
+    win_rate: 0.52
     alternates:
     - name: Shogun's Ofuda
       pick_rate: 0.09
-      win_rate: 0.68
+      win_rate: 0.69
     - name: Dagger of Frenzy
       pick_rate: 0.07
       win_rate: 0.59
@@ -54,7 +54,7 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.09
-      win_rate: 0.59
+      win_rate: 0.6
     - name: Hussar's Wings
       pick_rate: 0.04
       win_rate: 0.64
@@ -81,13 +81,13 @@ builds:
   community_relics:
   - name: Agility Relic
     pick_rate: 0.48
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Phantom Shell
     pick_rate: 0.26
     win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.09
-    win_rate: 0.53
+    win_rate: 0.52
   starter_sightings:
   - name: Leather Cowl
     pick_rate: 0.26
@@ -100,10 +100,10 @@ builds:
     win_rate: 0.5
   - name: Selflessness
     pick_rate: 0.1
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Heroism
     pick_rate: 0.07
-    win_rate: 0.59
+    win_rate: 0.6
   - name: War Banner
     pick_rate: 0.06
     win_rate: 0.48
@@ -152,13 +152,13 @@ builds:
   relic_sightings:
   - name: Agility Relic
     pick_rate: 0.48
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Phantom Shell
     pick_rate: 0.26
     win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.09
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Blink Rune
     pick_rate: 0.08
     win_rate: 0.55
@@ -167,28 +167,28 @@ builds:
     win_rate: 0.54
   - name: Purification Beads
     pick_rate: 0.05
-    win_rate: 0.46
+    win_rate: 0.44
   source_url: https://smitebrain.com/gods/ymir/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.553639846743295
-  god_matches_won: 289
-  god_matches_played: 522
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5540796963946869
+  god_matches_won: 292
+  god_matches_played: 527
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.5
     win_rate: 0.6164
-    matches: 261
+    matches: 264
     basis: community
   relic:
     name: Agility Relic
     pick_rate: 0.48
-    win_rate: 0.61
-    matches: 251
+    win_rate: 0.62
+    matches: 253
     basis: community
 - source: suggested
   archetype: core
@@ -267,13 +267,13 @@ builds:
     upgrade: Hunter's Cowl
     pick_rate: 0.5
     win_rate: 0.6164
-    matches: 261
+    matches: 264
     basis: community
   relic: &id002
     name: Agility Relic
     pick_rate: 0.48
-    win_rate: 0.61
-    matches: 251
+    win_rate: 0.62
+    matches: 253
     basis: community
 - source: suggested
   archetype: bruiser
@@ -504,8 +504,8 @@ builds:
   - Freya's Tears
   - Shield of the Phoenix
   flex_slots:
-  - Screeching Gargoyle
   - Freya's Tears
+  - Screeching Gargoyle
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -553,10 +553,10 @@ builds:
       pick: 0.15
       fit: 0.52
     Freya's Tears:
-      total: 0.54
+      total: 0.55
       efficiency: 0.6
-      win: 0.51
-      pick: 0.27
+      win: 0.52
+      pick: 0.28
       fit: 0.59
     Shield of the Phoenix:
       total: 0.56
@@ -613,7 +613,7 @@ builds:
     Berserker's Shield:
       total: 0.62
       efficiency: 0.72
-      win: 0.66
+      win: 0.67
       pick: 0.42
       fit: 0.33
     Jotunn's Revenge:
@@ -688,9 +688,9 @@ builds:
       pick: 0.0
       fit: 0.2
     Berserker's Shield:
-      total: 0.61
+      total: 0.62
       efficiency: 0.72
-      win: 0.66
+      win: 0.67
       pick: 0.42
       fit: 0.28
     Jotunn's Revenge:
@@ -769,10 +769,10 @@ builds:
       pick: 0.0
       fit: 0.64
     Freya's Tears:
-      total: 0.54
+      total: 0.55
       efficiency: 0.6
-      win: 0.51
-      pick: 0.27
+      win: 0.52
+      pick: 0.28
       fit: 0.57
     Shifter's Shield:
       total: 0.55

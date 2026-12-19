@@ -33,8 +33,8 @@ builds:
     win_rate: 0.47
     alternates:
     - name: The Executioner
-      pick_rate: 0.12
-      win_rate: 0.42
+      pick_rate: 0.13
+      win_rate: 0.41
     - name: Demon Blade
       pick_rate: 0.11
       win_rate: 0.46
@@ -47,9 +47,9 @@ builds:
       win_rate: 0.64
     - name: Dominance
       pick_rate: 0.11
-      win_rate: 0.54
+      win_rate: 0.52
   - name: Demon Blade
-    pick_rate: 0.19
+    pick_rate: 0.18
     win_rate: 0.55
     alternates:
     - name: Silverbranch Bow
@@ -121,26 +121,26 @@ builds:
     pick_rate: 0.18
     win_rate: 0.64
   source_url: https://smitebrain.com/gods/jing-wei/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5037878787878788
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5018867924528302
   god_matches_won: 133
-  god_matches_played: 264
+  god_matches_played: 265
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.95
     win_rate: 0.4958
-    matches: 251
+    matches: 252
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.49
     win_rate: 0.45
-    matches: 129
+    matches: 130
     basis: community
 - source: suggested
   archetype: core
@@ -208,7 +208,7 @@ builds:
       total: 0.54
       efficiency: 0.39
       win: 0.55
-      pick: 0.41
+      pick: 0.39
       fit: 0.87
   community_ordered:
   - Rage
@@ -221,13 +221,13 @@ builds:
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.95
     win_rate: 0.4958
-    matches: 251
+    matches: 252
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.49
     win_rate: 0.45
-    matches: 129
+    matches: 130
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -369,7 +369,7 @@ builds:
       total: 0.54
       efficiency: 0.39
       win: 0.55
-      pick: 0.41
+      pick: 0.39
       fit: 0.88
   community_ordered:
   - Rage
@@ -461,7 +461,7 @@ builds:
   - Demon Blade
   - The Crusher
   flex_slots:
-  - Tyrfing
+  - Demon Blade
   - The Crusher
   situational_swaps:
   - vs_tag: heavy_cc
@@ -511,7 +511,7 @@ builds:
       total: 0.49
       efficiency: 0.39
       win: 0.55
-      pick: 0.41
+      pick: 0.39
       fit: 0.58
     The Crusher:
       total: 0.49
@@ -585,7 +585,7 @@ builds:
       total: 0.51
       efficiency: 0.39
       win: 0.55
-      pick: 0.41
+      pick: 0.39
       fit: 0.71
     Riptalon:
       total: 0.49
@@ -662,7 +662,7 @@ builds:
       total: 0.48
       efficiency: 0.39
       win: 0.55
-      pick: 0.41
+      pick: 0.39
       fit: 0.51
     Bloodforge:
       total: 0.49
@@ -735,7 +735,7 @@ builds:
       total: 0.54
       efficiency: 0.39
       win: 0.55
-      pick: 0.41
+      pick: 0.39
       fit: 0.87
     Qin's Blade:
       total: 0.46

@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Agony
-  aspect_pick_rate: 0.23
+  aspect_pick_rate: 0.22
   aspect_win_rate: 0.51
   slot_order:
   - name: Hydra's Lament
@@ -13,7 +13,7 @@ builds:
     win_rate: 0.56
     alternates:
     - name: Jotunn's Revenge
-      pick_rate: 0.22
+      pick_rate: 0.21
       win_rate: 0.58
     - name: Eye of the Storm
       pick_rate: 0.1
@@ -27,24 +27,24 @@ builds:
       win_rate: 0.46
     - name: Barbed Carver
       pick_rate: 0.13
-      win_rate: 0.6
+      win_rate: 0.59
   - name: Barbed Carver
     pick_rate: 0.15
     win_rate: 0.55
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.13
-      win_rate: 0.48
+      win_rate: 0.47
     - name: The Crusher
-      pick_rate: 0.12
+      pick_rate: 0.11
       win_rate: 0.49
   - name: Heartseeker
-    pick_rate: 0.28
-    win_rate: 0.57
+    pick_rate: 0.29
+    win_rate: 0.56
     alternates:
     - name: The Crusher
       pick_rate: 0.14
-      win_rate: 0.49
+      win_rate: 0.48
     - name: Brawler’s Beat Stick
       pick_rate: 0.03
       win_rate: 0.52
@@ -54,30 +54,30 @@ builds:
     alternates:
     - name: Heartseeker
       pick_rate: 0.16
-      win_rate: 0.55
+      win_rate: 0.54
     - name: The Crusher
       pick_rate: 0.04
-      win_rate: 0.62
+      win_rate: 0.59
   - name: Lucerne Hammer
     pick_rate: 0.05
     win_rate: 0.41
     alternates:
     - name: Titan's Bane
-      pick_rate: 0.07
+      pick_rate: 0.06
       win_rate: 0.55
     - name: Skeggox
       pick_rate: 0.04
-      win_rate: 0.65
+      win_rate: 0.62
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.43
-    win_rate: 0.61
+    win_rate: 0.6
   - name: Bumba's Cudgel
     pick_rate: 0.21
     win_rate: 0.41
   - name: Bluestone Brooch
     pick_rate: 0.2
-    win_rate: 0.6
+    win_rate: 0.59
   community_relics:
   - name: Purification Beads
     pick_rate: 0.49
@@ -87,23 +87,23 @@ builds:
     win_rate: 0.48
   - name: Sundering Arc
     pick_rate: 0.16
-    win_rate: 0.56
+    win_rate: 0.57
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.43
-    win_rate: 0.61
+    win_rate: 0.6
   - name: Bumba's Cudgel
     pick_rate: 0.21
     win_rate: 0.41
   - name: Bluestone Brooch
     pick_rate: 0.2
-    win_rate: 0.6
+    win_rate: 0.59
   - name: Bluestone Pendant
     pick_rate: 0.08
     win_rate: 0.38
   - name: Sundering Axe
-    pick_rate: 0.02
-    win_rate: 0.53
+    pick_rate: 0.03
+    win_rate: 0.56
   - name: Warrior's Axe
     pick_rate: 0.02
     win_rate: 0.31
@@ -111,13 +111,13 @@ builds:
     pick_rate: 0.008
     win_rate: 0.4
   - name: Archmage's Gem
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.75
   - name: Hunter's Cowl
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.75
   - name: Pendulum of the Ages
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.75
   - name: Heroism
     pick_rate: 0.005
@@ -143,7 +143,7 @@ builds:
     win_rate: 0.48
   - name: Sundering Arc
     pick_rate: 0.16
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Blink Rune
     pick_rate: 0.06
     win_rate: 0.42
@@ -151,29 +151,29 @@ builds:
     pick_rate: 0.03
     win_rate: 0.47
   - name: Agility Relic
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/loki/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5375816993464052
-  god_matches_won: 329
-  god_matches_played: 612
+  last_verified: '2026-12-19'
+  god_win_rate: 0.535483870967742
+  god_matches_won: 332
+  god_matches_played: 620
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.64
-    win_rate: 0.5444
-    matches: 392
+    win_rate: 0.5377
+    matches: 397
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.49
     win_rate: 0.58
-    matches: 300
+    matches: 304
     basis: community
 - source: suggested
   archetype: core
@@ -232,10 +232,10 @@ builds:
       pick: 0.0
       fit: 0.91
     Heartseeker:
-      total: 0.59
+      total: 0.58
       efficiency: 0.45
-      win: 0.57
-      pick: 0.47
+      win: 0.56
+      pick: 0.48
       fit: 1.0
     Titan's Bane:
       total: 0.58
@@ -252,14 +252,14 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.64
-    win_rate: 0.5444
-    matches: 392
+    win_rate: 0.5377
+    matches: 397
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.49
     win_rate: 0.58
-    matches: 300
+    matches: 304
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -267,11 +267,11 @@ builds:
   - Jotunn's Revenge
   - Hydra's Lament
   - Transcendence
-  - The Crusher
+  - The Reaper
   - Heartseeker
   - Titan's Bane
   flex_slots:
-  - The Crusher
+  - The Reaper
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -311,17 +311,17 @@ builds:
       win: 0.54
       pick: 0.0
       fit: 0.39
-    The Crusher:
-      total: 0.5
-      efficiency: 0.51
-      win: 0.49
-      pick: 0.23
-      fit: 0.57
+    The Reaper:
+      total: 0.49
+      efficiency: 0.52
+      win: 0.54
+      pick: 0.0
+      fit: 0.47
     Heartseeker:
       total: 0.55
       efficiency: 0.45
-      win: 0.57
-      pick: 0.47
+      win: 0.56
+      pick: 0.48
       fit: 0.77
     Titan's Bane:
       total: 0.51
@@ -332,7 +332,6 @@ builds:
   community_ordered:
   - Jotunn's Revenge
   - Hydra's Lament
-  - The Crusher
   - Heartseeker
   - Titan's Bane
   starter: *id001
@@ -396,8 +395,8 @@ builds:
     Heartseeker:
       total: 0.55
       efficiency: 0.45
-      win: 0.57
-      pick: 0.47
+      win: 0.56
+      pick: 0.48
       fit: 0.76
     Titan's Bane:
       total: 0.53
@@ -532,14 +531,14 @@ builds:
     The Crusher:
       total: 0.56
       efficiency: 0.51
-      win: 0.49
+      win: 0.48
       pick: 0.23
       fit: 1.0
     Heartseeker:
-      total: 0.59
+      total: 0.58
       efficiency: 0.45
-      win: 0.57
-      pick: 0.47
+      win: 0.56
+      pick: 0.48
       fit: 1.0
     Titan's Bane:
       total: 0.58
@@ -570,7 +569,7 @@ builds:
   - Heartseeker
   - Silverbranch Bow
   flex_slots:
-  - Silverbranch Bow
+  - Heartseeker
   - Tekko-Kagi
   situational_swaps:
   - vs_tag: heavy_cc
@@ -617,10 +616,10 @@ builds:
       pick: 0.0
       fit: 0.79
     Heartseeker:
-      total: 0.52
+      total: 0.51
       efficiency: 0.45
-      win: 0.57
-      pick: 0.47
+      win: 0.56
+      pick: 0.48
       fit: 0.53
     Silverbranch Bow:
       total: 0.52
@@ -643,7 +642,7 @@ builds:
   - Heartseeker
   - Titan's Bane
   flex_slots:
-  - Pendulum Blade
+  - Heartseeker
   - Titan's Bane
   situational_swaps:
   - vs_tag: heavy_cc
@@ -693,8 +692,8 @@ builds:
     Heartseeker:
       total: 0.52
       efficiency: 0.45
-      win: 0.57
-      pick: 0.47
+      win: 0.56
+      pick: 0.48
       fit: 0.55
     Titan's Bane:
       total: 0.5
@@ -762,14 +761,14 @@ builds:
     The Crusher:
       total: 0.56
       efficiency: 0.51
-      win: 0.49
+      win: 0.48
       pick: 0.23
       fit: 1.0
     Heartseeker:
-      total: 0.59
+      total: 0.58
       efficiency: 0.45
-      win: 0.57
-      pick: 0.47
+      win: 0.56
+      pick: 0.48
       fit: 1.0
     Titan's Bane:
       total: 0.58

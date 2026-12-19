@@ -142,14 +142,14 @@ builds:
     pick_rate: 0.006
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/awilix/
-  last_verified: '2026-12-18'
+  last_verified: '2026-12-19'
   god_win_rate: 0.4888888888888889
   god_matches_won: 88
   god_matches_played: 180
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer

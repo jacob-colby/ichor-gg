@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of the Lifewarden
   aspect_pick_rate: 0.27
-  aspect_win_rate: 0.44
+  aspect_win_rate: 0.45
   slot_order:
   - name: Spear of Desolation
     pick_rate: 0.24
@@ -17,7 +17,7 @@ builds:
       win_rate: 0.62
     - name: Lifebinder
       pick_rate: 0.12
-      win_rate: 0.54
+      win_rate: 0.56
   - name: Soul Gem
     pick_rate: 0.12
     win_rate: 0.58
@@ -27,7 +27,7 @@ builds:
       win_rate: 0.6
     - name: Freya's Tears
       pick_rate: 0.11
-      win_rate: 0.59
+      win_rate: 0.61
   - name: Rod of Tahuti
     pick_rate: 0.22
     win_rate: 0.53
@@ -40,7 +40,7 @@ builds:
       win_rate: 0.69
   - name: Obsidian Shard
     pick_rate: 0.09
-    win_rate: 0.44
+    win_rate: 0.47
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.19
@@ -56,22 +56,22 @@ builds:
       pick_rate: 0.1
       win_rate: 0.71
     - name: Rod of Tahuti
-      pick_rate: 0.08
-      win_rate: 0.76
-  - name: Soul Reaver
+      pick_rate: 0.09
+      win_rate: 0.78
+  - name: Oracle Staff
     pick_rate: 0.04
-    win_rate: 0.88
+    win_rate: 0.62
     alternates:
-    - name: Oracle Staff
-      pick_rate: 0.03
-      win_rate: 0.57
+    - name: Soul Reaver
+      pick_rate: 0.04
+      win_rate: 0.88
     - name: Killing Stone
       pick_rate: 0.03
       win_rate: 0.67
   community_starters:
   - name: Archmage's Gem
     pick_rate: 0.26
-    win_rate: 0.68
+    win_rate: 0.69
   - name: Conduit Gem
     pick_rate: 0.22
     win_rate: 0.61
@@ -87,11 +87,11 @@ builds:
     win_rate: 0.51
   - name: Phantom Shell
     pick_rate: 0.16
-    win_rate: 0.52
+    win_rate: 0.53
   starter_sightings:
   - name: Archmage's Gem
     pick_rate: 0.26
-    win_rate: 0.68
+    win_rate: 0.69
   - name: Conduit Gem
     pick_rate: 0.22
     win_rate: 0.61
@@ -118,7 +118,7 @@ builds:
     win_rate: 1.0
   - name: War Flag
     pick_rate: 0.02
-    win_rate: 0.25
+    win_rate: 0.4
   - name: Bluestone Brooch
     pick_rate: 0.01
     win_rate: 0.67
@@ -140,7 +140,7 @@ builds:
     win_rate: 0.51
   - name: Phantom Shell
     pick_rate: 0.16
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.01
     win_rate: 0.5
@@ -148,26 +148,26 @@ builds:
     pick_rate: 0.005
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/eset/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5533980582524272
-  god_matches_won: 114
-  god_matches_played: 206
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5576923076923077
+  god_matches_won: 116
+  god_matches_played: 208
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.48
-    win_rate: 0.6479
-    matches: 99
+    win_rate: 0.6533
+    matches: 100
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.44
     win_rate: 0.62
-    matches: 91
+    matches: 92
     basis: community
 - source: suggested
   archetype: core
@@ -249,14 +249,14 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.48
-    win_rate: 0.6479
-    matches: 99
+    win_rate: 0.6533
+    matches: 100
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.44
     win_rate: 0.62
-    matches: 91
+    matches: 92
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -266,9 +266,9 @@ builds:
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Reaver
-  - Soul Gem
+  - Lotus Sickle
   flex_slots:
-  - Soul Gem
+  - Lotus Sickle
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -320,19 +320,18 @@ builds:
       win: 0.88
       pick: 0.12
       fit: 0.59
-    Soul Gem:
-      total: 0.56
-      efficiency: 0.53
-      win: 0.58
-      pick: 0.16
-      fit: 0.71
+    Lotus Sickle:
+      total: 0.57
+      efficiency: 0.57
+      win: 0.61
+      pick: 0.0
+      fit: 0.63
   community_ordered:
   - Book of Thoth
   - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Reaver
-  - Soul Gem
   starter: *id001
   relic: *id002
 - source: suggested
@@ -446,9 +445,9 @@ builds:
     Lifebinder, Spirit Robe.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.58
       efficiency: 0.61
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.6
     Spear of Desolation:
@@ -470,9 +469,9 @@ builds:
       pick: 0.34
       fit: 0.38
     Amanita Charm:
-      total: 0.62
+      total: 0.63
       efficiency: 0.68
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.8
     Soul Gem:
@@ -515,7 +514,7 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Soul Reaver, Spear of the Magus, Dreamer''s Idol, Gluttonous Grimoire,
-    Ancient Signet, Doom Orb, The World Stone, The Cosmic Horror, Lotus Sickle, Chronos''
+    Doom Orb, Ancient Signet, The World Stone, The Cosmic Horror, Lotus Sickle, Chronos''
     Pendant, Polynomicon, Heartwood Charm, Gem of Focus, Blood-Bound Book, Totem of
     Death, Jade Scepter, Bancroft''s Talon, Divine Ruin, Screeching Gargoyle, Ethereal
     Staff, Helm of Radiance, Bracer of The Abyss, Death Metal, Rod of Asclepius, Staff
@@ -530,7 +529,7 @@ builds:
     Spear of the Magus:
       total: 0.59
       efficiency: 0.56
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.84
     Soul Reaver:
@@ -546,9 +545,9 @@ builds:
       pick: 0.34
       fit: 0.84
     Dreamer's Idol:
-      total: 0.58
+      total: 0.59
       efficiency: 0.54
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.84
     Soul Gem:
@@ -598,21 +597,21 @@ builds:
     Conch.'
   slot_scores:
     Bracer of The Abyss:
-      total: 0.51
+      total: 0.52
       efficiency: 0.52
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.4
     Nimble Ring:
       total: 0.54
       efficiency: 0.57
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.48
     Bragi's Harp:
-      total: 0.52
+      total: 0.53
       efficiency: 0.47
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.62
     Rod of Tahuti:
@@ -697,9 +696,9 @@ builds:
       pick: 0.34
       fit: 0.37
     Lotus Sickle:
-      total: 0.57
+      total: 0.58
       efficiency: 0.57
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.73
     Soul Gem:
@@ -726,8 +725,8 @@ builds:
   - Rod of Tahuti
   - Soul Reaver
   flex_slots:
-  - Book of Thoth
   - Transcendence
+  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -758,9 +757,9 @@ builds:
       pick: 0.19
       fit: 0.22
     Jotunn's Revenge:
-      total: 0.59
+      total: 0.6
       efficiency: 0.65
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.65
     Spear of Desolation:
@@ -770,9 +769,9 @@ builds:
       pick: 0.24
       fit: 0.56
     Transcendence:
-      total: 0.49
+      total: 0.5
       efficiency: 0.5
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.32
     Rod of Tahuti:
@@ -836,9 +835,9 @@ builds:
       pick: 0.19
       fit: 0.3
     Jotunn's Revenge:
-      total: 0.6
+      total: 0.61
       efficiency: 0.65
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.7
     Spear of Desolation:
@@ -850,7 +849,7 @@ builds:
     Transcendence:
       total: 0.49
       efficiency: 0.5
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.3
     Rod of Tahuti:
@@ -914,13 +913,13 @@ builds:
     Spear of the Magus:
       total: 0.58
       efficiency: 0.56
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.77
     Obsidian Shard:
-      total: 0.52
+      total: 0.54
       efficiency: 0.53
-      win: 0.44
+      win: 0.47
       pick: 0.15
       fit: 0.87
     Rod of Tahuti:
@@ -932,7 +931,7 @@ builds:
     Lotus Sickle:
       total: 0.58
       efficiency: 0.57
-      win: 0.59
+      win: 0.61
       pick: 0.0
       fit: 0.74
     Soul Gem:

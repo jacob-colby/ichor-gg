@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.65
-    win_rate: 0.6032
-    matches: 228
+    win_rate: 0.6062
+    matches: 229
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.57
-    win_rate: 0.6
-    matches: 199
+    pick_rate: 0.58
+    win_rate: 0.61
+    matches: 204
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -615,7 +615,7 @@ builds:
       the model's weakest slot from Dominance
   - added: Deathbringer
     removed: Lernaean Bow
-    reason: Conquest community 75% win over 66 matches (vs 60% on this god), taking
+    reason: Conquest community 75% win over 70 matches (vs 60% on this god), taking
       the model's weakest slot from Lernaean Bow
   borrowed_from: Conquest
   starter: *id001
