@@ -75,13 +75,13 @@ builds:
   - name: Bumba's Hammer
     pick_rate: 0.26
     win_rate: 0.59
-  - name: Bumba's Cudgel
+  - name: Bluestone Pendant
     pick_rate: 0.14
-    win_rate: 0.46
+    win_rate: 0.54
   community_relics:
   - name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.2
     win_rate: 0.49
@@ -95,12 +95,12 @@ builds:
   - name: Bumba's Hammer
     pick_rate: 0.26
     win_rate: 0.59
+  - name: Bluestone Pendant
+    pick_rate: 0.14
+    win_rate: 0.54
   - name: Bumba's Cudgel
     pick_rate: 0.14
     win_rate: 0.46
-  - name: Bluestone Pendant
-    pick_rate: 0.13
-    win_rate: 0.53
   - name: Archmage's Gem
     pick_rate: 0.03
     win_rate: 0.55
@@ -140,7 +140,7 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.2
     win_rate: 0.49
@@ -154,25 +154,25 @@ builds:
     pick_rate: 0.07
     win_rate: 0.54
   source_url: https://smitebrain.com/gods/ratatoskr/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5218446601941747
-  god_matches_won: 215
-  god_matches_played: 412
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5230024213075061
+  god_matches_won: 216
+  god_matches_played: 413
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.557
-    matches: 165
+    pick_rate: 0.41
+    win_rate: 0.5598
+    matches: 169
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.52
+    win_rate: 0.53
     matches: 190
     basis: community
 - source: suggested
@@ -252,14 +252,14 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.557
-    matches: 165
+    pick_rate: 0.41
+    win_rate: 0.5598
+    matches: 169
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.52
+    win_rate: 0.53
     matches: 190
     basis: community
 - source: suggested

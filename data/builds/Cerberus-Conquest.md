@@ -9,8 +9,8 @@ builds:
   aspect_win_rate: 0.43
   slot_order:
   - name: Gauntlet of Thebes
-    pick_rate: 0.24
-    win_rate: 0.49
+    pick_rate: 0.25
+    win_rate: 0.5
     alternates:
     - name: Stampede
       pick_rate: 0.12
@@ -33,7 +33,7 @@ builds:
     win_rate: 0.42
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.19
+      pick_rate: 0.18
       win_rate: 0.37
     - name: Shell of Rebuke
       pick_rate: 0.1
@@ -50,7 +50,7 @@ builds:
       win_rate: 0.64
   - name: Captain's Ring
     pick_rate: 0.05
-    win_rate: 0.29
+    win_rate: 0.38
     alternates:
     - name: Draconic Scale
       pick_rate: 0.04
@@ -77,13 +77,13 @@ builds:
     win_rate: 0.5
   - name: Conduit Gem
     pick_rate: 0.14
-    win_rate: 0.5
+    win_rate: 0.52
   community_relics:
   - name: Phantom Shell
-    pick_rate: 0.34
-    win_rate: 0.38
+    pick_rate: 0.35
+    win_rate: 0.39
   - name: Sundering Arc
-    pick_rate: 0.3
+    pick_rate: 0.29
     win_rate: 0.49
   - name: Blink Rune
     pick_rate: 0.23
@@ -97,7 +97,7 @@ builds:
     win_rate: 0.5
   - name: Conduit Gem
     pick_rate: 0.14
-    win_rate: 0.5
+    win_rate: 0.52
   - name: Selflessness
     pick_rate: 0.12
     win_rate: 0.33
@@ -124,10 +124,10 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Phantom Shell
-    pick_rate: 0.34
-    win_rate: 0.38
+    pick_rate: 0.35
+    win_rate: 0.39
   - name: Sundering Arc
-    pick_rate: 0.3
+    pick_rate: 0.29
     win_rate: 0.49
   - name: Blink Rune
     pick_rate: 0.23
@@ -142,26 +142,26 @@ builds:
     pick_rate: 0.007
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/cerberus/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.45517241379310347
-  god_matches_won: 66
-  god_matches_played: 145
+  last_verified: '2026-12-19'
+  god_win_rate: 0.4589041095890411
+  god_matches_won: 67
+  god_matches_played: 146
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.52
     win_rate: 0.4404
-    matches: 75
+    matches: 76
     basis: community
   relic:
     name: Phantom Shell
-    pick_rate: 0.34
-    win_rate: 0.38
-    matches: 49
+    pick_rate: 0.35
+    win_rate: 0.39
+    matches: 51
     basis: community
 - source: suggested
   archetype: core
@@ -205,7 +205,7 @@ builds:
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.67
     Prophetic Cloak:
@@ -229,7 +229,7 @@ builds:
     Amanita Charm:
       total: 0.55
       efficiency: 0.68
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.57
   community_ordered:
@@ -242,13 +242,13 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.52
     win_rate: 0.4404
-    matches: 75
+    matches: 76
     basis: community
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.34
-    win_rate: 0.38
-    matches: 49
+    pick_rate: 0.35
+    win_rate: 0.39
+    matches: 51
     basis: community
 - source: suggested
   archetype: bruiser
@@ -284,9 +284,9 @@ builds:
     Link, Lifebinder, Hussar''s Wings, Spirit Robe.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.54
       efficiency: 0.61
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.65
     Prophetic Cloak:
@@ -298,7 +298,7 @@ builds:
     Shield of the Phoenix:
       total: 0.54
       efficiency: 0.57
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.79
     Hide of the Nemean Lion:
@@ -316,7 +316,7 @@ builds:
     Amanita Charm:
       total: 0.59
       efficiency: 0.68
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.85
   community_ordered:
@@ -361,13 +361,13 @@ builds:
     Screeching Gargoyle:
       total: 0.5
       efficiency: 0.52
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.63
     Kinetic Cuirass:
-      total: 0.51
+      total: 0.52
       efficiency: 0.61
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.52
     Prophetic Cloak:
@@ -389,9 +389,9 @@ builds:
       pick: 0.09
       fit: 0.42
     Amanita Charm:
-      total: 0.52
+      total: 0.53
       efficiency: 0.68
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.42
   community_ordered:
@@ -442,19 +442,19 @@ builds:
     Bracer of The Abyss:
       total: 0.44
       efficiency: 0.52
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.24
     Nimble Ring:
       total: 0.47
       efficiency: 0.57
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.31
     Bragi's Harp:
-      total: 0.45
+      total: 0.46
       efficiency: 0.47
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.44
     Draconic Scale:
@@ -466,7 +466,7 @@ builds:
     Amanita Charm:
       total: 0.52
       efficiency: 0.68
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.36
   community_ordered:
@@ -522,7 +522,7 @@ builds:
     Kinetic Cuirass:
       total: 0.51
       efficiency: 0.61
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.49
     Prophetic Cloak:
@@ -540,7 +540,7 @@ builds:
     Soul Gem:
       total: 0.51
       efficiency: 0.58
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.56
   community_ordered:
@@ -586,21 +586,21 @@ builds:
     Sanguine Lash, Triton''s Conch, Gladiator''s Shield, Pendulum Blade.'
   slot_scores:
     Berserker's Shield:
-      total: 0.52
+      total: 0.53
       efficiency: 0.72
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.33
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.52
       efficiency: 0.65
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.41
     Kinetic Cuirass:
       total: 0.51
       efficiency: 0.61
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.48
     Prophetic Cloak:
@@ -618,7 +618,7 @@ builds:
     Amanita Charm:
       total: 0.52
       efficiency: 0.68
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.38
   community_ordered:
@@ -664,19 +664,19 @@ builds:
     Berserker's Shield:
       total: 0.52
       efficiency: 0.72
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.3
     Jotunn's Revenge:
-      total: 0.5
+      total: 0.51
       efficiency: 0.65
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.35
     Kinetic Cuirass:
       total: 0.51
       efficiency: 0.61
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.46
     Prophetic Cloak:
@@ -694,7 +694,7 @@ builds:
     Amanita Charm:
       total: 0.52
       efficiency: 0.68
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.36
   community_ordered:
@@ -738,7 +738,7 @@ builds:
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.67
     Freya's Tears:
@@ -756,19 +756,19 @@ builds:
     Shifter's Shield:
       total: 0.48
       efficiency: 0.5
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.57
     Amanita Charm:
       total: 0.55
       efficiency: 0.68
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.57
     Erosion:
       total: 0.49
       efficiency: 0.52
-      win: 0.49
+      win: 0.5
       pick: 0.0
       fit: 0.57
   community_ordered:

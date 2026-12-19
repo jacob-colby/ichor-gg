@@ -5,11 +5,11 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Downpour
-  aspect_pick_rate: 0.24
-  aspect_win_rate: 0.44
+  aspect_pick_rate: 0.25
+  aspect_win_rate: 0.49
   slot_order:
   - name: Spear of Desolation
-    pick_rate: 0.23
+    pick_rate: 0.22
     win_rate: 0.51
     alternates:
     - name: Chandra's Grace
@@ -17,20 +17,20 @@ builds:
       win_rate: 0.56
     - name: Circe's Hexstone
       pick_rate: 0.09
-      win_rate: 0.47
+      win_rate: 0.5
   - name: Freya's Tears
-    pick_rate: 0.2
+    pick_rate: 0.19
     win_rate: 0.49
     alternates:
     - name: Soul Gem
       pick_rate: 0.13
       win_rate: 0.56
     - name: Spear of Desolation
-      pick_rate: 0.1
-      win_rate: 0.42
+      pick_rate: 0.12
+      win_rate: 0.52
   - name: Rod of Tahuti
     pick_rate: 0.1
-    win_rate: 0.53
+    win_rate: 0.55
     alternates:
     - name: Freya's Tears
       pick_rate: 0.19
@@ -39,7 +39,7 @@ builds:
       pick_rate: 0.07
       win_rate: 0.29
   - name: Shell of Rebuke
-    pick_rate: 0.1
+    pick_rate: 0.09
     win_rate: 0.5
     alternates:
     - name: Chronos' Pendant
@@ -47,7 +47,7 @@ builds:
       win_rate: 0.35
     - name: Freya's Tears
       pick_rate: 0.09
-      win_rate: 0.75
+      win_rate: 0.76
   - name: Stampede
     pick_rate: 0.05
     win_rate: 0.6
@@ -70,33 +70,33 @@ builds:
       win_rate: 0.5
   community_starters:
   - name: Bluestone Pendant
-    pick_rate: 0.38
-    win_rate: 0.39
+    pick_rate: 0.39
+    win_rate: 0.41
   - name: Bluestone Brooch
-    pick_rate: 0.3
-    win_rate: 0.51
+    pick_rate: 0.31
+    win_rate: 0.53
   - name: Selflessness
-    pick_rate: 0.09
+    pick_rate: 0.08
     win_rate: 0.44
   community_relics:
   - name: Phantom Shell
-    pick_rate: 0.5
-    win_rate: 0.44
+    pick_rate: 0.49
+    win_rate: 0.43
   - name: Aegis of Acceleration
-    pick_rate: 0.24
+    pick_rate: 0.23
     win_rate: 0.61
   - name: Purification Beads
-    pick_rate: 0.16
-    win_rate: 0.21
+    pick_rate: 0.17
+    win_rate: 0.3
   starter_sightings:
   - name: Bluestone Pendant
-    pick_rate: 0.38
-    win_rate: 0.39
+    pick_rate: 0.39
+    win_rate: 0.41
   - name: Bluestone Brooch
-    pick_rate: 0.3
-    win_rate: 0.51
+    pick_rate: 0.31
+    win_rate: 0.53
   - name: Selflessness
-    pick_rate: 0.09
+    pick_rate: 0.08
     win_rate: 0.44
   - name: Archmage's Gem
     pick_rate: 0.06
@@ -121,17 +121,17 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Phantom Shell
-    pick_rate: 0.5
-    win_rate: 0.44
+    pick_rate: 0.49
+    win_rate: 0.43
   - name: Aegis of Acceleration
-    pick_rate: 0.24
+    pick_rate: 0.23
     win_rate: 0.61
   - name: Purification Beads
-    pick_rate: 0.16
-    win_rate: 0.21
+    pick_rate: 0.17
+    win_rate: 0.3
   - name: Sundering Arc
     pick_rate: 0.09
-    win_rate: 0.62
+    win_rate: 0.65
   - name: Agility Relic
     pick_rate: 0.01
     win_rate: 0.5
@@ -139,26 +139,26 @@ builds:
     pick_rate: 0.01
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/yemoja/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.45989304812834225
-  god_matches_won: 86
-  god_matches_played: 187
+  last_verified: '2026-12-19'
+  god_win_rate: 0.47150259067357514
+  god_matches_won: 91
+  god_matches_played: 193
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.68
-    win_rate: 0.4429
-    matches: 127
+    pick_rate: 0.7
+    win_rate: 0.4631
+    matches: 135
     basis: community
   relic:
     name: Phantom Shell
-    pick_rate: 0.5
-    win_rate: 0.44
-    matches: 94
+    pick_rate: 0.49
+    win_rate: 0.43
+    matches: 95
     basis: community
 - source: suggested
   archetype: core
@@ -203,18 +203,18 @@ builds:
       total: 0.5
       efficiency: 0.6
       win: 0.51
-      pick: 0.23
+      pick: 0.22
       fit: 0.33
     Freya's Tears:
       total: 0.53
       efficiency: 0.6
       win: 0.49
-      pick: 0.27
+      pick: 0.26
       fit: 0.56
     Rod of Tahuti:
-      total: 0.56
+      total: 0.57
       efficiency: 0.82
-      win: 0.53
+      win: 0.55
       pick: 0.16
       fit: 0.18
     Amanita Charm:
@@ -237,15 +237,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.68
-    win_rate: 0.4429
-    matches: 127
+    pick_rate: 0.7
+    win_rate: 0.4631
+    matches: 135
     basis: community
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.5
-    win_rate: 0.44
-    matches: 94
+    pick_rate: 0.49
+    win_rate: 0.43
+    matches: 95
     basis: community
 - source: suggested
   archetype: bruiser
@@ -290,12 +290,12 @@ builds:
       total: 0.52
       efficiency: 0.6
       win: 0.49
-      pick: 0.27
+      pick: 0.26
       fit: 0.5
     Rod of Tahuti:
-      total: 0.56
+      total: 0.57
       efficiency: 0.82
-      win: 0.53
+      win: 0.55
       pick: 0.16
       fit: 0.19
     Amanita Charm:
@@ -372,7 +372,7 @@ builds:
       total: 0.53
       efficiency: 0.6
       win: 0.51
-      pick: 0.23
+      pick: 0.22
       fit: 0.51
     The World Stone:
       total: 0.51
@@ -381,9 +381,9 @@ builds:
       pick: 0.09
       fit: 0.4
     Rod of Tahuti:
-      total: 0.59
+      total: 0.6
       efficiency: 0.82
-      win: 0.53
+      win: 0.55
       pick: 0.16
       fit: 0.4
     Soul Gem:
@@ -451,9 +451,9 @@ builds:
       pick: 0.0
       fit: 0.46
     Rod of Tahuti:
-      total: 0.55
+      total: 0.56
       efficiency: 0.82
-      win: 0.53
+      win: 0.55
       pick: 0.16
       fit: 0.11
     Eros' Bow:
@@ -519,21 +519,21 @@ builds:
       pick: 0.0
       fit: 0.52
     Freya's Tears:
-      total: 0.54
+      total: 0.53
       efficiency: 0.6
       win: 0.49
-      pick: 0.27
+      pick: 0.26
       fit: 0.6
     Spear of Desolation:
       total: 0.52
       efficiency: 0.6
       win: 0.51
-      pick: 0.23
+      pick: 0.22
       fit: 0.42
     Rod of Tahuti:
-      total: 0.55
+      total: 0.56
       efficiency: 0.82
-      win: 0.53
+      win: 0.55
       pick: 0.16
       fit: 0.13
     Soul Gem:
@@ -606,12 +606,12 @@ builds:
       total: 0.5
       efficiency: 0.6
       win: 0.49
-      pick: 0.27
+      pick: 0.26
       fit: 0.35
     Rod of Tahuti:
-      total: 0.56
+      total: 0.57
       efficiency: 0.82
-      win: 0.53
+      win: 0.55
       pick: 0.16
       fit: 0.21
     Soul Gem:
@@ -678,18 +678,18 @@ builds:
       total: 0.5
       efficiency: 0.6
       win: 0.49
-      pick: 0.27
+      pick: 0.26
       fit: 0.37
     Spear of Desolation:
       total: 0.51
       efficiency: 0.6
       win: 0.51
-      pick: 0.23
+      pick: 0.22
       fit: 0.4
     Rod of Tahuti:
-      total: 0.58
+      total: 0.59
       efficiency: 0.82
-      win: 0.53
+      win: 0.55
       pick: 0.16
       fit: 0.3
     Soul Gem:
@@ -748,7 +748,7 @@ builds:
       total: 0.53
       efficiency: 0.6
       win: 0.49
-      pick: 0.27
+      pick: 0.26
       fit: 0.56
     Draconic Scale:
       total: 0.5

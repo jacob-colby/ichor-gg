@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Unburdened
-  aspect_pick_rate: 0.04
+  aspect_pick_rate: 0.03
   aspect_win_rate: 0.6
   slot_order:
   - name: Gauntlet of Thebes
@@ -14,7 +14,7 @@ builds:
     alternates:
     - name: Stampede
       pick_rate: 0.11
-      win_rate: 0.2
+      win_rate: 0.19
     - name: Prophetic Cloak
       pick_rate: 0.09
       win_rate: 0.31
@@ -70,7 +70,7 @@ builds:
       win_rate: 0.5
   community_starters:
   - name: Bluestone Brooch
-    pick_rate: 0.23
+    pick_rate: 0.22
     win_rate: 0.53
   - name: Bumba's Hammer
     pick_rate: 0.19
@@ -80,7 +80,7 @@ builds:
     win_rate: 0.33
   community_relics:
   - name: Phantom Shell
-    pick_rate: 0.44
+    pick_rate: 0.45
     win_rate: 0.44
   - name: Sundering Arc
     pick_rate: 0.18
@@ -90,7 +90,7 @@ builds:
     win_rate: 0.35
   starter_sightings:
   - name: Bluestone Brooch
-    pick_rate: 0.23
+    pick_rate: 0.22
     win_rate: 0.53
   - name: Bumba's Hammer
     pick_rate: 0.19
@@ -101,12 +101,12 @@ builds:
   - name: Bumba's Cudgel
     pick_rate: 0.11
     win_rate: 0.56
+  - name: Selflessness
+    pick_rate: 0.06
+    win_rate: 0.12
   - name: Warrior's Axe
     pick_rate: 0.06
     win_rate: 0.44
-  - name: Selflessness
-    pick_rate: 0.05
-    win_rate: 0.14
   - name: Heroism
     pick_rate: 0.04
     win_rate: 0.17
@@ -133,7 +133,7 @@ builds:
     win_rate: 0.33
   relic_sightings:
   - name: Phantom Shell
-    pick_rate: 0.44
+    pick_rate: 0.45
     win_rate: 0.44
   - name: Sundering Arc
     pick_rate: 0.18
@@ -151,26 +151,26 @@ builds:
     pick_rate: 0.01
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/atlas/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.4647887323943662
+  last_verified: '2026-12-19'
+  god_win_rate: 0.46153846153846156
   god_matches_won: 66
-  god_matches_played: 142
+  god_matches_played: 143
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.38
-    win_rate: 0.4511
-    matches: 54
+    pick_rate: 0.37
+    win_rate: 0.4489
+    matches: 53
     basis: community
   relic:
     name: Phantom Shell
-    pick_rate: 0.44
+    pick_rate: 0.45
     win_rate: 0.44
-    matches: 62
+    matches: 64
     basis: community
 - source: suggested
   archetype: core
@@ -250,15 +250,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.38
-    win_rate: 0.4511
-    matches: 54
+    pick_rate: 0.37
+    win_rate: 0.4489
+    matches: 53
     basis: community
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.44
+    pick_rate: 0.45
     win_rate: 0.44
-    matches: 62
+    matches: 64
     basis: community
 - source: suggested
   archetype: bruiser

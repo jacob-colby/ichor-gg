@@ -9,8 +9,8 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Spear of Desolation
-    pick_rate: 0.37
-    win_rate: 0.46
+    pick_rate: 0.38
+    win_rate: 0.47
     alternates:
     - name: Bancroft's Talon
       pick_rate: 0.19
@@ -20,7 +20,7 @@ builds:
       win_rate: 0.65
   - name: The World Stone
     pick_rate: 0.31
-    win_rate: 0.56
+    win_rate: 0.57
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.24
@@ -29,8 +29,8 @@ builds:
       pick_rate: 0.06
       win_rate: 0.33
   - name: Rod of Tahuti
-    pick_rate: 0.17
-    win_rate: 0.54
+    pick_rate: 0.18
+    win_rate: 0.56
     alternates:
     - name: The World Stone
       pick_rate: 0.13
@@ -70,10 +70,10 @@ builds:
       win_rate: 0.7
   community_starters:
   - name: Archmage's Gem
-    pick_rate: 0.43
-    win_rate: 0.5
+    pick_rate: 0.44
+    win_rate: 0.51
   - name: Conduit Gem
-    pick_rate: 0.35
+    pick_rate: 0.34
     win_rate: 0.56
   - name: Pendulum of the Ages
     pick_rate: 0.07
@@ -84,16 +84,16 @@ builds:
     win_rate: 0.57
   - name: Aegis of Acceleration
     pick_rate: 0.32
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Blink Rune
     pick_rate: 0.12
     win_rate: 0.41
   starter_sightings:
   - name: Archmage's Gem
-    pick_rate: 0.43
-    win_rate: 0.5
+    pick_rate: 0.44
+    win_rate: 0.51
   - name: Conduit Gem
-    pick_rate: 0.35
+    pick_rate: 0.34
     win_rate: 0.56
   - name: Pendulum of the Ages
     pick_rate: 0.07
@@ -131,12 +131,12 @@ builds:
     win_rate: 0.57
   - name: Aegis of Acceleration
     pick_rate: 0.32
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Blink Rune
     pick_rate: 0.12
     win_rate: 0.41
   - name: Sundering Arc
-    pick_rate: 0.12
+    pick_rate: 0.11
     win_rate: 0.62
   - name: Phantom Shell
     pick_rate: 0.1
@@ -145,20 +145,20 @@ builds:
     pick_rate: 0.007
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/hades/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.539568345323741
-  god_matches_won: 75
-  god_matches_played: 139
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5428571428571428
+  god_matches_won: 76
+  god_matches_played: 140
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.78
-    win_rate: 0.5269
-    matches: 108
+    win_rate: 0.5318
+    matches: 109
     basis: community
   relic:
     name: Purification Beads
@@ -217,10 +217,10 @@ builds:
       pick: 0.0
       fit: 0.78
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.82
-      win: 0.54
-      pick: 0.26
+      win: 0.56
+      pick: 0.28
       fit: 0.42
     Shifter's Shield:
       total: 0.64
@@ -243,8 +243,8 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.78
-    win_rate: 0.5269
-    matches: 108
+    win_rate: 0.5318
+    matches: 109
     basis: community
   relic: &id002
     name: Purification Beads
@@ -303,10 +303,10 @@ builds:
       pick: 0.22
       fit: 0.37
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.82
-      win: 0.54
-      pick: 0.26
+      win: 0.56
+      pick: 0.28
       fit: 0.39
     Shifter's Shield:
       total: 0.62
@@ -379,10 +379,10 @@ builds:
       pick: 0.13
       fit: 0.25
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.82
-      win: 0.54
-      pick: 0.26
+      win: 0.56
+      pick: 0.28
       fit: 0.37
     Dreamer's Idol:
       total: 0.57
@@ -455,10 +455,10 @@ builds:
       pick: 0.13
       fit: 0.46
     Rod of Tahuti:
-      total: 0.59
+      total: 0.6
       efficiency: 0.82
-      win: 0.54
-      pick: 0.26
+      win: 0.56
+      pick: 0.28
       fit: 0.35
     Amanita Charm:
       total: 0.63
@@ -530,10 +530,10 @@ builds:
       pick: 0.0
       fit: 0.84
     Rod of Tahuti:
-      total: 0.62
+      total: 0.63
       efficiency: 0.82
-      win: 0.54
-      pick: 0.26
+      win: 0.56
+      pick: 0.28
       fit: 0.53
     Shifter's Shield:
       total: 0.63
@@ -606,10 +606,10 @@ builds:
       pick: 0.0
       fit: 0.52
     Rod of Tahuti:
-      total: 0.58
+      total: 0.59
       efficiency: 0.82
-      win: 0.54
-      pick: 0.26
+      win: 0.56
+      pick: 0.28
       fit: 0.25
     Shifter's Shield:
       total: 0.61
@@ -746,8 +746,8 @@ builds:
     Spear of Desolation:
       total: 0.52
       efficiency: 0.6
-      win: 0.46
-      pick: 0.37
+      win: 0.47
+      pick: 0.38
       fit: 0.53
     Gluttonous Grimoire:
       total: 0.6
@@ -756,10 +756,10 @@ builds:
       pick: 0.0
       fit: 0.78
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.82
-      win: 0.54
-      pick: 0.26
+      win: 0.56
+      pick: 0.28
       fit: 0.42
     Obsidian Shard:
       total: 0.47

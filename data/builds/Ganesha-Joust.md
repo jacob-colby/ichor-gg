@@ -72,7 +72,7 @@ builds:
     upgrade: Heroism
     pick_rate: 0.61
     win_rate: 0.4793
-    matches: 160
+    matches: 161
     basis: community
     borrowed_from: Conquest
   relic: &id002

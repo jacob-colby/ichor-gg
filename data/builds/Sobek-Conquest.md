@@ -6,10 +6,10 @@ builds:
 - source: community
   aspect: Aspect of Prey
   aspect_pick_rate: 0.05
-  aspect_win_rate: 0.43
+  aspect_win_rate: 0.39
   slot_order:
   - name: Gauntlet of Thebes
-    pick_rate: 0.44
+    pick_rate: 0.43
     win_rate: 0.46
     alternates:
     - name: Stampede
@@ -54,7 +54,7 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.05
-      win_rate: 0.61
+      win_rate: 0.62
     - name: Spirit Robe
       pick_rate: 0.04
       win_rate: 0.47
@@ -76,18 +76,18 @@ builds:
     pick_rate: 0.19
     win_rate: 0.52
   - name: Bluestone Brooch
-    pick_rate: 0.18
+    pick_rate: 0.17
     win_rate: 0.51
   community_relics:
   - name: Phantom Shell
-    pick_rate: 0.49
+    pick_rate: 0.48
     win_rate: 0.48
   - name: Sundering Arc
     pick_rate: 0.3
     win_rate: 0.48
   - name: Blink Rune
-    pick_rate: 0.14
-    win_rate: 0.57
+    pick_rate: 0.15
+    win_rate: 0.56
   starter_sightings:
   - name: Bluestone Pendant
     pick_rate: 0.31
@@ -96,7 +96,7 @@ builds:
     pick_rate: 0.19
     win_rate: 0.52
   - name: Bluestone Brooch
-    pick_rate: 0.18
+    pick_rate: 0.17
     win_rate: 0.51
   - name: Heroism
     pick_rate: 0.13
@@ -119,25 +119,25 @@ builds:
   - name: War Banner
     pick_rate: 0.01
     win_rate: 0.4
+  - name: Pendulum of the Ages
+    pick_rate: 0.007
+    win_rate: 0.33
   - name: Blood-soaked Shroud
     pick_rate: 0.002
     win_rate: 0.0
-  - name: Pendulum of the Ages
-    pick_rate: 0.002
-    win_rate: 1.0
   - name: Sands Of Time
     pick_rate: 0.002
     win_rate: 0.0
   relic_sightings:
   - name: Phantom Shell
-    pick_rate: 0.49
+    pick_rate: 0.48
     win_rate: 0.48
   - name: Sundering Arc
     pick_rate: 0.3
     win_rate: 0.48
   - name: Blink Rune
-    pick_rate: 0.14
-    win_rate: 0.57
+    pick_rate: 0.15
+    win_rate: 0.56
   - name: Purification Beads
     pick_rate: 0.04
     win_rate: 0.37
@@ -148,26 +148,26 @@ builds:
     pick_rate: 0.005
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/sobek/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.4908256880733945
-  god_matches_won: 214
-  god_matches_played: 436
+  last_verified: '2026-12-19'
+  god_win_rate: 0.489749430523918
+  god_matches_won: 215
+  god_matches_played: 439
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.49
-    win_rate: 0.4657
-    matches: 214
+    pick_rate: 0.48
+    win_rate: 0.4648
+    matches: 211
     basis: community
   relic:
     name: Phantom Shell
-    pick_rate: 0.49
+    pick_rate: 0.48
     win_rate: 0.48
-    matches: 214
+    matches: 211
     basis: community
 - source: suggested
   archetype: core
@@ -245,15 +245,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.49
-    win_rate: 0.4657
-    matches: 214
+    pick_rate: 0.48
+    win_rate: 0.4648
+    matches: 211
     basis: community
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.49
+    pick_rate: 0.48
     win_rate: 0.48
-    matches: 214
+    matches: 211
     basis: community
 - source: suggested
   archetype: bruiser

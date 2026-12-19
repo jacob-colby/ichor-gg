@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Pride
-  aspect_pick_rate: 0.19
+  aspect_pick_rate: 0.18
   aspect_win_rate: 0.51
   slot_order:
   - name: Devourer's Gauntlet
@@ -19,7 +19,7 @@ builds:
       pick_rate: 0.03
       win_rate: 0.42
   - name: Dagger of Frenzy
-    pick_rate: 0.52
+    pick_rate: 0.51
     win_rate: 0.46
     alternates:
     - name: Tyrfing
@@ -29,15 +29,15 @@ builds:
       pick_rate: 0.08
       win_rate: 0.46
   - name: Dominance
-    pick_rate: 0.3
+    pick_rate: 0.29
     win_rate: 0.36
     alternates:
     - name: The Executioner
-      pick_rate: 0.19
+      pick_rate: 0.18
       win_rate: 0.49
     - name: Dagger of Frenzy
       pick_rate: 0.08
-      win_rate: 0.5
+      win_rate: 0.52
   - name: The Executioner
     pick_rate: 0.17
     win_rate: 0.46
@@ -45,15 +45,15 @@ builds:
     - name: Deathbringer
       pick_rate: 0.12
       win_rate: 0.41
-    - name: Silverbranch Bow
+    - name: Dominance
       pick_rate: 0.1
-      win_rate: 0.43
+      win_rate: 0.65
   - name: Deathbringer
     pick_rate: 0.12
     win_rate: 0.56
     alternates:
     - name: Silverbranch Bow
-      pick_rate: 0.1
+      pick_rate: 0.09
       win_rate: 0.49
     - name: Qin's Blade
       pick_rate: 0.08
@@ -70,7 +70,7 @@ builds:
       win_rate: 0.67
   community_starters:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.42
+    pick_rate: 0.41
     win_rate: 0.51
   - name: Gilded Arrow
     pick_rate: 0.27
@@ -90,7 +90,7 @@ builds:
     win_rate: 0.54
   starter_sightings:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.42
+    pick_rate: 0.41
     win_rate: 0.51
   - name: Gilded Arrow
     pick_rate: 0.27
@@ -99,14 +99,14 @@ builds:
     pick_rate: 0.15
     win_rate: 0.52
   - name: Leather Cowl
-    pick_rate: 0.06
-    win_rate: 0.52
+    pick_rate: 0.07
+    win_rate: 0.54
   - name: Death's Embrace
     pick_rate: 0.05
     win_rate: 0.41
   - name: Death's Toll
     pick_rate: 0.02
-    win_rate: 0.62
+    win_rate: 0.67
   - name: Sundering Axe
     pick_rate: 0.02
     win_rate: 0.5
@@ -134,7 +134,7 @@ builds:
     win_rate: 0.54
   - name: Blink Rune
     pick_rate: 0.01
-    win_rate: 0.75
+    win_rate: 0.8
   - name: Phantom Shell
     pick_rate: 0.005
     win_rate: 0.5
@@ -142,26 +142,26 @@ builds:
     pick_rate: 0.003
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/anhur/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.47540983606557374
-  god_matches_won: 174
-  god_matches_played: 366
+  last_verified: '2026-12-19'
+  god_win_rate: 0.47696476964769646
+  god_matches_won: 176
+  god_matches_played: 369
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.69
-    win_rate: 0.463
-    matches: 253
+    pick_rate: 0.68
+    win_rate: 0.4624
+    matches: 251
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.64
     win_rate: 0.49
-    matches: 234
+    matches: 236
     basis: community
 - source: suggested
   archetype: core
@@ -217,7 +217,7 @@ builds:
       total: 0.47
       efficiency: 0.49
       win: 0.49
-      pick: 0.22
+      pick: 0.19
       fit: 0.44
     Demon Blade:
       total: 0.46
@@ -239,15 +239,15 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.69
-    win_rate: 0.463
-    matches: 253
+    pick_rate: 0.68
+    win_rate: 0.4624
+    matches: 251
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.64
     win_rate: 0.49
-    matches: 234
+    matches: 236
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -529,7 +529,7 @@ builds:
       total: 0.49
       efficiency: 0.49
       win: 0.49
-      pick: 0.22
+      pick: 0.19
       fit: 0.6
     Deathbringer:
       total: 0.47
@@ -591,7 +591,7 @@ builds:
       total: 0.46
       efficiency: 0.42
       win: 0.46
-      pick: 0.71
+      pick: 0.7
       fit: 0.45
     Qin's Blade:
       total: 0.49
@@ -603,7 +603,7 @@ builds:
       total: 0.48
       efficiency: 0.49
       win: 0.49
-      pick: 0.22
+      pick: 0.19
       fit: 0.5
     Deathbringer:
       total: 0.47
@@ -747,7 +747,7 @@ builds:
       total: 0.44
       efficiency: 0.48
       win: 0.36
-      pick: 0.47
+      pick: 0.45
       fit: 0.6
     Tekko-Kagi:
       total: 0.46

@@ -151,14 +151,14 @@ builds:
     pick_rate: 0.01
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/kuzenbo/
-  last_verified: '2026-12-18'
+  last_verified: '2026-12-19'
   god_win_rate: 0.4796511627906977
   god_matches_won: 165
   god_matches_played: 344
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch

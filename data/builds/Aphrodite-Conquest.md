@@ -9,7 +9,7 @@ builds:
   aspect_win_rate: 0.46
   slot_order:
   - name: Book of Thoth
-    pick_rate: 0.16
+    pick_rate: 0.17
     win_rate: 0.54
     alternates:
     - name: Chronos' Pendant
@@ -20,17 +20,17 @@ builds:
       win_rate: 0.5
   - name: Spear of Desolation
     pick_rate: 0.18
-    win_rate: 0.5
+    win_rate: 0.51
     alternates:
     - name: The Cosmic Horror
       pick_rate: 0.1
-      win_rate: 0.48
+      win_rate: 0.47
     - name: Chronos' Pendant
       pick_rate: 0.06
       win_rate: 0.53
   - name: Chronos' Pendant
     pick_rate: 0.09
-    win_rate: 0.48
+    win_rate: 0.5
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.09
@@ -43,8 +43,8 @@ builds:
     win_rate: 0.57
     alternates:
     - name: Omen Drum
-      pick_rate: 0.07
-      win_rate: 0.45
+      pick_rate: 0.08
+      win_rate: 0.43
     - name: Totem of Death
       pick_rate: 0.06
       win_rate: 0.44
@@ -54,7 +54,7 @@ builds:
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.07
-      win_rate: 0.6
+      win_rate: 0.57
     - name: Omen Drum
       pick_rate: 0.04
       win_rate: 0.62
@@ -69,14 +69,14 @@ builds:
       pick_rate: 0.04
       win_rate: 0.55
   community_starters:
-  - name: Sands Of Time
-    pick_rate: 0.23
-    win_rate: 0.44
   - name: Archmage's Gem
     pick_rate: 0.22
     win_rate: 0.63
+  - name: Sands Of Time
+    pick_rate: 0.22
+    win_rate: 0.44
   - name: Conduit Gem
-    pick_rate: 0.18
+    pick_rate: 0.17
     win_rate: 0.25
   community_relics:
   - name: Aegis of Acceleration
@@ -89,14 +89,14 @@ builds:
     pick_rate: 0.24
     win_rate: 0.53
   starter_sightings:
-  - name: Sands Of Time
-    pick_rate: 0.23
-    win_rate: 0.44
   - name: Archmage's Gem
     pick_rate: 0.22
     win_rate: 0.63
+  - name: Sands Of Time
+    pick_rate: 0.22
+    win_rate: 0.44
   - name: Conduit Gem
-    pick_rate: 0.18
+    pick_rate: 0.17
     win_rate: 0.25
   - name: Pendulum of the Ages
     pick_rate: 0.17
@@ -154,26 +154,26 @@ builds:
     pick_rate: 0.003
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/aphrodite/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.49169435215946844
-  god_matches_won: 148
-  god_matches_played: 301
+  last_verified: '2026-12-19'
+  god_win_rate: 0.49174917491749176
+  god_matches_won: 149
+  god_matches_played: 303
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.4
-    win_rate: 0.459
-    matches: 120
+    pick_rate: 0.39
+    win_rate: 0.4644
+    matches: 118
     basis: community
   relic:
     name: Aegis of Acceleration
     pick_rate: 0.4
     win_rate: 0.49
-    matches: 120
+    matches: 121
     basis: community
 - source: suggested
   archetype: core
@@ -204,7 +204,7 @@ builds:
     this god: Amanita Charm, Soul Gem, Gluttonous Grimoire, Kinetic Cuirass, Genji''s
     Guard, Freya''s Tears, Shield of the Phoenix, Breastplate of Valor, Lotus Sickle,
     Draconic Scale, Helm of Radiance, Blood-Bound Book, Oni Hunter''s Garb, Helm of
-    Darkness, Erosion, Spear of the Magus, Shifter''s Shield, Chronos'' Pendant, Screeching
+    Darkness, Chronos'' Pendant, Erosion, Spear of the Magus, Shifter''s Shield, Screeching
     Gargoyle, Jade Scepter, Dreamer''s Idol, Stone of Binding, Ethereal Staff, Gladiator''s
     Shield, Void Stone, Prophetic Cloak, Void Shield, Obsidian Shard.'
   slot_scores:
@@ -212,7 +212,7 @@ builds:
       total: 0.45
       efficiency: 0.48
       win: 0.54
-      pick: 0.16
+      pick: 0.17
       fit: 0.19
     Genji's Guard:
       total: 0.52
@@ -229,7 +229,7 @@ builds:
     Spear of Desolation:
       total: 0.52
       efficiency: 0.6
-      win: 0.5
+      win: 0.51
       pick: 0.25
       fit: 0.46
     Rod of Tahuti:
@@ -251,15 +251,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.4
-    win_rate: 0.459
-    matches: 120
+    pick_rate: 0.39
+    win_rate: 0.4644
+    matches: 118
     basis: community
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.4
     win_rate: 0.49
-    matches: 120
+    matches: 121
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -298,7 +298,7 @@ builds:
       total: 0.45
       efficiency: 0.48
       win: 0.54
-      pick: 0.16
+      pick: 0.17
       fit: 0.24
     Genji's Guard:
       total: 0.51
@@ -313,9 +313,9 @@ builds:
       pick: 0.0
       fit: 0.43
     Spear of Desolation:
-      total: 0.5
+      total: 0.51
       efficiency: 0.6
-      win: 0.5
+      win: 0.51
       pick: 0.25
       fit: 0.38
     Rod of Tahuti:
@@ -364,8 +364,8 @@ builds:
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Soul Gem, Gluttonous Grimoire, Amanita Charm, Genji''s Guard, Kinetic Cuirass,
     Freya''s Tears, Breastplate of Valor, Shield of the Phoenix, Lotus Sickle, Spear
-    of the Magus, Oni Hunter''s Garb, Helm of Radiance, Draconic Scale, Dreamer''s
-    Idol, Screeching Gargoyle, Death Metal, Chronos'' Pendant, Erosion, Helm of Darkness,
+    of the Magus, Chronos'' Pendant, Oni Hunter''s Garb, Helm of Radiance, Draconic
+    Scale, Dreamer''s Idol, Screeching Gargoyle, Death Metal, Erosion, Helm of Darkness,
     Doom Orb, Shifter''s Shield, The World Stone, Stone of Binding, Gladiator''s Shield,
     Ethereal Staff, Triton''s Conch, Prophetic Cloak, Obsidian Shard.'
   slot_scores:
@@ -373,7 +373,7 @@ builds:
       total: 0.44
       efficiency: 0.48
       win: 0.54
-      pick: 0.16
+      pick: 0.17
       fit: 0.13
     Genji's Guard:
       total: 0.51
@@ -390,7 +390,7 @@ builds:
     Spear of Desolation:
       total: 0.52
       efficiency: 0.6
-      win: 0.5
+      win: 0.51
       pick: 0.25
       fit: 0.46
     Rod of Tahuti:
@@ -459,7 +459,7 @@ builds:
     Spear of Desolation:
       total: 0.52
       efficiency: 0.6
-      win: 0.5
+      win: 0.51
       pick: 0.25
       fit: 0.46
     Rod of Tahuti:
@@ -516,13 +516,13 @@ builds:
     Void Stone, Void Shield, Breastplate of Valor, Dreamer''s Idol, Shield of the
     Phoenix, Lotus Sickle, Blood-Bound Book, Doom Orb, Helm of Radiance, Oni Hunter''s
     Garb, Draconic Scale, The World Stone, Helm of Darkness, Erosion, Shifter''s Shield,
-    Ethereal Staff, The Cosmic Horror, Gladiator''s Shield, Obsidian Shard.'
+    Ethereal Staff, Gladiator''s Shield, The Cosmic Horror, Obsidian Shard.'
   slot_scores:
     Book of Thoth:
       total: 0.44
       efficiency: 0.48
       win: 0.54
-      pick: 0.16
+      pick: 0.17
       fit: 0.15
     Genji's Guard:
       total: 0.51
@@ -537,9 +537,9 @@ builds:
       pick: 0.0
       fit: 0.48
     Spear of Desolation:
-      total: 0.53
+      total: 0.54
       efficiency: 0.6
-      win: 0.5
+      win: 0.51
       pick: 0.25
       fit: 0.55
     Rod of Tahuti:
@@ -686,9 +686,9 @@ builds:
       pick: 0.0
       fit: 0.54
     Spear of Desolation:
-      total: 0.52
+      total: 0.53
       efficiency: 0.6
-      win: 0.5
+      win: 0.51
       pick: 0.25
       fit: 0.48
     Rod of Tahuti:
@@ -747,7 +747,7 @@ builds:
       total: 0.44
       efficiency: 0.48
       win: 0.54
-      pick: 0.16
+      pick: 0.17
       fit: 0.13
     Berserker's Shield:
       total: 0.52
@@ -824,7 +824,7 @@ builds:
       total: 0.44
       efficiency: 0.48
       win: 0.54
-      pick: 0.16
+      pick: 0.17
       fit: 0.17
     Jotunn's Revenge:
       total: 0.52
@@ -841,7 +841,7 @@ builds:
     Spear of Desolation:
       total: 0.51
       efficiency: 0.6
-      win: 0.5
+      win: 0.51
       pick: 0.25
       fit: 0.41
     Rod of Tahuti:
@@ -917,7 +917,7 @@ builds:
     Spear of Desolation:
       total: 0.52
       efficiency: 0.6
-      win: 0.5
+      win: 0.51
       pick: 0.25
       fit: 0.46
     Rod of Tahuti:

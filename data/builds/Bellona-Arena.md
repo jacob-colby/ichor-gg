@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.51
-    win_rate: 0.5653
-    matches: 107
+    pick_rate: 0.52
+    win_rate: 0.5662
+    matches: 111
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Agility Relic
     pick_rate: 0.49
     win_rate: 0.54
-    matches: 102
+    matches: 105
     basis: community
     borrowed_from: Conquest
 - source: suggested

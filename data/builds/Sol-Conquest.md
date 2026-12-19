@@ -26,7 +26,7 @@ builds:
       pick_rate: 0.09
       win_rate: 0.43
     - name: Ancient Signet
-      pick_rate: 0.09
+      pick_rate: 0.08
       win_rate: 0.39
   - name: Rod of Tahuti
     pick_rate: 0.17
@@ -34,7 +34,7 @@ builds:
     alternates:
     - name: Soul Gem
       pick_rate: 0.15
-      win_rate: 0.48
+      win_rate: 0.47
     - name: Divine Ruin
       pick_rate: 0.07
       win_rate: 0.46
@@ -54,7 +54,7 @@ builds:
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.11
-      win_rate: 0.5
+      win_rate: 0.49
     - name: Spear of the Magus
       pick_rate: 0.05
       win_rate: 0.5
@@ -74,9 +74,9 @@ builds:
     win_rate: 0.56
   - name: Conduit Gem
     pick_rate: 0.15
-    win_rate: 0.31
+    win_rate: 0.3
   - name: Pendulum of the Ages
-    pick_rate: 0.14
+    pick_rate: 0.15
     win_rate: 0.51
   community_relics:
   - name: Aegis of Acceleration
@@ -87,20 +87,20 @@ builds:
     win_rate: 0.48
   - name: Agility Relic
     pick_rate: 0.04
-    win_rate: 0.43
+    win_rate: 0.47
   starter_sightings:
   - name: Archmage's Gem
     pick_rate: 0.24
     win_rate: 0.56
   - name: Conduit Gem
     pick_rate: 0.15
-    win_rate: 0.31
+    win_rate: 0.3
   - name: Pendulum of the Ages
-    pick_rate: 0.14
+    pick_rate: 0.15
     win_rate: 0.51
   - name: Sharpshooter's Arrow
     pick_rate: 0.12
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Sands Of Time
     pick_rate: 0.11
     win_rate: 0.43
@@ -143,31 +143,31 @@ builds:
     win_rate: 0.48
   - name: Agility Relic
     pick_rate: 0.04
-    win_rate: 0.43
+    win_rate: 0.47
   - name: Phantom Shell
     pick_rate: 0.04
     win_rate: 0.33
   source_url: https://smitebrain.com/gods/sol/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.4637305699481865
-  god_matches_won: 179
-  god_matches_played: 386
+  last_verified: '2026-12-19'
+  god_win_rate: 0.4629156010230179
+  god_matches_won: 181
+  god_matches_played: 391
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.39
-    win_rate: 0.4638
-    matches: 151
+    win_rate: 0.46
+    matches: 152
     basis: community
   relic:
     name: Aegis of Acceleration
     pick_rate: 0.5
     win_rate: 0.46
-    matches: 193
+    matches: 196
     basis: community
 - source: suggested
   archetype: core
@@ -247,14 +247,14 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.39
-    win_rate: 0.4638
-    matches: 151
+    win_rate: 0.46
+    matches: 152
     basis: community
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.5
     win_rate: 0.46
-    matches: 193
+    matches: 196
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -470,9 +470,9 @@ builds:
       pick: 0.0
       fit: 0.68
     Soul Gem:
-      total: 0.56
+      total: 0.55
       efficiency: 0.58
-      win: 0.48
+      win: 0.47
       pick: 0.23
       fit: 0.83
   community_ordered:
@@ -697,9 +697,9 @@ builds:
       pick: 0.13
       fit: 0.36
     Soul Gem:
-      total: 0.55
+      total: 0.54
       efficiency: 0.58
-      win: 0.48
+      win: 0.47
       pick: 0.23
       fit: 0.78
   community_ordered:
@@ -776,9 +776,9 @@ builds:
       pick: 0.13
       fit: 0.49
     Soul Gem:
-      total: 0.54
+      total: 0.53
       efficiency: 0.58
-      win: 0.48
+      win: 0.47
       pick: 0.23
       fit: 0.69
   community_ordered:
@@ -931,7 +931,7 @@ builds:
     Soul Gem:
       total: 0.55
       efficiency: 0.58
-      win: 0.48
+      win: 0.47
       pick: 0.23
       fit: 0.8
   community_ordered:

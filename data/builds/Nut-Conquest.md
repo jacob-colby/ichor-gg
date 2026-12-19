@@ -19,7 +19,7 @@ builds:
       pick_rate: 0.16
       win_rate: 0.51
   - name: Bragi's Harp
-    pick_rate: 0.39
+    pick_rate: 0.4
     win_rate: 0.57
     alternates:
     - name: Tyrfing
@@ -30,7 +30,7 @@ builds:
       win_rate: 0.5
   - name: Barbed Carver
     pick_rate: 0.19
-    win_rate: 0.61
+    win_rate: 0.62
     alternates:
     - name: The Executioner
       pick_rate: 0.15
@@ -40,11 +40,11 @@ builds:
       win_rate: 0.33
   - name: The Executioner
     pick_rate: 0.19
-    win_rate: 0.56
+    win_rate: 0.57
     alternates:
     - name: Qin's Blade
       pick_rate: 0.14
-      win_rate: 0.53
+      win_rate: 0.51
     - name: Rod of Tahuti
       pick_rate: 0.12
       win_rate: 0.42
@@ -66,24 +66,24 @@ builds:
       pick_rate: 0.04
       win_rate: 0.82
     - name: Manchu Bow
-      pick_rate: 0.04
+      pick_rate: 0.03
       win_rate: 0.44
   community_starters:
   - name: Death's Embrace
     pick_rate: 0.41
     win_rate: 0.61
   - name: Death's Toll
-    pick_rate: 0.18
-    win_rate: 0.4
+    pick_rate: 0.19
+    win_rate: 0.42
   - name: Archmage's Gem
-    pick_rate: 0.11
+    pick_rate: 0.1
     win_rate: 0.48
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.46
   - name: Aegis of Acceleration
-    pick_rate: 0.48
+    pick_rate: 0.47
     win_rate: 0.56
   - name: Agility Relic
     pick_rate: 0.008
@@ -93,10 +93,10 @@ builds:
     pick_rate: 0.41
     win_rate: 0.61
   - name: Death's Toll
-    pick_rate: 0.18
-    win_rate: 0.4
+    pick_rate: 0.19
+    win_rate: 0.42
   - name: Archmage's Gem
-    pick_rate: 0.11
+    pick_rate: 0.1
     win_rate: 0.48
   - name: Conduit Gem
     pick_rate: 0.09
@@ -127,10 +127,10 @@ builds:
     win_rate: 0.5
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.46
   - name: Aegis of Acceleration
-    pick_rate: 0.48
+    pick_rate: 0.47
     win_rate: 0.56
   - name: Agility Relic
     pick_rate: 0.008
@@ -139,26 +139,26 @@ builds:
     pick_rate: 0.004
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/nut/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5078125
-  god_matches_won: 130
-  god_matches_played: 256
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5077519379844961
+  god_matches_won: 131
+  god_matches_played: 258
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.59
-    win_rate: 0.5459
-    matches: 151
+    pick_rate: 0.6
+    win_rate: 0.5498
+    matches: 155
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.46
-    matches: 131
+    matches: 134
     basis: community
 - source: suggested
   archetype: core
@@ -207,10 +207,10 @@ builds:
       pick: 0.47
       fit: 0.61
     Bragi's Harp:
-      total: 0.55
+      total: 0.56
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.71
     Spear of Desolation:
       total: 0.52
@@ -238,15 +238,15 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.59
-    win_rate: 0.5459
-    matches: 151
+    pick_rate: 0.6
+    win_rate: 0.5498
+    matches: 155
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.46
-    matches: 131
+    matches: 134
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -304,7 +304,7 @@ builds:
       total: 0.56
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.71
     Rod of Tahuti:
       total: 0.55
@@ -374,7 +374,7 @@ builds:
       total: 0.54
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.62
     Spear of Desolation:
       total: 0.53
@@ -458,7 +458,7 @@ builds:
       total: 0.52
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.5
     Amanita Charm:
       total: 0.56
@@ -527,7 +527,7 @@ builds:
       total: 0.54
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.61
     Spear of Desolation:
       total: 0.53
@@ -604,7 +604,7 @@ builds:
       total: 0.54
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.63
     Nimble Ring:
       total: 0.5
@@ -681,7 +681,7 @@ builds:
       total: 0.53
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.52
     Spear of Desolation:
       total: 0.54
@@ -759,7 +759,7 @@ builds:
       total: 0.55
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.7
     Spear of Desolation:
       total: 0.52
@@ -837,7 +837,7 @@ builds:
       total: 0.56
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.75
     Spear of Desolation:
       total: 0.52
@@ -911,10 +911,10 @@ builds:
       pick: 0.47
       fit: 0.61
     Bragi's Harp:
-      total: 0.55
+      total: 0.56
       efficiency: 0.47
       win: 0.57
-      pick: 0.53
+      pick: 0.55
       fit: 0.71
     Tekko-Kagi:
       total: 0.49

@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.92
-    win_rate: 0.4795
-    matches: 440
+    win_rate: 0.4835
+    matches: 448
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.37
     win_rate: 0.38
-    matches: 177
+    matches: 180
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -479,7 +479,7 @@ builds:
   swaps:
   - added: Hide of the Nemean Lion
     removed: Kinetic Cuirass
-    reason: Conquest community 67% win over 43 matches (vs 49% on this god), taking
+    reason: Conquest community 68% win over 49 matches (vs 49% on this god), taking
       the model's weakest slot from Kinetic Cuirass
   borrowed_from: Conquest
   starter: *id001

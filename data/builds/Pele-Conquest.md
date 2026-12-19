@@ -17,24 +17,24 @@ builds:
       win_rate: 0.55
     - name: Devourer's Gauntlet
       pick_rate: 0.18
-      win_rate: 0.56
+      win_rate: 0.55
   - name: Barbed Carver
     pick_rate: 0.27
     win_rate: 0.59
     alternates:
     - name: Jotunn's Revenge
-      pick_rate: 0.22
+      pick_rate: 0.21
       win_rate: 0.6
     - name: The Reaper
       pick_rate: 0.12
-      win_rate: 0.71
+      win_rate: 0.69
   - name: The Reaper
     pick_rate: 0.19
     win_rate: 0.56
     alternates:
     - name: The Crusher
-      pick_rate: 0.15
-      win_rate: 0.49
+      pick_rate: 0.16
+      win_rate: 0.47
     - name: Barbed Carver
       pick_rate: 0.08
       win_rate: 0.5
@@ -74,7 +74,7 @@ builds:
     win_rate: 0.57
   - name: Leather Cowl
     pick_rate: 0.19
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Bluestone Brooch
     pick_rate: 0.13
     win_rate: 0.6
@@ -84,17 +84,17 @@ builds:
     win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.27
-    win_rate: 0.69
+    win_rate: 0.68
   - name: Blink Rune
     pick_rate: 0.11
-    win_rate: 0.49
+    win_rate: 0.47
   starter_sightings:
   - name: Hunter's Cowl
     pick_rate: 0.4
     win_rate: 0.57
   - name: Leather Cowl
     pick_rate: 0.19
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Bluestone Brooch
     pick_rate: 0.13
     win_rate: 0.6
@@ -137,10 +137,10 @@ builds:
     win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.27
-    win_rate: 0.69
+    win_rate: 0.68
   - name: Blink Rune
     pick_rate: 0.11
-    win_rate: 0.49
+    win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.07
     win_rate: 0.46
@@ -148,26 +148,26 @@ builds:
     pick_rate: 0.03
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/pele/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5598802395209581
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5565476190476191
   god_matches_won: 187
-  god_matches_played: 334
+  god_matches_played: 336
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.59
-    win_rate: 0.5571
-    matches: 197
+    win_rate: 0.5539
+    matches: 198
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.52
     win_rate: 0.53
-    matches: 174
+    matches: 175
     basis: community
 - source: suggested
   archetype: core
@@ -214,7 +214,7 @@ builds:
       pick: 0.0
       fit: 0.44
     Hydra's Lament:
-      total: 0.56
+      total: 0.55
       efficiency: 0.55
       win: 0.55
       pick: 0.0
@@ -232,7 +232,7 @@ builds:
       pick: 0.52
       fit: 0.98
     Pendulum Blade:
-      total: 0.55
+      total: 0.54
       efficiency: 0.43
       win: 0.55
       pick: 0.0
@@ -245,14 +245,14 @@ builds:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.59
-    win_rate: 0.5571
-    matches: 197
+    win_rate: 0.5539
+    matches: 198
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
     win_rate: 0.53
-    matches: 174
+    matches: 175
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -299,7 +299,7 @@ builds:
       pick: 0.0
       fit: 0.39
     Hydra's Lament:
-      total: 0.54
+      total: 0.53
       efficiency: 0.55
       win: 0.55
       pick: 0.0
@@ -311,7 +311,7 @@ builds:
       pick: 0.3
       fit: 0.47
     Arondight:
-      total: 0.5
+      total: 0.49
       efficiency: 0.53
       win: 0.55
       pick: 0.0
@@ -367,7 +367,7 @@ builds:
       pick: 0.34
       fit: 0.78
     Transcendence:
-      total: 0.46
+      total: 0.45
       efficiency: 0.5
       win: 0.55
       pick: 0.0
@@ -436,7 +436,7 @@ builds:
     Golden Blade, Spirit Robe.'
   slot_scores:
     Genji's Guard:
-      total: 0.54
+      total: 0.53
       efficiency: 0.71
       win: 0.55
       pick: 0.0
@@ -485,8 +485,8 @@ builds:
   - Heartseeker
   - Titan's Bane
   flex_slots:
-  - Titan's Bane
   - Pendulum Blade
+  - The Crusher
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -520,16 +520,16 @@ builds:
       pick: 0.3
       fit: 0.85
     Pendulum Blade:
-      total: 0.55
+      total: 0.54
       efficiency: 0.43
       win: 0.55
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.55
+      total: 0.54
       efficiency: 0.51
-      win: 0.49
-      pick: 0.23
+      win: 0.47
+      pick: 0.25
       fit: 0.95
     Heartseeker:
       total: 0.57
@@ -590,7 +590,7 @@ builds:
       pick: 0.34
       fit: 0.42
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
       win: 0.55
       pick: 0.0
@@ -629,13 +629,13 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Hydra's Lament
-  - Damaru
   - Arondight
+  - The Reaper
   - Heartseeker
   - Pendulum Blade
   flex_slots:
   - Heartseeker
-  - Damaru
+  - The Reaper
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -669,18 +669,18 @@ builds:
       win: 0.55
       pick: 0.0
       fit: 0.75
-    Damaru:
-      total: 0.5
-      efficiency: 0.51
-      win: 0.55
-      pick: 0.0
-      fit: 0.5
     Arondight:
       total: 0.53
       efficiency: 0.53
       win: 0.55
       pick: 0.0
       fit: 0.65
+    The Reaper:
+      total: 0.5
+      efficiency: 0.52
+      win: 0.56
+      pick: 0.3
+      fit: 0.35
     Heartseeker:
       total: 0.51
       efficiency: 0.45
@@ -695,6 +695,7 @@ builds:
       fit: 0.85
   community_ordered:
   - Jotunn's Revenge
+  - The Reaper
   - Heartseeker
   starter: *id001
   relic: *id002
@@ -737,22 +738,22 @@ builds:
       pick: 0.34
       fit: 1.0
     Hydra's Lament:
-      total: 0.56
+      total: 0.55
       efficiency: 0.55
       win: 0.55
       pick: 0.0
       fit: 0.77
     Pendulum Blade:
-      total: 0.55
+      total: 0.54
       efficiency: 0.43
       win: 0.55
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.54
+      total: 0.53
       efficiency: 0.51
-      win: 0.49
-      pick: 0.23
+      win: 0.47
+      pick: 0.25
       fit: 0.88
     Heartseeker:
       total: 0.57

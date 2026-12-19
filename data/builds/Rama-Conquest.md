@@ -5,12 +5,12 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Precision
-  aspect_pick_rate: 0.01
-  aspect_win_rate: 0.0
+  aspect_pick_rate: 0.02
+  aspect_win_rate: 0.17
   slot_order:
   - name: Devourer's Gauntlet
-    pick_rate: 0.85
-    win_rate: 0.54
+    pick_rate: 0.84
+    win_rate: 0.55
     alternates:
     - name: Tyrfing
       pick_rate: 0.11
@@ -29,14 +29,14 @@ builds:
       pick_rate: 0.09
       win_rate: 0.69
   - name: Dominance
-    pick_rate: 0.35
+    pick_rate: 0.34
     win_rate: 0.67
     alternates:
     - name: The Executioner
       pick_rate: 0.2
-      win_rate: 0.44
+      win_rate: 0.45
     - name: Qin's Blade
-      pick_rate: 0.09
+      pick_rate: 0.08
       win_rate: 0.34
   - name: Silverbranch Bow
     pick_rate: 0.25
@@ -53,8 +53,8 @@ builds:
     win_rate: 0.7
     alternates:
     - name: Silverbranch Bow
-      pick_rate: 0.12
-      win_rate: 0.48
+      pick_rate: 0.13
+      win_rate: 0.49
     - name: Deathbringer
       pick_rate: 0.09
       win_rate: 0.61
@@ -70,37 +70,37 @@ builds:
       win_rate: 0.62
   community_starters:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.52
+    pick_rate: 0.51
     win_rate: 0.62
   - name: Gilded Arrow
     pick_rate: 0.25
     win_rate: 0.35
   - name: Hunter's Cowl
     pick_rate: 0.13
-    win_rate: 0.6
+    win_rate: 0.61
   community_relics:
   - name: Purification Beads
     pick_rate: 0.65
     win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.3
+    pick_rate: 0.31
     win_rate: 0.55
   - name: Agility Relic
-    pick_rate: 0.04
-    win_rate: 0.73
+    pick_rate: 0.05
+    win_rate: 0.75
   starter_sightings:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.52
+    pick_rate: 0.51
     win_rate: 0.62
   - name: Gilded Arrow
     pick_rate: 0.25
     win_rate: 0.35
   - name: Hunter's Cowl
     pick_rate: 0.13
-    win_rate: 0.6
+    win_rate: 0.61
   - name: Leather Cowl
     pick_rate: 0.07
-    win_rate: 0.59
+    win_rate: 0.61
   - name: Death's Embrace
     pick_rate: 0.02
     win_rate: 0.57
@@ -112,32 +112,32 @@ builds:
     pick_rate: 0.65
     win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.3
+    pick_rate: 0.31
     win_rate: 0.55
   - name: Agility Relic
-    pick_rate: 0.04
-    win_rate: 0.73
+    pick_rate: 0.05
+    win_rate: 0.75
   source_url: https://smitebrain.com/gods/rama/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5384615384615384
-  god_matches_won: 182
-  god_matches_played: 338
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5409356725146199
+  god_matches_won: 185
+  god_matches_played: 342
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.77
-    win_rate: 0.5323
+    pick_rate: 0.76
+    win_rate: 0.5312
     matches: 260
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.65
     win_rate: 0.52
-    matches: 220
+    matches: 222
     basis: community
 - source: suggested
   archetype: core
@@ -181,7 +181,7 @@ builds:
       total: 0.58
       efficiency: 0.48
       win: 0.67
-      pick: 0.55
+      pick: 0.53
       fit: 0.54
     The Reaper:
       total: 0.53
@@ -214,15 +214,15 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.77
-    win_rate: 0.5323
+    pick_rate: 0.76
+    win_rate: 0.5312
     matches: 260
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.65
     win_rate: 0.52
-    matches: 220
+    matches: 222
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -277,7 +277,7 @@ builds:
       total: 0.57
       efficiency: 0.48
       win: 0.67
-      pick: 0.55
+      pick: 0.53
       fit: 0.5
     Silverbranch Bow:
       total: 0.53
@@ -345,7 +345,7 @@ builds:
       total: 0.57
       efficiency: 0.48
       win: 0.67
-      pick: 0.55
+      pick: 0.53
       fit: 0.5
     Silverbranch Bow:
       total: 0.55
@@ -417,10 +417,10 @@ builds:
       pick: 0.0
       fit: 0.13
     Dominance:
-      total: 0.56
+      total: 0.55
       efficiency: 0.48
       win: 0.67
-      pick: 0.55
+      pick: 0.53
       fit: 0.4
     The Reaper:
       total: 0.52
@@ -495,7 +495,7 @@ builds:
       total: 0.55
       efficiency: 0.48
       win: 0.67
-      pick: 0.55
+      pick: 0.53
       fit: 0.39
     The Reaper:
       total: 0.55
@@ -562,7 +562,7 @@ builds:
       total: 0.56
       efficiency: 0.48
       win: 0.67
-      pick: 0.55
+      pick: 0.53
       fit: 0.46
     The Reaper:
       total: 0.55
@@ -642,7 +642,7 @@ builds:
       total: 0.57
       efficiency: 0.48
       win: 0.67
-      pick: 0.55
+      pick: 0.53
       fit: 0.48
     The Reaper:
       total: 0.51
@@ -723,7 +723,7 @@ builds:
       total: 0.55
       efficiency: 0.48
       win: 0.67
-      pick: 0.55
+      pick: 0.53
       fit: 0.37
     Silverbranch Bow:
       total: 0.53
@@ -864,7 +864,7 @@ builds:
       total: 0.58
       efficiency: 0.48
       win: 0.67
-      pick: 0.55
+      pick: 0.53
       fit: 0.54
     Tekko-Kagi:
       total: 0.53
@@ -891,7 +891,7 @@ builds:
   swaps:
   - added: Dominance
     removed: Lernaean Bow
-    reason: community 67% win over 118 matches (vs 54% on this god), taking the model's
+    reason: community 67% win over 116 matches (vs 54% on this god), taking the model's
       weakest slot from Lernaean Bow
   starter: *id001
   relic: *id002

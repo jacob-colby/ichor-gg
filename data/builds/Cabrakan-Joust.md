@@ -72,14 +72,14 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.56
     win_rate: 0.5375
-    matches: 121
+    matches: 122
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.28
     win_rate: 0.61
-    matches: 60
+    matches: 61
     basis: community
     borrowed_from: Conquest
 - source: suggested

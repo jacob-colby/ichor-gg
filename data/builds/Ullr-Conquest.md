@@ -23,24 +23,24 @@ builds:
     win_rate: 0.53
     alternates:
     - name: Jotunn's Revenge
-      pick_rate: 0.22
-      win_rate: 0.47
+      pick_rate: 0.23
+      win_rate: 0.48
     - name: Transcendence
       pick_rate: 0.04
       win_rate: 0.33
   - name: Jotunn's Revenge
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.51
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.21
-      win_rate: 0.49
+      win_rate: 0.51
     - name: Talisman of Purification
       pick_rate: 0.06
       win_rate: 0.48
   - name: Heartseeker
     pick_rate: 0.55
-    win_rate: 0.56
+    win_rate: 0.57
     alternates:
     - name: The Crusher
       pick_rate: 0.12
@@ -50,24 +50,24 @@ builds:
       win_rate: 0.39
   - name: Titan's Bane
     pick_rate: 0.23
-    win_rate: 0.54
+    win_rate: 0.55
     alternates:
     - name: Heartseeker
-      pick_rate: 0.13
-      win_rate: 0.56
+      pick_rate: 0.14
+      win_rate: 0.55
     - name: The Crusher
       pick_rate: 0.09
-      win_rate: 0.58
+      win_rate: 0.59
   - name: Blinking Abyss
     pick_rate: 0.08
-    win_rate: 0.61
+    win_rate: 0.62
     alternates:
     - name: Titan's Bane
       pick_rate: 0.1
-      win_rate: 0.66
+      win_rate: 0.65
     - name: Lucerne Hammer
       pick_rate: 0.05
-      win_rate: 0.35
+      win_rate: 0.38
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.62
@@ -77,17 +77,17 @@ builds:
     win_rate: 0.46
   - name: Bluestone Brooch
     pick_rate: 0.06
-    win_rate: 0.5
+    win_rate: 0.52
   community_relics:
   - name: Purification Beads
     pick_rate: 0.63
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.35
     win_rate: 0.55
   - name: Blink Rune
     pick_rate: 0.02
-    win_rate: 0.38
+    win_rate: 0.33
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.62
@@ -97,16 +97,16 @@ builds:
     win_rate: 0.46
   - name: Bluestone Brooch
     pick_rate: 0.06
-    win_rate: 0.5
+    win_rate: 0.52
   - name: Bluestone Pendant
     pick_rate: 0.05
-    win_rate: 0.3
+    win_rate: 0.29
+  - name: Archmage's Gem
+    pick_rate: 0.007
+    win_rate: 1.0
   - name: Pendulum of the Ages
     pick_rate: 0.007
     win_rate: 0.33
-  - name: Archmage's Gem
-    pick_rate: 0.005
-    win_rate: 1.0
   - name: Sharpshooter's Arrow
     pick_rate: 0.005
     win_rate: 0.5
@@ -122,34 +122,34 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.63
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.35
     win_rate: 0.55
   - name: Blink Rune
     pick_rate: 0.02
-    win_rate: 0.38
+    win_rate: 0.33
   source_url: https://smitebrain.com/gods/ullr/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5172413793103449
-  god_matches_won: 210
-  god_matches_played: 406
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5181598062953995
+  god_matches_won: 214
+  god_matches_played: 413
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.87
     win_rate: 0.5313
-    matches: 353
+    matches: 359
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.63
-    win_rate: 0.5
-    matches: 256
+    win_rate: 0.51
+    matches: 260
     basis: community
 - source: suggested
   archetype: core
@@ -199,7 +199,7 @@ builds:
       total: 0.56
       efficiency: 0.65
       win: 0.51
-      pick: 0.79
+      pick: 0.81
       fit: 0.42
     Tyrfing:
       total: 0.51
@@ -208,15 +208,15 @@ builds:
       pick: 0.0
       fit: 0.58
     Heartseeker:
-      total: 0.53
+      total: 0.54
       efficiency: 0.45
-      win: 0.56
+      win: 0.57
       pick: 0.92
       fit: 0.52
     Titan's Bane:
       total: 0.5
       efficiency: 0.48
-      win: 0.54
+      win: 0.55
       pick: 0.5
       fit: 0.42
   community_ordered:
@@ -230,13 +230,13 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.87
     win_rate: 0.5313
-    matches: 353
+    matches: 359
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
-    win_rate: 0.5
-    matches: 256
+    win_rate: 0.51
+    matches: 260
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -248,7 +248,7 @@ builds:
   - Heartseeker
   - Titan's Bane
   flex_slots:
-  - Titan's Bane
+  - Tyrfing
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -285,7 +285,7 @@ builds:
       total: 0.56
       efficiency: 0.65
       win: 0.51
-      pick: 0.79
+      pick: 0.81
       fit: 0.44
     Tyrfing:
       total: 0.49
@@ -296,13 +296,13 @@ builds:
     Heartseeker:
       total: 0.54
       efficiency: 0.45
-      win: 0.56
+      win: 0.57
       pick: 0.92
       fit: 0.55
     Titan's Bane:
-      total: 0.49
+      total: 0.5
       efficiency: 0.48
-      win: 0.54
+      win: 0.55
       pick: 0.5
       fit: 0.39
   community_ordered:
@@ -361,7 +361,7 @@ builds:
       total: 0.56
       efficiency: 0.65
       win: 0.51
-      pick: 0.79
+      pick: 0.81
       fit: 0.4
     Demon Blade:
       total: 0.47
@@ -370,9 +370,9 @@ builds:
       pick: 0.0
       fit: 0.66
     Heartseeker:
-      total: 0.53
+      total: 0.54
       efficiency: 0.45
-      win: 0.56
+      win: 0.57
       pick: 0.92
       fit: 0.5
     Deathbringer:
@@ -435,7 +435,7 @@ builds:
       total: 0.57
       efficiency: 0.65
       win: 0.51
-      pick: 0.79
+      pick: 0.81
       fit: 0.46
     The Reaper:
       total: 0.49
@@ -446,13 +446,13 @@ builds:
     Heartseeker:
       total: 0.54
       efficiency: 0.45
-      win: 0.56
+      win: 0.57
       pick: 0.92
       fit: 0.53
     Titan's Bane:
       total: 0.5
       efficiency: 0.48
-      win: 0.54
+      win: 0.55
       pick: 0.5
       fit: 0.43
   community_ordered:
@@ -468,12 +468,12 @@ builds:
   slot_order:
   - Berserker's Shield
   - Transcendence
-  - Hydra's Lament
   - Jotunn's Revenge
   - Shield of the Phoenix
+  - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Hydra's Lament
+  - Heartseeker
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -508,17 +508,11 @@ builds:
       win: 0.52
       pick: 0.88
       fit: 0.12
-    Hydra's Lament:
-      total: 0.52
-      efficiency: 0.55
-      win: 0.53
-      pick: 0.93
-      fit: 0.28
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.65
       win: 0.51
-      pick: 0.79
+      pick: 0.81
       fit: 0.28
     Shield of the Phoenix:
       total: 0.52
@@ -526,6 +520,12 @@ builds:
       win: 0.52
       pick: 0.0
       fit: 0.59
+    Heartseeker:
+      total: 0.52
+      efficiency: 0.45
+      win: 0.57
+      pick: 0.92
+      fit: 0.42
     Amanita Charm:
       total: 0.57
       efficiency: 0.68
@@ -534,8 +534,8 @@ builds:
       fit: 0.63
   community_ordered:
   - Transcendence
-  - Hydra's Lament
   - Jotunn's Revenge
+  - Heartseeker
   starter: *id001
   relic: *id002
 - source: suggested
@@ -586,7 +586,7 @@ builds:
       total: 0.58
       efficiency: 0.65
       win: 0.51
-      pick: 0.79
+      pick: 0.81
       fit: 0.53
     The Reaper:
       total: 0.51
@@ -595,15 +595,15 @@ builds:
       pick: 0.0
       fit: 0.52
     Heartseeker:
-      total: 0.55
+      total: 0.56
       efficiency: 0.45
-      win: 0.56
+      win: 0.57
       pick: 0.92
       fit: 0.65
     Titan's Bane:
       total: 0.52
       efficiency: 0.48
-      win: 0.54
+      win: 0.55
       pick: 0.5
       fit: 0.55
   community_ordered:
@@ -618,10 +618,10 @@ builds:
   archetype: attack-speed
   slot_order:
   - Transcendence
-  - Hydra's Lament
   - Jotunn's Revenge
   - Tyrfing
   - Riptalon
+  - Heartseeker
   - Silverbranch Bow
   flex_slots:
   - Riptalon
@@ -652,17 +652,11 @@ builds:
       win: 0.52
       pick: 0.88
       fit: 0.12
-    Hydra's Lament:
-      total: 0.52
-      efficiency: 0.55
-      win: 0.53
-      pick: 0.93
-      fit: 0.31
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
       win: 0.51
-      pick: 0.79
+      pick: 0.81
       fit: 0.33
     Tyrfing:
       total: 0.51
@@ -676,6 +670,12 @@ builds:
       win: 0.52
       pick: 0.0
       fit: 0.59
+    Heartseeker:
+      total: 0.53
+      efficiency: 0.45
+      win: 0.57
+      pick: 0.92
+      fit: 0.45
     Silverbranch Bow:
       total: 0.48
       efficiency: 0.49
@@ -684,8 +684,8 @@ builds:
       fit: 0.51
   community_ordered:
   - Transcendence
-  - Hydra's Lament
   - Jotunn's Revenge
+  - Heartseeker
   starter: *id001
   relic: *id002
 - source: suggested
@@ -694,9 +694,9 @@ builds:
   - Transcendence
   - Hydra's Lament
   - Jotunn's Revenge
-  - Tyrfing
-  - Heartseeker
   - Arondight
+  - Heartseeker
+  - Titan's Bane
   flex_slots:
   - Arondight
   - Transcendence
@@ -736,31 +736,32 @@ builds:
       total: 0.57
       efficiency: 0.65
       win: 0.51
-      pick: 0.79
+      pick: 0.81
       fit: 0.48
-    Tyrfing:
-      total: 0.48
-      efficiency: 0.54
-      win: 0.52
-      pick: 0.0
-      fit: 0.41
-    Heartseeker:
-      total: 0.52
-      efficiency: 0.45
-      win: 0.56
-      pick: 0.92
-      fit: 0.4
     Arondight:
       total: 0.47
       efficiency: 0.53
       win: 0.52
       pick: 0.0
       fit: 0.37
+    Heartseeker:
+      total: 0.52
+      efficiency: 0.45
+      win: 0.57
+      pick: 0.92
+      fit: 0.4
+    Titan's Bane:
+      total: 0.48
+      efficiency: 0.48
+      win: 0.55
+      pick: 0.5
+      fit: 0.3
   community_ordered:
   - Transcendence
   - Hydra's Lament
   - Jotunn's Revenge
   - Heartseeker
+  - Titan's Bane
   starter: *id001
   relic: *id002
 - source: suggested
@@ -805,7 +806,7 @@ builds:
       total: 0.56
       efficiency: 0.65
       win: 0.51
-      pick: 0.79
+      pick: 0.81
       fit: 0.42
     Tyrfing:
       total: 0.51

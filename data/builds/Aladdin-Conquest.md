@@ -13,8 +13,8 @@ builds:
     win_rate: 0.5
     alternates:
     - name: Ancient Signet
-      pick_rate: 0.15
-      win_rate: 0.5
+      pick_rate: 0.16
+      win_rate: 0.51
     - name: Book of Thoth
       pick_rate: 0.09
       win_rate: 0.5
@@ -53,14 +53,14 @@ builds:
     win_rate: 0.37
     alternates:
     - name: Obsidian Shard
-      pick_rate: 0.21
-      win_rate: 0.56
+      pick_rate: 0.22
+      win_rate: 0.55
     - name: Rod of Tahuti
       pick_rate: 0.09
       win_rate: 0.63
   - name: Dreamer's Idol
     pick_rate: 0.08
-    win_rate: 0.57
+    win_rate: 0.54
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.02
@@ -133,26 +133,26 @@ builds:
     pick_rate: 0.007
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/aladdin/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.51
-  god_matches_won: 153
-  god_matches_played: 300
+  last_verified: '2026-12-19'
+  god_win_rate: 0.5099337748344371
+  god_matches_won: 154
+  god_matches_played: 302
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.85
     win_rate: 0.5275
-    matches: 255
+    matches: 257
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.49
-    matches: 189
+    matches: 190
     basis: community
 - source: suggested
   archetype: core
@@ -164,8 +164,8 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Book of Thoth
   - Transcendence
+  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -197,7 +197,7 @@ builds:
     Jotunn's Revenge:
       total: 0.59
       efficiency: 0.65
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.9
     Spear of Desolation:
@@ -209,7 +209,7 @@ builds:
     Transcendence:
       total: 0.46
       efficiency: 0.5
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.38
     Rod of Tahuti:
@@ -234,13 +234,13 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.85
     win_rate: 0.5275
-    matches: 255
+    matches: 257
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.49
-    matches: 189
+    matches: 190
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -268,13 +268,13 @@ builds:
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Jotunn''s
-    Revenge, Hydra''s Lament, Death Metal, Ancient Signet, Heartseeker, Spear of the
-    Magus, Doom Orb, The Crusher, Chronos'' Pendant, The World Stone, Heartwood Charm,
-    Bragi''s Harp, Gluttonous Grimoire, Titan''s Bane, The Reaper, Arondight, Soul
-    Reaver, Gem of Focus, Tyrfing, Pendulum Blade, Blood-Bound Book, Transcendence,
-    Avatar''s Parashu, The Cosmic Horror, Dominance, Bancroft''s Talon, Totem of Death,
-    Triton''s Conch, Tekko-Kagi, Runeforged Hammer, Divine Ruin, Avenging Blade, Ethereal
-    Staff, Lernaean Bow.'
+    Revenge, Hydra''s Lament, Death Metal, Heartseeker, Spear of the Magus, Doom Orb,
+    The Crusher, Chronos'' Pendant, The World Stone, Heartwood Charm, Bragi''s Harp,
+    Gluttonous Grimoire, Titan''s Bane, The Reaper, Arondight, Soul Reaver, Gem of
+    Focus, Tyrfing, Pendulum Blade, Blood-Bound Book, Transcendence, Avatar''s Parashu,
+    The Cosmic Horror, Dominance, Bancroft''s Talon, Totem of Death, Triton''s Conch,
+    Tekko-Kagi, Runeforged Hammer, Divine Ruin, Avenging Blade, Ethereal Staff, Lernaean
+    Bow.'
   slot_scores:
     Book of Thoth:
       total: 0.5
@@ -283,9 +283,9 @@ builds:
       pick: 0.25
       fit: 0.39
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.57
       efficiency: 0.65
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.71
     Spear of Desolation:
@@ -324,18 +324,18 @@ builds:
   archetype: burst
   slot_order:
   - Book of Thoth
-  - Spear of Desolation
   - Jotunn's Revenge
+  - Spear of Desolation
+  - Transcendence
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Dreamer's Idol
   - Book of Thoth
+  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
@@ -348,11 +348,11 @@ builds:
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Jotunn''s Revenge, Spear of the Magus, The Crusher, Hydra''s Lament, Heartseeker,
     Gluttonous Grimoire, Pendulum Blade, Titan''s Bane, The Reaper, Chronos'' Pendant,
-    Death Metal, Doom Orb, The World Stone, Ancient Signet, Arondight, Heartwood Charm,
-    Gem of Focus, Avatar''s Parashu, The Cosmic Horror, Bragi''s Harp, Tekko-Kagi,
-    Tyrfing, Blood-Bound Book, Totem of Death, Soul Reaver, Damaru, Runeforged Hammer,
-    Triton''s Conch, Dominance, Divine Ruin, Silverbranch Bow, Avenging Blade, Ethereal
-    Staff, Toxic Blade, Staff of Myrddin.'
+    Death Metal, Doom Orb, The World Stone, Arondight, Heartwood Charm, Gem of Focus,
+    Avatar''s Parashu, The Cosmic Horror, Bragi''s Harp, Tekko-Kagi, Tyrfing, Blood-Bound
+    Book, Totem of Death, Soul Reaver, Damaru, Runeforged Hammer, Triton''s Conch,
+    Dominance, Divine Ruin, Silverbranch Bow, Avenging Blade, Ethereal Staff, Toxic
+    Blade, Staff of Myrddin.'
   slot_scores:
     Book of Thoth:
       total: 0.47
@@ -360,29 +360,29 @@ builds:
       win: 0.58
       pick: 0.25
       fit: 0.22
+    Jotunn's Revenge:
+      total: 0.58
+      efficiency: 0.65
+      win: 0.51
+      pick: 0.0
+      fit: 0.78
     Spear of Desolation:
       total: 0.57
       efficiency: 0.6
       win: 0.5
       pick: 0.41
       fit: 0.78
-    Jotunn's Revenge:
-      total: 0.57
-      efficiency: 0.65
-      win: 0.5
+    Transcendence:
+      total: 0.44
+      efficiency: 0.5
+      win: 0.51
       pick: 0.0
-      fit: 0.78
+      fit: 0.22
     Rod of Tahuti:
       total: 0.57
       efficiency: 0.82
       win: 0.42
       pick: 0.33
-      fit: 0.56
-    Dreamer's Idol:
-      total: 0.54
-      efficiency: 0.54
-      win: 0.57
-      pick: 0.25
       fit: 0.56
     Soul Gem:
       total: 0.61
@@ -394,7 +394,6 @@ builds:
   - Book of Thoth
   - Spear of Desolation
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -440,27 +439,27 @@ builds:
       pick: 0.25
       fit: 0.05
     Genji's Guard:
-      total: 0.51
+      total: 0.52
       efficiency: 0.71
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.26
     Jotunn's Revenge:
-      total: 0.52
+      total: 0.53
       efficiency: 0.65
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
       total: 0.53
       efficiency: 0.61
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.6
     Amanita Charm:
-      total: 0.58
+      total: 0.59
       efficiency: 0.68
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.8
     Soul Gem:
@@ -477,19 +476,19 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
+  - Book of Thoth
   - Jotunn's Revenge
   - Spear of Desolation
-  - The Crusher
+  - Transcendence
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Dreamer's Idol
-  - The Crusher
+  - Book of Thoth
+  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -503,15 +502,21 @@ builds:
     for this god: Jotunn''s Revenge, The Crusher, Heartseeker, Titan''s Bane, The
     Reaper, Pendulum Blade, Spear of the Magus, Avatar''s Parashu, Gluttonous Grimoire,
     Doom Orb, Tekko-Kagi, Hydra''s Lament, The World Stone, The Cosmic Horror, Avenging
-    Blade, Death Metal, Arondight, Tyrfing, Ancient Signet, Chronos'' Pendant, Silverbranch
-    Bow, Toxic Blade, Bragi''s Harp, Oath-Sworn Spear, Transcendence, Runeforged Hammer,
-    Heartwood Charm, Gem of Focus, Riptalon, Dominance, Soul Reaver, Shield Splitter,
-    Screeching Gargoyle, Totem of Death, Lernaean Bow.'
+    Blade, Death Metal, Arondight, Tyrfing, Chronos'' Pendant, Silverbranch Bow, Toxic
+    Blade, Bragi''s Harp, Oath-Sworn Spear, Transcendence, Runeforged Hammer, Heartwood
+    Charm, Gem of Focus, Riptalon, Dominance, Soul Reaver, Shield Splitter, Screeching
+    Gargoyle, Totem of Death, Lernaean Bow.'
   slot_scores:
+    Book of Thoth:
+      total: 0.45
+      efficiency: 0.48
+      win: 0.58
+      pick: 0.25
+      fit: 0.07
     Jotunn's Revenge:
-      total: 0.59
+      total: 0.6
       efficiency: 0.65
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.93
     Spear of Desolation:
@@ -520,23 +525,17 @@ builds:
       win: 0.5
       pick: 0.41
       fit: 0.74
-    The Crusher:
-      total: 0.54
-      efficiency: 0.51
-      win: 0.5
+    Transcendence:
+      total: 0.44
+      efficiency: 0.5
+      win: 0.51
       pick: 0.0
-      fit: 0.89
+      fit: 0.26
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.82
       win: 0.42
       pick: 0.33
-      fit: 0.6
-    Dreamer's Idol:
-      total: 0.55
-      efficiency: 0.54
-      win: 0.57
-      pick: 0.25
       fit: 0.6
     Soul Gem:
       total: 0.6
@@ -545,9 +544,9 @@ builds:
       pick: 0.16
       fit: 0.84
   community_ordered:
+  - Book of Thoth
   - Spear of Desolation
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -580,27 +579,27 @@ builds:
     this god: Tyrfing, Jotunn''s Revenge, Silverbranch Bow, Nimble Ring, Riptalon,
     The Reaper, Tekko-Kagi, Bragi''s Harp, Golden Blade, Gluttonous Grimoire, Lernaean
     Bow, Dominance, Toxic Blade, Hydra''s Lament, Qin''s Blade, The Crusher, Blood-Bound
-    Book, Heartseeker, Bracer of The Abyss, Ancient Signet, Titan''s Bane, Death Metal,
-    Spear of the Magus, Arondight, Chronos'' Pendant, Dagger of Frenzy, Pendulum Blade,
-    Doom Orb, Avatar''s Parashu, Berserker''s Shield, Sun Beam Bow, Soul Reaver, Barbed
-    Carver, Odysseus'' Bow, Demon Blade, Hastened Fatalis.'
+    Book, Heartseeker, Bracer of The Abyss, Titan''s Bane, Death Metal, Spear of the
+    Magus, Arondight, Chronos'' Pendant, Dagger of Frenzy, Pendulum Blade, Doom Orb,
+    Avatar''s Parashu, Berserker''s Shield, Sun Beam Bow, Soul Reaver, Barbed Carver,
+    Odysseus'' Bow, Demon Blade, Hastened Fatalis.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.52
       efficiency: 0.65
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.39
     Tyrfing:
       total: 0.52
       efficiency: 0.54
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.71
     Nimble Ring:
       total: 0.49
       efficiency: 0.57
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.42
     Rod of Tahuti:
@@ -612,7 +611,7 @@ builds:
     Silverbranch Bow:
       total: 0.49
       efficiency: 0.49
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.61
     Soul Gem:
@@ -654,10 +653,10 @@ builds:
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Jotunn''s Revenge, Hydra''s Lament,
     Chronos'' Pendant, Arondight, Pendulum Blade, Heartwood Charm, Gem of Focus, Totem
-    of Death, Damaru, Genji''s Guard, Spear of the Magus, Ancient Signet, The Crusher,
-    Death Metal, Heartseeker, Gluttonous Grimoire, Titan''s Bane, Breastplate of Valor,
-    The Reaper, Chandra''s Grace, Doom Orb, The World Stone, Tyrfing, Staff of Myrddin,
-    Bragi''s Harp, Avatar''s Parashu, Soul Reaver, The Cosmic Horror, Screeching Gargoyle,
+    of Death, Damaru, Genji''s Guard, Spear of the Magus, The Crusher, Death Metal,
+    Heartseeker, Gluttonous Grimoire, Titan''s Bane, Breastplate of Valor, The Reaper,
+    Chandra''s Grace, Doom Orb, The World Stone, Tyrfing, Staff of Myrddin, Bragi''s
+    Harp, Avatar''s Parashu, Soul Reaver, The Cosmic Horror, Screeching Gargoyle,
     Eye of Erebus, Freya''s Tears, Shield of the Phoenix, Tekko-Kagi, Gladiator''s
     Shield, Regrowth Striders.'
   slot_scores:
@@ -668,9 +667,9 @@ builds:
       pick: 0.25
       fit: 0.15
     Jotunn's Revenge:
-      total: 0.58
+      total: 0.59
       efficiency: 0.65
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.85
     Spear of Desolation:
@@ -682,7 +681,7 @@ builds:
     Hydra's Lament:
       total: 0.53
       efficiency: 0.55
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.75
     Rod of Tahuti:
@@ -741,7 +740,7 @@ builds:
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.78
     Spear of Desolation:
@@ -753,19 +752,19 @@ builds:
     Tyrfing:
       total: 0.52
       efficiency: 0.54
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.7
     Tekko-Kagi:
       total: 0.52
       efficiency: 0.49
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.8
     The Crusher:
-      total: 0.51
+      total: 0.52
       efficiency: 0.51
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.74
     Soul Gem:
@@ -782,19 +781,19 @@ builds:
 - source: suggested
   archetype: str-int
   slot_order:
+  - Book of Thoth
   - Jotunn's Revenge
   - Spear of Desolation
-  - Polynomicon
+  - Transcendence
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Dreamer's Idol
-  - Polynomicon
+  - Book of Thoth
+  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -806,17 +805,23 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit + win/pick). Underrated for this god: Jotunn''s Revenge, Death Metal, Spear
-    of the Magus, The Crusher, Hydra''s Lament, Heartseeker, Ancient Signet, Gluttonous
-    Grimoire, Titan''s Bane, The Reaper, Chronos'' Pendant, Doom Orb, Bragi''s Harp,
-    The World Stone, Pendulum Blade, Arondight, Tyrfing, Avatar''s Parashu, Heartwood
-    Charm, Gem of Focus, The Cosmic Horror, Blood-Bound Book, Soul Reaver, Tekko-Kagi,
-    Triton''s Conch, Totem of Death, Transcendence, Runeforged Hammer, Dominance,
-    Jade Scepter, Divine Ruin, Avenging Blade, Ethereal Staff, Lernaean Bow.'
+    of the Magus, The Crusher, Hydra''s Lament, Heartseeker, Gluttonous Grimoire,
+    Titan''s Bane, The Reaper, Chronos'' Pendant, Doom Orb, Bragi''s Harp, The World
+    Stone, Pendulum Blade, Arondight, Tyrfing, Avatar''s Parashu, Heartwood Charm,
+    Gem of Focus, The Cosmic Horror, Blood-Bound Book, Soul Reaver, Tekko-Kagi, Triton''s
+    Conch, Totem of Death, Transcendence, Runeforged Hammer, Dominance, Jade Scepter,
+    Divine Ruin, Avenging Blade, Ethereal Staff, Lernaean Bow.'
   slot_scores:
+    Book of Thoth:
+      total: 0.49
+      efficiency: 0.48
+      win: 0.58
+      pick: 0.25
+      fit: 0.31
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.65
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.69
     Spear of Desolation:
@@ -825,23 +830,17 @@ builds:
       win: 0.5
       pick: 0.41
       fit: 0.69
-    Polynomicon:
-      total: 0.53
-      efficiency: 0.56
-      win: 0.58
-      pick: 0.26
-      fit: 0.41
+    Transcendence:
+      total: 0.45
+      efficiency: 0.5
+      win: 0.51
+      pick: 0.0
+      fit: 0.31
     Rod of Tahuti:
       total: 0.57
       efficiency: 0.82
       win: 0.42
       pick: 0.33
-      fit: 0.56
-    Dreamer's Idol:
-      total: 0.54
-      efficiency: 0.54
-      win: 0.57
-      pick: 0.25
       fit: 0.56
     Soul Gem:
       total: 0.6
@@ -850,10 +849,9 @@ builds:
       pick: 0.16
       fit: 0.79
   community_ordered:
+  - Book of Thoth
   - Spear of Desolation
-  - Polynomicon
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -894,31 +892,31 @@ builds:
     Jotunn's Revenge:
       total: 0.59
       efficiency: 0.65
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.9
     Pendulum Blade:
       total: 0.51
       efficiency: 0.43
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.9
     The Crusher:
-      total: 0.52
+      total: 0.53
       efficiency: 0.51
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.79
     Titan's Bane:
       total: 0.51
       efficiency: 0.48
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.79
     Heartseeker:
       total: 0.52
       efficiency: 0.45
-      win: 0.5
+      win: 0.51
       pick: 0.0
       fit: 0.89
     Soul Gem:

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.52
-    win_rate: 0.5777
-    matches: 313
+    pick_rate: 0.51
+    win_rate: 0.57
+    matches: 312
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.47
     win_rate: 0.56
-    matches: 283
+    matches: 288
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Nimble Ring
     removed: Spear of the Magus
-    reason: Conquest community 68% win over 114 matches (vs 57% on this god), taking
+    reason: Conquest community 68% win over 116 matches (vs 57% on this god), taking
       the model's weakest slot from Spear of the Magus
   borrowed_from: Conquest
   starter: *id001
@@ -1219,11 +1219,11 @@ builds:
   swaps:
   - added: Nimble Ring
     removed: Doublet of Binding
-    reason: Conquest community 68% win over 114 matches (vs 57% on this god), taking
+    reason: Conquest community 68% win over 116 matches (vs 57% on this god), taking
       the model's weakest slot from Doublet of Binding
   - added: Obsidian Shard
     removed: Rod of Tahuti
-    reason: Conquest community 68% win over 102 matches (vs 57% on this god), taking
+    reason: Conquest community 68% win over 104 matches (vs 57% on this god), taking
       the model's weakest slot from Rod of Tahuti
   borrowed_from: Conquest
   starter: *id001

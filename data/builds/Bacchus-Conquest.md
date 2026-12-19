@@ -37,7 +37,7 @@ builds:
       win_rate: 0.43
     - name: Shogun's Ofuda
       pick_rate: 0.09
-      win_rate: 0.5
+      win_rate: 0.52
   - name: Shogun's Ofuda
     pick_rate: 0.12
     win_rate: 0.68
@@ -54,7 +54,7 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.09
-      win_rate: 0.6
+      win_rate: 0.61
     - name: Shell of Rebuke
       pick_rate: 0.05
       win_rate: 0.56
@@ -74,27 +74,27 @@ builds:
     win_rate: 0.6
   - name: Leather Cowl
     pick_rate: 0.17
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Selflessness
     pick_rate: 0.16
     win_rate: 0.46
   community_relics:
   - name: Phantom Shell
-    pick_rate: 0.4
+    pick_rate: 0.39
     win_rate: 0.52
   - name: Sundering Arc
     pick_rate: 0.21
     win_rate: 0.47
   - name: Agility Relic
     pick_rate: 0.19
-    win_rate: 0.56
+    win_rate: 0.58
   starter_sightings:
   - name: Hunter's Cowl
     pick_rate: 0.18
     win_rate: 0.6
   - name: Leather Cowl
     pick_rate: 0.17
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Selflessness
     pick_rate: 0.16
     win_rate: 0.46
@@ -145,14 +145,14 @@ builds:
     win_rate: 1.0
   relic_sightings:
   - name: Phantom Shell
-    pick_rate: 0.4
+    pick_rate: 0.39
     win_rate: 0.52
   - name: Sundering Arc
     pick_rate: 0.21
     win_rate: 0.47
   - name: Agility Relic
     pick_rate: 0.19
-    win_rate: 0.56
+    win_rate: 0.58
   - name: Purification Beads
     pick_rate: 0.11
     win_rate: 0.59
@@ -163,26 +163,26 @@ builds:
     pick_rate: 0.04
     win_rate: 0.43
   source_url: https://smitebrain.com/gods/bacchus/
-  last_verified: '2026-12-18'
-  god_win_rate: 0.5160349854227405
-  god_matches_won: 177
-  god_matches_played: 343
+  last_verified: '2026-12-19'
+  god_win_rate: 0.518840579710145
+  god_matches_won: 179
+  god_matches_played: 345
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-18'
-  god_matches_analyzed: 5427
+  god_window_end: '2026-12-19'
+  god_matches_analyzed: 5561
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.35
-    win_rate: 0.5854
-    matches: 120
+    win_rate: 0.5903
+    matches: 121
     basis: community
   relic:
     name: Phantom Shell
-    pick_rate: 0.4
+    pick_rate: 0.39
     win_rate: 0.52
-    matches: 137
+    matches: 135
     basis: community
 - source: suggested
   archetype: core
@@ -265,14 +265,14 @@ builds:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.35
-    win_rate: 0.5854
-    matches: 120
+    win_rate: 0.5903
+    matches: 121
     basis: community
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.4
+    pick_rate: 0.39
     win_rate: 0.52
-    matches: 137
+    matches: 135
     basis: community
 - source: suggested
   archetype: bruiser
