@@ -13,9 +13,15 @@ base_stats:
   health:
     base: 619.0
     per_level: 94.0
+  health_regen:
+    base: 1.7
+    per_level: 0.2
   mana:
     base: 272.32
     per_level: 38.64
+  mana_regen:
+    base: 1.46
+    per_level: 0.13
   physical_prot:
     base: 19.0
     per_level: 3.0
@@ -25,18 +31,12 @@ base_stats:
   attack_speed:
     base: 1.02
     per_level: 1.4
-  move_speed:
-    base: 380.0
-    per_level: 0.0
   attack_power:
     base: 44.59
     per_level: 2.59
-  health_regen:
-    base: 1.7
-    per_level: 0.2
-  mana_regen:
-    base: 1.46
-    per_level: 0.13
+  move_speed:
+    base: 380.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Kali Basic Attack
@@ -47,14 +47,14 @@ abilities:
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 1.92 meters'
   - 'Cone Angle: 120 degrees'
-  description: Deal Physical Damage to an enemy in front of you
-  damage_type: physical
   detail_kinds:
   - null
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Deal Physical Damage to an enemy in front of you
 - slot: Passive
   name: Marked for Death
   details:
@@ -64,9 +64,6 @@ abilities:
   - 'Heal on Kill: 20%'
   - 'Heal on Assist: 7.5%'
   - 'Bonus Gold Bounty: 20%'
-  description: Mark a god. Gain Physical Penetration against that god. Killing that
-    god restores Health . Assists restore less Health . You also gain bonus Gold Bounty
-    . Additionally, Attacks and most abilities apply Rupture to enemies
   detail_kinds:
   - null
   - null
@@ -74,6 +71,9 @@ abilities:
   - heal
   - heal
   - buff
+  description: Mark a god. Gain Physical Penetration against that god. Killing that
+    god restores Health . Assists restore less Health . You also gain bonus Gold Bounty
+    . Additionally, Attacks and most abilities apply Rupture to enemies
 - slot: 1st Ability
   name: Nimble Strike
   cooldown:
@@ -81,20 +81,17 @@ abilities:
   cost:
   - 60.0
   details:
-  - If you land on an enemy god, Heal for a percentage of their missing health
+  - If you land on an enemy god, Heal for a percentage of their missing health and
+    reduce your active ability cooldowns
   - If you land on multiple gods, Heal based on the god that would heal you the most
   - Applies 2 stacks of Rupture
   - 'Damage: 85 | 140 | 195 | 250 | 305'
   - 'Damage Scaling: 80% Strength'
-  - 'Heal: 20 | 30 | 40 | 50 | 60'
-  - 'god Heal: 6% Missing Health'
+  - 'Heal: 20 | 30 | 40 | 50 | 60 + 6% of their Missing Health'
   - 'Range: 8.8 meters'
   - 'Radius: 2.4 meters'
   - 'Cooldown: 13 seconds'
   - 'Cost: 60 mana'
-  description: Leap dealing Physical Damage to enemies when landing. Heal if this
-    ability lands on an enemy
-  damage_type: physical
   detail_kinds:
   - heal
   - heal
@@ -102,11 +99,13 @@ abilities:
   - physical
   - physical
   - heal
-  - heal
   - mechanic
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Leap dealing Physical Damage to enemies when landing. Heal if this
+    ability lands on an enemy
 - slot: 2nd Ability
   name: Lash
   cooldown:
@@ -132,9 +131,6 @@ abilities:
   - 'Radius: 0.48 meters'
   - 'Cooldown: 12 | 11.5 | 11 | 10.5 | 10 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
-  description: Throw 3 blades forward, each dealing Physical Damage and applying a
-    Bleed . The Bleed deals Physical Damage every 0.5 seconds for 3 seconds
-  damage_type: physical
   detail_kinds:
   - debuff
   - null
@@ -146,6 +142,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Throw 3 blades forward, each dealing Physical Damage and applying a
+    Bleed . The Bleed deals Physical Damage every 0.5 seconds for 3 seconds
 - slot: 3rd Ability
   name: Incense
   cooldown:
@@ -170,10 +169,6 @@ abilities:
   - 'Radius: 3.2 meters'
   - 'Cooldown: 15 seconds'
   - 'Cost: 60 mana'
-  description: Stun enemies with incense, gaining bonus Strength and Intelligence
-    . Siphon targets, dealing Physical Damage and Healing per hit. Damage and Heal
-    increases per Rupture stack, consuming them
-  damage_type: physical
   detail_kinds:
   - heal
   - debuff
@@ -191,6 +186,10 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Stun enemies with incense, gaining bonus Strength and Intelligence
+    . Siphon targets, dealing Physical Damage and Healing per hit. Damage and Heal
+    increases per Rupture stack, consuming them
 - slot: Ultimate
   name: Destruction
   cooldown:
@@ -211,9 +210,6 @@ abilities:
   - 'Radius: 3.2 meters'
   - 'Cooldown: 90 seconds'
   - 'Cost: 60 | 70 | 80 | 90 | 100 mana'
-  description: Become Death Immune , Displacement Immune , Slow Immune , and Root
-    Immune . Deal Physical Damage to nearby enemies every 0.25 seconds for the duration
-  damage_type: physical
   detail_kinds:
   - null
   - debuff
@@ -223,6 +219,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Become Death Immune , Displacement Immune , Slow Immune , and Root
+    Immune . Deal Physical Damage to nearby enemies every 0.25 seconds for the duration
 aspects:
 - name: Aspect of Unbound Destruction
   kit_changes: Kali's Basics are ranged. Rupture procs at 5 stacks to deal damage
@@ -231,7 +230,7 @@ aspects:
     has a lower cooldown, resets cooldown on Mark kills, makes her Basics apply 2
     Rupture stacks & pierce.
 source_url: https://wiki.smite2.com/w/Kali
-last_verified: '2026-08-01'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Kali Basic Attack

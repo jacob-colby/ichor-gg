@@ -13,7 +13,7 @@ builds:
   - Riptalon
   - Demon Blade
   flex_slots:
-  - Lernaean Bow
+  - Demon Blade
   - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -32,8 +32,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.45
+      total: 0.59
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -50,8 +50,8 @@ builds:
       pick: 0.0
       fit: 0.72
     The Reaper:
-      total: 0.6
-      efficiency: 0.57
+      total: 0.59
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -99,8 +99,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -135,8 +135,8 @@ builds:
       pick: 0.0
       fit: 0.5
     The Reaper:
-      total: 0.59
-      efficiency: 0.57
+      total: 0.58
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -177,19 +177,19 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Lernaean Bow:
-      total: 0.56
+      total: 0.57
       efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.65
     Rage:
-      total: 0.51
-      efficiency: 0.49
+      total: 0.5
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.52
     Tyrfing:
-      total: 0.6
+      total: 0.61
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.79
     Deathbringer:
-      total: 0.48
-      efficiency: 0.44
+      total: 0.47
+      efficiency: 0.41
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -234,8 +234,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Mantle Of Discord — physical protection
-    swap_item: Mantle Of Discord
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -243,14 +243,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
-      efficiency: 0.51
+      total: 0.58
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.63
     Toxic Blade:
-      total: 0.56
-      efficiency: 0.47
+      total: 0.55
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -268,13 +268,13 @@ builds:
       fit: 0.47
     Shield of the Phoenix:
       total: 0.58
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.58
     Amanita Charm:
       total: 0.68
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.63
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -333,8 +333,8 @@ builds:
       pick: 0.0
       fit: 0.95
     Silverbranch Bow:
-      total: 0.55
-      efficiency: 0.49
+      total: 0.56
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -356,8 +356,8 @@ builds:
   - The Reaper
   - Riptalon
   flex_slots:
-  - The Reaper
   - Lernaean Bow
+  - The Reaper
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -376,7 +376,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.58
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -388,7 +388,7 @@ builds:
       fit: 0.62
     Toxic Blade:
       total: 0.57
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -400,12 +400,12 @@ builds:
       fit: 0.7
     The Reaper:
       total: 0.55
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.53
     Riptalon:
-      total: 0.64
+      total: 0.65
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -441,20 +441,20 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Lernaean Bow:
-      total: 0.48
+      total: 0.49
       efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.49
     Toxic Blade:
       total: 0.48
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.52
     Chandra's Grace:
       total: 0.5
-      efficiency: 0.45
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -465,7 +465,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Tyrfing:
-      total: 0.5
+      total: 0.51
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -488,7 +488,7 @@ builds:
   - Riptalon
   - Demon Blade
   flex_slots:
-  - Lernaean Bow
+  - Demon Blade
   - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -507,8 +507,8 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.45
+      total: 0.59
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -525,8 +525,8 @@ builds:
       pick: 0.0
       fit: 0.72
     The Reaper:
-      total: 0.6
-      efficiency: 0.57
+      total: 0.59
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.62

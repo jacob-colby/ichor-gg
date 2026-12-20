@@ -57,7 +57,7 @@ abilities:
   details:
   - Hard Crowd Control removes half your stacks, once every 1.5 seconds
   - Gives 15% Mitigations at max stacks
-  - 'Damage Mitigation: 1.5% per 2% of Max HP Taken'
+  - 'Damage Mitigation: 2% per 2% of Max HP Taken'
   - 'Max Stacks: 10'
   - 'Buff Duration: 30 seconds'
   detail_kinds:
@@ -130,7 +130,7 @@ abilities:
     and Mitigations
   - This ability does not damage towers or phoenixes and cannot proc item effects
   - 'Damage Reflected: 15 | 20 | 25 | 30 | 35% of Damage Taken'
-  - 'Cooldown Reduction: 0.6 | 0.7 | 0.8 | 0.9 | 1 second'
+  - 'Cooldown Reduction: 0.5 | 0.7 | 0.9 | 1.1 | 1.3 seconds'
   - 'Buff Duration: 3 seconds'
   - 'Cooldown: 14 | 13.5 | 13 | 12.5 | 12 seconds'
   - 'Cost: 50 mana'
@@ -225,7 +225,7 @@ aspects:
     spawn orbiting Kappa Spirits. Shell Spikes no longer reflects damage but instead
     causes you to throw Sprit Kappas.
 source_url: https://wiki.smite2.com/w/Kuzenbo
-last_verified: '2026-11-17'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Kuzenbo Basic Attack

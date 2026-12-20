@@ -38,14 +38,14 @@ builds:
       pick: 0.0
       fit: 0.64
     Shield Splitter:
-      total: 0.58
-      efficiency: 0.58
+      total: 0.62
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.58
     Freya's Tears:
       total: 0.55
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -57,7 +57,7 @@ builds:
       fit: 0.54
     Amanita Charm:
       total: 0.75
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -92,8 +92,8 @@ builds:
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Erosion
   - Runeforged Hammer
+  - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -117,26 +117,26 @@ builds:
       pick: 0.0
       fit: 0.62
     Shield Splitter:
-      total: 0.55
-      efficiency: 0.58
+      total: 0.59
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.53
     Shield of the Phoenix:
       total: 0.68
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.78
     Runeforged Hammer:
-      total: 0.53
-      efficiency: 0.55
+      total: 0.54
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.51
     Amanita Charm:
       total: 0.77
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.58
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -195,7 +195,7 @@ builds:
       pick: 0.0
       fit: 0.52
     Void Shield:
-      total: 0.58
+      total: 0.57
       efficiency: 0.46
       win: 0.5
       pick: 0.0
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.69
     Amanita Charm:
-      total: 0.68
-      efficiency: 0.68
+      total: 0.69
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -255,7 +255,7 @@ builds:
       pick: 0.0
       fit: 0.44
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.55
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -274,7 +274,7 @@ builds:
       fit: 0.69
     Amanita Charm:
       total: 0.67
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -284,14 +284,14 @@ builds:
   archetype: cooldown
   slot_order:
   - Genji's Guard
-  - Breastplate of Valor
+  - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield of the Phoenix
   - Gladiator's Shield
   - Freya's Tears
   flex_slots:
   - Gladiator's Shield
-  - Breastplate of Valor
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -309,17 +309,17 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.71
+      total: 0.57
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.44
-    Breastplate of Valor:
+    Jotunn's Revenge:
       total: 0.54
-      efficiency: 0.63
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.44
+      fit: 0.42
     Kinetic Cuirass:
       total: 0.56
       efficiency: 0.61
@@ -328,7 +328,7 @@ builds:
       fit: 0.51
     Shield of the Phoenix:
       total: 0.69
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.81
@@ -340,7 +340,7 @@ builds:
       fit: 0.66
     Freya's Tears:
       total: 0.6
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -357,7 +357,7 @@ builds:
   - Soul Gem
   flex_slots:
   - Jotunn's Revenge
-  - Shield Splitter
+  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -387,20 +387,20 @@ builds:
       pick: 0.0
       fit: 0.47
     Shield Splitter:
-      total: 0.49
-      efficiency: 0.58
+      total: 0.52
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.4
     Spear of Desolation:
-      total: 0.52
-      efficiency: 0.6
+      total: 0.51
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.43
     Rod of Tahuti:
       total: 0.57
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.33
@@ -418,12 +418,12 @@ builds:
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
-  - Spear of Desolation
+  - Death Metal
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Shield Splitter
-  - Spear of Desolation
+  - Jotunn's Revenge
+  - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -453,20 +453,20 @@ builds:
       pick: 0.0
       fit: 0.48
     Shield Splitter:
-      total: 0.51
-      efficiency: 0.58
+      total: 0.54
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.44
-    Spear of Desolation:
-      total: 0.49
-      efficiency: 0.6
+    Death Metal:
+      total: 0.48
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
-      fit: 0.38
+      fit: 0.33
     Rod of Tahuti:
-      total: 0.56
-      efficiency: 0.82
+      total: 0.55
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.3
@@ -513,14 +513,14 @@ builds:
       pick: 0.0
       fit: 0.64
     Shield Splitter:
-      total: 0.58
-      efficiency: 0.58
+      total: 0.62
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.58
     Freya's Tears:
       total: 0.55
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -532,7 +532,7 @@ builds:
       fit: 0.54
     Amanita Charm:
       total: 0.75
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.82

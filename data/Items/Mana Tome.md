@@ -18,10 +18,9 @@ builds_into:
 - Oni Hunter's Garb
 - Scepter of Dominion
 - Transcendence
-- Xibalban Effigy
 - Yogi's Necklace
 source_url: https://wiki.smite2.com/w/Mana_Tome
-last_verified: '2026-08-01'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 

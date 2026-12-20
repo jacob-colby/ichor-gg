@@ -12,9 +12,15 @@ base_stats:
   health:
     base: 569.48
     per_level: 86.48
+  health_regen:
+    base: 1.94
+    per_level: 0.22
   mana:
     base: 322.62
     per_level: 48.3
+  mana_regen:
+    base: 1.45
+    per_level: 0.12
   physical_prot:
     base: 18.76
     per_level: 2.76
@@ -24,18 +30,12 @@ base_stats:
   attack_speed:
     base: 1.0
     per_level: 1.51
-  move_speed:
-    base: 381.0
-    per_level: 0.0
   attack_power:
     base: 44.4
     per_level: 2.4
-  health_regen:
-    base: 1.94
-    per_level: 0.22
-  mana_regen:
-    base: 1.45
-    per_level: 0.12
+  move_speed:
+    base: 381.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Chiron Basic Attack
@@ -44,13 +44,13 @@ abilities:
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 8.8 meters'
   - 'Radius: 0.48 meters'
-  description: Fire a projectile that deals Physical Damage to the first enemy hit
-  damage_type: physical
   detail_kinds:
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Fire a projectile that deals Physical Damage to the first enemy hit
 - slot: Passive
   name: Herbal Medicine
   details:
@@ -62,8 +62,7 @@ abilities:
   - 'Strength: 5 + 1 Per Level'
   - 'Intelligence: 10 + 1.5 Per Level'
   - 'Buff Duration: 5 seconds'
-  description: Gain a charge every 12 seconds. Using an ability consumes a charge
-    to throw a poultice to an injured allied god, applying a Heal over time
+  - 'Radius: 4.8 meters'
   detail_kinds:
   - heal
   - heal
@@ -73,6 +72,9 @@ abilities:
   - buff
   - buff
   - buff
+  - mechanic
+  description: Gain a charge every 12 seconds. Using an ability consumes a charge
+    to throw a poultice to an injured allied god, applying a Heal over time
 - slot: 1st Ability
   name: Training Exercise
   cooldown:
@@ -91,10 +93,6 @@ abilities:
   - 'Radius: 2.8 meters'
   - 'Cooldown: 13 seconds'
   - 'Cost: 55 | 60 | 65 | 70 | 75 mana'
-  description: Area Damage and Cleanse Deploy a constellation that grants CC Immunity
-    to allies in the area. After a 1 second delay, it explodes dealing Physical Damage
-    to all enemies in the area
-  damage_type: physical
   detail_kinds:
   - physical
   - physical
@@ -103,6 +101,10 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Area Damage and Cleanse Deploy a constellation that grants CC Immunity
+    to allies in the area. After a 1 second delay, it explodes dealing Physical Damage
+    to all enemies in the area
 - slot: 2nd Ability
   name: Masterful Shot
   cooldown:
@@ -133,17 +135,6 @@ abilities:
   - 'Buff Duration: 5 seconds'
   - 'Cooldown: 15 seconds'
   - 'Cost: 65 mana'
-  description: 'If you have at least 250 Strength, after hitting an enemy god with
-    Mastery Shot, you can fire a second larger arrow in a targeted area, dealing Physical
-    Damage , plus bonus damage per god initially hit, up to 4 targets (Note: Despite
-    the tooltip, hitting more than 4 targets continues scaling the damage) If you
-    have at least 2.5 Attack Speed, becomes Masterful Flurry, quickly firing 3 arrows
-    with reduced scaling at each Marked enemy god. Each arrow procs Attack Item Effects
-    and increases Chiron''s Attack Damage Apply Target Mark when you damage enemies
-    with your Attacks or abilities, reducing their Physical Protections . Activating
-    this ability fires seeking arrows toward all marked targets, dealing Physical
-    Damage and Slowing them Refire Refire + 15% Per Target Hit'
-  damage_type: physical
   detail_kinds:
   - physical
   - physical
@@ -163,6 +154,17 @@ abilities:
   - buff
   - mechanic
   - mechanic
+  damage_type: physical
+  description: 'If you have at least 250 Strength, after hitting an enemy god with
+    Mastery Shot, you can fire a second larger arrow in a targeted area, dealing Physical
+    Damage , plus bonus damage per god initially hit, up to 4 targets (Note: Despite
+    the tooltip, hitting more than 4 targets continues scaling the damage) If you
+    have at least 2.5 Attack Speed, becomes Masterful Flurry, quickly firing 3 arrows
+    with reduced scaling at each Marked enemy god. Each arrow procs Attack Item Effects
+    and increases Chiron''s Attack Damage Apply Target Mark when you damage enemies
+    with your Attacks or abilities, reducing their Physical Protections . Activating
+    this ability fires seeking arrows toward all marked targets, dealing Physical
+    Damage and Slowing them Refire Refire + 15% Per Target Hit'
 - slot: 3rd Ability
   name: Giddyup!
   cooldown:
@@ -178,9 +180,6 @@ abilities:
   - 'Strength: 10 | 20 | 30 | 40 | 50'
   - 'Cooldown: 16 seconds'
   - 'Cost: 70 mana'
-  description: Dash forward, dealing Physical Damage to enemies, Knocking Up non-god
-    enemies, and Knocking Back enemy gods
-  damage_type: physical
   detail_kinds:
   - mechanic
   - buff
@@ -190,6 +189,9 @@ abilities:
   - buff
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Dash forward, dealing Physical Damage to enemies, Knocking Up non-god
+    enemies, and Knocking Back enemy gods
 - slot: Ultimate
   name: Centaurus
   cooldown:
@@ -211,12 +213,9 @@ abilities:
   - 'Damage Scaling: 65% Strength'
   - 'Self Slow: 40%'
   - 'Range: 19.2 meters'
+  - 'Radius: 0.96 meters'
   - 'Cooldown: 90 seconds'
   - 'Cost: 55 | 60 | 65 | 70 | 75 mana'
-  description: Transform into a constellation, reducing Movement Speed , but gaining
-    the ability to fire three long distance arrows, dealing Physical Damage to all
-    enemies hit
-  damage_type: physical
   detail_kinds:
   - null
   - heal
@@ -228,16 +227,21 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  - mechanic
+  damage_type: physical
+  description: Transform into a constellation, reducing Movement Speed , but gaining
+    the ability to fire three long distance arrows, dealing Physical Damage to all
+    enemies hit
 aspects:
 - name: Aspect of the Heroic Tutor
   kit_changes: Target Mark now only applies to one target, and you passively copy
     10% of damage done to that target, dealing it again as Physical Damage. Target
     Mark can no longer apply to lane minions. Training Exercise boosts Allies' Strength
-    and Intelligence when it hits or cleanses them. Centaurus has less scaling, but
-    slows enemies, and when it hits allies, grants them Attack Speed, Shield and applies
-    Herbal Medicine's buff.
+    and Intelligence when it hits or cleanses them. Centaurus has no Strength scaling,
+    but slows enemies, and when it hits allies, grants them Attack Speed, Shield and
+    applies Herbal Medicine's buff.
 source_url: https://wiki.smite2.com/w/Chiron
-last_verified: '2026-08-01'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Chiron Basic Attack

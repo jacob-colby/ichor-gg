@@ -160,14 +160,14 @@ builds:
     pick_rate: 0.005
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/jormungandr/
-  last_verified: '2026-12-19'
+  last_verified: '2026-12-20'
   god_win_rate: 0.5268817204301075
   god_matches_won: 98
   god_matches_played: 186
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-19'
-  god_matches_analyzed: 5561
+  god_window_end: '2026-12-20'
+  god_matches_analyzed: 5565
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
@@ -191,8 +191,8 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
+  - Kinetic Cuirass
   - Genji's Guard
-  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -201,24 +201,24 @@ builds:
     swap: Draconic Scale — magical protection
     swap_item: Draconic Scale
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Berserker''s Shield, Amanita Charm, Rod of Tahuti, Kinetic Cuirass,
-    Genji''s Guard, Shield Splitter, Jotunn''s Revenge, Gluttonous Grimoire, Breastplate
-    of Valor, Soul Gem, Tyrfing, Shield of the Phoenix, Draconic Scale, Runeforged
-    Hammer, Dominance, Golden Blade, Oni Hunter''s Garb, Erosion, Hydra''s Lament,
-    The Reaper, Nimble Ring, Midgardian Mail, Pharaoh''s Curse, Shogun''s Ofuda, Screeching
-    Gargoyle, Bragi''s Harp, Stone of Binding, Helm of Darkness, Lernaean Bow, Avenging
-    Blade, Tekko-Kagi, Wyrmskin Hide, Void Stone, Gladiator''s Shield, Void Shield,
-    Heartseeker, Sanguine Lash, Hussar''s Wings.'
+    this god: Berserker''s Shield, Amanita Charm, Shield Splitter, Kinetic Cuirass,
+    Rod of Tahuti, Genji''s Guard, Jotunn''s Revenge, Gluttonous Grimoire, Tyrfing,
+    Shield of the Phoenix, Runeforged Hammer, Breastplate of Valor, Death Metal, Golden
+    Blade, Soul Gem, Draconic Scale, Dominance, Erosion, Oni Hunter''s Garb, Hydra''s
+    Lament, Nimble Ring, Xibalban Effigy, Pharaoh''s Curse, The Reaper, Shogun''s
+    Ofuda, Bragi''s Harp, Screeching Gargoyle, Stone of Binding, Lernaean Bow, Ragnarok''s
+    Wake, Helm of Darkness, Avenging Blade, Wyrmskin Hide, Void Stone, Gladiator''s
+    Shield, Heartseeker, Void Shield, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
       total: 0.52
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.53
       pick: 0.0
       fit: 0.24
@@ -241,14 +241,14 @@ builds:
       pick: 0.17
       fit: 0.44
     Shield Splitter:
-      total: 0.51
-      efficiency: 0.58
+      total: 0.54
+      efficiency: 0.65
       win: 0.53
       pick: 0.0
       fit: 0.48
     Amanita Charm:
-      total: 0.54
-      efficiency: 0.68
+      total: 0.55
+      efficiency: 0.69
       win: 0.53
       pick: 0.0
       fit: 0.44
@@ -270,44 +270,38 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Genji's Guard
   - Berserker's Shield
   - Kinetic Cuirass
+  - Shield Splitter
   - Shifter's Shield
+  - Shield of the Phoenix
   - Amanita Charm
-  - Soul Gem
   flex_slots:
   - Kinetic Cuirass
-  - Genji's Guard
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
+    swap: Breastplate of Valor — physical protection
+    swap_item: Breastplate of Valor
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Berserker''s Shield, Soul Gem, Shield of the Phoenix,
-    Ethereal Staff, Kinetic Cuirass, The Reaper, Genji''s Guard, Phoenix Feather,
-    Blood-Bound Book, Jotunn''s Revenge, Gluttonous Grimoire, Shield Splitter, Yogi''s
-    Necklace, Golden Blade, Runeforged Hammer, Tyrfing, Chandra''s Grace, Dominance,
-    Draconic Scale, Riptalon, Bancroft''s Talon, Hydra''s Lament, Bloodforge, Erosion,
-    Regrowth Striders, Pharaoh''s Curse, Shogun''s Ofuda, Bragi''s Harp, Avenging
-    Blade, Lernaean Bow, Glorious Pridwen, Sphere of Negation, Wyrmskin Hide, Umbral
-    Link, Gladiator''s Shield, Lifebinder, Spirit Robe.'
+    this god: Amanita Charm, Berserker''s Shield, Shield of the Phoenix, Soul Gem,
+    Ethereal Staff, Kinetic Cuirass, Shield Splitter, The Reaper, Phoenix Feather,
+    Genji''s Guard, Blood-Bound Book, Jotunn''s Revenge, Gluttonous Grimoire, Yogi''s
+    Necklace, Runeforged Hammer, Golden Blade, Tyrfing, Bloodforge, Dominance, Chandra''s
+    Grace, Riptalon, Draconic Scale, Bancroft''s Talon, Hydra''s Lament, Erosion,
+    Pharaoh''s Curse, Shogun''s Ofuda, Bragi''s Harp, Regrowth Striders, Lifebinder,
+    Avenging Blade, Lernaean Bow, Glorious Pridwen, Wyrmskin Hide, Sphere of Negation,
+    Gladiator''s Shield, Umbral Link, Spirit Robe.'
   slot_scores:
-    Genji's Guard:
-      total: 0.52
-      efficiency: 0.71
-      win: 0.53
-      pick: 0.0
-      fit: 0.21
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
@@ -320,24 +314,30 @@ builds:
       win: 0.53
       pick: 0.0
       fit: 0.52
+    Shield Splitter:
+      total: 0.53
+      efficiency: 0.65
+      win: 0.53
+      pick: 0.0
+      fit: 0.43
     Shifter's Shield:
       total: 0.54
       efficiency: 0.5
       win: 0.65
       pick: 0.17
       fit: 0.42
-    Amanita Charm:
-      total: 0.58
-      efficiency: 0.68
-      win: 0.53
-      pick: 0.0
-      fit: 0.72
-    Soul Gem:
+    Shield of the Phoenix:
       total: 0.54
       efficiency: 0.58
       win: 0.53
       pick: 0.0
-      fit: 0.65
+      fit: 0.68
+    Amanita Charm:
+      total: 0.59
+      efficiency: 0.69
+      win: 0.53
+      pick: 0.0
+      fit: 0.72
   community_ordered:
   - Shifter's Shield
   starter: *id001
@@ -345,22 +345,22 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
-  - Genji's Guard
   - Berserker's Shield
   - Jotunn's Revenge
-  - Shifter's Shield
   - Kinetic Cuirass
+  - Shifter's Shield
+  - Shield Splitter
   - Amanita Charm
   flex_slots:
+  - Shield Splitter
   - Kinetic Cuirass
-  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Screeching Gargoyle — magical protection
-    swap_item: Screeching Gargoyle
+    swap: Genji's Guard — magical protection
+    swap_item: Genji's Guard
   - vs_tag: physical_heavy
     swap: Stone of Binding — physical protection
     swap_item: Stone of Binding
@@ -369,20 +369,14 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Rod of Tahuti, Berserker''s Shield, Jotunn''s Revenge, Amanita Charm,
-    Gluttonous Grimoire, Kinetic Cuirass, Soul Gem, Genji''s Guard, Screeching Gargoyle,
-    Stone of Binding, The Reaper, Spear of Desolation, Avenging Blade, Shield Splitter,
-    Void Stone, Void Shield, The Crusher, Tekko-Kagi, Tyrfing, Heartseeker, Shield
-    of the Phoenix, Obsidian Shard, Runeforged Hammer, Draconic Scale, Titan''s Bane,
-    Toxic Blade, Hydra''s Lament, Spear of the Magus, Golden Blade, Erosion, Silverbranch
-    Bow, Riptalon, Pharaoh''s Curse, Bragi''s Harp, Shogun''s Ofuda, Avatar''s Parashu,
-    Pendulum Blade, Oath-Sworn Spear, The Executioner.'
+    Gluttonous Grimoire, Shield Splitter, Kinetic Cuirass, Soul Gem, Genji''s Guard,
+    Screeching Gargoyle, Stone of Binding, Avenging Blade, The Reaper, Void Stone,
+    Spear of Desolation, Void Shield, Tyrfing, Runeforged Hammer, The Crusher, Eye
+    of the Storm, Heartseeker, Shield of the Phoenix, Obsidian Shard, Tekko-Kagi,
+    Titan''s Bane, Draconic Scale, Golden Blade, Hydra''s Lament, Toxic Blade, Silverbranch
+    Bow, Erosion, The Cosmic Horror, Riptalon, Pharaoh''s Curse, Bragi''s Harp, Shogun''s
+    Ofuda, Avatar''s Parashu, Pendulum Blade, Oath-Sworn Spear.'
   slot_scores:
-    Genji's Guard:
-      total: 0.51
-      efficiency: 0.71
-      win: 0.53
-      pick: 0.0
-      fit: 0.19
     Berserker's Shield:
       total: 0.54
       efficiency: 0.72
@@ -395,21 +389,27 @@ builds:
       win: 0.53
       pick: 0.0
       fit: 0.44
-    Shifter's Shield:
-      total: 0.53
-      efficiency: 0.5
-      win: 0.65
-      pick: 0.17
-      fit: 0.34
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
       win: 0.53
       pick: 0.0
       fit: 0.44
+    Shifter's Shield:
+      total: 0.53
+      efficiency: 0.5
+      win: 0.65
+      pick: 0.17
+      fit: 0.34
+    Shield Splitter:
+      total: 0.52
+      efficiency: 0.65
+      win: 0.53
+      pick: 0.0
+      fit: 0.37
     Amanita Charm:
       total: 0.53
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.53
       pick: 0.0
       fit: 0.34
@@ -434,27 +434,27 @@ builds:
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
-  - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
+    swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Breastplate of Valor — physical protection
+    swap_item: Breastplate of Valor
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Berserker''s Shield, Rod of Tahuti, Amanita Charm, Kinetic Cuirass,
-    Genji''s Guard, Tyrfing, Jotunn''s Revenge, Golden Blade, Shield Splitter, Gluttonous
-    Grimoire, Breastplate of Valor, Soul Gem, Dominance, Shield of the Phoenix, Nimble
-    Ring, Oni Hunter''s Garb, Draconic Scale, Runeforged Hammer, Pharaoh''s Curse,
-    Shogun''s Ofuda, Erosion, Hydra''s Lament, Toxic Blade, Midgardian Mail, Bragi''s
-    Harp, Screeching Gargoyle, Lernaean Bow, Stone of Binding, Silverbranch Bow, Tekko-Kagi,
-    Helm of Darkness, Riptalon, Qin''s Blade, Void Stone, Void Shield, Gladiator''s
-    Shield, Heartseeker, Wyrmskin Hide, Sanguine Lash.'
+    this god: Berserker''s Shield, Amanita Charm, Rod of Tahuti, Kinetic Cuirass,
+    Shield Splitter, Genji''s Guard, Tyrfing, Golden Blade, Jotunn''s Revenge, Gluttonous
+    Grimoire, Breastplate of Valor, Dominance, Shield of the Phoenix, Soul Gem, Nimble
+    Ring, Runeforged Hammer, Draconic Scale, Oni Hunter''s Garb, Pharaoh''s Curse,
+    Shogun''s Ofuda, Erosion, Xibalban Effigy, Hydra''s Lament, Bragi''s Harp, Screeching
+    Gargoyle, Toxic Blade, Lernaean Bow, Silverbranch Bow, Stone of Binding, Riptalon,
+    Ragnarok''s Wake, Qin''s Blade, Helm of Darkness, Tekko-Kagi, Avenging Blade,
+    Void Stone, Gladiator''s Shield, Void Shield, Sanguine Lash.'
   slot_scores:
     Golden Blade:
       total: 0.5
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.53
       pick: 0.0
       fit: 0.54
@@ -484,7 +484,7 @@ builds:
       fit: 0.53
     Amanita Charm:
       total: 0.53
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.53
       pick: 0.0
       fit: 0.37
@@ -503,7 +503,7 @@ builds:
   - Soul Gem
   flex_slots:
   - Jotunn's Revenge
-  - Kinetic Cuirass
+  - Soul Gem
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -512,30 +512,30 @@ builds:
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Berserker''s Shield, Genji''s Guard,
-    Rod of Tahuti, Amanita Charm, Soul Gem, Jotunn''s Revenge, Kinetic Cuirass, Breastplate
-    of Valor, Shield of the Phoenix, Spear of Desolation, Gluttonous Grimoire, Hydra''s
-    Lament, Screeching Gargoyle, Shield Splitter, Chronos'' Pendant, Oni Hunter''s
-    Garb, Draconic Scale, Gladiator''s Shield, Nimble Ring, Tyrfing, Runeforged Hammer,
-    Arondight, Erosion, Golden Blade, Heartwood Charm, Gem of Focus, Helm of Darkness,
-    Chandra''s Grace, Pharaoh''s Curse, Stone of Binding, Shogun''s Ofuda, Bragi''s
-    Harp, Regrowth Striders, Void Stone, Void Shield, Glorious Pridwen, Totem of Death,
-    Pendulum Blade.'
+    Rod of Tahuti, Amanita Charm, Kinetic Cuirass, Jotunn''s Revenge, Soul Gem, Shield
+    Splitter, Breastplate of Valor, Shield of the Phoenix, Spear of Desolation, Gluttonous
+    Grimoire, Screeching Gargoyle, Hydra''s Lament, Heartwood Charm, Chronos'' Pendant,
+    Draconic Scale, Nimble Ring, Tyrfing, Gladiator''s Shield, Runeforged Hammer,
+    Arondight, Oni Hunter''s Garb, The Cosmic Horror, Erosion, Xibalban Effigy, Golden
+    Blade, Gem of Focus, Pharaoh''s Curse, Shogun''s Ofuda, Helm of Darkness, Bragi''s
+    Harp, Stone of Binding, Chandra''s Grace, Ragnarok''s Wake, Regrowth Striders,
+    Void Stone, Glorious Pridwen.'
   slot_scores:
     Genji's Guard:
       total: 0.54
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.53
       pick: 0.0
       fit: 0.39
     Berserker's Shield:
-      total: 0.54
+      total: 0.55
       efficiency: 0.72
       win: 0.53
       pick: 0.0
@@ -571,22 +571,22 @@ builds:
 - source: suggested
   archetype: strength
   slot_order:
-  - Genji's Guard
   - Berserker's Shield
   - Jotunn's Revenge
-  - Shifter's Shield
   - Kinetic Cuirass
+  - Shifter's Shield
+  - Shield Splitter
   - Amanita Charm
   flex_slots:
+  - Jotunn's Revenge
   - Kinetic Cuirass
-  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Genji's Guard — magical protection
+    swap_item: Genji's Guard
   - vs_tag: physical_heavy
     swap: Breastplate of Valor — physical protection
     swap_item: Breastplate of Valor
@@ -594,21 +594,15 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Off-type Strength build — this kit scales on it (efficiency + fit +
-    win/pick). Underrated for this god: Rod of Tahuti, Berserker''s Shield, Amanita
-    Charm, Jotunn''s Revenge, Kinetic Cuirass, Genji''s Guard, Shield Splitter, Gluttonous
-    Grimoire, Soul Gem, The Reaper, Runeforged Hammer, Breastplate of Valor, Tyrfing,
-    Hydra''s Lament, Shield of the Phoenix, Spear of Desolation, Dominance, Draconic
-    Scale, Oni Hunter''s Garb, The Crusher, Golden Blade, Heartseeker, Erosion, Tekko-Kagi,
-    Titan''s Bane, Screeching Gargoyle, Avenging Blade, Bragi''s Harp, Stone of Binding,
-    Lernaean Bow, Wyrmskin Hide, Helm of Darkness, Pharaoh''s Curse, Shogun''s Ofuda,
-    Toxic Blade, Sanguine Lash, Void Stone, Gladiator''s Shield, Pendulum Blade.'
+    win/pick). Underrated for this god: Rod of Tahuti, Berserker''s Shield, Shield
+    Splitter, Amanita Charm, Jotunn''s Revenge, Kinetic Cuirass, Genji''s Guard, Gluttonous
+    Grimoire, Soul Gem, Death Metal, Runeforged Hammer, The Reaper, Tyrfing, Breastplate
+    of Valor, Hydra''s Lament, Shield of the Phoenix, Golden Blade, Dominance, Draconic
+    Scale, Spear of Desolation, The Crusher, Eye of the Storm, Heartseeker, Oni Hunter''s
+    Garb, Erosion, Xibalban Effigy, Titan''s Bane, Avenging Blade, Tekko-Kagi, Screeching
+    Gargoyle, Bragi''s Harp, Lernaean Bow, Stone of Binding, Wyrmskin Hide, Ragnarok''s
+    Wake, Pharaoh''s Curse, Sanguine Lash, Pendulum Blade, Gladiator''s Shield.'
   slot_scores:
-    Genji's Guard:
-      total: 0.52
-      efficiency: 0.71
-      win: 0.53
-      pick: 0.0
-      fit: 0.21
     Berserker's Shield:
       total: 0.54
       efficiency: 0.72
@@ -621,21 +615,27 @@ builds:
       win: 0.53
       pick: 0.0
       fit: 0.42
-    Shifter's Shield:
-      total: 0.53
-      efficiency: 0.5
-      win: 0.65
-      pick: 0.17
-      fit: 0.39
     Kinetic Cuirass:
       total: 0.53
       efficiency: 0.61
       win: 0.53
       pick: 0.0
       fit: 0.49
+    Shifter's Shield:
+      total: 0.54
+      efficiency: 0.5
+      win: 0.65
+      pick: 0.17
+      fit: 0.39
+    Shield Splitter:
+      total: 0.54
+      efficiency: 0.65
+      win: 0.53
+      pick: 0.0
+      fit: 0.49
     Amanita Charm:
       total: 0.54
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.53
       pick: 0.0
       fit: 0.39
@@ -646,22 +646,22 @@ builds:
 - source: suggested
   archetype: str-int
   slot_order:
-  - Genji's Guard
   - Berserker's Shield
   - Jotunn's Revenge
-  - Shifter's Shield
   - Kinetic Cuirass
+  - Shifter's Shield
+  - Shield Splitter
   - Amanita Charm
   flex_slots:
+  - Kinetic Cuirass
   - Jotunn's Revenge
-  - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Genji's Guard — magical protection
+    swap_item: Genji's Guard
   - vs_tag: physical_heavy
     swap: Breastplate of Valor — physical protection
     swap_item: Breastplate of Valor
@@ -670,21 +670,14 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit + win/pick). Underrated for this god: Rod of Tahuti, Berserker''s Shield,
-    Amanita Charm, Gluttonous Grimoire, Kinetic Cuirass, Soul Gem, Jotunn''s Revenge,
-    Genji''s Guard, Spear of Desolation, Shield Splitter, Ethereal Staff, The Reaper,
-    Nimble Ring, Tyrfing, Blood-Bound Book, Runeforged Hammer, Dominance, Shield of
-    the Phoenix, Helm of Radiance, Bragi''s Harp, Obsidian Shard, Death Metal, Hydra''s
-    Lament, Draconic Scale, Golden Blade, Helm of Darkness, Spear of the Magus, The
-    Crusher, Erosion, Tekko-Kagi, Heartseeker, Stone of Binding, Pharaoh''s Curse,
-    Shogun''s Ofuda, Titan''s Bane, Lernaean Bow, Triton''s Conch, Toxic Blade, Sanguine
-    Lash.'
+    Amanita Charm, Shield Splitter, Gluttonous Grimoire, Kinetic Cuirass, Jotunn''s
+    Revenge, Soul Gem, Genji''s Guard, Death Metal, Ethereal Staff, Spear of Desolation,
+    Nimble Ring, Tyrfing, Runeforged Hammer, The Reaper, Shield of the Phoenix, Bragi''s
+    Harp, Dominance, Obsidian Shard, Golden Blade, Helm of Radiance, Hydra''s Lament,
+    Draconic Scale, Helm of Darkness, Erosion, The Cosmic Horror, The Crusher, Heartseeker,
+    Tekko-Kagi, Titan''s Bane, Pharaoh''s Curse, Lernaean Bow, Shogun''s Ofuda, Stone
+    of Binding, Avenging Blade, Triton''s Conch, Toxic Blade, Sanguine Lash.'
   slot_scores:
-    Genji's Guard:
-      total: 0.51
-      efficiency: 0.71
-      win: 0.53
-      pick: 0.0
-      fit: 0.19
     Berserker's Shield:
       total: 0.54
       efficiency: 0.72
@@ -697,21 +690,27 @@ builds:
       win: 0.53
       pick: 0.0
       fit: 0.33
-    Shifter's Shield:
-      total: 0.53
-      efficiency: 0.5
-      win: 0.65
-      pick: 0.17
-      fit: 0.34
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
       win: 0.53
       pick: 0.0
       fit: 0.44
+    Shifter's Shield:
+      total: 0.53
+      efficiency: 0.5
+      win: 0.65
+      pick: 0.17
+      fit: 0.34
+    Shield Splitter:
+      total: 0.52
+      efficiency: 0.65
+      win: 0.53
+      pick: 0.0
+      fit: 0.39
     Amanita Charm:
       total: 0.53
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.53
       pick: 0.0
       fit: 0.34
@@ -729,8 +728,8 @@ builds:
   - Freya's Tears
   - Amanita Charm
   flex_slots:
-  - Freya's Tears
   - Golden Blade
+  - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -745,18 +744,18 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Berserker''s Shield, Kinetic Cuirass, Amanita Charm,
-    Shield Splitter, Golden Blade, Tyrfing, Draconic Scale, Gluttonous Grimoire, Erosion,
-    Genji''s Guard, Runeforged Hammer, Jotunn''s Revenge, Shield of the Phoenix, Bragi''s
-    Harp, Pharaoh''s Curse, Soul Gem, Shogun''s Ofuda, Stone of Binding, Sanguine
-    Lash, Hydra''s Lament, Gladiator''s Shield, Lernaean Bow, Rod of Tahuti, Dominance,
-    Wyrmskin Hide, Oni Hunter''s Garb, Breastplate of Valor, Avenging Blade, Screeching
-    Gargoyle, Helm of Darkness, The Reaper, Heartseeker, Void Stone, Tekko-Kagi, Nimble
-    Ring, Void Shield, Midgardian Mail, Hussar''s Wings.'
+    Underrated for this god: Berserker''s Shield, Kinetic Cuirass, Shield Splitter,
+    Amanita Charm, Golden Blade, Tyrfing, Draconic Scale, Gluttonous Grimoire, Runeforged
+    Hammer, Erosion, Genji''s Guard, Shield of the Phoenix, Bragi''s Harp, Jotunn''s
+    Revenge, Pharaoh''s Curse, Shogun''s Ofuda, Soul Gem, Lernaean Bow, Sanguine Lash,
+    Stone of Binding, Gladiator''s Shield, Wyrmskin Hide, Hydra''s Lament, Dominance,
+    Rod of Tahuti, Avenging Blade, Ragnarok''s Wake, Xibalban Effigy, Screeching Gargoyle,
+    Breastplate of Valor, Oni Hunter''s Garb, Heartseeker, Helm of Darkness, Void
+    Stone, Nimble Ring, Death Metal, The Reaper, Void Shield.'
   slot_scores:
     Golden Blade:
       total: 0.49
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.53
       pick: 0.0
       fit: 0.48
@@ -773,20 +772,20 @@ builds:
       pick: 0.0
       fit: 0.54
     Shield Splitter:
-      total: 0.51
-      efficiency: 0.58
+      total: 0.54
+      efficiency: 0.65
       win: 0.53
       pick: 0.0
       fit: 0.48
     Freya's Tears:
       total: 0.48
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.44
       pick: 0.25
       fit: 0.4
     Amanita Charm:
-      total: 0.54
-      efficiency: 0.68
+      total: 0.55
+      efficiency: 0.69
       win: 0.53
       pick: 0.0
       fit: 0.44
@@ -808,84 +807,75 @@ community_aspects:
   - aspect: Aspect of the Unyielding
     status: shown
     windows:
-    - ob49
-    patches: OB49
-    window_rule: last closed
-    window_start: '2026-12-01'
-    window_end: '2026-12-15'
-    matches: 130
-    wins: 63
-    win_share: 0.48
+    - ob50
+    patches: OB50
+    window_rule: newest
+    window_start: '2026-12-15'
+    window_end: '2026-12-20'
+    matches: 37
+    wins: 22
+    win_share: 0.59
     aggregate:
-      aspect_matches: 149
-      aspect_win_rate: 0.47
-      no_aspect_matches: 666
-      no_aspect_win_rate: 0.505
+      aspect_matches: 42
+      aspect_win_rate: 0.571
+      no_aspect_matches: 144
+      no_aspect_win_rate: 0.514
     roles:
     - role: Solo
-      matches: 88
-      share: 0.68
+      matches: 18
+      share: 0.49
     - role: Support
-      matches: 38
-      share: 0.29
+      matches: 16
+      share: 0.43
     - role: Jungle
-      matches: 2
-      share: 0.02
-    - role: Mid
-      matches: 2
-      share: 0.02
+      matches: 3
+      share: 0.08
     base_role: Solo Support
-    base_role_share: 0.97
+    base_role_share: 0.92
     role_shift: null
     items:
-    - name: Sun Beam Bow
-      share: 0.7
     - name: Devourer's Gauntlet
-      share: 0.67
+      share: 0.49
+    - name: Sun Beam Bow
+      share: 0.46
     - name: Silverbranch Bow
-      share: 0.62
-    - name: Dominance
-      share: 0.38
-    - name: Avatar's Parashu
+      share: 0.32
+    - name: Freya's Tears
+      share: 0.3
+    - name: Stampede
       share: 0.24
-    - name: Avenging Blade
-      share: 0.23
-    - name: Midgardian Mail
-      share: 0.17
-    - name: Void Stone
-      share: 0.16
+    - name: Dominance
+      share: 0.19
+    - name: Genji's Guard
+      share: 0.19
+    - name: Musashi's Dual Swords
+      share: 0.19
     starters:
     - name: Death's Embrace
-      share: 0.58
+      share: 0.38
     - name: Death's Toll
-      share: 0.18
+      share: 0.14
+    - name: War Banner
+      share: 0.14
     - name: Bluestone Brooch
-      share: 0.05
+      share: 0.08
     - name: Heroism
-      share: 0.04
+      share: 0.08
     - name: Selflessness
-      share: 0.04
+      share: 0.08
+    - name: Sundering Axe
+      share: 0.08
     - name: Bluestone Pendant
       share: 0.03
-    - name: War Flag
-      share: 0.03
-    - name: War Banner
-      share: 0.02
-    - name: Blood-soaked Shroud
-      share: 0.01
-    - name: Bumba's Hammer
-      share: 0.01
-    - name: Gilded Arrow
-      share: 0.01
     relics:
     - name: Aegis of Acceleration
-      share: 0.68
+      share: 0.54
     - name: Phantom Shell
-      share: 0.15
-    - name: Sundering Arc
-      share: 0.08
+      share: 0.22
+    - name: Blink Rune
+      share: 0.16
     matches_by_window:
-      ob50: 14
+      ob50: 37
       ob49: 130
       ob48: 131
 ---

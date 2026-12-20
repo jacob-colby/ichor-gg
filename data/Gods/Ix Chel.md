@@ -183,8 +183,8 @@ abilities:
   - You can benefit from the Movement Speed of both the initial cast and an orb
   - Orbs bounce off walls a maximum of 2 times. Each allied god can pick up only 1
     orb per cast
-  - 'Damage: 80 | 120 | 160 | 200 | 240'
-  - 'Damage Scaling: 85% Intelligence'
+  - 'Damage: 80 | 130 | 180 | 230 | 280'
+  - 'Damage Scaling: 90% Intelligence'
   - 'Movement Speed: 20%'
   - 'Root Duration: 1.25 seconds'
   - 'Range: 8.8 meters'
@@ -253,7 +253,7 @@ aspects:
     now shields ally gods and slows enemy gods. Lunar Invocation and the Great End
     have greatly increased healing.
 source_url: https://wiki.smite2.com/w/Ix_Chel
-last_verified: '2026-11-17'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Ix Chel Basic Attack
