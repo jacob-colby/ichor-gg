@@ -1,0 +1,61 @@
+# TEMPORARY diagnostic (2026-12-20). Read-only: fetches the Open Beta 50 wiki
+# stats and one SmiteBrain builds page, runs the suite, uploads artifacts.
+# Pushes nothing. Delete this branch after use.
+name: Diag OB50 (temporary)
+on:
+  push:
+    branches: [diag/ob50-2026-12-20]
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - working-directory: pipeline
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install "pytest>=8"
+      - name: SmiteBrain probe
+        working-directory: pipeline
+        continue-on-error: true
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          python - <<'PY'
+          import json, os
+          from smite import aspect_matches as am, smitebrain_parser as sp
+          out = os.environ["RUNNER_TEMP"] + "/out"
+          f = am.PoliteFetcher()
+          for slug in ("achilles", "agni"):
+              url = am.feed_url(slug, "none", "ob50")
+              text = f(url)
+              open(f"{out}/{slug}_none_ob50.json", "w").write(text)
+              p = json.loads(text)
+              for node in p.get("nodes") or []:
+                  flat = (node or {}).get("data")
+                  if isinstance(flat, list) and flat and isinstance(flat[0], dict) and "page" in flat[0]:
+                      v = sp._devalue(flat, 0)
+                      print(slug, "view keys:", sorted(v))
+                      print(slug, "god:", json.dumps(v.get("god"))[:400])
+                      print(slug, "scope:", json.dumps(v.get("scope"))[:400], "time:", v.get("time"))
+          PY
+      - name: Stats refresh + suite
+        working-directory: pipeline
+        continue-on-error: true
+        run: |
+          python -m smite.stats_refresh --force
+          git -C .. status --short | head -80
+          git -C .. diff > "$RUNNER_TEMP/out/ob50_stats.patch"
+          git -C .. ls-files --others --exclude-standard > "$RUNNER_TEMP/out/untracked.txt"
+          tar czf "$RUNNER_TEMP/out/untracked.tgz" -C .. $(git -C .. ls-files --others --exclude-standard) 2>/dev/null || true
+          python -m pytest smite/tests -q -p no:cacheprovider -m "not live" -rf 2>&1 | tail -120 > "$RUNNER_TEMP/out/pytest_full.txt" || true
+          tail -80 "$RUNNER_TEMP/out/pytest_full.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diag-ob50
+          path: ${{ runner.temp }}/out
