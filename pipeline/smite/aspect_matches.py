@@ -795,21 +795,40 @@ def parse_record(raw: dict, god_name: str, aspect=None, window=None) -> dict:
 def _page_view(payload: dict, god_name: str):
     """`(view, feed windows)` off a builds-page `__data.json`: the page node's
     view model (the node whose root carries `page`) and the layout node's
-    `buildLabPatches` — the windows the builds feed serves at all."""
+    `buildLabPatches` — the windows the builds feed serves at all.
+
+    THE GOD MOVED TO ITS OWN NODE (2026-12-18). Until then the page node's
+    root carried `god` beside `page` and `scope`. From the Dec 18 refresh
+    SmiteBrain serves `god`, `abilities` and `header` in a node of their own
+    (a god-level layout node, 4 nodes in all), and the page node carries no
+    `god`, so the god filter check read `None` on the first god of the walk
+    and refused the whole feed two nights running (runs 50329654080 and
+    50501789180, both "Achilles: asked for ('achilles', ...), the builds page
+    answered (None, ...)"). The god is read from whichever node carries it;
+    a page node that still carries its own `god` keeps it. Two nodes that
+    disagree on the god are refused, never guessed between."""
     if payload.get("type") != "data":
         raise FeedCollapse(f"{god_name}: builds page answered {payload.get('type')!r} "
                            f"({str(payload.get('location', ''))[:80]})")
-    view, feed_windows = None, None
+    view, feed_windows, gods = None, None, []
     for node in payload.get("nodes") or []:
         flat = (node or {}).get("data")
         if not (isinstance(flat, list) and flat and isinstance(flat[0], dict)):
             continue
+        root = smitebrain_parser._devalue(flat, 0) if ("page" in flat[0] or "god" in flat[0]) else None
         if "page" in flat[0]:
-            view = smitebrain_parser._devalue(flat, 0)
+            view = root
+        if "god" in flat[0] and isinstance(root, dict):
+            gods.append(root.get("god"))
         if "buildLabPatches" in flat[0]:
             feed_windows = smitebrain_parser._devalue(flat, flat[0]["buildLabPatches"])
     if not isinstance(view, dict) or not isinstance(view.get("page"), dict):
         raise FeedCollapse(f"{god_name}: builds page carries no page node")
+    slugs = {(g or {}).get("slug") if isinstance(g, dict) else None for g in gods}
+    if len(slugs) > 1:
+        raise FeedCollapse(f"{god_name}: builds page names more than one god {sorted(map(str, slugs))}")
+    if "god" not in view and gods:
+        view = {**view, "god": gods[0]}
     if feed_windows is not None:
         # `[{value: "ob49", label, startsAt}, ...]`, newest first (2026-12-10).
         if not isinstance(feed_windows, list) or not all(

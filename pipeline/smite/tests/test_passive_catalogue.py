@@ -131,3 +131,18 @@ def test_reworked_passives_resolve_on_the_frozen_open_beta_40_items():
             if v["patch"] == "Open Beta 40":
                 assert resolve(entry, old[name].get("passive")) is v, name
 
+
+
+def test_totem_of_death_open_beta_50_moves_its_intelligence_into_a_priced_adaptive():
+    """Open Beta 50 (wiki, 2026-12-15) took Totem of Death's printed +55
+    Intelligence into "Adaptive Stat: +40 Strength or +55 Intelligence", which
+    `price_adaptive` reprices. Each text resolves to its own variant, and only
+    the new one claims the A1 clause as priced."""
+    entry = _load()["items"]["Totem of Death"]
+    ob47 = ("Each time you Echo: Deals Bonus Magical Damage equal to 8% of target's "
+            "Missing Health Can only affect Gods. Can only occur once every second.")
+    ob50 = ("Adaptive Stat: +40 Strength or +55 Intelligence (based on highest item stat). "
+            "Each time you Echo: Deals Bonus Magical Damage equal to 25 + 4% of target's "
+            "Missing Health Can only affect Gods. Can only occur once every second.")
+    assert not resolve(entry, ob47).get("priced")
+    assert resolve(entry, ob50)["priced"] == ["A1"]

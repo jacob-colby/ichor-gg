@@ -1304,6 +1304,16 @@ ACTIVE_REASON = "active item: no simulator written yet (every active in a compar
 #: checked, so the toy-item tests and the frozen fixture read as before.
 TEXT_PINS = {
     "Oath-Sworn Spear": "reduced by 5 for 4s. On God Kill or Assist: This effect increases by 1 ",
+    "Bowl Drum": "+5 Strength or +10 Intelligence",
+}
+
+#: Items that had NO passive before the patch named here. Their registry entry
+#: describes the new text, so on data that still predates the patch (no text)
+#: they read NO_PASSIVE, as they did, rather than run a grant the item does not
+#: yet print. Open Beta 50 (wiki, 2026-12-15) gave Bowl Drum "Adaptive Stat: +5
+#: Strength or +10 Intelligence (based on highest item stat)."
+PASSIVE_SINCE = {
+    "Bowl Drum": "Open Beta 50",
 }
 
 
@@ -1317,6 +1327,8 @@ def lookup(item):
         return Passive(NOT_SIMULATED, _clip(text),
                        ("passive text changed since the simulator was written; "
                         f"it reads \"{pin.strip()}\"",))
+    if name in PASSIVE_SINCE and not text:
+        return Passive(NO_PASSIVE, "")
     if name in REGISTRY:
         return REGISTRY[name]
     if not text:
@@ -1968,6 +1980,8 @@ REGISTRY.update({
                                     ("the fight opens at full mana, the only mana state the comparison has",
                                      "the +4 mana per second is not modelled"),
                                     grants=_pendulum_ages),
+    "Bowl Drum": Passive(SIMULATED, "adaptive +5 Str / +10 Int",
+                         grants=_adaptive(5.0, 10.0)),
     "Adamantine Sickle": Passive(SIMULATED, "+10 Strength below half health, read off the fight's health bar",
                                  ("exact in the fight run; a burst opens at full health (+0)",),
                                  stat_bonus=_adamantine, bonus_keys=("Strength",)),
@@ -2171,7 +2185,7 @@ REGISTRY.update({
     "The Cosmic Horror": Passive(NOT_SIMULATED, "a tentacle every 3 Echoes",
                                  ("`combat.echo_multiplier` carries Echo as an expected"
                                   " multiplier, so \"each time you Echo\" has no instance to count",)),
-    "Totem of Death": Passive(NOT_SIMULATED, "8% of missing health on each Echo",
+    "Totem of Death": Passive(NOT_SIMULATED, "a share of the target's missing health on each Echo",
                               ("`combat.echo_multiplier` carries Echo as an expected"
                                " multiplier, so \"each time you Echo\" has no instance to count",)),
     # ── REFUSED: a quantity the enemy profile does not carry ──

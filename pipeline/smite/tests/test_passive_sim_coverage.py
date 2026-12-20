@@ -189,6 +189,18 @@ def test_oath_sworn_open_beta_49_text_is_refused_not_run_on_the_open_beta_46_num
     assert "changed since the simulator was written" in pv.assumptions[0]
 
 
+def test_bowl_drum_gains_its_open_beta_50_adaptive_and_nothing_before_it():
+    # Bowl Drum had no passive through Open Beta 49. Open Beta 50 (wiki,
+    # 2026-12-15) gave it "Adaptive Stat: +5 Strength or +10 Intelligence".
+    assert ps.lookup(item("Bowl Drum")).status == ps.NO_PASSIVE
+    ob50 = "Adaptive Stat: +5 Strength or +10 Intelligence (based on highest item stat)."
+    pv = ps.lookup(item("Bowl Drum", passive=ob50))
+    assert pv.status == ps.SIMULATED
+    assert pv.grants(ps.StatContext(items={"Strength": 30.0}, stats={}, level=20)) == {"Strength": 5.0}
+    assert pv.grants(ps.StatContext(items={"Intelligence": 40.0}, stats={}, level=20)) == {"Intelligence": 10.0}
+    moved = ob50.replace("+5 Strength", "+6 Strength")
+    assert ps.lookup(item("Bowl Drum", passive=moved)).status == ps.NOT_SIMULATED
+
 def test_sundering_axe_is_true_damage_and_a_heal_on_one_eight_second_timer():
     assert "+150 (+10% of your Item Protections) Bonus True Damage +125 Heal" in text("Sundering Axe")
     assert "Cooldown: 8s" in text("Sundering Axe")
