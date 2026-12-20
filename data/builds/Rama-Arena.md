@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.81
-    win_rate: 0.4822
-    matches: 54
+    pick_rate: 0.76
+    win_rate: 0.5312
+    matches: 260
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.61
-    win_rate: 0.54
-    matches: 41
+    pick_rate: 0.65
+    win_rate: 0.52
+    matches: 222
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,6 +608,82 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.87
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Toxic Blade
+  - Tyrfing
+  - Dominance
+  - The Reaper
+  - Riptalon
+  - Demon Blade
+  flex_slots:
+  - Demon Blade
+  - Dominance
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Toxic Blade:
+      total: 0.59
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.73
+    Tyrfing:
+      total: 0.59
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
+    Dominance:
+      total: 0.51
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.54
+    The Reaper:
+      total: 0.63
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    Riptalon:
+      total: 0.66
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.87
+    Demon Blade:
+      total: 0.55
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.7
+  swaps:
+  - added: Dominance
+    removed: Golden Blade
+    reason: Conquest community 67% win over 116 matches (vs 54% on this god), taking
+      the model's weakest slot from Golden Blade
+  - added: Demon Blade
+    removed: Lernaean Bow
+    reason: Conquest community 70% win over 38 matches (vs 54% on this god), taking
+      the model's weakest slot from Lernaean Bow
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

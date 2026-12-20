@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.97
-    win_rate: 0.4904
-    matches: 98
+    pick_rate: 0.92
+    win_rate: 0.4835
+    matches: 448
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.43
-    win_rate: 0.3
-    matches: 43
+    pick_rate: 0.37
+    win_rate: 0.38
+    matches: 180
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,6 +410,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.56
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Golden Blade
+  - Lernaean Bow
+  - Toxic Blade
+  - Berserker's Shield
+  - Hide of the Nemean Lion
+  - Amanita Charm
+  flex_slots:
+  - Lernaean Bow
+  - Hide of the Nemean Lion
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Golden Blade:
+      total: 0.58
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
+    Lernaean Bow:
+      total: 0.53
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
+    Toxic Blade:
+      total: 0.53
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.59
+    Berserker's Shield:
+      total: 0.56
+      efficiency: 0.72
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
+    Hide of the Nemean Lion:
+      total: 0.38
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.22
+    Amanita Charm:
+      total: 0.62
+      efficiency: 0.68
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
+  swaps:
+  - added: Hide of the Nemean Lion
+    removed: Tyrfing
+    reason: Conquest community 68% win over 49 matches (vs 49% on this god), taking
+      the model's weakest slot from Tyrfing
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

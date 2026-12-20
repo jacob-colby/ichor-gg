@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.82
-    win_rate: 0.5949
-    matches: 81
+    pick_rate: 0.76
+    win_rate: 0.5308
+    matches: 410
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.37
-    win_rate: 0.38
-    matches: 37
+    pick_rate: 0.35
+    win_rate: 0.46
+    matches: 189
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,6 +410,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.67
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Golden Blade
+  - Toxic Blade
+  - Berserker's Shield
+  - Kinetic Cuirass
+  - Shifter's Shield
+  - Amanita Charm
+  flex_slots:
+  - Kinetic Cuirass
+  - Shifter's Shield
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Golden Blade:
+      total: 0.63
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.75
+    Toxic Blade:
+      total: 0.56
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.66
+    Berserker's Shield:
+      total: 0.57
+      efficiency: 0.72
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Kinetic Cuirass:
+      total: 0.56
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
+    Shifter's Shield:
+      total: 0.46
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Amanita Charm:
+      total: 0.67
+      efficiency: 0.68
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
+  swaps:
+  - added: Shifter's Shield
+    removed: Tyrfing
+    reason: Conquest community 60% win over 130 matches (vs 49% on this god), taking
+      the model's weakest slot from Tyrfing
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

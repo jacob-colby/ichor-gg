@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.52
-    win_rate: 0.6144
-    matches: 67
+    pick_rate: 0.51
+    win_rate: 0.57
+    matches: 312
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.48
-    win_rate: 0.58
-    matches: 62
+    pick_rate: 0.47
+    win_rate: 0.56
+    matches: 288
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Chronos' Pendant
+  - Nimble Ring
+  - Spear of Desolation
+  - Obsidian Shard
+  - Rod of Tahuti
+  - Lotus Sickle
+  flex_slots:
+  - Chronos' Pendant
+  - Nimble Ring
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Chronos' Pendant:
+      total: 0.63
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    Nimble Ring:
+      total: 0.38
+      efficiency: 0.35
+      win: 0.5
+      pick: 0.0
+      fit: 0.41
+    Spear of Desolation:
+      total: 0.8
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Obsidian Shard:
+      total: 0.67
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.82
+    Rod of Tahuti:
+      total: 0.77
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.72
+    Lotus Sickle:
+      total: 0.7
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.82
+  swaps:
+  - added: Nimble Ring
+    removed: Spear of the Magus
+    reason: Conquest community 68% win over 116 matches (vs 57% on this god), taking
+      the model's weakest slot from Spear of the Magus
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 - source: suggested
@@ -1077,6 +1149,83 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.65
+  starter: *id001
+  relic: *id002
+  aspect: Aspect of Thermotherapy
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Genji's Guard
+  - Nimble Ring
+  - Void Stone
+  - Spear of Desolation
+  - Obsidian Shard
+  - Lotus Sickle
+  flex_slots:
+  - Obsidian Shard
+  - Nimble Ring
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Genji's Guard:
+      total: 0.56
+      efficiency: 0.71
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Nimble Ring:
+      total: 0.24
+      efficiency: 0.35
+      win: 0.5
+      pick: 0.0
+      fit: 0.13
+    Void Stone:
+      total: 0.61
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.75
+    Spear of Desolation:
+      total: 0.62
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
+    Obsidian Shard:
+      total: 0.51
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
+    Lotus Sickle:
+      total: 0.68
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
+  swaps:
+  - added: Nimble Ring
+    removed: Doublet of Binding
+    reason: Conquest community 68% win over 116 matches (vs 57% on this god), taking
+      the model's weakest slot from Doublet of Binding
+  - added: Obsidian Shard
+    removed: Rod of Tahuti
+    reason: Conquest community 68% win over 104 matches (vs 57% on this god), taking
+      the model's weakest slot from Rod of Tahuti
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
   aspect: Aspect of Thermotherapy

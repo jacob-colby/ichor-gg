@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.87
   starter: &id001
-    base: Sands Of Time
-    upgrade: Pendulum of the Ages
-    pick_rate: 0.3
-    win_rate: 0.655
-    matches: 27
+    base: Selflessness
+    upgrade: Heroism
+    pick_rate: 0.31
+    win_rate: 0.639
+    matches: 140
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
-    pick_rate: 0.39
-    win_rate: 0.6
-    matches: 35
+    name: Phantom Shell
+    pick_rate: 0.32
+    win_rate: 0.59
+    matches: 144
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.87
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Kinetic Cuirass
+  - Magi's Cloak
+  - Freya's Tears
+  - Mantle Of Discord
+  - Rod of Tahuti
+  - Soul Gem
+  flex_slots:
+  - Magi's Cloak
+  - Freya's Tears
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Kinetic Cuirass:
+      total: 0.59
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
+    Magi's Cloak:
+      total: 0.53
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.53
+    Freya's Tears:
+      total: 0.52
+      efficiency: 0.6
+      win: 0.5
+      pick: 0.0
+      fit: 0.43
+    Mantle Of Discord:
+      total: 0.53
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.53
+    Rod of Tahuti:
+      total: 0.58
+      efficiency: 0.82
+      win: 0.5
+      pick: 0.0
+      fit: 0.34
+    Soul Gem:
+      total: 0.73
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 0.87
+  swaps:
+  - added: Freya's Tears
+    removed: Spear of Desolation
+    reason: Conquest community 77% win over 50 matches (vs 56% on this god), taking
+      the model's weakest slot from Spear of Desolation
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

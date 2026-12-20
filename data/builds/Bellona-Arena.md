@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.79
   starter: &id001
-    base: Leather Cowl
-    upgrade: Hunter's Cowl
-    pick_rate: 0.49
-    win_rate: 0.4559
-    matches: 22
+    base: Death's Toll
+    upgrade: Death's Embrace
+    pick_rate: 0.52
+    win_rate: 0.5662
+    matches: 111
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Agility Relic
-    pick_rate: 0.58
-    win_rate: 0.5
-    matches: 26
+    pick_rate: 0.49
+    win_rate: 0.54
+    matches: 105
     basis: community
     borrowed_from: Conquest
 - source: suggested

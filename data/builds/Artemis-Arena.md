@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.67
-    win_rate: 0.6015
-    matches: 45
+    pick_rate: 0.59
+    win_rate: 0.569
+    matches: 234
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
-    pick_rate: 0.6
-    win_rate: 0.55
-    matches: 40
+    name: Purification Beads
+    pick_rate: 0.52
+    win_rate: 0.54
+    matches: 206
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,82 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.79
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - The Executioner
+  - Tyrfing
+  - The Reaper
+  - Riptalon
+  - Silverbranch Bow
+  - Demon Blade
+  flex_slots:
+  - Silverbranch Bow
+  - The Executioner
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    The Executioner:
+      total: 0.35
+      efficiency: 0.3
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
+    Tyrfing:
+      total: 0.62
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.7
+    The Reaper:
+      total: 0.6
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.62
+    Riptalon:
+      total: 0.63
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.81
+    Silverbranch Bow:
+      total: 0.47
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
+    Demon Blade:
+      total: 0.59
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
+  swaps:
+  - added: Silverbranch Bow
+    removed: Golden Blade
+    reason: Conquest community 66% win over 131 matches (vs 56% on this god), taking
+      the model's weakest slot from Golden Blade
+  - added: The Executioner
+    removed: Lernaean Bow
+    reason: Conquest community 67% win over 91 matches (vs 56% on this god), taking
+      the model's weakest slot from Lernaean Bow
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

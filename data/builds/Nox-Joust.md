@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.9
   starter: &id001
-    base: Sands Of Time
-    upgrade: Pendulum of the Ages
-    pick_rate: 0.3
-    win_rate: 0.655
-    matches: 27
+    base: Selflessness
+    upgrade: Heroism
+    pick_rate: 0.31
+    win_rate: 0.639
+    matches: 140
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
-    pick_rate: 0.39
-    win_rate: 0.6
-    matches: 35
+    name: Phantom Shell
+    pick_rate: 0.32
+    win_rate: 0.59
+    matches: 144
     basis: community
     borrowed_from: Conquest
 - source: suggested

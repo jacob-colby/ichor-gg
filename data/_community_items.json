@@ -2,1436 +2,1454 @@
   "division": "obsidian",
   "items": {
     "Adamantine Sickle": {
-      "matches_played": 11,
-      "matches_won": 8,
-      "use_rate": 0.0018832391713747645,
-      "win_rate": 0.7272727272727273
+      "matches_played": 78,
+      "matches_won": 40,
+      "use_rate": 0.0023479831426851294,
+      "win_rate": 0.5128205128205128
     },
     "Adroit Ring": {
-      "matches_played": 59,
-      "matches_won": 26,
-      "use_rate": 0.010101010101010102,
-      "win_rate": 0.4406779661016949
+      "matches_played": 251,
+      "matches_won": 119,
+      "use_rate": 0.007555689343768814,
+      "win_rate": 0.47410358565737054
     },
     "Aegis of Acceleration": {
-      "matches_played": 1555,
-      "matches_won": 808,
-      "use_rate": 0.2662215374079781,
-      "win_rate": 0.5196141479099678
+      "matches_played": 8986,
+      "matches_won": 4678,
+      "use_rate": 0.27049969897652015,
+      "win_rate": 0.5205875806810595
     },
     "Agility Greaves": {
-      "matches_played": 9,
-      "matches_won": 7,
-      "use_rate": 0.0015408320493066256,
-      "win_rate": 0.7777777777777778
+      "matches_played": 37,
+      "matches_won": 18,
+      "use_rate": 0.0011137868753762793,
+      "win_rate": 0.4864864864864865
     },
     "Agility Relic": {
-      "matches_played": 174,
-      "matches_won": 101,
-      "use_rate": 0.029789419619928096,
-      "win_rate": 0.5804597701149425
+      "matches_played": 959,
+      "matches_won": 560,
+      "use_rate": 0.028868151715833835,
+      "win_rate": 0.583941605839416
     },
     "Alchemist Coat": {
-      "matches_played": 18,
-      "matches_won": 11,
-      "use_rate": 0.0030816640986132513,
-      "win_rate": 0.6111111111111112
+      "matches_played": 136,
+      "matches_won": 81,
+      "use_rate": 0.004093919325707405,
+      "win_rate": 0.5955882352941176
+    },
+    "Alternator Mod": {
+      "matches_played": 2,
+      "matches_won": 2,
+      "use_rate": 6.020469596628537e-05,
+      "win_rate": 1
     },
     "Amanita Charm": {
-      "matches_played": 78,
-      "matches_won": 47,
-      "use_rate": 0.01335387776065742,
-      "win_rate": 0.6025641025641025
+      "matches_played": 421,
+      "matches_won": 235,
+      "use_rate": 0.01267308850090307,
+      "win_rate": 0.5581947743467933
     },
     "Ancient Signet": {
-      "matches_played": 426,
-      "matches_won": 223,
-      "use_rate": 0.07293271700051361,
-      "win_rate": 0.5234741784037559
+      "matches_played": 2426,
+      "matches_won": 1250,
+      "use_rate": 0.07302829620710416,
+      "win_rate": 0.5152514427040396
     },
     "Ancile": {
-      "matches_played": 43,
-      "matches_won": 25,
-      "use_rate": 0.007361753124464989,
-      "win_rate": 0.5813953488372093
+      "matches_played": 204,
+      "matches_won": 104,
+      "use_rate": 0.006140878988561108,
+      "win_rate": 0.5098039215686274
     },
     "Archmage's Gem": {
-      "matches_played": 603,
-      "matches_won": 342,
-      "use_rate": 0.10323574730354391,
-      "win_rate": 0.5671641791044776
+      "matches_played": 3351,
+      "matches_won": 1906,
+      "use_rate": 0.10087296809151114,
+      "win_rate": 0.5687854371829305
     },
     "Arondight": {
-      "matches_played": 37,
-      "matches_won": 20,
-      "use_rate": 0.0063345317582605715,
-      "win_rate": 0.5405405405405406
+      "matches_played": 150,
+      "matches_won": 84,
+      "use_rate": 0.004515352197471403,
+      "win_rate": 0.56
     },
     "Ashwhorl Acorn": {
-      "matches_played": 24,
-      "matches_won": 15,
-      "use_rate": 0.004108885464817668,
-      "win_rate": 0.625
+      "matches_played": 170,
+      "matches_won": 91,
+      "use_rate": 0.005117399157134257,
+      "win_rate": 0.5352941176470588
     },
     "Avatar's Parashu": {
-      "matches_played": 150,
-      "matches_won": 94,
-      "use_rate": 0.025680534155110426,
-      "win_rate": 0.6266666666666667
+      "matches_played": 813,
+      "matches_won": 490,
+      "use_rate": 0.024473208910295002,
+      "win_rate": 0.6027060270602707
     },
     "Avenging Blade": {
-      "matches_played": 81,
-      "matches_won": 45,
-      "use_rate": 0.01386748844375963,
-      "win_rate": 0.5555555555555556
+      "matches_played": 448,
+      "matches_won": 245,
+      "use_rate": 0.013485851896447923,
+      "win_rate": 0.546875
     },
     "Axe": {
-      "matches_played": 163,
-      "matches_won": 98,
-      "use_rate": 0.02790618044855333,
-      "win_rate": 0.6012269938650306
+      "matches_played": 854,
+      "matches_won": 453,
+      "use_rate": 0.025707405177603854,
+      "win_rate": 0.5304449648711944
     },
     "Bancroft's Talon": {
-      "matches_played": 78,
-      "matches_won": 43,
-      "use_rate": 0.01335387776065742,
-      "win_rate": 0.5512820512820513
+      "matches_played": 513,
+      "matches_won": 257,
+      "use_rate": 0.015442504515352198,
+      "win_rate": 0.5009746588693957
     },
     "Barbed Carver": {
-      "matches_played": 370,
-      "matches_won": 205,
-      "use_rate": 0.06334531758260571,
-      "win_rate": 0.5540540540540541
+      "matches_played": 1761,
+      "matches_won": 950,
+      "use_rate": 0.053010234798314265,
+      "win_rate": 0.5394662123793299
     },
     "Battle Axe": {
-      "matches_played": 12,
-      "matches_won": 7,
-      "use_rate": 0.002054442732408834,
-      "win_rate": 0.5833333333333334
+      "matches_played": 53,
+      "matches_won": 27,
+      "use_rate": 0.0015954244431065623,
+      "win_rate": 0.5094339622641509
     },
     "Berserker's Shield": {
-      "matches_played": 365,
-      "matches_won": 206,
-      "use_rate": 0.06248929977743537,
-      "win_rate": 0.5643835616438356
+      "matches_played": 2106,
+      "matches_won": 1164,
+      "use_rate": 0.0633955448524985,
+      "win_rate": 0.5527065527065527
     },
     "Bifrost Shard": {
-      "matches_played": 4914,
-      "matches_won": 2537,
-      "use_rate": 0.8412942989214176,
-      "win_rate": 0.5162800162800163
+      "matches_played": 28557,
+      "matches_won": 14802,
+      "use_rate": 0.8596327513546057,
+      "win_rate": 0.5183317575375564
     },
     "Blink Rune": {
-      "matches_played": 471,
-      "matches_won": 262,
-      "use_rate": 0.08063687724704674,
-      "win_rate": 0.5562632696390658
+      "matches_played": 2420,
+      "matches_won": 1299,
+      "use_rate": 0.0728476821192053,
+      "win_rate": 0.5367768595041322
     },
     "Blinking Abyss": {
-      "matches_played": 361,
-      "matches_won": 192,
-      "use_rate": 0.06180448553329909,
-      "win_rate": 0.5318559556786704
+      "matches_played": 1940,
+      "matches_won": 1088,
+      "use_rate": 0.058398555087296806,
+      "win_rate": 0.5608247422680412
     },
     "Blood-Bound Book": {
-      "matches_played": 20,
-      "matches_won": 11,
-      "use_rate": 0.00342407122068139,
-      "win_rate": 0.55
+      "matches_played": 212,
+      "matches_won": 120,
+      "use_rate": 0.006381697772426249,
+      "win_rate": 0.5660377358490566
     },
     "Blood-soaked Shroud": {
-      "matches_played": 6,
-      "matches_won": 4,
-      "use_rate": 0.001027221366204417,
-      "win_rate": 0.6666666666666666
+      "matches_played": 96,
+      "matches_won": 48,
+      "use_rate": 0.0028898254063816978,
+      "win_rate": 0.5
     },
     "Bloodforge": {
-      "matches_played": 135,
-      "matches_won": 78,
-      "use_rate": 0.023112480739599383,
-      "win_rate": 0.5777777777777777
+      "matches_played": 848,
+      "matches_won": 473,
+      "use_rate": 0.025526791089704997,
+      "win_rate": 0.5577830188679245
     },
     "Bluestone Brooch": {
-      "matches_played": 614,
-      "matches_won": 341,
-      "use_rate": 0.10511898647491867,
-      "win_rate": 0.5553745928338762
+      "matches_played": 3432,
+      "matches_won": 1984,
+      "use_rate": 0.10331125827814569,
+      "win_rate": 0.578088578088578
     },
     "Bluestone Pendant": {
-      "matches_played": 486,
-      "matches_won": 192,
-      "use_rate": 0.08320493066255778,
-      "win_rate": 0.3950617283950617
+      "matches_played": 2791,
+      "matches_won": 1140,
+      "use_rate": 0.08401565322095124,
+      "win_rate": 0.4084557506270154
     },
     "Book of Thoth": {
-      "matches_played": 508,
-      "matches_won": 266,
-      "use_rate": 0.08697140900530731,
-      "win_rate": 0.5236220472440944
+      "matches_played": 3406,
+      "matches_won": 1740,
+      "use_rate": 0.10252859723058398,
+      "win_rate": 0.5108631826189078
     },
     "Bow": {
-      "matches_played": 108,
-      "matches_won": 51,
-      "use_rate": 0.01848998459167951,
-      "win_rate": 0.4722222222222222
+      "matches_played": 565,
+      "matches_won": 285,
+      "use_rate": 0.017007826610475618,
+      "win_rate": 0.504424778761062
     },
     "Bowl Drum": {
-      "matches_played": 9,
-      "matches_won": 3,
-      "use_rate": 0.0015408320493066256,
-      "win_rate": 0.3333333333333333
+      "matches_played": 52,
+      "matches_won": 24,
+      "use_rate": 0.0015653220951234196,
+      "win_rate": 0.46153846153846156
     },
     "Bracer of the Abyss": {
-      "matches_played": 56,
-      "matches_won": 26,
-      "use_rate": 0.009587399417907892,
-      "win_rate": 0.4642857142857143
+      "matches_played": 347,
+      "matches_won": 180,
+      "use_rate": 0.010445514750150512,
+      "win_rate": 0.5187319884726225
     },
     "Bragi's Harp": {
-      "matches_played": 93,
-      "matches_won": 46,
-      "use_rate": 0.015921931176168466,
-      "win_rate": 0.4946236559139785
+      "matches_played": 503,
+      "matches_won": 282,
+      "use_rate": 0.01514148103552077,
+      "win_rate": 0.5606361829025845
     },
     "Brawler's Beat Stick": {
-      "matches_played": 520,
-      "matches_won": 286,
-      "use_rate": 0.08902585173771614,
-      "win_rate": 0.55
+      "matches_played": 2807,
+      "matches_won": 1495,
+      "use_rate": 0.08449729078868151,
+      "win_rate": 0.5325970787317421
     },
     "Breastplate of Valor": {
-      "matches_played": 299,
-      "matches_won": 139,
-      "use_rate": 0.051189864749186784,
-      "win_rate": 0.46488294314381273
+      "matches_played": 1710,
+      "matches_won": 881,
+      "use_rate": 0.051475015051173995,
+      "win_rate": 0.5152046783625731
     },
     "Briskberry Acorn": {
-      "matches_played": 58,
-      "matches_won": 33,
-      "use_rate": 0.009929806539976032,
-      "win_rate": 0.5689655172413793
+      "matches_played": 396,
+      "matches_won": 211,
+      "use_rate": 0.011920529801324504,
+      "win_rate": 0.5328282828282829
     },
     "Bumba's Cudgel": {
-      "matches_played": 309,
-      "matches_won": 134,
-      "use_rate": 0.05290190035952748,
-      "win_rate": 0.4336569579288026
+      "matches_played": 1746,
+      "matches_won": 754,
+      "use_rate": 0.052558699578567125,
+      "win_rate": 0.43184421534937
     },
     "Bumba's Golden Dagger": {
-      "matches_played": 17,
-      "matches_won": 6,
-      "use_rate": 0.002910460537579182,
-      "win_rate": 0.35294117647058826
+      "matches_played": 91,
+      "matches_won": 40,
+      "use_rate": 0.0027393136664659846,
+      "win_rate": 0.43956043956043955
     },
     "Bumba's Hammer": {
-      "matches_played": 564,
-      "matches_won": 330,
-      "use_rate": 0.09655880842321521,
-      "win_rate": 0.5851063829787234
+      "matches_played": 2877,
+      "matches_won": 1700,
+      "use_rate": 0.08660445514750151,
+      "win_rate": 0.5908932916232186
     },
     "Bumba's Spear": {
-      "matches_played": 18,
-      "matches_won": 14,
-      "use_rate": 0.0030816640986132513,
-      "win_rate": 0.7777777777777778
+      "matches_played": 103,
+      "matches_won": 68,
+      "use_rate": 0.0031005418422636968,
+      "win_rate": 0.6601941747572816
     },
     "Caestus": {
-      "matches_played": 6,
-      "matches_won": 3,
-      "use_rate": 0.001027221366204417,
-      "win_rate": 0.5
+      "matches_played": 53,
+      "matches_won": 18,
+      "use_rate": 0.0015954244431065623,
+      "win_rate": 0.33962264150943394
     },
     "Captain's Ring": {
-      "matches_played": 87,
-      "matches_won": 22,
-      "use_rate": 0.014894709809964048,
-      "win_rate": 0.25287356321839083
+      "matches_played": 489,
+      "matches_won": 208,
+      "use_rate": 0.014720048163756773,
+      "win_rate": 0.42535787321063395
     },
     "Chandra's Grace": {
-      "matches_played": 215,
-      "matches_won": 121,
-      "use_rate": 0.03680876562232494,
-      "win_rate": 0.5627906976744186
+      "matches_played": 1281,
+      "matches_won": 736,
+      "use_rate": 0.038561107766405776,
+      "win_rate": 0.5745511319281811
     },
     "Chronos' Pendant": {
-      "matches_played": 448,
-      "matches_won": 219,
-      "use_rate": 0.07669919534326314,
-      "win_rate": 0.4888392857142857
+      "matches_played": 2629,
+      "matches_won": 1318,
+      "use_rate": 0.07913907284768212,
+      "win_rate": 0.501331304678585
     },
     "Circe's Hexstone": {
-      "matches_played": 120,
-      "matches_won": 60,
-      "use_rate": 0.02054442732408834,
-      "win_rate": 0.5
+      "matches_played": 559,
+      "matches_won": 302,
+      "use_rate": 0.01682721252257676,
+      "win_rate": 0.5402504472271914
     },
     "Circle of Protection": {
-      "matches_played": 32,
-      "matches_won": 19,
-      "use_rate": 0.005478513953090224,
-      "win_rate": 0.59375
+      "matches_played": 162,
+      "matches_won": 74,
+      "use_rate": 0.004876580373269115,
+      "win_rate": 0.4567901234567901
     },
     "Circlet": {
-      "matches_played": 37,
-      "matches_won": 17,
-      "use_rate": 0.0063345317582605715,
-      "win_rate": 0.4594594594594595
+      "matches_played": 227,
+      "matches_won": 115,
+      "use_rate": 0.006833232992173389,
+      "win_rate": 0.5066079295154186
     },
     "Cleric's Cloak": {
-      "matches_played": 8,
-      "matches_won": 3,
-      "use_rate": 0.001369628488272556,
-      "win_rate": 0.375
+      "matches_played": 37,
+      "matches_won": 15,
+      "use_rate": 0.0011137868753762793,
+      "win_rate": 0.40540540540540543
     },
     "Combat Boots": {
-      "matches_played": 1,
-      "matches_won": 0,
-      "use_rate": 0.0001712035610340695,
-      "win_rate": 0
+      "matches_played": 2,
+      "matches_won": 1,
+      "use_rate": 6.020469596628537e-05,
+      "win_rate": 0.5
     },
     "Conduit Gem": {
-      "matches_played": 381,
-      "matches_won": 159,
-      "use_rate": 0.06522855675398048,
-      "win_rate": 0.41732283464566927
+      "matches_played": 2333,
+      "matches_won": 1022,
+      "use_rate": 0.07022877784467188,
+      "win_rate": 0.4380625803686241
     },
     "Contagion": {
-      "matches_played": 49,
-      "matches_won": 25,
-      "use_rate": 0.008388974490669407,
-      "win_rate": 0.5102040816326531
+      "matches_played": 252,
+      "matches_won": 138,
+      "use_rate": 0.007585791691751957,
+      "win_rate": 0.5476190476190477
     },
     "Cursed Sickle": {
-      "matches_played": 36,
-      "matches_won": 18,
-      "use_rate": 0.0061633281972265025,
-      "win_rate": 0.5
+      "matches_played": 185,
+      "matches_won": 83,
+      "use_rate": 0.005568934376881397,
+      "win_rate": 0.4486486486486487
     },
     "Dagger of Frenzy": {
-      "matches_played": 656,
-      "matches_won": 344,
-      "use_rate": 0.1123095360383496,
-      "win_rate": 0.524390243902439
+      "matches_played": 3906,
+      "matches_won": 2068,
+      "use_rate": 0.11757977122215532,
+      "win_rate": 0.5294418842805939
     },
     "Damaru": {
-      "matches_played": 80,
-      "matches_won": 39,
-      "use_rate": 0.01369628488272556,
-      "win_rate": 0.4875
+      "matches_played": 348,
+      "matches_won": 182,
+      "use_rate": 0.010475617098133655,
+      "win_rate": 0.5229885057471264
     },
     "Daybreak Gavel": {
-      "matches_played": 10,
-      "matches_won": 5,
-      "use_rate": 0.001712035610340695,
-      "win_rate": 0.5
+      "matches_played": 57,
+      "matches_won": 33,
+      "use_rate": 0.001715833835039133,
+      "win_rate": 0.5789473684210527
     },
     "Death Metal": {
-      "matches_played": 4,
-      "matches_won": 1,
-      "use_rate": 0.000684814244136278,
-      "win_rate": 0.25
+      "matches_played": 21,
+      "matches_won": 6,
+      "use_rate": 0.0006321493076459964,
+      "win_rate": 0.2857142857142857
     },
     "Death's Embrace": {
-      "matches_played": 145,
-      "matches_won": 87,
-      "use_rate": 0.024824516349940078,
-      "win_rate": 0.6
+      "matches_played": 819,
+      "matches_won": 485,
+      "use_rate": 0.02465382299819386,
+      "win_rate": 0.5921855921855922
     },
     "Death's Toll": {
-      "matches_played": 53,
-      "matches_won": 21,
-      "use_rate": 0.009073788734805684,
-      "win_rate": 0.39622641509433965
+      "matches_played": 430,
+      "matches_won": 199,
+      "use_rate": 0.012944009632751354,
+      "win_rate": 0.4627906976744186
     },
     "Deathbringer": {
-      "matches_played": 427,
-      "matches_won": 226,
-      "use_rate": 0.07310392056154769,
-      "win_rate": 0.5292740046838408
+      "matches_played": 2378,
+      "matches_won": 1315,
+      "use_rate": 0.0715833835039133,
+      "win_rate": 0.5529857022708158
     },
     "Demon Blade": {
-      "matches_played": 212,
-      "matches_won": 115,
-      "use_rate": 0.03629515493922274,
-      "win_rate": 0.5424528301886793
+      "matches_played": 1276,
+      "matches_won": 684,
+      "use_rate": 0.038410596026490065,
+      "win_rate": 0.5360501567398119
     },
     "Devourer's Gauntlet": {
-      "matches_played": 1037,
-      "matches_won": 552,
-      "use_rate": 0.17753809279233007,
-      "win_rate": 0.532304725168756
+      "matches_played": 5852,
+      "matches_won": 3125,
+      "use_rate": 0.176158940397351,
+      "win_rate": 0.5340054682159945
     },
     "Divine Ruin": {
-      "matches_played": 183,
-      "matches_won": 90,
-      "use_rate": 0.03133025166923472,
-      "win_rate": 0.4918032786885246
+      "matches_played": 1168,
+      "matches_won": 573,
+      "use_rate": 0.03515954244431066,
+      "win_rate": 0.4905821917808219
     },
     "Dominance": {
-      "matches_played": 533,
-      "matches_won": 277,
-      "use_rate": 0.09125149803115905,
-      "win_rate": 0.5196998123827392
+      "matches_played": 3061,
+      "matches_won": 1607,
+      "use_rate": 0.09214328717639976,
+      "win_rate": 0.5249918327344005
     },
     "Doom Orb": {
-      "matches_played": 157,
-      "matches_won": 82,
-      "use_rate": 0.026878959082348913,
-      "win_rate": 0.5222929936305732
+      "matches_played": 1130,
+      "matches_won": 578,
+      "use_rate": 0.034015653220951236,
+      "win_rate": 0.511504424778761
     },
     "Doublet of Binding": {
-      "matches_played": 2,
-      "matches_won": 0,
-      "use_rate": 0.000342407122068139,
-      "win_rate": 0
+      "matches_played": 17,
+      "matches_won": 9,
+      "use_rate": 0.0005117399157134256,
+      "win_rate": 0.5294117647058824
     },
     "Draconic Scale": {
-      "matches_played": 102,
-      "matches_won": 50,
-      "use_rate": 0.01746276322547509,
-      "win_rate": 0.49019607843137253
+      "matches_played": 605,
+      "matches_won": 339,
+      "use_rate": 0.018211920529801324,
+      "win_rate": 0.5603305785123966
     },
     "Dreamer's Idol": {
-      "matches_played": 125,
-      "matches_won": 72,
-      "use_rate": 0.021400445129258688,
-      "win_rate": 0.576
+      "matches_played": 579,
+      "matches_won": 334,
+      "use_rate": 0.017429259482239615,
+      "win_rate": 0.5768566493955095
     },
     "Dwarven Plate": {
-      "matches_played": 30,
-      "matches_won": 13,
-      "use_rate": 0.005136106831022085,
-      "win_rate": 0.43333333333333335
+      "matches_played": 182,
+      "matches_won": 96,
+      "use_rate": 0.005478627332931969,
+      "win_rate": 0.5274725274725275
     },
     "Efficiency Mod": {
-      "matches_played": 10,
-      "matches_won": 4,
-      "use_rate": 0.001712035610340695,
-      "win_rate": 0.4
+      "matches_played": 62,
+      "matches_won": 31,
+      "use_rate": 0.0018663455749548465,
+      "win_rate": 0.5
     },
     "Enchanted Bracelet": {
-      "matches_played": 17,
-      "matches_won": 7,
-      "use_rate": 0.002910460537579182,
-      "win_rate": 0.4117647058823529
+      "matches_played": 59,
+      "matches_won": 22,
+      "use_rate": 0.0017760385310054184,
+      "win_rate": 0.3728813559322034
     },
     "Engraved Guard": {
-      "matches_played": 131,
-      "matches_won": 59,
-      "use_rate": 0.022427666495463107,
-      "win_rate": 0.45038167938931295
+      "matches_played": 705,
+      "matches_won": 316,
+      "use_rate": 0.021222155328115593,
+      "win_rate": 0.4482269503546099
     },
-    "Erosion": {
-      "matches_played": 72,
-      "matches_won": 32,
-      "use_rate": 0.012326656394453005,
-      "win_rate": 0.4444444444444444
-    },
-    "Ethereal Staff": {
-      "matches_played": 61,
-      "matches_won": 30,
-      "use_rate": 0.01044341722307824,
-      "win_rate": 0.4918032786885246
-    },
-    "Evil Eye": {
-      "matches_played": 211,
-      "matches_won": 97,
-      "use_rate": 0.03612395137818867,
-      "win_rate": 0.4597156398104265
-    },
-    "Eye of Erebus": {
-      "matches_played": 179,
-      "matches_won": 98,
-      "use_rate": 0.030645437425098444,
-      "win_rate": 0.547486033519553
-    },
-    "Eye of Providence": {
-      "matches_played": 10,
-      "matches_won": 3,
-      "use_rate": 0.001712035610340695,
-      "win_rate": 0.3
-    },
-    "Eye of the Storm": {
-      "matches_played": 91,
-      "matches_won": 38,
-      "use_rate": 0.015579524054100326,
-      "win_rate": 0.4175824175824176
-    },
-    "Flaming Pearl": {
-      "matches_played": 22,
-      "matches_won": 10,
-      "use_rate": 0.003766478342749529,
-      "win_rate": 0.45454545454545453
-    },
-    "Freya's Tears": {
-      "matches_played": 1186,
-      "matches_won": 639,
-      "use_rate": 0.20304742338640644,
-      "win_rate": 0.5387858347386172
-    },
-    "Gauntlet of Thebes": {
-      "matches_played": 377,
-      "matches_won": 200,
-      "use_rate": 0.06454374250984421,
-      "win_rate": 0.5305039787798409
-    },
-    "Gem": {
-      "matches_played": 75,
-      "matches_won": 38,
-      "use_rate": 0.012840267077555213,
-      "win_rate": 0.5066666666666667
-    },
-    "Gem of Focus": {
-      "matches_played": 174,
-      "matches_won": 94,
-      "use_rate": 0.029789419619928096,
-      "win_rate": 0.5402298850574713
-    },
-    "Gem of Isolation": {
-      "matches_played": 26,
-      "matches_won": 15,
-      "use_rate": 0.004451292586885807,
-      "win_rate": 0.5769230769230769
-    },
-    "Genie's Lamp": {
-      "matches_played": 32,
-      "matches_won": 15,
-      "use_rate": 0.005478513953090224,
-      "win_rate": 0.46875
-    },
-    "Genji's Guard": {
-      "matches_played": 674,
-      "matches_won": 347,
-      "use_rate": 0.11539120013696284,
-      "win_rate": 0.5148367952522255
-    },
-    "Gilded Arrow": {
-      "matches_played": 212,
-      "matches_won": 87,
-      "use_rate": 0.03629515493922274,
-      "win_rate": 0.41037735849056606
-    },
-    "Gjallarflare": {
-      "matches_played": 542,
-      "matches_won": 287,
-      "use_rate": 0.09279233008046567,
-      "win_rate": 0.5295202952029521
-    },
-    "Gladiator's Shield": {
-      "matches_played": 134,
-      "matches_won": 81,
-      "use_rate": 0.022941277178565315,
-      "win_rate": 0.6044776119402985
-    },
-    "Glorious Pridwen": {
-      "matches_played": 40,
-      "matches_won": 18,
-      "use_rate": 0.00684814244136278,
-      "win_rate": 0.45
-    },
-    "Gluttonous Grimoire": {
-      "matches_played": 8,
-      "matches_won": 6,
-      "use_rate": 0.001369628488272556,
-      "win_rate": 0.75
-    },
-    "Golden Blade": {
-      "matches_played": 63,
-      "matches_won": 31,
-      "use_rate": 0.01078582434514638,
-      "win_rate": 0.49206349206349204
-    },
-    "Hastened Fatalis": {
-      "matches_played": 57,
-      "matches_won": 35,
-      "use_rate": 0.009758602978941962,
-      "win_rate": 0.6140350877192983
-    },
-    "Heartseeker": {
-      "matches_played": 741,
-      "matches_won": 423,
-      "use_rate": 0.1268618387262455,
-      "win_rate": 0.5708502024291497
-    },
-    "Heartwood Charm": {
-      "matches_played": 50,
-      "matches_won": 29,
-      "use_rate": 0.008560178051703475,
-      "win_rate": 0.58
-    },
-    "Heimdallr's Sight": {
-      "matches_played": 379,
-      "matches_won": 191,
-      "use_rate": 0.06488614963191235,
-      "win_rate": 0.503957783641161
-    },
-    "Helm of Darkness": {
-      "matches_played": 4,
-      "matches_won": 3,
-      "use_rate": 0.000684814244136278,
-      "win_rate": 0.75
-    },
-    "Helm of Radiance": {
-      "matches_played": 23,
-      "matches_won": 10,
-      "use_rate": 0.0039376819037835985,
-      "win_rate": 0.43478260869565216
-    },
-    "Heroism": {
-      "matches_played": 196,
-      "matches_won": 129,
-      "use_rate": 0.033555897962677626,
-      "win_rate": 0.6581632653061225
-    },
-    "Hide of the Nemean Lion": {
-      "matches_played": 148,
-      "matches_won": 78,
-      "use_rate": 0.025338127033042286,
-      "win_rate": 0.527027027027027
-    },
-    "Hooked Sword": {
-      "matches_played": 2,
-      "matches_won": 1,
-      "use_rate": 0.000342407122068139,
-      "win_rate": 0.5
-    },
-    "Hunter's Bow": {
-      "matches_played": 98,
-      "matches_won": 49,
-      "use_rate": 0.016777948981338813,
-      "win_rate": 0.5
-    },
-    "Hunter's Cowl": {
-      "matches_played": 402,
-      "matches_won": 245,
-      "use_rate": 0.06882383153569595,
-      "win_rate": 0.6094527363184079
-    },
-    "Hussar's Wings": {
-      "matches_played": 116,
-      "matches_won": 78,
-      "use_rate": 0.019859613079952064,
-      "win_rate": 0.6724137931034483
-    },
-    "Hydra's Lament": {
-      "matches_played": 650,
-      "matches_won": 340,
-      "use_rate": 0.11128231467214518,
-      "win_rate": 0.5230769230769231
-    },
-    "Infused Axe": {
-      "matches_played": 102,
-      "matches_won": 43,
-      "use_rate": 0.01746276322547509,
-      "win_rate": 0.4215686274509804
-    },
-    "Jade Scepter": {
-      "matches_played": 5,
-      "matches_won": 2,
-      "use_rate": 0.0008560178051703475,
-      "win_rate": 0.4
-    },
-    "Jotunn's Revenge": {
-      "matches_played": 942,
-      "matches_won": 503,
-      "use_rate": 0.16127375449409348,
-      "win_rate": 0.5339702760084926
-    },
-    "Killing Stone": {
-      "matches_played": 96,
-      "matches_won": 51,
-      "use_rate": 0.016435541859270673,
-      "win_rate": 0.53125
-    },
-    "Kinetic Cuirass": {
-      "matches_played": 164,
-      "matches_won": 89,
-      "use_rate": 0.0280773840095874,
-      "win_rate": 0.5426829268292683
-    },
-    "Kopesh": {
-      "matches_played": 46,
-      "matches_won": 20,
-      "use_rate": 0.007875363807567197,
-      "win_rate": 0.43478260869565216
-    },
-    "Leather Cowl": {
-      "matches_played": 238,
-      "matches_won": 123,
-      "use_rate": 0.040746447526108544,
-      "win_rate": 0.5168067226890757
-    },
-    "Legionnaire Armor": {
-      "matches_played": 68,
-      "matches_won": 29,
-      "use_rate": 0.011641842150316727,
-      "win_rate": 0.4264705882352941
-    },
-    "Lernaean Bow": {
-      "matches_played": 16,
-      "matches_won": 8,
-      "use_rate": 0.002739256976545112,
-      "win_rate": 0.5
-    },
-    "Leviathan's Hide": {
-      "matches_played": 46,
-      "matches_won": 19,
-      "use_rate": 0.007875363807567197,
-      "win_rate": 0.41304347826086957
-    },
-    "Lifebinder": {
-      "matches_played": 80,
-      "matches_won": 58,
-      "use_rate": 0.01369628488272556,
-      "win_rate": 0.725
-    },
-    "Lively Acorn": {
+    "Eros' Bow": {
       "matches_played": 4,
       "matches_won": 1,
-      "use_rate": 0.000684814244136278,
+      "use_rate": 0.00012040939193257074,
       "win_rate": 0.25
     },
+    "Erosion": {
+      "matches_played": 406,
+      "matches_won": 178,
+      "use_rate": 0.01222155328115593,
+      "win_rate": 0.43842364532019706
+    },
+    "Ethereal Staff": {
+      "matches_played": 417,
+      "matches_won": 224,
+      "use_rate": 0.0125526791089705,
+      "win_rate": 0.5371702637889688
+    },
+    "Evil Eye": {
+      "matches_played": 1314,
+      "matches_won": 577,
+      "use_rate": 0.03955448524984949,
+      "win_rate": 0.439117199391172
+    },
+    "Eye of Erebus": {
+      "matches_played": 848,
+      "matches_won": 455,
+      "use_rate": 0.025526791089704997,
+      "win_rate": 0.5365566037735849
+    },
+    "Eye of Providence": {
+      "matches_played": 25,
+      "matches_won": 12,
+      "use_rate": 0.0007525586995785671,
+      "win_rate": 0.48
+    },
+    "Eye of the Storm": {
+      "matches_played": 291,
+      "matches_won": 150,
+      "use_rate": 0.008759783263094522,
+      "win_rate": 0.5154639175257731
+    },
+    "Flaming Pearl": {
+      "matches_played": 96,
+      "matches_won": 53,
+      "use_rate": 0.0028898254063816978,
+      "win_rate": 0.5520833333333334
+    },
+    "Freya's Tears": {
+      "matches_played": 6812,
+      "matches_won": 3733,
+      "use_rate": 0.20505719446116796,
+      "win_rate": 0.5480035231943629
+    },
+    "Gauntlet of Thebes": {
+      "matches_played": 2216,
+      "matches_won": 1132,
+      "use_rate": 0.06670680313064418,
+      "win_rate": 0.5108303249097473
+    },
+    "Gem": {
+      "matches_played": 456,
+      "matches_won": 248,
+      "use_rate": 0.013726670680313064,
+      "win_rate": 0.543859649122807
+    },
+    "Gem of Focus": {
+      "matches_played": 1058,
+      "matches_won": 554,
+      "use_rate": 0.03184828416616496,
+      "win_rate": 0.5236294896030246
+    },
+    "Gem of Isolation": {
+      "matches_played": 157,
+      "matches_won": 86,
+      "use_rate": 0.004726068633353402,
+      "win_rate": 0.5477707006369427
+    },
+    "Genie's Lamp": {
+      "matches_played": 212,
+      "matches_won": 109,
+      "use_rate": 0.006381697772426249,
+      "win_rate": 0.5141509433962265
+    },
+    "Genji's Guard": {
+      "matches_played": 3842,
+      "matches_won": 2036,
+      "use_rate": 0.11565322095123419,
+      "win_rate": 0.5299323269130661
+    },
+    "Gilded Arrow": {
+      "matches_played": 1305,
+      "matches_won": 525,
+      "use_rate": 0.039283564118001206,
+      "win_rate": 0.40229885057471265
+    },
+    "Gjallarflare": {
+      "matches_played": 2563,
+      "matches_won": 1346,
+      "use_rate": 0.0771523178807947,
+      "win_rate": 0.5251658213031604
+    },
+    "Gladiator's Shield": {
+      "matches_played": 803,
+      "matches_won": 461,
+      "use_rate": 0.024172185430463577,
+      "win_rate": 0.5740971357409713
+    },
+    "Glorious Pridwen": {
+      "matches_played": 196,
+      "matches_won": 107,
+      "use_rate": 0.005900060204695966,
+      "win_rate": 0.5459183673469388
+    },
+    "Gluttonous Grimoire": {
+      "matches_played": 80,
+      "matches_won": 45,
+      "use_rate": 0.002408187838651415,
+      "win_rate": 0.5625
+    },
+    "Golden Blade": {
+      "matches_played": 394,
+      "matches_won": 214,
+      "use_rate": 0.011860325105358218,
+      "win_rate": 0.5431472081218274
+    },
+    "Hastened Fatalis": {
+      "matches_played": 349,
+      "matches_won": 194,
+      "use_rate": 0.010505719446116796,
+      "win_rate": 0.5558739255014327
+    },
+    "Heartseeker": {
+      "matches_played": 3877,
+      "matches_won": 2133,
+      "use_rate": 0.11670680313064419,
+      "win_rate": 0.5501676554036626
+    },
+    "Heartwood Charm": {
+      "matches_played": 261,
+      "matches_won": 152,
+      "use_rate": 0.00785671282360024,
+      "win_rate": 0.5823754789272031
+    },
+    "Heimdallr's Sight": {
+      "matches_played": 2081,
+      "matches_won": 1096,
+      "use_rate": 0.06264298615291992,
+      "win_rate": 0.5266698702546853
+    },
+    "Helm of Darkness": {
+      "matches_played": 40,
+      "matches_won": 24,
+      "use_rate": 0.0012040939193257074,
+      "win_rate": 0.6
+    },
+    "Helm of Radiance": {
+      "matches_played": 125,
+      "matches_won": 66,
+      "use_rate": 0.003762793497892836,
+      "win_rate": 0.528
+    },
+    "Heroism": {
+      "matches_played": 1073,
+      "matches_won": 642,
+      "use_rate": 0.0322998193859121,
+      "win_rate": 0.5983224603914259
+    },
+    "Hide of the Nemean Lion": {
+      "matches_played": 963,
+      "matches_won": 507,
+      "use_rate": 0.028988561107766406,
+      "win_rate": 0.5264797507788161
+    },
+    "Hooked Sword": {
+      "matches_played": 8,
+      "matches_won": 5,
+      "use_rate": 0.00024081878386514148,
+      "win_rate": 0.625
+    },
+    "Hunter's Bow": {
+      "matches_played": 632,
+      "matches_won": 276,
+      "use_rate": 0.01902468392534618,
+      "win_rate": 0.43670886075949367
+    },
+    "Hunter's Cowl": {
+      "matches_played": 2183,
+      "matches_won": 1319,
+      "use_rate": 0.06571342564720048,
+      "win_rate": 0.6042143838754008
+    },
+    "Hussar's Wings": {
+      "matches_played": 600,
+      "matches_won": 389,
+      "use_rate": 0.018061408789885613,
+      "win_rate": 0.6483333333333333
+    },
+    "Hydra's Lament": {
+      "matches_played": 3525,
+      "matches_won": 1837,
+      "use_rate": 0.10611077664057797,
+      "win_rate": 0.5211347517730497
+    },
+    "Infused Axe": {
+      "matches_played": 530,
+      "matches_won": 211,
+      "use_rate": 0.015954244431065624,
+      "win_rate": 0.39811320754716983
+    },
+    "Jade Scepter": {
+      "matches_played": 13,
+      "matches_won": 8,
+      "use_rate": 0.0003913305237808549,
+      "win_rate": 0.6153846153846154
+    },
+    "Jotunn's Revenge": {
+      "matches_played": 5237,
+      "matches_won": 2787,
+      "use_rate": 0.15764599638771823,
+      "win_rate": 0.5321749092992171
+    },
+    "Killing Stone": {
+      "matches_played": 545,
+      "matches_won": 273,
+      "use_rate": 0.016405779650812764,
+      "win_rate": 0.5009174311926605
+    },
+    "Kinetic Cuirass": {
+      "matches_played": 936,
+      "matches_won": 526,
+      "use_rate": 0.028175797712221555,
+      "win_rate": 0.561965811965812
+    },
+    "Kopesh": {
+      "matches_played": 289,
+      "matches_won": 128,
+      "use_rate": 0.008699578567128236,
+      "win_rate": 0.4429065743944637
+    },
+    "Leather Cowl": {
+      "matches_played": 1369,
+      "matches_won": 657,
+      "use_rate": 0.04121011438892234,
+      "win_rate": 0.4799123447772096
+    },
+    "Legionnaire Armor": {
+      "matches_played": 375,
+      "matches_won": 159,
+      "use_rate": 0.011288380493678507,
+      "win_rate": 0.424
+    },
+    "Lernaean Bow": {
+      "matches_played": 98,
+      "matches_won": 51,
+      "use_rate": 0.002950030102347983,
+      "win_rate": 0.5204081632653061
+    },
+    "Leviathan's Hide": {
+      "matches_played": 381,
+      "matches_won": 201,
+      "use_rate": 0.011468994581577362,
+      "win_rate": 0.5275590551181102
+    },
+    "Lifebinder": {
+      "matches_played": 490,
+      "matches_won": 289,
+      "use_rate": 0.014750150511739916,
+      "win_rate": 0.5897959183673469
+    },
+    "Lively Acorn": {
+      "matches_played": 30,
+      "matches_won": 17,
+      "use_rate": 0.0009030704394942806,
+      "win_rate": 0.5666666666666667
+    },
     "Lotus Sickle": {
-      "matches_played": 14,
-      "matches_won": 13,
-      "use_rate": 0.002396849854476973,
-      "win_rate": 0.9285714285714286
+      "matches_played": 70,
+      "matches_won": 48,
+      "use_rate": 0.002107164358819988,
+      "win_rate": 0.6857142857142857
     },
     "Lucerne Hammer": {
-      "matches_played": 106,
-      "matches_won": 47,
-      "use_rate": 0.01814757746961137,
-      "win_rate": 0.44339622641509435
+      "matches_played": 671,
+      "matches_won": 315,
+      "use_rate": 0.02019867549668874,
+      "win_rate": 0.46944858420268254
     },
     "Magi's Cloak": {
-      "matches_played": 82,
-      "matches_won": 50,
-      "use_rate": 0.0140386920047937,
-      "win_rate": 0.6097560975609756
+      "matches_played": 428,
+      "matches_won": 240,
+      "use_rate": 0.01288380493678507,
+      "win_rate": 0.5607476635514018
     },
     "Magic Acorn": {
-      "matches_played": 8,
-      "matches_won": 3,
-      "use_rate": 0.001369628488272556,
-      "win_rate": 0.375
+      "matches_played": 47,
+      "matches_won": 25,
+      "use_rate": 0.0014148103552077062,
+      "win_rate": 0.5319148936170213
     },
     "Mana Tome": {
-      "matches_played": 39,
-      "matches_won": 16,
-      "use_rate": 0.00667693888032871,
-      "win_rate": 0.41025641025641024
+      "matches_played": 275,
+      "matches_won": 120,
+      "use_rate": 0.008278145695364239,
+      "win_rate": 0.43636363636363634
     },
     "Manchu Bow": {
-      "matches_played": 124,
-      "matches_won": 57,
-      "use_rate": 0.02122924156822462,
-      "win_rate": 0.4596774193548387
+      "matches_played": 754,
+      "matches_won": 339,
+      "use_rate": 0.022697170379289585,
+      "win_rate": 0.4496021220159151
     },
     "Mantle of Discord": {
-      "matches_played": 34,
-      "matches_won": 20,
-      "use_rate": 0.005820921075158364,
-      "win_rate": 0.5882352941176471
+      "matches_played": 186,
+      "matches_won": 116,
+      "use_rate": 0.00559903672486454,
+      "win_rate": 0.6236559139784946
     },
     "Masterwork Mod": {
-      "matches_played": 5,
-      "matches_won": 1,
-      "use_rate": 0.0008560178051703475,
-      "win_rate": 0.2
+      "matches_played": 45,
+      "matches_won": 29,
+      "use_rate": 0.0013546056592414208,
+      "win_rate": 0.6444444444444445
     },
     "Medal of Defense": {
-      "matches_played": 129,
-      "matches_won": 57,
-      "use_rate": 0.022085259373394967,
+      "matches_played": 645,
+      "matches_won": 285,
+      "use_rate": 0.019416014449127033,
       "win_rate": 0.4418604651162791
     },
     "Medal of Disruption": {
-      "matches_played": 40,
-      "matches_won": 17,
-      "use_rate": 0.00684814244136278,
-      "win_rate": 0.425
+      "matches_played": 250,
+      "matches_won": 108,
+      "use_rate": 0.007525586995785672,
+      "win_rate": 0.432
     },
     "Medallion": {
-      "matches_played": 80,
-      "matches_won": 46,
-      "use_rate": 0.01369628488272556,
-      "win_rate": 0.575
+      "matches_played": 371,
+      "matches_won": 186,
+      "use_rate": 0.011167971101745937,
+      "win_rate": 0.5013477088948787
     },
     "Mercury's Talaria": {
-      "matches_played": 23,
-      "matches_won": 13,
-      "use_rate": 0.0039376819037835985,
-      "win_rate": 0.5652173913043478
+      "matches_played": 133,
+      "matches_won": 69,
+      "use_rate": 0.004003612281757977,
+      "win_rate": 0.518796992481203
     },
     "Midgardian Mail": {
-      "matches_played": 43,
-      "matches_won": 17,
-      "use_rate": 0.007361753124464989,
-      "win_rate": 0.3953488372093023
+      "matches_played": 216,
+      "matches_won": 102,
+      "use_rate": 0.00650210716435882,
+      "win_rate": 0.4722222222222222
     },
     "Mote of Chaos": {
-      "matches_played": 154,
-      "matches_won": 80,
-      "use_rate": 0.026365348399246705,
-      "win_rate": 0.5194805194805194
+      "matches_played": 806,
+      "matches_won": 389,
+      "use_rate": 0.024262492474413005,
+      "win_rate": 0.4826302729528536
     },
     "Musashi's Dual Swords": {
-      "matches_played": 61,
-      "matches_won": 35,
-      "use_rate": 0.01044341722307824,
-      "win_rate": 0.5737704918032787
+      "matches_played": 261,
+      "matches_won": 146,
+      "use_rate": 0.00785671282360024,
+      "win_rate": 0.5593869731800766
     },
     "Mystical Mail": {
-      "matches_played": 76,
-      "matches_won": 38,
-      "use_rate": 0.013011470638589283,
-      "win_rate": 0.5
+      "matches_played": 446,
+      "matches_won": 224,
+      "use_rate": 0.013425647200481637,
+      "win_rate": 0.5022421524663677
     },
     "Necronomicon": {
-      "matches_played": 34,
-      "matches_won": 15,
-      "use_rate": 0.005820921075158364,
-      "win_rate": 0.4411764705882353
+      "matches_played": 181,
+      "matches_won": 102,
+      "use_rate": 0.005448524984948826,
+      "win_rate": 0.56353591160221
     },
     "Nimble Ring": {
-      "matches_played": 164,
-      "matches_won": 87,
-      "use_rate": 0.0280773840095874,
-      "win_rate": 0.5304878048780488
+      "matches_played": 999,
+      "matches_won": 571,
+      "use_rate": 0.030072245635159544,
+      "win_rate": 0.5715715715715716
     },
     "Oath-Sworn Spear": {
-      "matches_played": 93,
-      "matches_won": 51,
-      "use_rate": 0.015921931176168466,
-      "win_rate": 0.5483870967741935
+      "matches_played": 486,
+      "matches_won": 252,
+      "use_rate": 0.014629741119807345,
+      "win_rate": 0.5185185185185185
     },
     "Obsidian Shard": {
-      "matches_played": 602,
-      "matches_won": 330,
-      "use_rate": 0.10306454374250984,
-      "win_rate": 0.5481727574750831
+      "matches_played": 3421,
+      "matches_won": 1872,
+      "use_rate": 0.10298013245033112,
+      "win_rate": 0.5472084185910553
     },
     "Odigba": {
-      "matches_played": 3,
-      "matches_won": 2,
-      "use_rate": 0.0005136106831022085,
-      "win_rate": 0.6666666666666666
-    },
-    "Odysseus' Bow": {
-      "matches_played": 300,
-      "matches_won": 174,
-      "use_rate": 0.05136106831022085,
-      "win_rate": 0.58
-    },
-    "Olmec Blue": {
-      "matches_played": 82,
-      "matches_won": 26,
-      "use_rate": 0.0140386920047937,
-      "win_rate": 0.3170731707317073
-    },
-    "Omen Drum": {
-      "matches_played": 95,
-      "matches_won": 46,
-      "use_rate": 0.016264338298236602,
-      "win_rate": 0.4842105263157895
-    },
-    "Oni Hunter's Garb": {
-      "matches_played": 69,
-      "matches_won": 34,
-      "use_rate": 0.011813045711350795,
-      "win_rate": 0.4927536231884058
-    },
-    "Oracle Staff": {
-      "matches_played": 87,
-      "matches_won": 37,
-      "use_rate": 0.014894709809964048,
-      "win_rate": 0.42528735632183906
-    },
-    "Pendulum Blade": {
-      "matches_played": 136,
-      "matches_won": 75,
-      "use_rate": 0.023283684300633455,
-      "win_rate": 0.5514705882352942
-    },
-    "Pendulum of the Ages": {
-      "matches_played": 343,
-      "matches_won": 179,
-      "use_rate": 0.058722821434685844,
-      "win_rate": 0.521865889212828
-    },
-    "Phantom Shell": {
-      "matches_played": 786,
-      "matches_won": 403,
-      "use_rate": 0.13456599897277863,
-      "win_rate": 0.5127226463104325
-    },
-    "Pharaoh's Curse": {
-      "matches_played": 14,
-      "matches_won": 8,
-      "use_rate": 0.002396849854476973,
-      "win_rate": 0.5714285714285714
-    },
-    "Phoenix Feather": {
-      "matches_played": 9,
-      "matches_won": 5,
-      "use_rate": 0.0015408320493066256,
-      "win_rate": 0.5555555555555556
-    },
-    "Plated Metal": {
-      "matches_played": 24,
-      "matches_won": 12,
-      "use_rate": 0.004108885464817668,
-      "win_rate": 0.5
-    },
-    "Polynomicon": {
-      "matches_played": 170,
-      "matches_won": 91,
-      "use_rate": 0.029104605375791816,
-      "win_rate": 0.5352941176470588
-    },
-    "Prophetic Cloak": {
-      "matches_played": 309,
-      "matches_won": 164,
-      "use_rate": 0.05290190035952748,
-      "win_rate": 0.5307443365695793
-    },
-    "Purification Beads": {
-      "matches_played": 2287,
-      "matches_won": 1189,
-      "use_rate": 0.39154254408491695,
-      "win_rate": 0.519895059029296
-    },
-    "Qin's Blade": {
-      "matches_played": 336,
-      "matches_won": 194,
-      "use_rate": 0.05752439650744735,
-      "win_rate": 0.5773809523809523
-    },
-    "Radiant Bulwark": {
-      "matches_played": 2,
-      "matches_won": 0,
-      "use_rate": 0.000342407122068139,
-      "win_rate": 0
-    },
-    "Rage": {
-      "matches_played": 99,
-      "matches_won": 53,
-      "use_rate": 0.01694915254237288,
-      "win_rate": 0.5353535353535354
-    },
-    "Ragnarok's Wake": {
-      "matches_played": 18,
-      "matches_won": 12,
-      "use_rate": 0.0030816640986132513,
-      "win_rate": 0.6666666666666666
-    },
-    "Regrowth Striders": {
-      "matches_played": 41,
-      "matches_won": 23,
-      "use_rate": 0.00701934600239685,
-      "win_rate": 0.5609756097560976
-    },
-    "Reliquary": {
       "matches_played": 23,
-      "matches_won": 11,
-      "use_rate": 0.0039376819037835985,
-      "win_rate": 0.4782608695652174
-    },
-    "Resolute Mantle": {
-      "matches_played": 46,
-      "matches_won": 28,
-      "use_rate": 0.007875363807567197,
-      "win_rate": 0.6086956521739131
-    },
-    "Resonator Mod": {
-      "matches_played": 3,
-      "matches_won": 2,
-      "use_rate": 0.0005136106831022085,
-      "win_rate": 0.6666666666666666
-    },
-    "Ring": {
-      "matches_played": 65,
-      "matches_won": 29,
-      "use_rate": 0.011128231467214518,
-      "win_rate": 0.4461538461538462
-    },
-    "Ring of Dispel": {
-      "matches_played": 71,
-      "matches_won": 29,
-      "use_rate": 0.012155452833418935,
-      "win_rate": 0.4084507042253521
-    },
-    "Riptalon": {
-      "matches_played": 208,
-      "matches_won": 119,
-      "use_rate": 0.03561034069508646,
-      "win_rate": 0.5721153846153846
-    },
-    "Rod of Asclepius": {
-      "matches_played": 61,
-      "matches_won": 36,
-      "use_rate": 0.01044341722307824,
-      "win_rate": 0.5901639344262295
-    },
-    "Rod of Tahuti": {
-      "matches_played": 1142,
-      "matches_won": 612,
-      "use_rate": 0.19551446670090739,
-      "win_rate": 0.5359019264448336
-    },
-    "Rune": {
-      "matches_played": 32,
-      "matches_won": 16,
-      "use_rate": 0.005478513953090224,
-      "win_rate": 0.5
-    },
-    "Runeforged Hammer": {
-      "matches_played": 105,
-      "matches_won": 54,
-      "use_rate": 0.017976373908577297,
-      "win_rate": 0.5142857142857142
-    },
-    "Sabre": {
-      "matches_played": 15,
-      "matches_won": 5,
-      "use_rate": 0.0025680534155110425,
-      "win_rate": 0.3333333333333333
-    },
-    "Sage's Ring": {
-      "matches_played": 159,
-      "matches_won": 64,
-      "use_rate": 0.027221366204417053,
-      "win_rate": 0.4025157232704403
-    },
-    "Sands of Time": {
-      "matches_played": 230,
-      "matches_won": 101,
-      "use_rate": 0.039376819037835985,
-      "win_rate": 0.4391304347826087
-    },
-    "Sanguine Lash": {
-      "matches_played": 31,
-      "matches_won": 11,
-      "use_rate": 0.005307310392056155,
-      "win_rate": 0.3548387096774194
-    },
-    "Sash": {
-      "matches_played": 12,
-      "matches_won": 4,
-      "use_rate": 0.002054442732408834,
-      "win_rate": 0.3333333333333333
-    },
-    "Scepter of Dominion": {
-      "matches_played": 14,
-      "matches_won": 6,
-      "use_rate": 0.002396849854476973,
-      "win_rate": 0.42857142857142855
-    },
-    "Screeching Gargoyle": {
-      "matches_played": 32,
-      "matches_won": 17,
-      "use_rate": 0.005478513953090224,
-      "win_rate": 0.53125
-    },
-    "Scythe": {
-      "matches_played": 21,
       "matches_won": 10,
-      "use_rate": 0.0035952747817154596,
-      "win_rate": 0.47619047619047616
-    },
-    "Seismic Mod": {
-      "matches_played": 13,
-      "matches_won": 5,
-      "use_rate": 0.0022256462934429036,
-      "win_rate": 0.38461538461538464
-    },
-    "Selflessness": {
-      "matches_played": 297,
-      "matches_won": 146,
-      "use_rate": 0.05084745762711865,
-      "win_rate": 0.49158249158249157
-    },
-    "Sharpshooter's Arrow": {
-      "matches_played": 459,
-      "matches_won": 258,
-      "use_rate": 0.07858243451463791,
-      "win_rate": 0.5620915032679739
-    },
-    "Shell of Rebuke": {
-      "matches_played": 323,
-      "matches_won": 191,
-      "use_rate": 0.055298750214004454,
-      "win_rate": 0.5913312693498453
-    },
-    "Shield": {
-      "matches_played": 72,
-      "matches_won": 35,
-      "use_rate": 0.012326656394453005,
-      "win_rate": 0.4861111111111111
-    },
-    "Shield Splitter": {
-      "matches_played": 16,
-      "matches_won": 8,
-      "use_rate": 0.002739256976545112,
-      "win_rate": 0.5
-    },
-    "Shield of the Phoenix": {
-      "matches_played": 92,
-      "matches_won": 48,
-      "use_rate": 0.015750727615134394,
-      "win_rate": 0.5217391304347826
-    },
-    "Shifter's Shield": {
-      "matches_played": 743,
-      "matches_won": 382,
-      "use_rate": 0.12720424584831364,
-      "win_rate": 0.5141318977119784
-    },
-    "Shogun's Ofuda": {
-      "matches_played": 228,
-      "matches_won": 129,
-      "use_rate": 0.03903441191576785,
-      "win_rate": 0.5657894736842105
-    },
-    "Shrapnel Mod": {
-      "matches_played": 44,
-      "matches_won": 21,
-      "use_rate": 0.007532956685499058,
-      "win_rate": 0.4772727272727273
-    },
-    "Shroud of Vengeance": {
-      "matches_played": 9,
-      "matches_won": 5,
-      "use_rate": 0.0015408320493066256,
-      "win_rate": 0.5555555555555556
-    },
-    "Silverbranch Bow": {
-      "matches_played": 410,
-      "matches_won": 242,
-      "use_rate": 0.07019346002396849,
-      "win_rate": 0.5902439024390244
-    },
-    "Skeggox": {
-      "matches_played": 198,
-      "matches_won": 89,
-      "use_rate": 0.03389830508474576,
-      "win_rate": 0.4494949494949495
-    },
-    "Soul Gem": {
-      "matches_played": 421,
-      "matches_won": 220,
-      "use_rate": 0.07207669919534326,
-      "win_rate": 0.5225653206650831
-    },
-    "Soul Locket": {
-      "matches_played": 6,
-      "matches_won": 2,
-      "use_rate": 0.001027221366204417,
-      "win_rate": 0.3333333333333333
-    },
-    "Soul Reaver": {
-      "matches_played": 415,
-      "matches_won": 204,
-      "use_rate": 0.07104947782913884,
-      "win_rate": 0.491566265060241
-    },
-    "Soul Reliquary": {
-      "matches_played": 29,
-      "matches_won": 14,
-      "use_rate": 0.004964903269988016,
-      "win_rate": 0.4827586206896552
-    },
-    "Spear of Desolation": {
-      "matches_played": 1082,
-      "matches_won": 549,
-      "use_rate": 0.1852422530388632,
-      "win_rate": 0.5073937153419593
-    },
-    "Spear of the Magus": {
-      "matches_played": 163,
-      "matches_won": 90,
-      "use_rate": 0.02790618044855333,
-      "win_rate": 0.5521472392638037
-    },
-    "Spectral Armor": {
-      "matches_played": 105,
-      "matches_won": 56,
-      "use_rate": 0.017976373908577297,
-      "win_rate": 0.5333333333333333
-    },
-    "Sphere of Negation": {
-      "matches_played": 46,
-      "matches_won": 20,
-      "use_rate": 0.007875363807567197,
+      "use_rate": 0.0006923540036122818,
       "win_rate": 0.43478260869565216
     },
-    "Spirit Robe": {
-      "matches_played": 141,
-      "matches_won": 68,
-      "use_rate": 0.024139702105803802,
-      "win_rate": 0.48226950354609927
+    "Odysseus' Bow": {
+      "matches_played": 1857,
+      "matches_won": 1044,
+      "use_rate": 0.05590006020469596,
+      "win_rate": 0.5621970920840065
     },
-    "Staff of Myrddin": {
-      "matches_played": 25,
-      "matches_won": 11,
-      "use_rate": 0.004280089025851737,
-      "win_rate": 0.44
+    "Olmec Blue": {
+      "matches_played": 494,
+      "matches_won": 221,
+      "use_rate": 0.014870559903672486,
+      "win_rate": 0.4473684210526316
     },
-    "Stalwart Sigil": {
-      "matches_played": 30,
-      "matches_won": 9,
-      "use_rate": 0.005136106831022085,
-      "win_rate": 0.3
+    "Omen Drum": {
+      "matches_played": 414,
+      "matches_won": 228,
+      "use_rate": 0.012462372065021071,
+      "win_rate": 0.5507246376811594
     },
-    "Stampede": {
-      "matches_played": 499,
+    "Oni Hunter's Garb": {
+      "matches_played": 419,
+      "matches_won": 228,
+      "use_rate": 0.012612883804936786,
+      "win_rate": 0.5441527446300716
+    },
+    "Oracle Staff": {
+      "matches_played": 625,
       "matches_won": 262,
-      "use_rate": 0.08543057695600069,
-      "win_rate": 0.5250501002004008
+      "use_rate": 0.01881396748946418,
+      "win_rate": 0.4192
     },
-    "Stone of Binding": {
-      "matches_played": 92,
-      "matches_won": 50,
-      "use_rate": 0.015750727615134394,
-      "win_rate": 0.5434782608695652
+    "Pendulum Blade": {
+      "matches_played": 814,
+      "matches_won": 469,
+      "use_rate": 0.024503311258278145,
+      "win_rate": 0.5761670761670762
     },
-    "Stygian Anchor": {
-      "matches_played": 68,
-      "matches_won": 37,
-      "use_rate": 0.011641842150316727,
-      "win_rate": 0.5441176470588235
+    "Pendulum of the Ages": {
+      "matches_played": 2035,
+      "matches_won": 1152,
+      "use_rate": 0.061258278145695365,
+      "win_rate": 0.5660933660933661
     },
-    "Sun Beam Bow": {
-      "matches_played": 30,
-      "matches_won": 17,
-      "use_rate": 0.005136106831022085,
-      "win_rate": 0.5666666666666667
+    "Phantom Shell": {
+      "matches_played": 4438,
+      "matches_won": 2230,
+      "use_rate": 0.13359422034918725,
+      "win_rate": 0.5024785939612438
     },
-    "Sundering Arc": {
-      "matches_played": 562,
-      "matches_won": 254,
-      "use_rate": 0.09621640130114706,
-      "win_rate": 0.45195729537366547
-    },
-    "Sundering Axe": {
-      "matches_played": 78,
-      "matches_won": 48,
-      "use_rate": 0.01335387776065742,
-      "win_rate": 0.6153846153846154
-    },
-    "Sundering Echo": {
-      "matches_played": 263,
-      "matches_won": 149,
-      "use_rate": 0.04502653655196028,
-      "win_rate": 0.5665399239543726
-    },
-    "Surplus Mod": {
-      "matches_played": 61,
-      "matches_won": 37,
-      "use_rate": 0.01044341722307824,
-      "win_rate": 0.6065573770491803
-    },
-    "Survivor's Sash": {
-      "matches_played": 94,
-      "matches_won": 36,
-      "use_rate": 0.016093134737202534,
-      "win_rate": 0.3829787234042553
-    },
-    "Talisman of Purification": {
-      "matches_played": 101,
-      "matches_won": 49,
-      "use_rate": 0.01729155966444102,
-      "win_rate": 0.48514851485148514
-    },
-    "Tekko-Kagi": {
-      "matches_played": 38,
-      "matches_won": 22,
-      "use_rate": 0.006505735319294641,
-      "win_rate": 0.5789473684210527
-    },
-    "The Cosmic Horror": {
+    "Pharaoh's Curse": {
       "matches_played": 97,
-      "matches_won": 50,
-      "use_rate": 0.01660674542030474,
-      "win_rate": 0.5154639175257731
+      "matches_won": 61,
+      "use_rate": 0.0029199277543648407,
+      "win_rate": 0.6288659793814433
     },
-    "The Crusher": {
-      "matches_played": 415,
-      "matches_won": 216,
-      "use_rate": 0.07104947782913884,
-      "win_rate": 0.5204819277108433
+    "Phoenix Feather": {
+      "matches_played": 107,
+      "matches_won": 66,
+      "use_rate": 0.0032209512341962675,
+      "win_rate": 0.616822429906542
     },
-    "The Executioner": {
-      "matches_played": 451,
-      "matches_won": 246,
-      "use_rate": 0.07721280602636535,
-      "win_rate": 0.5454545454545454
+    "Plated Metal": {
+      "matches_played": 103,
+      "matches_won": 47,
+      "use_rate": 0.0031005418422636968,
+      "win_rate": 0.4563106796116505
     },
-    "The Reaper": {
+    "Polynomicon": {
+      "matches_played": 1098,
+      "matches_won": 592,
+      "use_rate": 0.03305237808549067,
+      "win_rate": 0.5391621129326047
+    },
+    "Prophetic Cloak": {
+      "matches_played": 1914,
+      "matches_won": 1002,
+      "use_rate": 0.0576158940397351,
+      "win_rate": 0.5235109717868338
+    },
+    "Purification Beads": {
+      "matches_played": 13180,
+      "matches_won": 6862,
+      "use_rate": 0.3967489464178206,
+      "win_rate": 0.5206373292867982
+    },
+    "Qin's Blade": {
+      "matches_played": 1806,
+      "matches_won": 1013,
+      "use_rate": 0.05436484045755569,
+      "win_rate": 0.5609080841638981
+    },
+    "Radiant Bulwark": {
+      "matches_played": 4,
+      "matches_won": 1,
+      "use_rate": 0.00012040939193257074,
+      "win_rate": 0.25
+    },
+    "Rage": {
+      "matches_played": 624,
+      "matches_won": 347,
+      "use_rate": 0.018783865141481036,
+      "win_rate": 0.5560897435897436
+    },
+    "Ragnarok's Wake": {
       "matches_played": 163,
       "matches_won": 101,
-      "use_rate": 0.02790618044855333,
+      "use_rate": 0.0049066827212522575,
       "win_rate": 0.6196319018404908
     },
-    "The World Stone": {
-      "matches_played": 338,
-      "matches_won": 184,
-      "use_rate": 0.0578668036295155,
-      "win_rate": 0.5443786982248521
+    "Regrowth Striders": {
+      "matches_played": 248,
+      "matches_won": 142,
+      "use_rate": 0.007465382299819386,
+      "win_rate": 0.5725806451612904
     },
-    "Thermal Mod": {
-      "matches_played": 37,
-      "matches_won": 22,
-      "use_rate": 0.0063345317582605715,
-      "win_rate": 0.5945945945945946
+    "Reliquary": {
+      "matches_played": 127,
+      "matches_won": 61,
+      "use_rate": 0.0038229981938591212,
+      "win_rate": 0.48031496062992124
     },
-    "Thistlethorn Acorn": {
-      "matches_played": 53,
-      "matches_won": 31,
-      "use_rate": 0.009073788734805684,
-      "win_rate": 0.5849056603773585
+    "Resolute Mantle": {
+      "matches_played": 296,
+      "matches_won": 148,
+      "use_rate": 0.008910295003010235,
+      "win_rate": 0.5
     },
-    "Time-lock Aegis": {
-      "matches_played": 61,
-      "matches_won": 34,
-      "use_rate": 0.01044341722307824,
-      "win_rate": 0.5573770491803278
-    },
-    "Titan's Bane": {
-      "matches_played": 311,
-      "matches_won": 165,
-      "use_rate": 0.053244307481595615,
-      "win_rate": 0.5305466237942122
-    },
-    "Totem of Death": {
-      "matches_played": 123,
-      "matches_won": 58,
-      "use_rate": 0.021058038007190548,
-      "win_rate": 0.4715447154471545
-    },
-    "Toxic Blade": {
-      "matches_played": 71,
-      "matches_won": 38,
-      "use_rate": 0.012155452833418935,
-      "win_rate": 0.5352112676056338
-    },
-    "Transcendence": {
-      "matches_played": 385,
-      "matches_won": 202,
-      "use_rate": 0.06591337099811675,
-      "win_rate": 0.5246753246753246
-    },
-    "Triton's Conch": {
-      "matches_played": 7,
-      "matches_won": 4,
-      "use_rate": 0.0011984249272384865,
+    "Resonator Mod": {
+      "matches_played": 21,
+      "matches_won": 12,
+      "use_rate": 0.0006321493076459964,
       "win_rate": 0.5714285714285714
     },
+    "Ring": {
+      "matches_played": 344,
+      "matches_won": 165,
+      "use_rate": 0.010355207706201084,
+      "win_rate": 0.4796511627906977
+    },
+    "Ring of Dispel": {
+      "matches_played": 371,
+      "matches_won": 171,
+      "use_rate": 0.011167971101745937,
+      "win_rate": 0.4609164420485175
+    },
+    "Riptalon": {
+      "matches_played": 1196,
+      "matches_won": 682,
+      "use_rate": 0.036002408187838654,
+      "win_rate": 0.5702341137123745
+    },
+    "Rod of Asclepius": {
+      "matches_played": 324,
+      "matches_won": 199,
+      "use_rate": 0.00975316074653823,
+      "win_rate": 0.6141975308641975
+    },
+    "Rod of Tahuti": {
+      "matches_played": 6640,
+      "matches_won": 3573,
+      "use_rate": 0.19987959060806743,
+      "win_rate": 0.5381024096385543
+    },
+    "Rune": {
+      "matches_played": 197,
+      "matches_won": 87,
+      "use_rate": 0.005930162552679109,
+      "win_rate": 0.4416243654822335
+    },
+    "Runeforged Hammer": {
+      "matches_played": 499,
+      "matches_won": 269,
+      "use_rate": 0.0150210716435882,
+      "win_rate": 0.5390781563126252
+    },
+    "Runic Hide": {
+      "matches_played": 1,
+      "matches_won": 1,
+      "use_rate": 3.0102347983142685e-05,
+      "win_rate": 1
+    },
+    "Sabre": {
+      "matches_played": 47,
+      "matches_won": 18,
+      "use_rate": 0.0014148103552077062,
+      "win_rate": 0.3829787234042553
+    },
+    "Sage's Ring": {
+      "matches_played": 880,
+      "matches_won": 391,
+      "use_rate": 0.026490066225165563,
+      "win_rate": 0.44431818181818183
+    },
+    "Sands of Time": {
+      "matches_played": 1385,
+      "matches_won": 573,
+      "use_rate": 0.04169175195665262,
+      "win_rate": 0.41371841155234657
+    },
+    "Sanguine Lash": {
+      "matches_played": 158,
+      "matches_won": 76,
+      "use_rate": 0.004756170981336545,
+      "win_rate": 0.4810126582278481
+    },
+    "Sash": {
+      "matches_played": 91,
+      "matches_won": 46,
+      "use_rate": 0.0027393136664659846,
+      "win_rate": 0.5054945054945055
+    },
+    "Scepter of Dominion": {
+      "matches_played": 83,
+      "matches_won": 38,
+      "use_rate": 0.002498494882600843,
+      "win_rate": 0.4578313253012048
+    },
+    "Screeching Gargoyle": {
+      "matches_played": 191,
+      "matches_won": 103,
+      "use_rate": 0.005749548464780253,
+      "win_rate": 0.5392670157068062
+    },
+    "Scythe": {
+      "matches_played": 79,
+      "matches_won": 39,
+      "use_rate": 0.0023780854906682723,
+      "win_rate": 0.4936708860759494
+    },
+    "Seismic Mod": {
+      "matches_played": 79,
+      "matches_won": 38,
+      "use_rate": 0.0023780854906682723,
+      "win_rate": 0.4810126582278481
+    },
+    "Selflessness": {
+      "matches_played": 1761,
+      "matches_won": 865,
+      "use_rate": 0.053010234798314265,
+      "win_rate": 0.49119818285065303
+    },
+    "Sharpshooter's Arrow": {
+      "matches_played": 2475,
+      "matches_won": 1404,
+      "use_rate": 0.07450331125827815,
+      "win_rate": 0.5672727272727273
+    },
+    "Shell of Rebuke": {
+      "matches_played": 1843,
+      "matches_won": 1067,
+      "use_rate": 0.05547862733293197,
+      "win_rate": 0.5789473684210527
+    },
+    "Shield": {
+      "matches_played": 430,
+      "matches_won": 206,
+      "use_rate": 0.012944009632751354,
+      "win_rate": 0.4790697674418605
+    },
+    "Shield Splitter": {
+      "matches_played": 89,
+      "matches_won": 41,
+      "use_rate": 0.002679108970499699,
+      "win_rate": 0.4606741573033708
+    },
+    "Shield of the Phoenix": {
+      "matches_played": 495,
+      "matches_won": 260,
+      "use_rate": 0.014900662251655629,
+      "win_rate": 0.5252525252525253
+    },
+    "Shifter's Shield": {
+      "matches_played": 4178,
+      "matches_won": 2221,
+      "use_rate": 0.12576760987357014,
+      "win_rate": 0.5315940641455241
+    },
+    "Shogun's Ofuda": {
+      "matches_played": 1340,
+      "matches_won": 751,
+      "use_rate": 0.0403371462974112,
+      "win_rate": 0.5604477611940298
+    },
+    "Shrapnel Mod": {
+      "matches_played": 251,
+      "matches_won": 148,
+      "use_rate": 0.007555689343768814,
+      "win_rate": 0.5896414342629482
+    },
+    "Shroud of Vengeance": {
+      "matches_played": 68,
+      "matches_won": 33,
+      "use_rate": 0.0020469596628537026,
+      "win_rate": 0.4852941176470588
+    },
+    "Silverbranch Bow": {
+      "matches_played": 2446,
+      "matches_won": 1412,
+      "use_rate": 0.073630343166767,
+      "win_rate": 0.5772690106295993
+    },
+    "Skeggox": {
+      "matches_played": 965,
+      "matches_won": 427,
+      "use_rate": 0.029048765803732692,
+      "win_rate": 0.44248704663212435
+    },
+    "Soul Gem": {
+      "matches_played": 2483,
+      "matches_won": 1338,
+      "use_rate": 0.07474413004214328,
+      "win_rate": 0.5388642770841724
+    },
+    "Soul Locket": {
+      "matches_played": 43,
+      "matches_won": 26,
+      "use_rate": 0.0012944009632751355,
+      "win_rate": 0.6046511627906976
+    },
+    "Soul Reaver": {
+      "matches_played": 2367,
+      "matches_won": 1207,
+      "use_rate": 0.07125225767609873,
+      "win_rate": 0.5099281791297
+    },
+    "Soul Reliquary": {
+      "matches_played": 155,
+      "matches_won": 57,
+      "use_rate": 0.004665863937387116,
+      "win_rate": 0.36774193548387096
+    },
+    "Spear of Desolation": {
+      "matches_played": 6530,
+      "matches_won": 3323,
+      "use_rate": 0.19656833232992174,
+      "win_rate": 0.5088820826952527
+    },
+    "Spear of the Magus": {
+      "matches_played": 914,
+      "matches_won": 495,
+      "use_rate": 0.027513546056592415,
+      "win_rate": 0.5415754923413567
+    },
+    "Spectral Armor": {
+      "matches_played": 699,
+      "matches_won": 362,
+      "use_rate": 0.021041541240216736,
+      "win_rate": 0.5178826895565093
+    },
+    "Sphere of Negation": {
+      "matches_played": 267,
+      "matches_won": 145,
+      "use_rate": 0.008037326911499098,
+      "win_rate": 0.5430711610486891
+    },
+    "Spirit Robe": {
+      "matches_played": 816,
+      "matches_won": 435,
+      "use_rate": 0.02456351595424443,
+      "win_rate": 0.5330882352941176
+    },
+    "Staff of Myrddin": {
+      "matches_played": 178,
+      "matches_won": 87,
+      "use_rate": 0.005358217940999398,
+      "win_rate": 0.4887640449438202
+    },
+    "Stalwart Sigil": {
+      "matches_played": 136,
+      "matches_won": 70,
+      "use_rate": 0.004093919325707405,
+      "win_rate": 0.5147058823529411
+    },
+    "Stampede": {
+      "matches_played": 2717,
+      "matches_won": 1421,
+      "use_rate": 0.08178807947019867,
+      "win_rate": 0.5230033124769967
+    },
+    "Stone of Binding": {
+      "matches_played": 477,
+      "matches_won": 270,
+      "use_rate": 0.01435881998795906,
+      "win_rate": 0.5660377358490566
+    },
+    "Stygian Anchor": {
+      "matches_played": 387,
+      "matches_won": 208,
+      "use_rate": 0.01164960866947622,
+      "win_rate": 0.537467700258398
+    },
+    "Sun Beam Bow": {
+      "matches_played": 178,
+      "matches_won": 102,
+      "use_rate": 0.005358217940999398,
+      "win_rate": 0.5730337078651685
+    },
+    "Sundering Arc": {
+      "matches_played": 3184,
+      "matches_won": 1606,
+      "use_rate": 0.0958458759783263,
+      "win_rate": 0.5043969849246231
+    },
+    "Sundering Axe": {
+      "matches_played": 448,
+      "matches_won": 258,
+      "use_rate": 0.013485851896447923,
+      "win_rate": 0.5758928571428571
+    },
+    "Sundering Echo": {
+      "matches_played": 1345,
+      "matches_won": 739,
+      "use_rate": 0.04048765803732691,
+      "win_rate": 0.5494423791821561
+    },
+    "Surplus Mod": {
+      "matches_played": 328,
+      "matches_won": 192,
+      "use_rate": 0.0098735701384708,
+      "win_rate": 0.5853658536585366
+    },
+    "Survivor's Sash": {
+      "matches_played": 509,
+      "matches_won": 228,
+      "use_rate": 0.015322095123419626,
+      "win_rate": 0.44793713163064836
+    },
+    "Talisman of Purification": {
+      "matches_played": 565,
+      "matches_won": 286,
+      "use_rate": 0.017007826610475618,
+      "win_rate": 0.5061946902654867
+    },
+    "Tekko-Kagi": {
+      "matches_played": 211,
+      "matches_won": 114,
+      "use_rate": 0.006351595424443106,
+      "win_rate": 0.5402843601895735
+    },
+    "The Cosmic Horror": {
+      "matches_played": 493,
+      "matches_won": 252,
+      "use_rate": 0.014840457555689343,
+      "win_rate": 0.5111561866125761
+    },
+    "The Crusher": {
+      "matches_played": 2346,
+      "matches_won": 1247,
+      "use_rate": 0.07062010836845274,
+      "win_rate": 0.53154305200341
+    },
+    "The Executioner": {
+      "matches_played": 2458,
+      "matches_won": 1349,
+      "use_rate": 0.07399157134256472,
+      "win_rate": 0.548820179007323
+    },
+    "The Reaper": {
+      "matches_played": 981,
+      "matches_won": 559,
+      "use_rate": 0.029530403371462975,
+      "win_rate": 0.5698267074413863
+    },
+    "The World Stone": {
+      "matches_played": 1907,
+      "matches_won": 1019,
+      "use_rate": 0.0574051776038531,
+      "win_rate": 0.534347142108023
+    },
+    "Thermal Mod": {
+      "matches_played": 209,
+      "matches_won": 119,
+      "use_rate": 0.006291390728476821,
+      "win_rate": 0.569377990430622
+    },
+    "Thistlethorn Acorn": {
+      "matches_played": 372,
+      "matches_won": 197,
+      "use_rate": 0.01119807344972908,
+      "win_rate": 0.5295698924731183
+    },
+    "Time-lock Aegis": {
+      "matches_played": 377,
+      "matches_won": 203,
+      "use_rate": 0.011348585189644793,
+      "win_rate": 0.5384615384615384
+    },
+    "Titan's Bane": {
+      "matches_played": 1693,
+      "matches_won": 944,
+      "use_rate": 0.05096327513546057,
+      "win_rate": 0.5575900767867691
+    },
+    "Totem of Death": {
+      "matches_played": 551,
+      "matches_won": 283,
+      "use_rate": 0.01658639373871162,
+      "win_rate": 0.5136116152450091
+    },
+    "Toxic Blade": {
+      "matches_played": 365,
+      "matches_won": 178,
+      "use_rate": 0.01098735701384708,
+      "win_rate": 0.4876712328767123
+    },
+    "Transcendence": {
+      "matches_played": 2290,
+      "matches_won": 1224,
+      "use_rate": 0.06893437688139675,
+      "win_rate": 0.5344978165938865
+    },
+    "Triton's Conch": {
+      "matches_played": 47,
+      "matches_won": 28,
+      "use_rate": 0.0014148103552077062,
+      "win_rate": 0.5957446808510638
+    },
     "Typhon's Heart": {
-      "matches_played": 12,
-      "matches_won": 4,
-      "use_rate": 0.002054442732408834,
-      "win_rate": 0.3333333333333333
+      "matches_played": 100,
+      "matches_won": 51,
+      "use_rate": 0.0030102347983142685,
+      "win_rate": 0.51
     },
     "Tyrfing": {
-      "matches_played": 372,
-      "matches_won": 212,
-      "use_rate": 0.06368772470467386,
-      "win_rate": 0.5698924731182796
+      "matches_played": 2031,
+      "matches_won": 1094,
+      "use_rate": 0.06113786875376279,
+      "win_rate": 0.5386509108813392
     },
     "Umbral Link": {
-      "matches_played": 5,
-      "matches_won": 3,
-      "use_rate": 0.0008560178051703475,
-      "win_rate": 0.6
+      "matches_played": 19,
+      "matches_won": 10,
+      "use_rate": 0.000571944611679711,
+      "win_rate": 0.5263157894736842
     },
     "Vampiric Shroud": {
-      "matches_played": 8,
-      "matches_won": 6,
-      "use_rate": 0.001369628488272556,
-      "win_rate": 0.75
+      "matches_played": 60,
+      "matches_won": 26,
+      "use_rate": 0.001806140878988561,
+      "win_rate": 0.43333333333333335
     },
     "Veve Charm": {
-      "matches_played": 89,
-      "matches_won": 37,
-      "use_rate": 0.015237116932032186,
-      "win_rate": 0.4157303370786517
+      "matches_played": 473,
+      "matches_won": 228,
+      "use_rate": 0.01423841059602649,
+      "win_rate": 0.4820295983086681
     },
     "Vital Amplifier": {
-      "matches_played": 28,
-      "matches_won": 17,
-      "use_rate": 0.004793699708953946,
-      "win_rate": 0.6071428571428571
+      "matches_played": 139,
+      "matches_won": 82,
+      "use_rate": 0.004184226369656833,
+      "win_rate": 0.5899280575539568
     },
     "Void Shard": {
-      "matches_played": 145,
-      "matches_won": 49,
-      "use_rate": 0.024824516349940078,
-      "win_rate": 0.33793103448275863
+      "matches_played": 1027,
+      "matches_won": 401,
+      "use_rate": 0.030915111378687538,
+      "win_rate": 0.3904576436222006
     },
     "Void Shield": {
-      "matches_played": 14,
-      "matches_won": 9,
-      "use_rate": 0.002396849854476973,
-      "win_rate": 0.6428571428571429
+      "matches_played": 69,
+      "matches_won": 37,
+      "use_rate": 0.0020770620108368455,
+      "win_rate": 0.5362318840579711
     },
     "Void Stone": {
-      "matches_played": 19,
-      "matches_won": 9,
-      "use_rate": 0.0032528676596473207,
-      "win_rate": 0.47368421052631576
+      "matches_played": 113,
+      "matches_won": 64,
+      "use_rate": 0.0034015653220951236,
+      "win_rate": 0.5663716814159292
     },
     "War Banner": {
-      "matches_played": 27,
-      "matches_won": 12,
-      "use_rate": 0.004622496147919877,
-      "win_rate": 0.4444444444444444
+      "matches_played": 204,
+      "matches_won": 111,
+      "use_rate": 0.006140878988561108,
+      "win_rate": 0.5441176470588235
     },
     "War Flag": {
-      "matches_played": 72,
-      "matches_won": 27,
-      "use_rate": 0.012326656394453005,
-      "win_rate": 0.375
+      "matches_played": 381,
+      "matches_won": 184,
+      "use_rate": 0.011468994581577362,
+      "win_rate": 0.48293963254593175
     },
     "Warrior's Axe": {
-      "matches_played": 81,
-      "matches_won": 27,
-      "use_rate": 0.01386748844375963,
-      "win_rate": 0.3333333333333333
+      "matches_played": 449,
+      "matches_won": 191,
+      "use_rate": 0.013515954244431066,
+      "win_rate": 0.42538975501113585
     },
     "Wish-Granting Pearl": {
-      "matches_played": 9,
-      "matches_won": 4,
-      "use_rate": 0.0015408320493066256,
-      "win_rate": 0.4444444444444444
+      "matches_played": 44,
+      "matches_won": 20,
+      "use_rate": 0.0013245033112582781,
+      "win_rate": 0.45454545454545453
     },
     "Wyrmskin Hide": {
-      "matches_played": 24,
-      "matches_won": 14,
-      "use_rate": 0.004108885464817668,
-      "win_rate": 0.5833333333333334
+      "matches_played": 112,
+      "matches_won": 71,
+      "use_rate": 0.0033714629741119807,
+      "win_rate": 0.6339285714285714
     },
     "Xibalban Effigy": {
-      "matches_played": 85,
-      "matches_won": 42,
-      "use_rate": 0.014552302687895908,
-      "win_rate": 0.49411764705882355
+      "matches_played": 452,
+      "matches_won": 253,
+      "use_rate": 0.013606261288380495,
+      "win_rate": 0.5597345132743363
     },
     "Yogi's Necklace": {
-      "matches_played": 139,
-      "matches_won": 55,
-      "use_rate": 0.023797294983735662,
-      "win_rate": 0.39568345323741005
+      "matches_played": 749,
+      "matches_won": 375,
+      "use_rate": 0.02254665863937387,
+      "win_rate": 0.5006675567423231
     },
     "Zither": {
-      "matches_played": 3,
-      "matches_won": 1,
-      "use_rate": 0.0005136106831022085,
-      "win_rate": 0.3333333333333333
+      "matches_played": 13,
+      "matches_won": 6,
+      "use_rate": 0.0003913305237808549,
+      "win_rate": 0.46153846153846156
     }
   },
-  "matches_analyzed": 888,
+  "matches_analyzed": 5561,
   "window": "ob50",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-19",
   "window_start": "2026-12-15"
 }
