@@ -494,10 +494,6 @@
     "value": "aspect-of-revelry"
    },
    {
-    "name": "Aspect of Transformation",
-    "value": "aspect-of-transformation"
-   },
-   {
     "name": "Aspect of the Passionate Storm",
     "value": "aspect-of-the-passionate-storm"
    }
@@ -677,7 +673,7 @@
    "start": "2026-12-01T11:30:00.000Z"
   },
   "ob50": {
-   "end": "2026-12-17T01:14:33.000Z",
+   "end": "2026-12-20T13:12:46.000Z",
    "start": "2026-12-15T11:30:00.000Z"
   }
  }

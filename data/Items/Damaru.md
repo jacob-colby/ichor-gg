@@ -7,7 +7,7 @@ stats:
   Mana Regen: '5'
   Echo: '20'
   Cooldown Rate: '10'
-passive: 'Adaptive Stat: +35 Strength or +50 Intelligence (based on highest item stat).
+passive: 'Adaptive Stat: +40 Strength or +60 Intelligence (based on highest item stat).
   Each time you Echo hitting a God or Jungle Boss: Gain +1 Stack of Rhythm Each Stack
   of Rhythm gives +2% Movement Speed for 5s up to 5 stacks. At 5 Stacks of Rhythm:
   Remove all stacks and gain Harmonized Harmonized gives +15% Movement Speed for 10s.
@@ -17,11 +17,11 @@ builds_from:
 - Adroit Ring
 builds_into: []
 source_url: https://wiki.smite2.com/w/Damaru
-last_verified: '2026-11-02'
+last_verified: '2026-12-20'
 adaptive_stat:
-  Strength: 35.0
-  Intelligence: 50.0
+  Strength: 40.0
+  Intelligence: 60.0
 ---
 <!-- WIKI:START -->
-Adaptive Stat: +35 Strength or +50 Intelligence (based on highest item stat). Each time you Echo hitting a God or Jungle Boss: Gain +1 Stack of Rhythm Each Stack of Rhythm gives +2% Movement Speed for 5s up to 5 stacks. At 5 Stacks of Rhythm: Remove all stacks and gain Harmonized Harmonized gives +15% Movement Speed for 10s. While Harmonized you cannot gain Rhythm
+Adaptive Stat: +40 Strength or +60 Intelligence (based on highest item stat). Each time you Echo hitting a God or Jungle Boss: Gain +1 Stack of Rhythm Each Stack of Rhythm gives +2% Movement Speed for 5s up to 5 stacks. At 5 Stacks of Rhythm: Remove all stacks and gain Harmonized Harmonized gives +15% Movement Speed for 10s. While Harmonized you cannot gain Rhythm
 <!-- WIKI:END -->

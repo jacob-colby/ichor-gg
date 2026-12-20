@@ -169,14 +169,14 @@ builds:
     pick_rate: 0.003
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/ne-zha/
-  last_verified: '2026-12-19'
+  last_verified: '2026-12-20'
   god_win_rate: 0.4623376623376623
   god_matches_won: 178
   god_matches_played: 385
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-19'
-  god_matches_analyzed: 5561
+  god_window_end: '2026-12-20'
+  god_matches_analyzed: 5565
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
@@ -195,13 +195,13 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Hydra's Lament
-  - The Reaper
+  - Eye of the Storm
   - Pendulum Blade
   - The Crusher
   - Titan's Bane
   flex_slots:
+  - Eye of the Storm
   - Pendulum Blade
-  - The Reaper
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -216,11 +216,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: The Crusher, Pendulum Blade, The Reaper, Arondight, Tyrfing, Avatar''s
-    Parashu, Tekko-Kagi, Transcendence, Dominance, Golden Blade, Avenging Blade, Shield
-    Splitter, Eye of the Storm, Lernaean Bow, Silverbranch Bow, Bloodforge, Toxic
-    Blade, Barbed Carver, Oath-Sworn Spear, Runeforged Hammer, Devourer''s Gauntlet,
-    Riptalon, Demon Blade, Sanguine Lash.'
+    this god: The Crusher, Eye of the Storm, Pendulum Blade, The Reaper, Arondight,
+    Tyrfing, Avatar''s Parashu, Tekko-Kagi, Shield Splitter, Transcendence, Golden
+    Blade, Avenging Blade, Dominance, Bloodforge, Lernaean Bow, Damaru, Silverbranch
+    Bow, Barbed Carver, Toxic Blade, Runeforged Hammer, Oath-Sworn Spear, Devourer''s
+    Gauntlet, Riptalon, Sanguine Lash.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.58
@@ -229,31 +229,31 @@ builds:
       pick: 0.28
       fit: 1.0
     Hydra's Lament:
-      total: 0.55
+      total: 0.54
       efficiency: 0.55
       win: 0.5
       pick: 0.25
       fit: 0.77
-    The Reaper:
-      total: 0.52
-      efficiency: 0.52
+    Eye of the Storm:
+      total: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.78
     Pendulum Blade:
-      total: 0.52
-      efficiency: 0.43
+      total: 0.53
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:
       total: 0.53
-      efficiency: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.88
     Titan's Bane:
-      total: 0.55
+      total: 0.56
       efficiency: 0.48
       win: 0.54
       pick: 0.22
@@ -281,31 +281,31 @@ builds:
   - Jotunn's Revenge
   - Transcendence
   - Hydra's Lament
-  - The Reaper
+  - Eye of the Storm
   - The Crusher
   - Titan's Bane
   flex_slots:
-  - The Reaper
+  - Eye of the Storm
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
-  - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
+    swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Breastplate of Valor — physical protection
+    swap_item: Breastplate of Valor
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: The
-    Crusher, The Reaper, Arondight, Tyrfing, Pendulum Blade, Transcendence, Avatar''s
-    Parashu, Dominance, Tekko-Kagi, Genji''s Guard, Avenging Blade, Shield Splitter,
-    Eye of the Storm, Damaru, Breastplate of Valor, Chandra''s Grace, Golden Blade,
-    Lernaean Bow, Bloodforge, Barbed Carver, Silverbranch Bow, Oath-Sworn Spear, Runeforged
-    Hammer, Toxic Blade, Devourer''s Gauntlet.'
+    Crusher, Eye of the Storm, Arondight, Tyrfing, The Reaper, Pendulum Blade, Avatar''s
+    Parashu, Transcendence, Dominance, Shield Splitter, Tekko-Kagi, Genji''s Guard,
+    Avenging Blade, Damaru, Bloodforge, Golden Blade, Breastplate of Valor, Lernaean
+    Bow, Chandra''s Grace, Barbed Carver, Silverbranch Bow, Totem of Death, Runeforged
+    Hammer, Oath-Sworn Spear, Devourer''s Gauntlet.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.54
@@ -325,15 +325,15 @@ builds:
       win: 0.5
       pick: 0.25
       fit: 0.63
-    The Reaper:
+    Eye of the Storm:
       total: 0.48
-      efficiency: 0.52
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
     The Crusher:
-      total: 0.49
-      efficiency: 0.51
+      total: 0.48
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -354,13 +354,13 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Hydra's Lament
-  - The Reaper
+  - Eye of the Storm
   - Pendulum Blade
   - The Crusher
   - Titan's Bane
   flex_slots:
+  - Eye of the Storm
   - Pendulum Blade
-  - The Reaper
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -375,11 +375,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
-    god: The Crusher, Pendulum Blade, The Reaper, Arondight, Avatar''s Parashu, Tyrfing,
-    Tekko-Kagi, Damaru, Genji''s Guard, Transcendence, Silverbranch Bow, Dominance,
-    Toxic Blade, Avenging Blade, Shield Splitter, Eye of the Storm, Breastplate of
-    Valor, Chandra''s Grace, Golden Blade, Lernaean Bow, Riptalon, Barbed Carver,
-    Screeching Gargoyle, Oath-Sworn Spear, Runeforged Hammer.'
+    god: The Crusher, Eye of the Storm, Pendulum Blade, The Reaper, Arondight, Avatar''s
+    Parashu, Tyrfing, Tekko-Kagi, Damaru, Genji''s Guard, Shield Splitter, Transcendence,
+    Silverbranch Bow, Avenging Blade, Dominance, Totem of Death, Toxic Blade, Bloodforge,
+    Breastplate of Valor, Chandra''s Grace, Golden Blade, Lernaean Bow, Riptalon,
+    Barbed Carver, Screeching Gargoyle, Runeforged Hammer.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.55
@@ -393,21 +393,21 @@ builds:
       win: 0.5
       pick: 0.25
       fit: 0.54
-    The Reaper:
-      total: 0.49
-      efficiency: 0.52
+    Eye of the Storm:
+      total: 0.5
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.56
     Pendulum Blade:
       total: 0.49
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.78
     The Crusher:
       total: 0.5
-      efficiency: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -433,8 +433,8 @@ builds:
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
+  - Genji's Guard
   - Berserker's Shield
-  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -446,19 +446,19 @@ builds:
     swap: Draconic Scale — physical protection
     swap_item: Draconic Scale
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Shield of the Phoenix, Kinetic Cuirass, Phoenix Feather,
-    Genji''s Guard, Berserker''s Shield, Shield Splitter, The Reaper, Yogi''s Necklace,
-    Draconic Scale, Chandra''s Grace, Oni Hunter''s Garb, Freya''s Tears, Erosion,
-    Shifter''s Shield, The Crusher, Regrowth Striders, Avenging Blade, Glorious Pridwen,
-    Wyrmskin Hide, Gladiator''s Shield, Void Stone, Golden Blade, Void Shield, Runeforged
-    Hammer, Spirit Robe.'
+    this god: Amanita Charm, Shield of the Phoenix, Kinetic Cuirass, Shield Splitter,
+    Phoenix Feather, Genji''s Guard, Berserker''s Shield, The Reaper, Yogi''s Necklace,
+    Draconic Scale, Chandra''s Grace, Freya''s Tears, Erosion, Oni Hunter''s Garb,
+    Shifter''s Shield, Avenging Blade, The Crusher, Regrowth Striders, Wyrmskin Hide,
+    Glorious Pridwen, Ragnarok''s Wake, Gladiator''s Shield, Bloodforge, Golden Blade,
+    Runeforged Hammer, Spirit Robe.'
   slot_scores:
     Genji's Guard:
       total: 0.51
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.27
@@ -475,20 +475,20 @@ builds:
       pick: 0.0
       fit: 0.62
     Shield Splitter:
-      total: 0.51
-      efficiency: 0.58
+      total: 0.53
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.53
     Shield of the Phoenix:
       total: 0.54
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.77
     Amanita Charm:
       total: 0.59
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -498,18 +498,18 @@ builds:
   archetype: anti-tank
   slot_order:
   - Jotunn's Revenge
+  - Eye of the Storm
   - The Reaper
   - Pendulum Blade
   - The Crusher
   - Titan's Bane
-  - Avatar's Parashu
   flex_slots:
+  - The Reaper
   - Pendulum Blade
-  - Avatar's Parashu
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -520,11 +520,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: The Crusher, The Reaper, Pendulum Blade, Avatar''s Parashu, Tekko-Kagi,
-    Tyrfing, Arondight, Avenging Blade, Silverbranch Bow, Toxic Blade, Oath-Sworn
-    Spear, Transcendence, Riptalon, Dominance, Shield Splitter, Eye of the Storm,
-    Screeching Gargoyle, Damaru, Genji''s Guard, Golden Blade, Lernaean Bow, Bloodforge,
-    Barbed Carver, Runeforged Hammer, Devourer''s Gauntlet.'
+    for this god: The Crusher, Eye of the Storm, The Reaper, Pendulum Blade, Avatar''s
+    Parashu, Tekko-Kagi, Tyrfing, Arondight, Avenging Blade, Silverbranch Bow, Toxic
+    Blade, Oath-Sworn Spear, Shield Splitter, Riptalon, Transcendence, Dominance,
+    Damaru, Screeching Gargoyle, Bloodforge, Golden Blade, Lernaean Bow, Barbed Carver,
+    Totem of Death, Runeforged Hammer, Devourer''s Gauntlet.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.58
@@ -532,36 +532,36 @@ builds:
       win: 0.42
       pick: 0.28
       fit: 1.0
+    Eye of the Storm:
+      total: 0.54
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.85
     The Reaper:
       total: 0.53
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.85
     Pendulum Blade:
-      total: 0.52
-      efficiency: 0.43
+      total: 0.53
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.55
-      efficiency: 0.51
+      total: 0.54
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.95
     Titan's Bane:
-      total: 0.56
+      total: 0.57
       efficiency: 0.48
       win: 0.54
       pick: 0.22
       fit: 0.95
-    Avatar's Parashu:
-      total: 0.51
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.85
   community_ordered:
   - Jotunn's Revenge
   - Titan's Bane
@@ -572,20 +572,20 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Tyrfing
-  - The Reaper
-  - Tekko-Kagi
+  - Hydra's Lament
   - Riptalon
   - Silverbranch Bow
+  - Titan's Bane
   flex_slots:
-  - Tekko-Kagi
-  - The Reaper
+  - Titan's Bane
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -593,11 +593,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Tyrfing, Riptalon, Silverbranch Bow, Tekko-Kagi, The Reaper, Golden
-    Blade, Toxic Blade, Lernaean Bow, Dominance, Qin''s Blade, The Crusher, Arondight,
-    Dagger of Frenzy, Pendulum Blade, Avatar''s Parashu, Berserker''s Shield, Sun
-    Beam Bow, Bloodforge, Barbed Carver, Odysseus'' Bow, Demon Blade, Avenging Blade,
-    Vital Amplifier, Hastened Fatalis, The Executioner, Runeforged Hammer.'
+    this god: Tyrfing, Silverbranch Bow, Riptalon, Tekko-Kagi, Golden Blade, The Reaper,
+    Lernaean Bow, Dominance, Toxic Blade, Qin''s Blade, The Crusher, Eye of the Storm,
+    Arondight, Dagger of Frenzy, Pendulum Blade, Bloodforge, Avatar''s Parashu, Berserker''s
+    Shield, Sun Beam Bow, Barbed Carver, Odysseus'' Bow, Demon Blade, Vital Amplifier,
+    Hastened Fatalis, The Executioner, Runeforged Hammer.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.49
@@ -606,23 +606,17 @@ builds:
       pick: 0.28
       fit: 0.42
     Tyrfing:
-      total: 0.52
+      total: 0.53
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.74
-    The Reaper:
-      total: 0.49
-      efficiency: 0.57
+    Hydra's Lament:
+      total: 0.48
+      efficiency: 0.55
       win: 0.5
-      pick: 0.0
-      fit: 0.41
-    Tekko-Kagi:
-      total: 0.49
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.6
+      pick: 0.25
+      fit: 0.36
     Riptalon:
       total: 0.49
       efficiency: 0.45
@@ -630,13 +624,21 @@ builds:
       pick: 0.0
       fit: 0.74
     Silverbranch Bow:
-      total: 0.49
-      efficiency: 0.49
+      total: 0.5
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.64
+    Titan's Bane:
+      total: 0.49
+      efficiency: 0.48
+      win: 0.54
+      pick: 0.22
+      fit: 0.41
   community_ordered:
   - Jotunn's Revenge
+  - Hydra's Lament
+  - Titan's Bane
   starter: *id001
   relic: *id002
 - source: suggested
@@ -666,10 +668,10 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Arondight, Pendulum Blade, Damaru,
-    Genji''s Guard, The Crusher, Breastplate of Valor, The Reaper, Chandra''s Grace,
-    Tyrfing, Avatar''s Parashu, Screeching Gargoyle, Eye of Erebus, Shield of the
-    Phoenix, Tekko-Kagi, Freya''s Tears, Dominance, Gladiator''s Shield, Avenging
-    Blade, Silverbranch Bow, Toxic Blade, Regrowth Striders, Prophetic Cloak, Glorious
+    Genji''s Guard, The Crusher, Eye of the Storm, Totem of Death, Breastplate of
+    Valor, Tyrfing, The Reaper, Chandra''s Grace, Avatar''s Parashu, Screeching Gargoyle,
+    Eye of Erebus, Shield of the Phoenix, Tekko-Kagi, Freya''s Tears, Avenging Blade,
+    Gladiator''s Shield, Silverbranch Bow, Regrowth Striders, Prophetic Cloak, Glorious
     Pridwen, Runeforged Hammer, Talisman of Purification, Circe''s Hexstone.'
   slot_scores:
     Jotunn's Revenge:
@@ -686,19 +688,19 @@ builds:
       fit: 0.75
     Damaru:
       total: 0.48
-      efficiency: 0.51
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.5
     Arondight:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
     Pendulum Blade:
       total: 0.5
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -718,14 +720,14 @@ builds:
   archetype: model
   slot_order:
   - Jotunn's Revenge
-  - Hydra's Lament
+  - Eye of the Storm
   - Pendulum Blade
   - The Crusher
   - Titan's Bane
   - Heartseeker
   flex_slots:
   - Titan's Bane
-  - Hydra's Lament
+  - Eye of the Storm
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -740,11 +742,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Pendulum Blade, The Crusher, The Reaper, Avatar''s Parashu,
-    Tyrfing, Tekko-Kagi, Arondight, Golden Blade, Runeforged Hammer, Dominance, Avenging
-    Blade, Transcendence, Lernaean Bow, Shield Splitter, Eye of the Storm, Barbed
-    Carver, Silverbranch Bow, Toxic Blade, Oath-Sworn Spear, Bloodforge, Riptalon,
-    Devourer''s Gauntlet, Sanguine Lash, Demon Blade.'
+    Underrated for this god: Pendulum Blade, The Crusher, Eye of the Storm, The Reaper,
+    Avatar''s Parashu, Tyrfing, Arondight, Tekko-Kagi, Golden Blade, Runeforged Hammer,
+    Avenging Blade, Dominance, Shield Splitter, Transcendence, Lernaean Bow, Silverbranch
+    Bow, Barbed Carver, Bloodforge, Oath-Sworn Spear, Toxic Blade, Riptalon, Devourer''s
+    Gauntlet, Sanguine Lash, Damaru.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.58
@@ -752,26 +754,26 @@ builds:
       win: 0.42
       pick: 0.28
       fit: 1.0
-    Hydra's Lament:
-      total: 0.55
-      efficiency: 0.55
+    Eye of the Storm:
+      total: 0.53
+      efficiency: 0.54
       win: 0.5
-      pick: 0.25
-      fit: 0.77
+      pick: 0.0
+      fit: 0.78
     Pendulum Blade:
-      total: 0.52
-      efficiency: 0.43
+      total: 0.53
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:
       total: 0.53
-      efficiency: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.88
     Titan's Bane:
-      total: 0.55
+      total: 0.56
       efficiency: 0.48
       win: 0.54
       pick: 0.22
@@ -784,7 +786,6 @@ builds:
       fit: 0.98
   community_ordered:
   - Jotunn's Revenge
-  - Hydra's Lament
   - Titan's Bane
   - Heartseeker
   starter: *id001
@@ -807,79 +808,81 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-17'
-    matches: 48
-    wins: 19
-    win_share: 0.4
+    window_end: '2026-12-20'
+    matches: 82
+    wins: 40
+    win_share: 0.49
     aggregate:
-      aspect_matches: 64
-      aspect_win_rate: 0.375
-      no_aspect_matches: 136
-      no_aspect_win_rate: 0.478
+      aspect_matches: 114
+      aspect_win_rate: 0.447
+      no_aspect_matches: 271
+      no_aspect_win_rate: 0.469
     roles:
     - role: Support
-      matches: 33
-      share: 0.69
+      matches: 48
+      share: 0.59
     - role: Solo
-      matches: 14
-      share: 0.29
+      matches: 32
+      share: 0.39
     - role: Jungle
-      matches: 1
+      matches: 2
       share: 0.02
     base_role: Jungle
     base_role_share: 0.02
     role_shift:
       role: Support
-      share: 0.69
-      says: 'most Aspect of Righteous Flame players do not play Jungle: Support 69%,
+      share: 0.59
+      says: 'most Aspect of Righteous Flame players do not play Jungle: Support 59%,
         Jungle 2%'
     items:
     - name: Freya's Tears
-      share: 0.65
+      share: 0.67
     - name: Runeforged Hammer
-      share: 0.46
-    - name: Prophetic Cloak
+      share: 0.4
+    - name: Brawler’s Beat Stick
       share: 0.38
-    - name: Sundering Echo
+    - name: Prophetic Cloak
       share: 0.35
     - name: Genji's Guard
-      share: 0.31
-    - name: Brawler’s Beat Stick
-      share: 0.27
+      share: 0.3
     - name: Shifter's Shield
-      share: 0.27
-    - name: Stampede
-      share: 0.25
+      share: 0.28
+    - name: Sundering Echo
+      share: 0.26
+    - name: Gladiator's Shield
+      share: 0.22
     starters:
     - name: Bluestone Brooch
-      share: 0.33
+      share: 0.4
     - name: Bluestone Pendant
-      share: 0.25
+      share: 0.24
     - name: Sundering Axe
       share: 0.1
     - name: Warrior's Axe
-      share: 0.08
+      share: 0.07
     - name: War Banner
       share: 0.06
     - name: War Flag
-      share: 0.06
+      share: 0.05
     - name: Heroism
-      share: 0.04
+      share: 0.02
     - name: Bumba's Cudgel
-      share: 0.02
+      share: 0.01
     - name: Leather Cowl
-      share: 0.02
+      share: 0.01
+    - name: Pendulum of the Ages
+      share: 0.01
     - name: Selflessness
-      share: 0.02
+      share: 0.01
     relics:
-    - name: Blink Rune
-      share: 0.29
     - name: Sundering Arc
+      share: 0.39
+    - name: Blink Rune
       share: 0.27
     - name: Phantom Shell
-      share: 0.25
+      share: 0.18
     matches_by_window:
-      ob50: 48
+      ob50: 82
       ob49: 302
       ob48: 271
 ---

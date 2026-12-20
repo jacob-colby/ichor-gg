@@ -13,9 +13,15 @@ base_stats:
   health:
     base: 619.0
     per_level: 94.0
+  health_regen:
+    base: 1.7
+    per_level: 0.2
   mana:
     base: 279.04
     per_level: 45.36
+  mana_regen:
+    base: 1.46
+    per_level: 0.13
   physical_prot:
     base: 19.0
     per_level: 3.0
@@ -25,18 +31,12 @@ base_stats:
   attack_speed:
     base: 0.98
     per_level: 1.51
-  move_speed:
-    base: 380.0
-    per_level: 0.0
   attack_power:
     base: 47.76
     per_level: 2.4
-  health_regen:
-    base: 1.7
-    per_level: 0.2
-  mana_regen:
-    base: 1.46
-    per_level: 0.13
+  move_speed:
+    base: 380.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Aladdin Basic Attack
@@ -48,14 +48,14 @@ abilities:
   - 'Damage Scaling: 100% Strength + 30% Intelligence + 100% Attack Damage'
   - 'Range: 1.92 meters'
   - 'Cone Angle: 120 degrees'
-  description: Deal Magical Damage to an enemy in front of you
-  damage_type: magical
   detail_kinds:
   - null
   - null
   - magical
   - mechanic
   - mechanic
+  damage_type: magical
+  description: Deal Magical Damage to an enemy in front of you
 - slot: Passive
   name: Three Wishes
   details:
@@ -64,7 +64,7 @@ abilities:
   - 'Wish: Immortality. While dead, wish to be instantly revived. Gain 75% Movement
     Speed for 10 seconds when leaving the fountain'
   - 'Wish: Power. Reset ability and item cooldowns. Gain a charge of Genie''s Strength'
-  description: ONE-TIME POWER UPS Make 3 wishes at any time. Gain a charge of Genie's
+  description: One-Time Power Ups Make 3 wishes at any time. Gain a charge of Genie's
     Strength every 10 seconds (-1 second per enemy slain, -5 seconds for gods)
 - slot: 1st Ability
   name: Kufic Invocation
@@ -94,9 +94,6 @@ abilities:
   - 'Max Starting Angle: 90 degrees'
   - 'Cooldown: 13 seconds'
   - 'Cost: 85 mana'
-  description: Aladdin fires 5 Kufic symbols that deal Magical Damage to enemies in
-    a cone. Charge to narrow down the cone. When fully charged the symbols merge dealing
-    Magical Damage
   detail_kinds:
   - null
   - magical
@@ -117,6 +114,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Aladdin fires 5 Kufic symbols that deal Magical Damage to enemies in
+    a cone. Charge to narrow down the cone. When fully charged the symbols merge dealing
+    Magical Damage
 - slot: 2nd Ability
   name: Sultan's Grace
   cooldown:
@@ -147,7 +147,6 @@ abilities:
   - 'Radius: 1.92 meters'
   - 'Cooldown: 16 | 15.5 | 15 | 14.5 | 14 seconds'
   - 'Cost: 50 | 55 | 60 | 65 | 70 mana'
-  description: Dash forward dealing Magical Damage to enemies you pass through
   detail_kinds:
   - null
   - magical
@@ -162,6 +161,7 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Dash forward dealing Magical Damage to enemies you pass through
 - slot: 3rd Ability
   name: Agile Run
   cooldown:
@@ -195,8 +195,6 @@ abilities:
   - 'Leap Radius: 3.2 meters'
   - 'Cooldown: 18 seconds'
   - 'Cost: 50 | 55 | 60 | 65 | 70 mana'
-  description: Dash forward. Dashing into a wall causes you to run along it before
-    Leaping to a location, dealing Magical Damage to enemies in the landing area
   detail_kinds:
   - magical
   - null
@@ -215,6 +213,8 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Dash forward. Dashing into a wall causes you to run along it before
+    Leaping to a location, dealing Magical Damage to enemies in the landing area
 - slot: Ultimate
   name: Into The Lamp
   cooldown:
@@ -226,17 +226,17 @@ abilities:
   - 0.0
   - 110.0
   details:
-  - Aladdin and the target have their health restored to a minimum amount. Aladdin's
-    non-ultimate cooldowns are reset. The target's non-ultimate cooldowns are halved
-  - The Lamp is left behind, allowing any god to enter the lamp and join the ongoing
-    challenge
+  - When the duel starts, both duelists gain a Shield and Cooldown Rate, and the enemy's
+    non-ultimate cooldowns are halved
+  - You also gain Protections and a charge of Genie's Strength, and your non-ultimate
+    cooldowns reset
+  - A successful pull increases this cooldown
+  - Any god can use the Lamp left behind to join
+  - Entering the lamp or leaving the lamp requires interacting with the lamp. This
+    interaction takes 0.5 seconds and is interrupted by taking damage
   - Damage dealt by the initial hit cannot trigger item effects
   - The fight lasts for 16 seconds, after which everyone is kicked out of the lamp.
     An escape lamp appears at 8 seconds into a fight
-  - The escape can open early when either the main Aladdin and fight target (hereby
-    referred to as combatants) die, or if only 1 team remains in the lamp
-  - Entering the lamp or leaving the lamp requires interacting with the lamp. This
-    interaction takes 0.5 seconds and is interrupted by taking damage
   - Non-combatants deal 33% reduced damage to and take 33% reduced damage from combatants
   - If while a fight is active a different Aladdin brings a target into the lamp,
     they become the new combatants. The previous combatants are now treated as non-combatants
@@ -258,12 +258,9 @@ abilities:
   - 'Range: 13.6 meters'
   - 'Cooldown: 90 seconds'
   - 'Cost: 70 | 80 | 90 | 00 | 110 mana'
-  description: Throw the Lamp forward, dealing Magical Damage and stopping on first
-    enemy god hit. If successful, Aladdin and the enemy god are pulled into the lamp
-    to challenge each other
-  damage_type: magical
   detail_kinds:
-  - null
+  - shield
+  - buff
   - null
   - null
   - null
@@ -286,9 +283,13 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: magical
+  description: When the duel starts, both duelists gain a Shield and Cooldown Rate
+    , and the enemy's non-ultimate cooldowns are halved Throw the Lamp, dealing Magical
+    Damage to the first enemy god hit and pulling you both into the Lamp to duel
 aspects: []
 source_url: https://wiki.smite2.com/w/Aladdin
-last_verified: '2026-08-01'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Aladdin Basic Attack

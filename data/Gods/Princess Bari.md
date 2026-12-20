@@ -86,7 +86,7 @@ abilities:
   - 'Lob Damage: 70 | 115 | 160 | 205 | 250'
   - 'Lob Damage Scaling: 75% Intelligence + 60% Strength'
   - 'Roll Damage: 45 | 75 | 105 | 135 | 165'
-  - 'Roll Damage Scaling: 75% Intelligence + 60% Strength'
+  - 'Roll Damage Scaling: 85% Intelligence + 65% Strength'
   - 'Slow: 20%'
   - 'Slow Duration: 1.5 seconds'
   - 'Range: 8.8 meters'
@@ -153,7 +153,7 @@ abilities:
   - You have no strafing or backpedal penalty while firing
   - This ability passes through and damages all enemies, and passes through walls
   - 'Damage: 10 | 45 | 80 | 115 | 150'
-  - 'Damage Scaling: 70% Intelligence + 45% Strength + 100% Attack Damage'
+  - 'Damage Scaling: 80% Intelligence + 45% Strength + 100% Attack Damage'
   - 'Attack Speed: 20 | 22.5 | 25 | 27.5 | 30%'
   - 'Buff Duration: 5 seconds'
   - 'Range: 8.8 meters'
@@ -210,7 +210,7 @@ abilities:
     Damage . The last pulse deals bonus Magical Damage
 aspects: []
 source_url: https://wiki.smite2.com/w/Princess_Bari
-last_verified: '2026-11-02'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Princess Bari Basic Attack

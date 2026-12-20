@@ -187,7 +187,7 @@ abilities:
   - You can ride your horse for up to 3 seconds
   - This ability can fire through walls only if you have vision on the enemy god
   - 'Damage: 225 | 280 | 335 | 390 | 445'
-  - 'Damage Scaling: 95% Strength'
+  - 'Damage Scaling: 110% Strength + 55% Attack Damage'
   - 'Slow: 20 | 25 | 30 | 35 | 40%'
   - 'Slow Duration: 2 seconds'
   - 'Range: 13.6 meters'
@@ -218,7 +218,7 @@ aspects:
     to them and deliver a sweep attack. After arriving your Interact becomes a backward
     dash. Basic Attacks have falloff damage. +4% Base Health and Health scaling.
 source_url: https://wiki.smite2.com/w/Hachiman
-last_verified: '2026-11-03'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Hachiman Basic Attack

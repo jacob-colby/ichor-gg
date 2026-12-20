@@ -61,9 +61,11 @@ abilities:
   - The amount stolen is based off of the base heal effect and does not include any
     increase or reduction applied
   - Severing an enemy's soul increases Healing stolen from them by 20% for 5 seconds
+  - 'Radius: 6.4 meters'
   detail_kinds:
   - null
   - heal
+  - mechanic
   description: Any time a nearby enemy god is Healed , that Heal is reduced by 25%
     and you receive 60% + 1% per level of the Heal
 - slot: 1st Ability
@@ -225,7 +227,7 @@ aspects:
   kit_changes: Ghastly Breath ticks an additional time for every 3 god souls you have
     killed but souls no longer heal. Stygian Torment now only knocks up targets.
 source_url: https://wiki.smite2.com/w/Cerberus
-last_verified: '2026-11-02'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Cerberus Basic Attack

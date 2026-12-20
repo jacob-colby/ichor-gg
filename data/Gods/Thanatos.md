@@ -13,6 +13,9 @@ base_stats:
   health:
     base: 591.1
     per_level: 108.1
+  health_regen:
+    base: 1.7
+    per_level: 0.2
   physical_prot:
     base: 19.0
     per_level: 3.0
@@ -22,15 +25,12 @@ base_stats:
   attack_speed:
     base: 0.98
     per_level: 1.4
-  move_speed:
-    base: 380.0
-    per_level: 0.0
   attack_power:
     base: 47.76
     per_level: 2.4
-  health_regen:
-    base: 1.7
-    per_level: 0.2
+  move_speed:
+    base: 380.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Thanatos Basic Attack
@@ -42,14 +42,14 @@ abilities:
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 1.92 meters'
   - 'Cone Angle: 120 degrees'
-  description: Deal Physical Damage to an enemy in front of you
-  damage_type: physical
   detail_kinds:
   - null
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Deal Physical Damage to an enemy in front of you
 - slot: Passive
   name: Harvester of Souls
   details:
@@ -62,7 +62,6 @@ abilities:
   - 'God Kill Heal: 15% of their Max Health'
   - 'NPC Kill Heal: 10% of their Max Health'
   - 'Cooldown Reduction: -5 seconds'
-  description: You revel in the deaths of your foes
   detail_kinds:
   - null
   - heal
@@ -72,6 +71,7 @@ abilities:
   - heal
   - heal
   - buff
+  description: You revel in the deaths of your foes
 - slot: 1st Ability
   name: Death Scythe
   cooldown:
@@ -82,16 +82,13 @@ abilities:
   - You Heal for 50% of the total damage done
   - Gods take 12.5% of their Max Health as bonus Physical Damage
   - This ability stops on first target hit, and does not pass through walls
-  - 'Damage: 95 | 165 | 235 | 305 | 375'
+  - 'Damage: 85 | 150 | 215 | 280 | 345'
   - 'Damage Scaling: 85% Strength'
   - 'Slow: 20%'
   - 'Range: 11.2 meters'
   - 'Radius: 0.48 meters'
   - 'Cooldown: 11 seconds'
   - 'Cost: 4% Health'
-  description: Fling a scythe projectile that deals Physical Damage and Slows the
-    first target hit
-  damage_type: physical
   detail_kinds:
   - heal
   - physical
@@ -103,6 +100,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Fling a scythe projectile that deals Physical Damage and Slows the
+    first target hit
 - slot: 2nd Ability
   name: Scent of Death
   cooldown:
@@ -121,7 +121,6 @@ abilities:
   - 'Buff Duration: 6 seconds'
   - 'Cooldown: 13 seconds'
   - 'Cost: 4% Health'
-  description: Sense death, becoming Slow Immune and gaining Movement Speed and Penetration
   detail_kinds:
   - physical
   - null
@@ -132,6 +131,7 @@ abilities:
   - buff
   - mechanic
   - mechanic
+  description: Sense death, becoming Slow Immune and gaining Movement Speed and Penetration
 - slot: 3rd Ability
   name: Soul Reap
   cooldown:
@@ -143,16 +143,13 @@ abilities:
   cost:
   - 4.0
   details:
-  - 'Damage: 100 | 150 | 200 | 250 | 300'
-  - 'Damage Scaling: 80% Strength'
+  - 'Damage: 85 | 135 | 185 | 235 | 285'
+  - 'Damage Scaling: 75% Strength'
   - 'Silence Duration: 1 second'
   - 'Radius: 5.6 meters'
   - 'Cone Angle: 110 degrees'
   - 'Cooldown: 14 | 13.5 | 13 | 12.5 | 12 seconds'
   - 'Cost: 4% Health'
-  description: CONE SILENCE DAMAGE Swing your scythe, dealing Physical Damage and
-    Silencing enemies in front of you
-  damage_type: physical
   detail_kinds:
   - physical
   - physical
@@ -161,6 +158,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Cone Silence Damage Swing your scythe, dealing Physical Damage and
+    Silencing enemies in front of you
 - slot: Ultimate
   name: Hovering Death
   cooldown:
@@ -182,9 +182,6 @@ abilities:
   - 'Radius: 2.4 meters'
   - 'Cooldown: 90 seconds'
   - 'Cost: 6% Health'
-  description: Fly into the sky, then dive to a location dealing Physical Damage and
-    Stunning enemies hit
-  damage_type: physical
   detail_kinds:
   - physical
   - buff
@@ -198,13 +195,16 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Fly into the sky, then dive to a location dealing Physical Damage and
+    Stunning enemies hit
 aspects:
 - name: Aspect of Reaping
   kit_changes: Harvester of Souls no longer Heals Thanatos but provides permanent
     Max Health. Additionally Soul Reap deals bonus damage and Heals Thanatos based
     on his Max Health.
 source_url: https://wiki.smite2.com/w/Thanatos
-last_verified: '2026-08-01'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Thanatos Basic Attack

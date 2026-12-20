@@ -44,14 +44,14 @@ builds:
       pick: 0.0
       fit: 0.59
     Magi's Cloak:
-      total: 0.54
+      total: 0.53
       efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
     Shield Splitter:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.59
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -63,7 +63,7 @@ builds:
       fit: 0.55
     Amanita Charm:
       total: 0.71
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -92,7 +92,7 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Heartseeker
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -123,13 +123,13 @@ builds:
       pick: 0.0
       fit: 0.44
     Shield Splitter:
-      total: 0.5
-      efficiency: 0.58
+      total: 0.53
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.41
     Transcendence:
-      total: 0.37
+      total: 0.36
       efficiency: 0.5
       win: 0.5
       pick: 0.0
@@ -142,7 +142,7 @@ builds:
       fit: 0.54
     Amanita Charm:
       total: 0.64
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -158,7 +158,7 @@ builds:
   - Runeforged Hammer
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Jotunn's Revenge
   - Runeforged Hammer
   situational_swaps:
   - vs_tag: heavy_cc
@@ -189,26 +189,26 @@ builds:
       pick: 0.0
       fit: 0.57
     Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Shield of the Phoenix:
       total: 0.65
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.72
     Runeforged Hammer:
-      total: 0.51
-      efficiency: 0.55
+      total: 0.52
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.48
     Amanita Charm:
       total: 0.73
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -243,8 +243,8 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Screeching Gargoyle:
-      total: 0.57
-      efficiency: 0.52
+      total: 0.58
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -255,8 +255,8 @@ builds:
       pick: 0.0
       fit: 0.69
     Avenging Blade:
-      total: 0.57
-      efficiency: 0.48
+      total: 0.58
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -274,7 +274,7 @@ builds:
       fit: 0.5
     Amanita Charm:
       total: 0.67
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -309,14 +309,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
-      efficiency: 0.51
+      total: 0.57
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.62
     Toxic Blade:
-      total: 0.6
-      efficiency: 0.47
+      total: 0.59
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -339,8 +339,8 @@ builds:
       pick: 0.0
       fit: 0.73
     Amanita Charm:
-      total: 0.64
-      efficiency: 0.68
+      total: 0.65
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -376,7 +376,7 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.56
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -394,7 +394,7 @@ builds:
       fit: 0.48
     Shield of the Phoenix:
       total: 0.67
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -406,7 +406,7 @@ builds:
       fit: 0.62
     Freya's Tears:
       total: 0.58
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -453,14 +453,14 @@ builds:
       pick: 0.0
       fit: 0.59
     Magi's Cloak:
-      total: 0.54
+      total: 0.53
       efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
     Shield Splitter:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.59
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -472,7 +472,7 @@ builds:
       fit: 0.55
     Amanita Charm:
       total: 0.71
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.74

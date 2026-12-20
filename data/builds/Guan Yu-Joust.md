@@ -33,37 +33,37 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.53
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.59
+      fit: 0.6
     Berserker's Shield:
-      total: 0.55
+      total: 0.56
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.39
     Kinetic Cuirass:
-      total: 0.58
+      total: 0.59
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.56
     Shield Splitter:
-      total: 0.54
-      efficiency: 0.58
+      total: 0.58
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.51
     Freya's Tears:
       total: 0.53
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.45
     Amanita Charm:
       total: 0.71
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -85,15 +85,15 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Golden Blade
   - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
+  - Shield Splitter
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
+  - Shield Splitter
   - Toxic Blade
-  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -110,18 +110,12 @@ builds:
   rationale: Lifesteal bruiser skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.53
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
     Toxic Blade:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.63
+      fit: 0.64
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
@@ -129,20 +123,26 @@ builds:
       pick: 0.0
       fit: 0.41
     Kinetic Cuirass:
-      total: 0.58
+      total: 0.59
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.56
+    Shield Splitter:
+      total: 0.56
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.47
     Shield of the Phoenix:
       total: 0.66
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.75
     Amanita Charm:
-      total: 0.73
-      efficiency: 0.68
+      total: 0.74
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -153,20 +153,20 @@ builds:
   slot_order:
   - Screeching Gargoyle
   - Stone of Binding
+  - Avenging Blade
   - Toxic Blade
   - Jotunn's Revenge
-  - Void Stone
   - Amanita Charm
   flex_slots:
+  - Avenging Blade
   - Stone of Binding
-  - Void Stone
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Void Stone — magical protection
+    swap_item: Void Stone
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.57
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -188,27 +188,27 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.64
-    Toxic Blade:
-      total: 0.6
-      efficiency: 0.47
+    Avenging Blade:
+      total: 0.57
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
-      fit: 0.74
+      fit: 0.65
+    Toxic Blade:
+      total: 0.6
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.75
     Jotunn's Revenge:
       total: 0.58
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.51
-    Void Stone:
-      total: 0.56
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.66
     Amanita Charm:
       total: 0.66
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -243,17 +243,17 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.53
-      efficiency: 0.51
+      total: 0.54
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.56
     Toxic Blade:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.71
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Tyrfing:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -274,7 +274,7 @@ builds:
       fit: 0.69
     Amanita Charm:
       total: 0.66
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.56
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -327,8 +327,8 @@ builds:
       pick: 0.0
       fit: 0.47
     Shield of the Phoenix:
-      total: 0.67
-      efficiency: 0.57
+      total: 0.68
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -340,7 +340,7 @@ builds:
       fit: 0.62
     Freya's Tears:
       total: 0.57
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -376,37 +376,37 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.53
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.59
+      fit: 0.6
     Berserker's Shield:
-      total: 0.55
+      total: 0.56
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.39
     Kinetic Cuirass:
-      total: 0.58
+      total: 0.59
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.56
     Shield Splitter:
-      total: 0.54
-      efficiency: 0.58
+      total: 0.58
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.51
     Freya's Tears:
       total: 0.53
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.45
     Amanita Charm:
       total: 0.71
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.74

@@ -8,8 +8,8 @@ builds:
   slot_order:
   - Book of Thoth
   - Spear of Desolation
+  - The Cosmic Horror
   - Rod of Tahuti
-  - Dreamer's Idol
   - Lotus Sickle
   - Soul Gem
   flex_slots:
@@ -17,8 +17,8 @@ builds:
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Talisman of Purification — CC-immunity / cleanse
-    swap_item: Talisman of Purification
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -32,29 +32,29 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Book of Thoth:
-      total: 0.44
-      efficiency: 0.48
+      total: 0.45
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.41
     Spear of Desolation:
-      total: 0.8
-      efficiency: 0.6
+      total: 0.79
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    The Cosmic Horror:
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
-      total: 0.77
-      efficiency: 0.82
+      total: 0.76
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.72
-    Dreamer's Idol:
-      total: 0.73
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.92
     Lotus Sickle:
       total: 0.68
       efficiency: 0.57
@@ -62,8 +62,8 @@ builds:
       pick: 0.0
       fit: 0.79
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -92,7 +92,7 @@ builds:
   - Lotus Sickle
   - Soul Gem
   flex_slots:
-  - Death Metal
+  - Lotus Sickle
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -111,26 +111,26 @@ builds:
     data).
   slot_scores:
     Book of Thoth:
-      total: 0.43
-      efficiency: 0.48
+      total: 0.44
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.39
     Death Metal:
-      total: 0.57
-      efficiency: 0.56
+      total: 0.61
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
       fit: 0.57
     Spear of Desolation:
-      total: 0.61
-      efficiency: 0.6
+      total: 0.6
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.61
     Rod of Tahuti:
       total: 0.69
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -141,8 +141,8 @@ builds:
       pick: 0.0
       fit: 0.63
     Soul Gem:
-      total: 0.75
-      efficiency: 0.53
+      total: 0.74
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.96
@@ -152,14 +152,14 @@ builds:
   archetype: burst
   slot_order:
   - Spear of Desolation
+  - The Cosmic Horror
   - Obsidian Shard
   - Rod of Tahuti
   - Dreamer's Idol
-  - Lotus Sickle
   - Soul Gem
   flex_slots:
+  - Dreamer's Idol
   - Obsidian Shard
-  - Lotus Sickle
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Talisman of Purification — CC-immunity / cleanse
@@ -177,8 +177,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Spear of Desolation:
-      total: 0.69
-      efficiency: 0.6
+      total: 0.68
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 0.78
+    The Cosmic Horror:
+      total: 0.65
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -189,26 +195,20 @@ builds:
       pick: 0.0
       fit: 0.66
     Rod of Tahuti:
-      total: 0.69
-      efficiency: 0.82
+      total: 0.68
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.56
     Dreamer's Idol:
-      total: 0.65
-      efficiency: 0.54
+      total: 0.64
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.76
-    Lotus Sickle:
-      total: 0.56
-      efficiency: 0.57
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -250,31 +250,31 @@ builds:
       fit: 0.6
     Freya's Tears:
       total: 0.53
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.45
     Spear of Desolation:
-      total: 0.55
-      efficiency: 0.6
+      total: 0.54
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.5
     Rod of Tahuti:
-      total: 0.59
-      efficiency: 0.82
+      total: 0.58
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.36
     Amanita Charm:
       total: 0.74
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.8
     Soul Gem:
-      total: 0.72
-      efficiency: 0.53
+      total: 0.71
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.9
@@ -284,14 +284,14 @@ builds:
   archetype: anti-tank
   slot_order:
   - Spear of Desolation
-  - Doom Orb
+  - The Cosmic Horror
   - Obsidian Shard
   - Rod of Tahuti
   - Dreamer's Idol
   - Soul Gem
   flex_slots:
+  - The Cosmic Horror
   - Obsidian Shard
-  - Doom Orb
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Talisman of Purification — CC-immunity / cleanse
@@ -309,17 +309,17 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Spear of Desolation:
-      total: 0.8
-      efficiency: 0.6
+      total: 0.79
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Doom Orb:
-      total: 0.66
-      efficiency: 0.51
+    The Cosmic Horror:
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
-      fit: 0.81
+      fit: 1.0
     Obsidian Shard:
       total: 0.72
       efficiency: 0.53
@@ -328,19 +328,19 @@ builds:
       fit: 0.91
     Rod of Tahuti:
       total: 0.81
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.81
     Dreamer's Idol:
       total: 0.77
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -376,31 +376,31 @@ builds:
   slot_scores:
     Bracer of The Abyss:
       total: 0.46
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.52
+      total: 0.53
       efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.48
     Bragi's Harp:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.62
     Spear of Desolation:
       total: 0.5
-      efficiency: 0.6
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.41
     Rod of Tahuti:
       total: 0.55
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.29
@@ -418,12 +418,12 @@ builds:
   - Chronos' Pendant
   - Heartwood Charm
   - Spear of Desolation
-  - Rod of Tahuti
+  - The Cosmic Horror
   - Lotus Sickle
   - Soul Gem
   flex_slots:
-  - Rod of Tahuti
   - Heartwood Charm
+  - Chronos' Pendant
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -442,28 +442,28 @@ builds:
   slot_scores:
     Chronos' Pendant:
       total: 0.61
-      efficiency: 0.56
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.65
     Heartwood Charm:
-      total: 0.58
-      efficiency: 0.51
+      total: 0.61
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.65
     Spear of Desolation:
-      total: 0.73
-      efficiency: 0.6
+      total: 0.72
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.85
-    Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.82
+    The Cosmic Horror:
+      total: 0.68
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
-      fit: 0.35
+      fit: 0.85
     Lotus Sickle:
       total: 0.66
       efficiency: 0.57
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.75
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -483,8 +483,8 @@ builds:
   slot_order:
   - Book of Thoth
   - Spear of Desolation
+  - The Cosmic Horror
   - Rod of Tahuti
-  - Dreamer's Idol
   - Lotus Sickle
   - Soul Gem
   flex_slots:
@@ -492,8 +492,8 @@ builds:
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Talisman of Purification — CC-immunity / cleanse
-    swap_item: Talisman of Purification
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -507,29 +507,29 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Book of Thoth:
-      total: 0.44
-      efficiency: 0.48
+      total: 0.45
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.41
     Spear of Desolation:
-      total: 0.8
-      efficiency: 0.6
+      total: 0.79
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    The Cosmic Horror:
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
-      total: 0.77
-      efficiency: 0.82
+      total: 0.76
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.72
-    Dreamer's Idol:
-      total: 0.73
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.92
     Lotus Sickle:
       total: 0.68
       efficiency: 0.57
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.79
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -549,12 +549,12 @@ builds:
   slot_order:
   - Nimble Ring
   - Spear of Desolation
-  - Spear of the Magus
+  - The Cosmic Horror
   - Obsidian Shard
   - Rod of Tahuti
   - Dreamer's Idol
   flex_slots:
-  - Spear of the Magus
+  - Obsidian Shard
   - Nimble Ring
   situational_swaps:
   - vs_tag: heavy_cc
@@ -579,17 +579,17 @@ builds:
       pick: 0.0
       fit: 0.41
     Spear of Desolation:
-      total: 0.8
-      efficiency: 0.6
+      total: 0.79
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Spear of the Magus:
-      total: 0.64
-      efficiency: 0.56
+    The Cosmic Horror:
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
-      fit: 0.72
+      fit: 1.0
     Obsidian Shard:
       total: 0.67
       efficiency: 0.53
@@ -597,14 +597,14 @@ builds:
       pick: 0.0
       fit: 0.82
     Rod of Tahuti:
-      total: 0.77
-      efficiency: 0.82
+      total: 0.76
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.72
     Dreamer's Idol:
-      total: 0.73
-      efficiency: 0.54
+      total: 0.72
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.92
@@ -623,15 +623,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
-  - Genji's Guard
   - Void Stone
   - Spear of Desolation
+  - The Cosmic Horror
+  - Rod of Tahuti
   - Lotus Sickle
   - Soul Gem
-  - Doublet of Binding
   flex_slots:
-  - Doublet of Binding
-  - Genji's Guard
+  - Rod of Tahuti
+  - The Cosmic Horror
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -648,12 +648,6 @@ builds:
   rationale: Top weighted-score core (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Genji's Guard:
-      total: 0.56
-      efficiency: 0.71
-      win: 0.5
-      pick: 0.0
-      fit: 0.42
     Void Stone:
       total: 0.61
       efficiency: 0.47
@@ -662,10 +656,22 @@ builds:
       fit: 0.75
     Spear of Desolation:
       total: 0.62
-      efficiency: 0.6
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.65
+    The Cosmic Horror:
+      total: 0.58
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
+    Rod of Tahuti:
+      total: 0.6
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
     Lotus Sickle:
       total: 0.68
       efficiency: 0.57
@@ -673,17 +679,11 @@ builds:
       pick: 0.0
       fit: 0.79
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Doublet of Binding:
-      total: 0.57
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
   starter: *id001
   relic: *id002
   aspect: Aspect of Thermotherapy
@@ -691,13 +691,13 @@ builds:
   archetype: mana-stack
   slot_order:
   - Book of Thoth
-  - Spear of Desolation
+  - Death Metal
   - Rod of Tahuti
   - Lotus Sickle
   - Soul Gem
   - Triton's Conch
   flex_slots:
-  - Spear of Desolation
+  - Death Metal
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -717,19 +717,19 @@ builds:
   slot_scores:
     Book of Thoth:
       total: 0.4
-      efficiency: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.32
-    Spear of Desolation:
+    Death Metal:
       total: 0.55
-      efficiency: 0.6
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
-      fit: 0.5
+      fit: 0.47
     Rod of Tahuti:
       total: 0.64
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.47
@@ -740,8 +740,8 @@ builds:
       pick: 0.0
       fit: 0.83
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -764,7 +764,7 @@ builds:
   - Soul Gem
   - Triton's Conch
   flex_slots:
-  - Triton's Conch
+  - Spear of Desolation
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -783,20 +783,20 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Book of Thoth:
-      total: 0.33
-      efficiency: 0.48
+      total: 0.34
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.18
     Spear of Desolation:
       total: 0.61
-      efficiency: 0.6
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.62
     Rod of Tahuti:
       total: 0.63
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -807,8 +807,8 @@ builds:
       pick: 0.0
       fit: 0.76
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -856,14 +856,14 @@ builds:
       pick: 0.0
       fit: 0.67
     Lotus Sickle:
-      total: 0.62
+      total: 0.61
       efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.66
     Amanita Charm:
       total: 0.84
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -880,8 +880,8 @@ builds:
       pick: 0.0
       fit: 0.79
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -891,15 +891,15 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
-  - Screeching Gargoyle
   - Void Stone
   - Spear of Desolation
+  - The Cosmic Horror
   - Rod of Tahuti
   - Lotus Sickle
   - Soul Gem
   flex_slots:
+  - The Cosmic Horror
   - Lotus Sickle
-  - Screeching Gargoyle
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -916,12 +916,6 @@ builds:
   rationale: Full-penetration anti-tank skew (efficiency + fit). Arena — math + mode
     profile (no meta win/pick data).
   slot_scores:
-    Screeching Gargoyle:
-      total: 0.61
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.7
     Void Stone:
       total: 0.71
       efficiency: 0.47
@@ -930,13 +924,19 @@ builds:
       fit: 0.96
     Spear of Desolation:
       total: 0.67
-      efficiency: 0.6
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 0.74
+    The Cosmic Horror:
+      total: 0.63
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.74
     Rod of Tahuti:
-      total: 0.69
-      efficiency: 0.82
+      total: 0.68
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -947,8 +947,8 @@ builds:
       pick: 0.0
       fit: 0.68
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -991,13 +991,13 @@ builds:
       fit: 0.35
     Bragi's Harp:
       total: 0.48
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.49
     Rod of Tahuti:
       total: 0.49
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.17
@@ -1025,15 +1025,15 @@ builds:
 - source: suggested
   archetype: cooldown
   slot_order:
-  - Screeching Gargoyle
   - Genji's Guard
   - Spear of Desolation
+  - The Cosmic Horror
+  - Rod of Tahuti
   - Lotus Sickle
   - Soul Gem
-  - Triton's Conch
   flex_slots:
-  - Screeching Gargoyle
-  - Triton's Conch
+  - The Cosmic Horror
+  - Rod of Tahuti
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -1050,24 +1050,30 @@ builds:
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
-    Screeching Gargoyle:
-      total: 0.56
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
     Genji's Guard:
       total: 0.6
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.49
     Spear of Desolation:
-      total: 0.64
-      efficiency: 0.6
+      total: 0.63
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.67
+    The Cosmic Horror:
+      total: 0.59
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
+    Rod of Tahuti:
+      total: 0.54
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.27
     Lotus Sickle:
       total: 0.74
       efficiency: 0.57
@@ -1075,32 +1081,26 @@ builds:
       pick: 0.0
       fit: 0.91
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Triton's Conch:
-      total: 0.56
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
   starter: *id001
   relic: *id002
   aspect: Aspect of Thermotherapy
 - source: suggested
   archetype: model
   slot_order:
-  - Genji's Guard
   - Void Stone
   - Spear of Desolation
+  - The Cosmic Horror
+  - Rod of Tahuti
   - Lotus Sickle
   - Soul Gem
-  - Doublet of Binding
   flex_slots:
-  - Doublet of Binding
-  - Genji's Guard
+  - Rod of Tahuti
+  - The Cosmic Horror
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -1117,12 +1117,6 @@ builds:
   rationale: The model's own answer — no meta signal (efficiency + fit). Arena — math
     + mode profile (no meta win/pick data).
   slot_scores:
-    Genji's Guard:
-      total: 0.56
-      efficiency: 0.71
-      win: 0.5
-      pick: 0.0
-      fit: 0.42
     Void Stone:
       total: 0.61
       efficiency: 0.47
@@ -1131,10 +1125,22 @@ builds:
       fit: 0.75
     Spear of Desolation:
       total: 0.62
-      efficiency: 0.6
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.65
+    The Cosmic Horror:
+      total: 0.58
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
+    Rod of Tahuti:
+      total: 0.6
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
     Lotus Sickle:
       total: 0.68
       efficiency: 0.57
@@ -1142,17 +1148,11 @@ builds:
       pick: 0.0
       fit: 0.79
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
-    Doublet of Binding:
-      total: 0.57
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
   starter: *id001
   relic: *id002
   aspect: Aspect of Thermotherapy
@@ -1163,8 +1163,8 @@ builds:
   - Void Stone
   - Spear of Desolation
   - Obsidian Shard
-  - Rod of Tahuti
   - Lotus Sickle
+  - Doublet of Binding
   flex_slots:
   - Obsidian Shard
   - Nimble Ring
@@ -1198,7 +1198,7 @@ builds:
       fit: 0.75
     Spear of Desolation:
       total: 0.62
-      efficiency: 0.6
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -1208,27 +1208,27 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.49
-    Rod of Tahuti:
-      total: 0.6
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
     Lotus Sickle:
       total: 0.68
       efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.79
+    Doublet of Binding:
+      total: 0.58
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
   swaps:
   - added: Nimble Ring
-    removed: Genji's Guard
+    removed: The Cosmic Horror
     reason: Conquest community 68% win over 116 matches (vs 57% on this god), taking
-      the model's weakest slot from Genji's Guard
+      the model's weakest slot from The Cosmic Horror
   - added: Obsidian Shard
-    removed: Doublet of Binding
+    removed: Rod of Tahuti
     reason: Conquest community 68% win over 104 matches (vs 57% on this god), taking
-      the model's weakest slot from Doublet of Binding
+      the model's weakest slot from Rod of Tahuti
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

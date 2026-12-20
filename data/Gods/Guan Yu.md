@@ -44,14 +44,16 @@ abilities:
   - If multiple enemies are in the area, the enemy closest to the center of the area
     will be hit
   - Has a 4 hit chain. Attacks in order of 1, 1, 1.3, 1.75x damage and swing time.
-    The third hit cleaves
+    The third hit cleaves and the final hit has increased range
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 1.92 meters'
+  - 'Final Hit Range: 2.56 meters'
   - 'Cone Angle: 120 degrees'
   detail_kinds:
   - null
   - null
   - physical
+  - mechanic
   - mechanic
   - mechanic
   damage_type: physical
@@ -241,7 +243,7 @@ aspects:
     Assault. However, Guan Yu loses all Strength scaling and reduced Intelligence
     damage scaling.
 source_url: https://wiki.smite2.com/w/Guan_Yu
-last_verified: '2026-11-02'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Guan Yu Basic Attack
