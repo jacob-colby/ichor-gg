@@ -132,7 +132,7 @@ abilities:
   - Enemies Knocked Forward pass through minions, but stop on walls and enemy gods
   - 'Quest Upgrade: When Stun fades, targets are Intoxicated'
   - Player-made walls also trigger the burst damage and Stun
-  - 'Kick Damage: 60 | 90 | 120 | 150 | 180'
+  - 'Kick Damage: 70 | 115 | 160 | 205 | 250'
   - 'Kick Damage Scaling: 30% Strength'
   - 'Bonus Damage: 25 | 40 | 55 | 70 | 85'
   - 'Bonus Damage Scaling: 20% Strength'
@@ -261,7 +261,7 @@ aspects:
     from Drop Kick, or launches allies from Hero''s Advance. It can only transform
     once, granting you Attack Speed, Tenacity, or Pathfinding until its next transform.'
 source_url: https://wiki.smite2.com/w/Gilgamesh
-last_verified: '2026-12-10'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Gilgamesh Basic Attack

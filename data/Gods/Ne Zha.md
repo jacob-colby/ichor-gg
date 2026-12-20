@@ -196,7 +196,8 @@ abilities:
   - mechanic
   - mechanic
   damage_type: physical
-  description: Throw your , Stunning the first enemy god hit and Leaping to them
+  description: Throw your , Stunning the first enemy god, jungle monster, or jungle
+    boss hit and pulling you to them
 - slot: Ultimate
   name: Wind Fire Wheels
   cooldown:
@@ -252,7 +253,7 @@ aspects:
     AoE attack that buffs Ne Zha's Attacks and consumes Righteous Spirit to burst
     heal.
 source_url: https://wiki.smite2.com/w/Ne_Zha
-last_verified: '2026-11-03'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Ne Zha Basic Attack

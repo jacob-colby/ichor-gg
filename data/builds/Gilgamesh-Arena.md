@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.58
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -45,25 +45,25 @@ builds:
       fit: 0.54
     Toxic Blade:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.7
     Berserker's Shield:
-      total: 0.54
+      total: 0.55
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.37
     Tyrfing:
-      total: 0.52
+      total: 0.53
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
     Amanita Charm:
       total: 0.61
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -112,13 +112,13 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.51
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.5
     Toxic Blade:
       total: 0.51
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -142,7 +142,7 @@ builds:
       fit: 0.51
     Amanita Charm:
       total: 0.57
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -158,7 +158,7 @@ builds:
   - The Reaper
   - Amanita Charm
   flex_slots:
-  - Golden Blade
+  - Berserker's Shield
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -178,13 +178,13 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.56
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
     Toxic Blade:
-      total: 0.57
-      efficiency: 0.47
+      total: 0.56
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -202,13 +202,13 @@ builds:
       fit: 0.47
     The Reaper:
       total: 0.61
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.65
     Amanita Charm:
       total: 0.68
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -220,12 +220,12 @@ builds:
   - Golden Blade
   - Avenging Blade
   - Toxic Blade
+  - Berserker's Shield
   - Jotunn's Revenge
-  - Void Stone
   - The Reaper
   flex_slots:
   - Golden Blade
-  - Void Stone
+  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -243,38 +243,38 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.53
-      efficiency: 0.51
+      total: 0.54
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
     Avenging Blade:
       total: 0.57
-      efficiency: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.66
     Toxic Blade:
       total: 0.62
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.78
+    Berserker's Shield:
+      total: 0.52
+      efficiency: 0.72
+      win: 0.5
+      pick: 0.0
+      fit: 0.31
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.45
-    Void Stone:
-      total: 0.52
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.57
     The Reaper:
-      total: 0.66
-      efficiency: 0.57
+      total: 0.65
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -309,14 +309,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.51
+      total: 0.59
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.66
     Toxic Blade:
-      total: 0.62
-      efficiency: 0.47
+      total: 0.61
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -327,7 +327,7 @@ builds:
       pick: 0.0
       fit: 0.38
     Tyrfing:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -340,7 +340,7 @@ builds:
       fit: 0.76
     Amanita Charm:
       total: 0.59
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -375,14 +375,14 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
-      efficiency: 0.47
+      total: 0.52
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.58
     Genji's Guard:
       total: 0.51
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.31
@@ -399,8 +399,8 @@ builds:
       pick: 0.0
       fit: 0.42
     Shield of the Phoenix:
-      total: 0.61
-      efficiency: 0.57
+      total: 0.62
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.58
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -454,25 +454,25 @@ builds:
       fit: 0.54
     Toxic Blade:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.7
     Berserker's Shield:
-      total: 0.54
+      total: 0.55
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.37
     Tyrfing:
-      total: 0.52
+      total: 0.53
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
     Amanita Charm:
       total: 0.61
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.54

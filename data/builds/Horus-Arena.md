@@ -38,7 +38,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -50,20 +50,20 @@ builds:
       pick: 0.0
       fit: 0.54
     Shield Splitter:
-      total: 0.57
-      efficiency: 0.58
+      total: 0.61
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.56
     Freya's Tears:
       total: 0.55
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
-      total: 0.71
-      efficiency: 0.68
+      total: 0.72
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -117,32 +117,32 @@ builds:
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Shield Splitter:
-      total: 0.55
-      efficiency: 0.58
+      total: 0.59
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield of the Phoenix:
       total: 0.68
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.79
     Runeforged Hammer:
-      total: 0.53
-      efficiency: 0.55
+      total: 0.54
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.51
     Amanita Charm:
       total: 0.74
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.58
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -190,7 +190,7 @@ builds:
       fit: 0.66
     Avenging Blade:
       total: 0.58
-      efficiency: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -208,7 +208,7 @@ builds:
       fit: 0.64
     The Reaper:
       total: 0.67
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -224,7 +224,7 @@ builds:
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Shield of the Phoenix
+  - Toxic Blade
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
@@ -234,8 +234,8 @@ builds:
     swap: Kinetic Cuirass — magical protection
     swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
-    swap: Glorious Pridwen — physical protection
-    swap_item: Glorious Pridwen
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -243,14 +243,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.51
+      total: 0.59
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.66
     Toxic Blade:
-      total: 0.58
-      efficiency: 0.47
+      total: 0.57
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -262,19 +262,19 @@ builds:
       fit: 0.43
     Shield of the Phoenix:
       total: 0.58
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.58
     Tyrfing:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Amanita Charm:
-      total: 0.64
-      efficiency: 0.68
+      total: 0.65
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -294,8 +294,8 @@ builds:
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -309,8 +309,8 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.71
+      total: 0.57
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -321,14 +321,14 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.5
     Shield of the Phoenix:
       total: 0.69
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.81
@@ -340,7 +340,7 @@ builds:
       fit: 0.66
     Freya's Tears:
       total: 0.59
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -381,7 +381,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -393,20 +393,20 @@ builds:
       pick: 0.0
       fit: 0.54
     Shield Splitter:
-      total: 0.57
-      efficiency: 0.58
+      total: 0.61
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.56
     Freya's Tears:
       total: 0.55
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
-      total: 0.71
-      efficiency: 0.68
+      total: 0.72
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.75

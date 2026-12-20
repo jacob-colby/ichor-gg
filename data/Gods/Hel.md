@@ -138,7 +138,7 @@ abilities:
   - 80.0
   details:
   - With Hel's maximum +20% Dark Stance Attunement, Repulse deals 84 / 144 / 204 /
-    264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5.
+    264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5
   - 'Damage: 70 | 120 | 170 | 220 | 270'
   - 'Damage Scaling: 110% Intelligence'
   - 'Radius: 4.8 meters'
@@ -153,7 +153,7 @@ abilities:
   - mechanic
   damage_type: magical
   description: With Hel's maximum +20% Dark Stance Attunement, deals 84 / 144 / 204
-    / 264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5. Conjure a burst
+    / 264 / 324 (+132% Intelligence) Magical Damage across ranks 1–5 Conjure a burst
     around you that deals Magical Damage to nearby enemies
   stance: Light
 - slot: Ultimate
@@ -161,8 +161,8 @@ abilities:
   cooldown:
   - 1.0
   details:
-  - 'Mana Regen: 3 | 3 | 4 | 5 | 6 | 7'
-  - 'Self Strength and Intelligence: 0 | 30 | 40 | 50 | 60 | 70'
+  - 'Mana Regen: 0 | 3 | 4 | 5 | 6 | 7'
+  - 'Self Intelligence: 0 | 30 | 40 | 50 | 60 | 70'
   - 'Ally Strength and Intelligence: 0 | 15 | 20 | 25 | 30 | 35'
   - 'Range: 8.8 meters'
   - 'Cooldown: 1 second'
@@ -173,7 +173,7 @@ abilities:
   - mechanic
   - mechanic
   description: Switch between Dark and Light Stances. You gain Mana Regen in both
-    stances. You and nearby allied gods gain Strength and Intelligence
+    stances You gain Intelligence and nearby allied gods gain Strength and Intelligence
   stance: Light
 - slot: Passive
   name: Stance Attunement
@@ -224,6 +224,10 @@ abilities:
 - slot: 2nd Ability
   name: Cleanse
   cooldown:
+  - 16.0
+  - 15.0
+  - 14.0
+  - 13.0
   - 12.0
   cost:
   - 60.0
@@ -231,7 +235,7 @@ abilities:
   - 'CC Immunity Duration: 1.5 seconds'
   - 'Range: 8.8 meters'
   - 'Radius: 3.4 meters'
-  - 'Cooldown: 12 seconds'
+  - 'Cooldown: 16 | 15 | 14 | 13 | 12 seconds'
   - 'Cost: 60 mana'
   detail_kinds:
   - mechanic
@@ -257,7 +261,7 @@ abilities:
   - Allies receive half of the Movement Speed buff (10%)
   - Across all 6 ticks, Hel's Inspire heals allies for a total of 66 / 78 / 90 / 102
     / 114 (+30% Intelligence)
-  - 'Self Heal: 45 | 60 | 75 | 90 | 105'
+  - 'Self Heal: 20 | 35 | 50 | 65 | 80'
   - 'Self Heal Scaling: 10% Intelligence'
   - 'Ally Heal Per Tick: 11 | 13 | 15 | 17 | 19'
   - 'Ally Heal Per Tick Scaling: 5% Intelligence'
@@ -291,7 +295,7 @@ abilities:
   cooldown:
   - 1.0
   details:
-  - 'Mana Regen: 3 | 3 | 4 | 5 | 6 | 7'
+  - 'Mana Regen: 0 | 3 | 4 | 5 | 6 | 7'
   - 'Self Protections: 0 | 13 | 16 | 19 | 22 | 25'
   - 'Ally Protections: 0 | 6.5 | 8 | 9.5 | 11 | 12.5'
   - 'Range: 8.8 meters'
@@ -303,7 +307,7 @@ abilities:
   - mechanic
   - mechanic
   description: Switch between Dark and Light Stances. You gain Mana Regen in both
-    stances. You and nearby allied gods gain Protections
+    stances You and nearby allied gods gain Protections
   stance: Dark
 aspects:
 - name: Aspect of Divergence
@@ -311,7 +315,7 @@ aspects:
     attune to your Dark or Light stance, locking yourself to that form for the remainder
     of the match. While attuned, gain enhanced abilities and an new ultimate.
 source_url: https://wiki.smite2.com/w/Hel
-last_verified: '2026-12-10'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Hel Basic Attack

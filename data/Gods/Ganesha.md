@@ -63,7 +63,7 @@ abilities:
   - 'Bonus Gold Per Gifted God Kill: 65'
   detail_kinds:
   - mechanic
-  description: GIFT KILLS TO ALLIES Any time you deal a killing blow, the nearest
+  description: Gift Kills to Allies Any time you deal a killing blow, the nearest
     allied god receives the credit and you receive the rewards for an assist instead
     plus a bonus amount of gold. In addition, your assist range and the time before
     you lose assist credit is increased
@@ -128,6 +128,8 @@ abilities:
   - 70.0
   - 75.0
   details:
+  - This is a channeled ability
+  - This ability lasts up to 2 seconds
   - Ganesha gains an additional 50% of the Protections he provides
   - You are Displacement Immune while Channeling
   - You are Slowed while Channeling
@@ -139,6 +141,8 @@ abilities:
   - 'Cooldown: 14 | 13 | 12 | 11 | 10 seconds'
   - 'Cost: 55 | 60 | 65 | 70 | 75 mana'
   detail_kinds:
+  - null
+  - null
   - buff
   - mechanic
   - slow
@@ -241,7 +245,7 @@ aspects:
     no longer bestow kills to allies but each god kill provides permanent Cooldown
     Rate.
 source_url: https://wiki.smite2.com/w/Ganesha
-last_verified: '2026-11-02'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Ganesha Basic Attack

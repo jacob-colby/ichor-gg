@@ -12,9 +12,15 @@ base_stats:
   health:
     base: 619.0
     per_level: 94.0
+  health_regen:
+    base: 1.73
+    per_level: 0.23
   mana:
     base: 296.0
     per_level: 42.0
+  mana_regen:
+    base: 1.46
+    per_level: 0.13
   physical_prot:
     base: 18.76
     per_level: 2.76
@@ -24,18 +30,12 @@ base_stats:
   attack_speed:
     base: 0.98
     per_level: 1.4
-  move_speed:
-    base: 380.0
-    per_level: 0.0
   attack_power:
     base: 47.76
     per_level: 2.4
-  health_regen:
-    base: 1.73
-    per_level: 0.23
-  mana_regen:
-    base: 1.46
-    per_level: 0.13
+  move_speed:
+    base: 380.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Loki Basic Attack
@@ -47,29 +47,29 @@ abilities:
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 1.92 meters'
   - 'Cone Angle: 120 degrees'
-  description: Deal Physical Damage to an enemy in front of you
-  damage_type: physical
   detail_kinds:
   - null
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Deal Physical Damage to an enemy in front of you
 - slot: Passive
   name: Behind You
   details:
   - The increased damage from this effect also triggers on enemies Blinded by Agonizing
     Visions
   - 'Damage: 115%'
-  description: Hitting enemies from behind deals Bonus Damage
-  damage_type: physical
   detail_kinds:
   - null
   - physical
+  damage_type: physical
+  description: Hitting enemies from behind deals Bonus Damage
 - slot: 1st Ability
   name: Vanish
   cooldown:
-  - 15.0
+  - 16.0
   cost:
   - 60.0
   - 65.0
@@ -86,13 +86,11 @@ abilities:
   - Taking damage while in Stealth partially reveals you for 0.165 seconds
   - Stealth is broken when hit by Hard CC
   - 'Damage Per Tick: 30 | 45 | 60 | 75 | 90'
-  - 'Damage Scaling Per Tick: 20% Strength'
+  - 'Damage Scaling Per Tick: 17.5% Strength'
   - 'Movement Speed: 35%'
   - 'Buff Duration: 4 seconds'
-  - 'Cooldown: 15 seconds'
+  - 'Cooldown: 16 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
-  description: Disappear in a puff of smoke, become Stealthed and gain Movement Speed
-  damage_type: physical
   detail_kinds:
   - physical
   - null
@@ -107,6 +105,8 @@ abilities:
   - buff
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Disappear in a puff of smoke, become Stealthed and gain Movement Speed
 - slot: 2nd Ability
   name: Agonizing Visions
   cooldown:
@@ -134,9 +134,6 @@ abilities:
   - 'Radius: 4 meters'
   - 'Cooldown: 13 seconds'
   - 'Cost: 50 | 55 | 60 | 65 | 70 mana'
-  description: Summon a vision of Loki that repeatedly deals Physical Damage to nearby
-    enemies
-  damage_type: physical
   detail_kinds:
   - debuff
   - debuff
@@ -154,6 +151,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Summon a vision of Loki that repeatedly deals Physical Damage to nearby
+    enemies
 - slot: 3rd Ability
   name: Flurry Strike
   cooldown:
@@ -182,9 +182,6 @@ abilities:
   - 'Cone Angle: 90 degrees'
   - 'Cooldown: 9 seconds'
   - 'Cost: 40 | 50 | 60 | 70 | 80 mana'
-  description: Unleash a flurry of dagger strikes, dealing Physical Damage repeatedly
-    and Slowing enemies in front of you
-  damage_type: physical
   detail_kinds:
   - physical
   - null
@@ -203,6 +200,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Unleash a flurry of dagger strikes, dealing Physical Damage repeatedly
+    and Slowing enemies in front of you
 - slot: Ultimate
   name: Assassinate
   cooldown:
@@ -225,8 +225,6 @@ abilities:
   - 'Second Strike Cone Angle: 105 degrees'
   - 'Cooldown: 90 seconds'
   - 'Cost: 90 mana'
-  description: Teleport to the target location, then strike twice to assassinate a
-    foe
   detail_kinds:
   - physical
   - physical
@@ -242,6 +240,8 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Teleport to the target location, then strike twice to assassinate a
+    foe
 aspects:
 - name: Aspect of Agony
   kit_changes: Vanish no longer grants Stealth, but it inflicts Blind instead of Bleed.
@@ -249,7 +249,7 @@ aspects:
     enemies. Behind you now deals bonus damage scaling with your Health and Protections
     rather than its percentage increase.
 source_url: https://wiki.smite2.com/w/Loki
-last_verified: '2026-08-01'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Loki Basic Attack

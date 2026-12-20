@@ -20,8 +20,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Sanguine Lash — magical protection
-    swap_item: Sanguine Lash
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -32,8 +32,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.55
-      efficiency: 0.45
+      total: 0.56
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -44,20 +44,20 @@ builds:
       pick: 0.0
       fit: 0.64
     Toxic Blade:
-      total: 0.59
-      efficiency: 0.44
+      total: 0.58
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.73
     Tyrfing:
-      total: 0.59
+      total: 0.6
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
     The Reaper:
       total: 0.63
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -99,8 +99,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -135,8 +135,8 @@ builds:
       pick: 0.0
       fit: 0.5
     The Reaper:
-      total: 0.59
-      efficiency: 0.57
+      total: 0.58
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -177,25 +177,25 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.58
-      efficiency: 0.44
+      total: 0.57
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.72
     Rage:
-      total: 0.48
-      efficiency: 0.49
+      total: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.46
     Tyrfing:
-      total: 0.57
+      total: 0.58
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.61
     Riptalon:
-      total: 0.65
+      total: 0.66
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.7
     Deathbringer:
-      total: 0.45
-      efficiency: 0.44
+      total: 0.44
+      efficiency: 0.41
       win: 0.5
       pick: 0.0
       fit: 0.46
@@ -224,8 +224,8 @@ builds:
   - The Reaper
   - Heartseeker
   flex_slots:
-  - Heartseeker
   - Lernaean Bow
+  - Heartseeker
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -250,7 +250,7 @@ builds:
       fit: 0.5
     Toxic Blade:
       total: 0.54
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -261,14 +261,14 @@ builds:
       pick: 0.0
       fit: 0.46
     Tyrfing:
-      total: 0.5
+      total: 0.51
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
     The Reaper:
-      total: 0.61
-      efficiency: 0.57
+      total: 0.6
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -287,7 +287,7 @@ builds:
   - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
-  - The Reaper
+  - Riptalon
   - Amanita Charm
   flex_slots:
   - Golden Blade
@@ -309,19 +309,19 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.55
-      efficiency: 0.51
+      total: 0.56
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.59
     Toxic Blade:
-      total: 0.58
-      efficiency: 0.47
+      total: 0.57
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.69
     Berserker's Shield:
-      total: 0.56
+      total: 0.57
       efficiency: 0.72
       win: 0.5
       pick: 0.0
@@ -332,15 +332,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.44
-    The Reaper:
+    Riptalon:
       total: 0.58
-      efficiency: 0.57
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.59
+      fit: 0.71
     Amanita Charm:
-      total: 0.66
-      efficiency: 0.68
+      total: 0.67
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -376,7 +376,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.63
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -399,8 +399,8 @@ builds:
       pick: 0.0
       fit: 0.95
     Silverbranch Bow:
-      total: 0.55
-      efficiency: 0.49
+      total: 0.56
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.55
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -453,8 +453,8 @@ builds:
       pick: 0.0
       fit: 0.58
     Toxic Blade:
-      total: 0.6
-      efficiency: 0.44
+      total: 0.59
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -466,7 +466,7 @@ builds:
       fit: 0.64
     The Reaper:
       total: 0.58
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -488,7 +488,7 @@ builds:
   - Tyrfing
   - Hydra's Lament
   flex_slots:
-  - Tyrfing
+  - Chandra's Grace
   - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
@@ -507,20 +507,20 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Lernaean Bow:
-      total: 0.47
+      total: 0.48
       efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.47
     Toxic Blade:
-      total: 0.51
-      efficiency: 0.44
+      total: 0.5
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.58
     Chandra's Grace:
       total: 0.49
-      efficiency: 0.45
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -561,8 +561,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Sanguine Lash — magical protection
-    swap_item: Sanguine Lash
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -573,8 +573,8 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.55
-      efficiency: 0.45
+      total: 0.56
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -585,20 +585,20 @@ builds:
       pick: 0.0
       fit: 0.64
     Toxic Blade:
-      total: 0.59
-      efficiency: 0.44
+      total: 0.58
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.73
     Tyrfing:
-      total: 0.59
+      total: 0.6
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
     The Reaper:
       total: 0.63
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -627,8 +627,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Sanguine Lash — magical protection
-    swap_item: Sanguine Lash
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -639,26 +639,26 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.59
-      efficiency: 0.44
+      total: 0.58
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.73
     Tyrfing:
-      total: 0.59
+      total: 0.6
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
     Dominance:
       total: 0.51
-      efficiency: 0.48
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.54
     The Reaper:
       total: 0.63
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.69

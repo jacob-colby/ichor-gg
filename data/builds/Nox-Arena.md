@@ -8,12 +8,12 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Magi's Cloak
+  - Freya's Tears
   - Mantle Of Discord
   - Spear of Desolation
-  - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Magi's Cloak
+  - Freya's Tears
   - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
@@ -32,17 +32,23 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.58
     Magi's Cloak:
-      total: 0.53
+      total: 0.52
       efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
+    Freya's Tears:
+      total: 0.52
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.43
     Mantle Of Discord:
       total: 0.53
       efficiency: 0.52
@@ -50,17 +56,11 @@ builds:
       pick: 0.0
       fit: 0.53
     Spear of Desolation:
-      total: 0.52
-      efficiency: 0.6
+      total: 0.51
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.44
-    Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.34
     Soul Gem:
       total: 0.73
       efficiency: 0.58
@@ -89,7 +89,7 @@ builds:
   - Book of Thoth
   - Genji's Guard
   - Kinetic Cuirass
-  - Spear of Desolation
+  - Death Metal
   - Rod of Tahuti
   flex_slots:
   - Genji's Guard
@@ -111,20 +111,20 @@ builds:
     data).
   slot_scores:
     Bancroft's Talon:
-      total: 0.54
+      total: 0.53
       efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
     Book of Thoth:
-      total: 0.36
-      efficiency: 0.48
+      total: 0.37
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.24
     Genji's Guard:
-      total: 0.49
-      efficiency: 0.71
+      total: 0.48
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.26
@@ -134,15 +134,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.43
-    Spear of Desolation:
-      total: 0.49
-      efficiency: 0.6
+    Death Metal:
+      total: 0.5
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
-      fit: 0.38
+      fit: 0.35
     Rod of Tahuti:
       total: 0.58
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.35
@@ -158,7 +158,7 @@ builds:
   - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
+  - Spear of Desolation
   - Genji's Guard
   situational_swaps:
   - vs_tag: heavy_cc
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.48
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.25
@@ -189,20 +189,20 @@ builds:
       pick: 0.0
       fit: 0.44
     Spear of Desolation:
-      total: 0.53
-      efficiency: 0.6
+      total: 0.52
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.46
     Rod of Tahuti:
       total: 0.57
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.33
     Dreamer's Idol:
       total: 0.53
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -255,20 +255,20 @@ builds:
       pick: 0.0
       fit: 0.49
     Spear of Desolation:
-      total: 0.52
-      efficiency: 0.6
+      total: 0.51
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.44
     Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.82
+      total: 0.57
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.34
     Amanita Charm:
       total: 0.73
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -285,13 +285,13 @@ builds:
   slot_order:
   - Screeching Gargoyle
   - Stone of Binding
+  - Kinetic Cuirass
   - Void Stone
-  - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Screeching Gargoyle
   - Void Stone
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.57
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -320,21 +320,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.67
+    Kinetic Cuirass:
+      total: 0.55
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
     Void Stone:
       total: 0.56
       efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.66
-    Spear of Desolation:
-      total: 0.57
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
     Rod of Tahuti:
-      total: 0.64
-      efficiency: 0.82
+      total: 0.63
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.46
@@ -382,7 +382,7 @@ builds:
       fit: 0.4
     Bracer of The Abyss:
       total: 0.41
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.29
@@ -394,13 +394,13 @@ builds:
       fit: 0.35
     Bragi's Harp:
       total: 0.48
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.48
     Rod of Tahuti:
       total: 0.51
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.21
@@ -422,7 +422,7 @@ builds:
   - Spear of Desolation
   - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
+  - Spear of Desolation
   - Gladiator's Shield
   situational_swaps:
   - vs_tag: heavy_cc
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.56
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -460,13 +460,13 @@ builds:
       fit: 0.62
     Freya's Tears:
       total: 0.57
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.54
     Spear of Desolation:
-      total: 0.54
-      efficiency: 0.6
+      total: 0.53
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -483,12 +483,12 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Magi's Cloak
+  - Freya's Tears
   - Mantle Of Discord
   - Spear of Desolation
-  - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Magi's Cloak
+  - Freya's Tears
   - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
@@ -507,86 +507,20 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.58
     Magi's Cloak:
-      total: 0.53
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.53
-    Mantle Of Discord:
-      total: 0.53
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.53
-    Spear of Desolation:
       total: 0.52
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.44
-    Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.82
-      win: 0.5
-      pick: 0.0
-      fit: 0.34
-    Soul Gem:
-      total: 0.73
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.87
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Kinetic Cuirass
-  - Magi's Cloak
-  - Freya's Tears
-  - Mantle Of Discord
-  - Rod of Tahuti
-  - Soul Gem
-  flex_slots:
-  - Magi's Cloak
-  - Freya's Tears
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
-  - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Kinetic Cuirass:
-      total: 0.59
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
-    Magi's Cloak:
-      total: 0.53
       efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
     Freya's Tears:
       total: 0.52
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -596,24 +530,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.53
-    Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.82
+    Spear of Desolation:
+      total: 0.51
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
-      fit: 0.34
+      fit: 0.44
     Soul Gem:
       total: 0.73
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.87
-  swaps:
-  - added: Freya's Tears
-    removed: Spear of Desolation
-    reason: Conquest community 77% win over 50 matches (vs 56% on this god), taking
-      the model's weakest slot from Spear of Desolation
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
