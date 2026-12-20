@@ -590,7 +590,7 @@ counts are the 2026-09-02 measurement and do not include them.
 | Erosion | D2 · C3 | -30% shields on enemies in range; +10% protections when that fires |
 | Ethereal Staff | B2 · C2 | steal 6% of the target's max health and mana per ability hit, stacks lasting 60s — needs a target health reference |
 | Eye of Providence | E1 | wards and gold — ward-economy, the tag that already carries a penalty |
-| Eye of the Storm | C5 · E1 | toggled vortex that costs your own health |
+| Eye of the Storm | C5 · E1 | toggled vortex that costs your own health (2026-12-20: the Open Beta 50 text is a storm on every 11th Echo, and `passive_sim` simulates it as an expected Echo count) |
 | Freya's Tears | C3 · C1 | +15/+15 protections for 5s each time 25% of health is lost, 2 stacks — trigger is damage taken |
 | Gauntlet of Thebes | C6 | +15 max health per minion assist to 40, then evolves — §4.8 |
 | Gem of Focus | C2 | +7% Pathfinding per ability used, 3 stacks, 8s — the one C2 whose uptime the kit could supply (cast rate vs 8s), but Pathfinding runs at 33% in combat |
@@ -663,7 +663,7 @@ counts are the 2026-09-02 measurement and do not include them.
 | Stygian Anchor | D2 · A5 · C2 | 25% anti-heal, attack-speed slow and healing echoed to you, per stack |
 | Talisman of Purification | A2 · C5 · D1 · E1 | +7.5% of all item stats (A2) plus a team cleanse on 140s |
 | Tekko-Kagi | C2 | +7% Pathfinding per ability used, 3 stacks, 8s — the same clause as Gem of Focus |
-| The Cosmic Horror | A3 | Echo > Cooldown Rate gives +20% echo damage, Echo < Cooldown Rate gives +35 Intelligence — decided by the build's own stat line, no uptime; a reference build says which branch |
+| The Cosmic Horror | A3 | Echo > Cooldown Rate gives +20% echo damage, Echo < Cooldown Rate gives +35 Intelligence — decided by the build's own stat line, no uptime; a reference build says which branch (2026-12-20: the Open Beta 50 text is a tentacle on every 4th Echo, and `passive_sim` simulates it as an expected Echo count) |
 | The Crusher | B2 | 35% of your Strength per ability hit over 1s, +33% on repeat hits — a per-cast Strength conversion, needing the roster-median ability scaling as the exchange rate |
 | The Reaper | C4 · A5 | heal 15% of the slain god's max health on kill, 7.5% on assist |
 | The World Stone | A4 | -30% cooldown on the ultimate only — 42.9 Cooldown Rate on one ability, so it needs the ultimate's share of the rotation, which is kit-derivable per god |

@@ -22,6 +22,11 @@ session "fixing" one of them would be undoing a proof:
   * the enemy's attack speed (and its Strength) set a SCHEDULE, not a source
   * the enemy deals no critical strikes
   * Echo is an expected multiplier here, with no countable instance
+
+(2026-12-20) The Echo refusal now covers Omen Drum and Totem of Death only.
+The Cosmic Horror and Eye of the Storm are simulated as an EXPECTED count of
+Echoes, which the same linear reading supports; `test_echo_items.py` holds
+the arithmetic and says why that does not undo the proof below.
 """
 import json
 from pathlib import Path
@@ -73,13 +78,15 @@ def test_the_frozen_eighty_four_are_all_in_the_registry():
     assert missing == []
 
 
-def test_the_split_is_thirty_three_simulated_eight_partial_forty_three_refused():
-    """The counts PR #104 reports. A refusal is a good outcome and these are not
-    a target — but if the split moves, the entry that quotes it is stale."""
+def test_the_split_is_thirty_five_simulated_eight_partial_forty_one_refused():
+    """The counts PR #104 reported were 33 / 8 / 43. The Cosmic Horror and Eye
+    of the Storm moved from refused to simulated on 2026-12-20. A refusal is a
+    good outcome and these are not a target — but if the split moves, the
+    entry that quotes it is stale."""
     got = {}
     for name in frozen():
         got[ps.REGISTRY[name].status] = got.get(ps.REGISTRY[name].status, 0) + 1
-    assert got == {ps.SIMULATED: 33, ps.PARTIAL: 8, ps.NOT_SIMULATED: 43}
+    assert got == {ps.SIMULATED: 35, ps.PARTIAL: 8, ps.NOT_SIMULATED: 41}
 
 
 def test_every_refusal_states_a_reason_and_every_simulator_a_summary():
@@ -660,8 +667,7 @@ def test_mana_only_passives_are_refused_and_cite_the_mana_refusal(name):
     assert any("mana" in a and "§4.16" in a for a in p.assumptions), p.assumptions
 
 
-@pytest.mark.parametrize("name", [
-    "Eye of the Storm", "Omen Drum", "The Cosmic Horror", "Totem of Death"])
+@pytest.mark.parametrize("name", ["Omen Drum", "Totem of Death"])
 def test_echo_items_are_refused_because_echo_is_an_expectation_here(name):
     p = ps.REGISTRY[name]
     assert p.status == ps.NOT_SIMULATED
@@ -670,7 +676,7 @@ def test_echo_items_are_refused_because_echo_is_an_expectation_here(name):
 
 
 def test_echo_really_is_an_expected_multiplier_with_no_countable_instance():
-    """The reason those four are refused, held as a fact rather than a claim:
+    """The reason Omen Drum and Totem of Death are refused, held as a fact rather than a claim:
     `combat.echo_multiplier` is linear in the stat, so there is no Echo EVENT
     for "each time you Echo" to count."""
     assert combat.echo_multiplier(0.0) == pytest.approx(1.0)
