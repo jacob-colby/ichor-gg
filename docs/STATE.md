@@ -2977,10 +2977,11 @@ for `STACK_MINUTES_TO_FULL`, which is reasoned, not measured; (3) a
 phone/desktop pass by Jacob; (4) the seven aspect kits, most-played first;
 (5) for each surviving "community better" god, a model change or a stated
 reason — the report's swap rows name the single item that recovers most.
-Item (5) is stated for the 12 on `d20eafb9` in
+Item (5) is stated for the 7 on OB50 (`66cc4ad4`) in
 [`audits/2026-12-community-better-reasons.md`](audits/2026-12-community-better-reasons.md)
-(dated, 2026-12-14): two causes cover 3+ gods each (the Mid mage template,
-5; a different damage style, 4) and are v2 model fixes by Jacob's rule.
+(dated, rebuilt 2026-12-21): two causes cover 3+ gods each (the Mid mage
+template, 3; basic attacks against abilities, 4, three of them with Devourer's
+Gauntlet) and are v2 model fixes by Jacob's rule.
 
 ### Two thirds of the shipped builds rest on nothing measurable
 The builds are no longer *identical* to Conquest's, at least:
