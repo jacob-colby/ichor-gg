@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.98
   starter: &id001
-    base: Bumba's Cudgel
-    upgrade: Bumba's Hammer
+    base: Leather Cowl
+    upgrade: Hunter's Cowl
     pick_rate: 0.28
-    win_rate: 0.3811
-    matches: 108
+    win_rate: 0.52
+    matches: 133
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.39
-    win_rate: 0.43
-    matches: 150
+    pick_rate: 0.38
+    win_rate: 0.44
+    matches: 180
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.98
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Jotunn's Revenge
+  - The Reaper
+  - Pendulum Blade
+  - The Crusher
+  - Deathbringer
+  - Heartseeker
+  flex_slots:
+  - The Crusher
+  - Deathbringer
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Jotunn's Revenge:
+      total: 0.83
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    The Reaper:
+      total: 0.75
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Pendulum Blade:
+      total: 0.72
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    The Crusher:
+      total: 0.69
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.88
+    Deathbringer:
+      total: 0.38
+      efficiency: 0.33
+      win: 0.5
+      pick: 0.0
+      fit: 0.44
+    Heartseeker:
+      total: 0.72
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.98
+  swaps:
+  - added: Deathbringer
+    removed: Titan's Bane
+    reason: Conquest community 59% win over 133 matches (vs 47% on this god), taking
+      the model's weakest slot from Titan's Bane
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

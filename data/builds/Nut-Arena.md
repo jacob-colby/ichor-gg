@@ -72,14 +72,14 @@ builds:
     upgrade: Death's Embrace
     pick_rate: 0.6
     win_rate: 0.5498
-    matches: 155
+    matches: 186
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.52
-    win_rate: 0.46
-    matches: 134
+    pick_rate: 0.51
+    win_rate: 0.45
+    matches: 158
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,6 +674,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.93
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Toxic Blade
+  - Jotunn's Revenge
+  - Tyrfing
+  - Barbed Carver
+  - Bragi's Harp
+  - Rod of Tahuti
+  flex_slots:
+  - Jotunn's Revenge
+  - Barbed Carver
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Toxic Blade:
+      total: 0.58
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.74
+    Jotunn's Revenge:
+      total: 0.55
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
+    Tyrfing:
+      total: 0.58
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.61
+    Barbed Carver:
+      total: 0.39
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.0
+      fit: 0.36
+    Bragi's Harp:
+      total: 0.59
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.71
+    Rod of Tahuti:
+      total: 0.59
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.38
+  swaps:
+  - added: Barbed Carver
+    removed: Lernaean Bow
+    reason: Conquest community 63% win over 62 matches (vs 50% on this god), taking
+      the model's weakest slot from Lernaean Bow
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
