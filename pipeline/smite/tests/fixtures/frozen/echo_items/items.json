@@ -1,0 +1,29 @@
+[
+ {
+  "name": "The Cosmic Horror",
+  "stats": {
+   "Intelligence": "55",
+   "Penetration": "10",
+   "Cooldown Rate": "10",
+   "Echo": "20"
+  },
+  "passive": "Each time you Echo: +1 Stack. At 3 Stacks: Next time you Echo: Spawn a tentacle that deals deals Bonus Magical Damage (20 + 30% Intelligence) Stacks are removed when a tentacle spawns. Tentacles can spawn once every second. Tentacles will only spawn when hitting a God or Jungle Boss",
+  "cost": 2650,
+  "tier": 3,
+  "source_url": "https://wiki.smite2.com/w/The_Cosmic_Horror",
+  "last_verified": "2026-12-20"
+ },
+ {
+  "name": "Eye of the Storm",
+  "stats": {
+   "Strength": "50",
+   "Penetration": "10",
+   "Echo": "30"
+  },
+  "passive": "Each time you Echo: Gain +1 Stack At 10 Stacks Next time you Echo: Open a storm within 4.8m, dealing Physical Damage every .5s for 3s. Damage = 10 + 15% of your Strength Storm will only spawn when hitting a god or Jungle Boss",
+  "cost": 2600,
+  "tier": 3,
+  "source_url": "https://wiki.smite2.com/w/Eye_of_the_Storm",
+  "last_verified": "2026-12-20"
+ }
+]

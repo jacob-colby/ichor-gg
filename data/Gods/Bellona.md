@@ -13,9 +13,15 @@ base_stats:
   health:
     base: 661.0
     per_level: 94.0
+  health_regen:
+    base: 1.82
+    per_level: 0.2
   mana:
     base: 272.32
     per_level: 38.64
+  mana_regen:
+    base: 1.45
+    per_level: 0.12
   physical_prot:
     base: 20.73
     per_level: 3.45
@@ -25,18 +31,12 @@ base_stats:
   attack_speed:
     base: 1.0
     per_level: 1.4
-  move_speed:
-    base: 370.0
-    per_level: 0.0
   attack_power:
     base: 47.76
     per_level: 2.4
-  health_regen:
-    base: 1.82
-    per_level: 0.2
-  mana_regen:
-    base: 1.45
-    per_level: 0.12
+  move_speed:
+    base: 370.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Bellona Basic Attack
@@ -56,14 +56,11 @@ abilities:
   - Scourge has a 3 hit chain. Attacks in order of 1, 0.5, 1x damage and swing time
     and Heals you on every successful hit
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
-  - 'Scourge Heal Per Hit: 5 | 6 | 7 | 8 | 9'
-  - 'Scourge Heal Scaling Per Hit: 7% Physical Protection'
+  - 'Scourge Heal Per Hit: 6 | 7 | 8 | 9 | 10'
+  - 'Scourge Heal Scaling Per Hit: 6% Physical Protection'
   - 'Range: 1.92 meters'
   - 'Scourge Range: 2.56 meters'
   - 'Cone Angle: 120 degrees'
-  description: Bellona remains in her current s until she goes 7 seconds without dealing
-    or taking damage Deal Physical Damage to an enemy in front of you
-  damage_type: physical
   detail_kinds:
   - null
   - null
@@ -78,6 +75,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Bellona remains in her current s until she goes 7 seconds without dealing
+    or taking damage Deal Physical Damage to an enemy in front of you
 - slot: Passive
   name: Master Of War
   details:
@@ -92,8 +92,6 @@ abilities:
   - 'Attack Speed: 5% Per Stack'
   - 'Buff Duration: 7 seconds'
   - Max Buff Stacks 5
-  description: When you hit or are hit by Basic Attacks, you gain stacks of Movement
-    Speed
   detail_kinds:
   - buff
   - buff
@@ -106,6 +104,8 @@ abilities:
   - buff
   - buff
   - buff
+  description: When you hit or are hit by Basic Attacks, you gain stacks of Movement
+    Speed
 - slot: 1st Ability
   name: Shield Bash
   cooldown:
@@ -134,10 +134,6 @@ abilities:
   - 'Bash Cone Angle: 120 degrees'
   - 'Cooldown: 14 seconds'
   - 'Cost: 50 | 55 | 60 | 65 | 70 mana'
-  description: Every third successful Basic Attack against a god grants a Block Stack
-    , reflecting damage Dash forward with your shield to deal Physical Damage and
-    Slow enemies in front of you
-  damage_type: physical
   detail_kinds:
   - buff
   - null
@@ -155,6 +151,10 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Every third successful Basic Attack against a god grants a Block Stack
+    , reflecting damage Dash forward with your shield to deal Physical Damage and
+    Slow enemies in front of you
 - slot: 2nd Ability
   name: Bludgeon
   cooldown:
@@ -182,8 +182,6 @@ abilities:
   - 'Slam Radius: 1.92 meters'
   - 'Cooldown: 14 | 13 | 12 | 11 | 10 seconds'
   - 'Cost: 40 | 50 | 60 | 70 | 80 mana'
-  description: Spin your hammer to deal Physical Damage to enemies around you, then
-    slam to deal Physical Damage to enemies in a line
   detail_kinds:
   - null
   - null
@@ -197,6 +195,8 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Spin your hammer to deal Physical Damage to enemies around you, then
+    slam to deal Physical Damage to enemies in a line
 - slot: 3rd Ability
   name: Scourge
   cooldown:
@@ -223,9 +223,6 @@ abilities:
   - 'Radius: 1.6 meters'
   - 'Cooldown: 16 | 15 | 14 | 13 | 12 seconds'
   - 'Cost: 40 | 50 | 60 | 70 | 80 mana'
-  description: Change to Basic Attacks Lash out with your to deal Physical Damage
-    and Disarm enemies
-  damage_type: physical
   detail_kinds:
   - null
   - heal
@@ -238,6 +235,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Change to Basic Attacks Lash out with your to deal Physical Damage
+    and Disarm enemies
 - slot: Ultimate
   name: Eagle's Rally
   cooldown:
@@ -258,10 +258,6 @@ abilities:
   - 'Radius: 2.4 meters'
   - 'Cooldown: 90 seconds'
   - 'Cost: 100 mana'
-  description: The flag empowers you and allied gods in the area, granting Strength
-    , Intelligence , and Physical and Magical Protection Leap forward and plant your
-    flag to deal Physical Damage and Stun enemies
-  damage_type: physical
   detail_kinds:
   - buff
   - mechanic
@@ -275,13 +271,17 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: The flag empowers you and allied gods in the area, granting Strength
+    , Intelligence , and Physical and Magical Protection Leap forward and plant your
+    flag to deal Physical Damage and Stun enemies
 aspects:
 - name: Aspect of Vindication
   kit_changes: Bludgeon no longer deals bonus Final Slam Damage but whenever Bellona
     gains Block Stacks with Sword and Shield or gains Health from Scourge, nearby
     allied gods also gain those benefits.
 source_url: https://wiki.smite2.com/w/Bellona
-last_verified: '2026-08-01'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Bellona Basic Attack

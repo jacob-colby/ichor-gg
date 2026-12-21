@@ -450,6 +450,69 @@ def _soul_gem(sim, ev):
         st["stacks"] += 1
 
 
+# ── Echo items: "each time you Echo" as an EXPECTED count (2026-12-20) ──
+# These were refused because `combat.echo_multiplier` carries Echo as an
+# expectation and so has no Echo EVENT to count. That refusal is right about
+# the instance and wrong about what follows from it: the same reading that
+# makes the multiplier `1 + chance x share` makes the expected number of
+# Echoes per landed ability `chance` (the stat's points / 100, clipped to
+# 0..100 exactly as the multiplier clips it). Both items fire on "the next
+# Echo" after a fixed run of stacks, and neither text says the stacks expire,
+# so in a steady state one payload falls on every CYCLE Echoes, and the
+# expected payload per ability hit is
+#
+#     chance / CYCLE x payload
+#
+# whatever the variance (a renewal count's mean is the event rate over the
+# cycle length). This adds no reading `combat.py` does not already ship: the
+# CHANCE reading there is INFERRED, and these two hooks inherit it and say
+# so. Open Beta 50 text, wiki scrape `data/Items` (last_verified 2026-12-20).
+# The payload is credited on the hit that earns its share, the reading The
+# Crusher and Bluestone Brooch take for damage "over Ns".
+COSMIC_HORROR_CYCLE = 4     # 3 stacks, then "Next time you Echo: Spawn a tentacle"
+EYE_OF_THE_STORM_CYCLE = 11  # 10 stacks, then "Next time you Echo: Open a storm"
+#: "dealing Physical Damage every .5s for 3s": six ticks, read literally.
+EYE_OF_THE_STORM_TICKS = 6
+
+
+def echoes_per_ability_hit(sim):
+    """Expected Echoes on one landed ability: the chance `combat.echo_multiplier`
+    reads, with the same clip."""
+    return min(max(sim.stat("Echo"), 0.0), 100.0) / 100.0
+
+
+def _cosmic_horror(sim, ev):
+    # "Each time you Echo: +1 Stack. At 3 Stacks: Next time you Echo: Spawn a
+    # tentacle that deals Bonus Magical Damage (20 + 30% Intelligence) Stacks
+    # are removed when a tentacle spawns. Tentacles can spawn once every
+    # second. Tentacles will only spawn when hitting a God or Jungle Boss".
+    # The target is a god. "Once every second" caps the COUNT at one tentacle
+    # in any second, so it caps the expectation the same way: the expected
+    # tentacles booked inside the last second are clipped to 1. It binds only
+    # in an opening burst (up to 8 casts inside one second, Cu Chulainn,
+    # 2026-12-20) and only above 50 Echo; at the Echo these builds carry it
+    # changes nothing, and it is here so a high-Echo build cannot be credited
+    # with more tentacles than the text allows.
+    st = sim.item_state("The Cosmic Horror", booked=[])
+    st["booked"] = [(t, n) for t, n in st["booked"] if t > ev.t - 1.0]
+    room = max(0.0, 1.0 - sum(n for _, n in st["booked"]))
+    n = min(echoes_per_ability_hit(sim) / COSMIC_HORROR_CYCLE, room)
+    if n <= 0.0:
+        return
+    st["booked"].append((ev.t, n))
+    sim.proc(n * (20.0 + 0.30 * sim.stat("Intelligence")), "magical", ev)
+
+
+def _eye_of_the_storm(sim, ev):
+    # "Each time you Echo: Gain +1 Stack At 10 Stacks Next time you Echo: Open
+    # a storm within 4.8m, dealing Physical Damage every .5s for 3s. Damage =
+    # 10 + 15% of your Strength Storm will only spawn when hitting a god or
+    # Jungle Boss". One target, a god, in range for the whole window (the
+    # clock's first assumption), so it stands in the storm for all six ticks.
+    storm = EYE_OF_THE_STORM_TICKS * (10.0 + 0.15 * sim.stat("Strength"))
+    sim.proc(echoes_per_ability_hit(sim) / EYE_OF_THE_STORM_CYCLE * storm, "physical", ev)
+
+
 def _divine_ruin(sim, ev):
     # "trigger Chain Lightning when off cooldown: Magical Damage = 40 + 20%
     # Intelligence ... Cooldown: 15s" — on god damaged, so the first hit of a
@@ -1078,6 +1141,20 @@ REGISTRY = {
     "Soul Gem": Passive(SIMULATED, "every 4th ability hit: +40% Int and a 140 heal (level 20)",
                         ("the heal lands in the fight's health bar (effective health)",),
                         on_ability=_soul_gem, heals=True),
+    "The Cosmic Horror": Passive(SIMULATED, "a tentacle (20 + 30% Int, magical) every 4th Echo",
+                                 ("Echo read as `combat.echo_multiplier` reads it: a chance per landed"
+                                  " ability, so a hit earns Echo/100 Echoes in expectation (INFERRED there)",
+                                  "stacks carry between fights (the text names no expiry): one tentacle"
+                                  " per 4 Echoes in the steady state",
+                                  "\"once every second\" clips the expected tentacles in any second to 1"),
+                                 on_ability=_cosmic_horror),
+    "Eye of the Storm": Passive(SIMULATED, "a storm (6 x (10 + 15% Str), physical) every 11th Echo",
+                                ("Echo read as `combat.echo_multiplier` reads it: a chance per landed"
+                                 " ability, so a hit earns Echo/100 Echoes in expectation (INFERRED there)",
+                                 "stacks carry between fights (the text names no expiry): one storm"
+                                 " per 11 Echoes in the steady state",
+                                 "the target stands in the storm for all six ticks, credited on the hit"),
+                                on_ability=_eye_of_the_storm),
     "Divine Ruin": Passive(SIMULATED, "chain lightning 40 + 20% Int every 15s; god damage applies 40% healing reduction for 5s",
                            ("one target: the chain's other four enemies are not in the comparison",),
                            on_ability=_divine_ruin),
@@ -1304,6 +1381,16 @@ ACTIVE_REASON = "active item: no simulator written yet (every active in a compar
 #: checked, so the toy-item tests and the frozen fixture read as before.
 TEXT_PINS = {
     "Oath-Sworn Spear": "reduced by 5 for 4s. On God Kill or Assist: This effect increases by 1 ",
+    "Bowl Drum": "+5 Strength or +10 Intelligence",
+}
+
+#: Items that had NO passive before the patch named here. Their registry entry
+#: describes the new text, so on data that still predates the patch (no text)
+#: they read NO_PASSIVE, as they did, rather than run a grant the item does not
+#: yet print. Open Beta 50 (wiki, 2026-12-15) gave Bowl Drum "Adaptive Stat: +5
+#: Strength or +10 Intelligence (based on highest item stat)."
+PASSIVE_SINCE = {
+    "Bowl Drum": "Open Beta 50",
 }
 
 
@@ -1317,6 +1404,8 @@ def lookup(item):
         return Passive(NOT_SIMULATED, _clip(text),
                        ("passive text changed since the simulator was written; "
                         f"it reads \"{pin.strip()}\"",))
+    if name in PASSIVE_SINCE and not text:
+        return Passive(NO_PASSIVE, "")
     if name in REGISTRY:
         return REGISTRY[name]
     if not text:
@@ -1449,7 +1538,9 @@ def _clip(text, limit=110):
 # which LOWERS its predicted cost and makes it look MORE premium, so pricing
 # from a 67-of-193 table replaces §4.31's asymmetry with a bigger one.
 #
-# All 84 are decided below: 33 SIMULATED, 8 PARTIAL, 43 NOT_SIMULATED. The
+# All 84 are decided below: 33 SIMULATED, 8 PARTIAL, 43 NOT_SIMULATED (35 / 8 /
+# 41 since 2026-12-20, when The Cosmic Horror and Eye of the Storm were
+# simulated as an expected Echo count; see the hooks' comment). The
 # split is not a target — it is where the rule at the top of this file lands,
 # item by item. Three refusal reasons are new and each is a MEASURED property
 # of this clock rather than a shrug:
@@ -1470,6 +1561,10 @@ def _clip(text, limit=110):
 #     items trigger on "Each time you Echo", which has no countable instance
 #     in that design. It is also a two-god mechanic (Ix Chel, Nut) and in
 #     neither god's scraped rotation.
+#     (2026-12-20: two of them, The Cosmic Horror and Eye of the Storm, pay
+#     out on every Nth Echo, and the expected count per landed ability is the
+#     same chance the multiplier reads, so they are now simulated. Omen Drum
+#     and Totem of Death were not part of that change and stay refused.)
 #
 # And one refusal is a refusal to count HALF of something: Xibalban Effigy
 # halves incoming damage for 4s and then deals the mitigated damage back to
@@ -1968,6 +2063,8 @@ REGISTRY.update({
                                     ("the fight opens at full mana, the only mana state the comparison has",
                                      "the +4 mana per second is not modelled"),
                                     grants=_pendulum_ages),
+    "Bowl Drum": Passive(SIMULATED, "adaptive +5 Str / +10 Int",
+                         grants=_adaptive(5.0, 10.0)),
     "Adamantine Sickle": Passive(SIMULATED, "+10 Strength below half health, read off the fight's health bar",
                                  ("exact in the fight run; a burst opens at full health (+0)",),
                                  stat_bonus=_adamantine, bonus_keys=("Strength",)),
@@ -2161,17 +2258,10 @@ REGISTRY.update({
     "Oracle Staff": Passive(NOT_SIMULATED, "mana on a takedown",
                             ("mana is not modelled here, and carries no fit weight (§4.16)",)),
     # ── REFUSED: Echo is an expectation here, not an instance ──
-    "Eye of the Storm": Passive(NOT_SIMULATED, "a storm at 10 Echo stacks",
-                                ("`combat.echo_multiplier` carries Echo as an expected"
-                                 " multiplier, so \"each time you Echo\" has no instance to count",
-                                 "and Echo is a two-god mechanic (Ix Chel, Nut), in neither rotation")),
     "Omen Drum": Passive(NOT_SIMULATED, "Echo damage per Dark Resonance stack",
                          ("`combat.echo_multiplier` carries Echo as an expected multiplier,"
                           " so \"each time you Echo\" has no instance to count",)),
-    "The Cosmic Horror": Passive(NOT_SIMULATED, "a tentacle every 3 Echoes",
-                                 ("`combat.echo_multiplier` carries Echo as an expected"
-                                  " multiplier, so \"each time you Echo\" has no instance to count",)),
-    "Totem of Death": Passive(NOT_SIMULATED, "8% of missing health on each Echo",
+    "Totem of Death": Passive(NOT_SIMULATED, "a share of the target's missing health on each Echo",
                               ("`combat.echo_multiplier` carries Echo as an expected"
                                " multiplier, so \"each time you Echo\" has no instance to count",)),
     # ── REFUSED: a quantity the enemy profile does not carry ──

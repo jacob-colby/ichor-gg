@@ -1358,3 +1358,37 @@ def test_tsukuyomi_mangetsu_flags_what_the_snapshots_cannot_place(tmp_path):
         "says": "its stats moved between Ichor's OB40 and OB46 item data, at a patch not "
                 "recorded; up to 27 of the 49 matches that bought it are older"}
     assert not any("changed" in i for i in entry["starters"] + entry["relics"])
+
+
+# -- the god in its own node (2026-12-18) ---------------------------------------
+
+SPLIT_GOD = "aspect_builds_achilles_none_ob50_split_god.json"
+
+
+def test_a_page_whose_god_sits_in_its_own_node_parses():
+    # SmiteBrain moved `god` out of the page node on 2026-12-18 (recorded off
+    # the live site 2026-12-20, player names replaced). The page node carries
+    # no `god`; the god-level node beside it does.
+    doc = _doc(SPLIT_GOD)
+    page_roots = [n["data"][0] for n in doc["nodes"]
+                  if n and isinstance(n.get("data"), list) and "page" in n["data"][0]]
+    assert page_roots and all("god" not in r for r in page_roots)
+    page = am.parse_page(_page(SPLIT_GOD), "Achilles", "achilles", None, "ob50")
+    assert page["records"] and page["feed_windows"][0] == "ob50"
+
+
+def test_a_split_god_node_still_refuses_the_wrong_god():
+    with pytest.raises(am.FeedCollapse, match="a filter did not take effect"):
+        am.parse_page(_page(SPLIT_GOD), "Agni", "agni", None, "ob50")
+
+
+def test_two_nodes_naming_different_gods_are_refused():
+    doc = _doc(SPLIT_GOD)
+    page_node = next(n for n in doc["nodes"]
+                     if n and isinstance(n.get("data"), list) and "page" in n["data"][0])
+    flat = page_node["data"]
+    flat.append({"slug": len(flat) + 1, "displayName": len(flat) + 1})
+    flat.append("agni")
+    flat[0] = {**flat[0], "god": len(flat) - 2}
+    with pytest.raises(am.FeedCollapse, match="more than one god"):
+        am.parse_page(json.dumps(doc), "Achilles", "achilles", None, "ob50")

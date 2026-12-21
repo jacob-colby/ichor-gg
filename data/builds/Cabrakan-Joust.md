@@ -6,15 +6,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
+  - Brawler’s Beat Stick
   - Kinetic Cuirass
   - Shield Splitter
   - Freya's Tears
-  - Draconic Scale
   - Amanita Charm
   - Erosion
   flex_slots:
   - Erosion
-  - Draconic Scale
+  - Brawler’s Beat Stick
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -26,11 +26,17 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Brawler’s Beat Stick:
+      total: 0.53
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.6
     Kinetic Cuirass:
       total: 0.62
       efficiency: 0.61
@@ -38,26 +44,20 @@ builds:
       pick: 0.0
       fit: 0.62
     Shield Splitter:
-      total: 0.57
-      efficiency: 0.58
+      total: 0.61
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.57
     Freya's Tears:
       total: 0.54
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.47
-    Draconic Scale:
-      total: 0.53
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
     Amanita Charm:
       total: 0.74
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.46
-    win_rate: 0.4778
-    matches: 326
+    pick_rate: 0.56
+    win_rate: 0.5375
+    matches: 122
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.29
-    win_rate: 0.45
-    matches: 206
+    pick_rate: 0.28
+    win_rate: 0.61
+    matches: 61
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -117,26 +117,26 @@ builds:
       pick: 0.0
       fit: 0.6
     Shield Splitter:
-      total: 0.54
-      efficiency: 0.58
+      total: 0.58
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.51
     Shield of the Phoenix:
       total: 0.66
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.75
     Runeforged Hammer:
-      total: 0.52
-      efficiency: 0.55
+      total: 0.53
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.5
     Amanita Charm:
       total: 0.76
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -153,12 +153,12 @@ builds:
   slot_order:
   - Screeching Gargoyle
   - Stone of Binding
+  - Avenging Blade
   - Jotunn's Revenge
-  - Void Shield
   - Void Stone
   - Soul Gem
   flex_slots:
-  - Void Shield
+  - Avenging Blade
   - Screeching Gargoyle
   situational_swaps:
   - vs_tag: heavy_cc
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.57
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -188,20 +188,20 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.68
+    Avenging Blade:
+      total: 0.57
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.66
     Jotunn's Revenge:
       total: 0.58
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.5
-    Void Shield:
-      total: 0.57
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.68
     Void Stone:
-      total: 0.57
+      total: 0.58
       efficiency: 0.47
       win: 0.5
       pick: 0.0
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.47
     Tyrfing:
-      total: 0.53
+      total: 0.54
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -273,8 +273,8 @@ builds:
       pick: 0.0
       fit: 0.68
     Amanita Charm:
-      total: 0.66
-      efficiency: 0.68
+      total: 0.67
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -309,8 +309,8 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.71
+      total: 0.57
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -328,7 +328,7 @@ builds:
       fit: 0.66
     Freya's Tears:
       total: 0.6
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -356,7 +356,7 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Toxic Blade
   - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
@@ -376,10 +376,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.61
+      fit: 0.62
     Berserker's Shield:
       total: 0.53
       efficiency: 0.72
@@ -399,14 +399,14 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
       total: 0.68
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -418,12 +418,12 @@ builds:
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
-  - Spear of Desolation
+  - Death Metal
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Shield Splitter
-  - Spear of Desolation
+  - Jotunn's Revenge
+  - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -453,25 +453,25 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.51
-      efficiency: 0.58
+      total: 0.55
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.44
-    Spear of Desolation:
+    Death Metal:
       total: 0.49
-      efficiency: 0.6
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
-      fit: 0.38
+      fit: 0.33
     Rod of Tahuti:
-      total: 0.56
-      efficiency: 0.82
+      total: 0.55
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.3
     Soul Gem:
-      total: 0.71
+      total: 0.7
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -481,15 +481,15 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
+  - Brawler’s Beat Stick
   - Kinetic Cuirass
   - Shield Splitter
   - Freya's Tears
-  - Draconic Scale
   - Amanita Charm
   - Erosion
   flex_slots:
   - Erosion
-  - Draconic Scale
+  - Brawler’s Beat Stick
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -501,11 +501,17 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
+    Brawler’s Beat Stick:
+      total: 0.53
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.6
     Kinetic Cuirass:
       total: 0.62
       efficiency: 0.61
@@ -513,26 +519,20 @@ builds:
       pick: 0.0
       fit: 0.62
     Shield Splitter:
-      total: 0.57
-      efficiency: 0.58
+      total: 0.61
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.57
     Freya's Tears:
       total: 0.54
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.47
-    Draconic Scale:
-      total: 0.53
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
     Amanita Charm:
       total: 0.74
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.8

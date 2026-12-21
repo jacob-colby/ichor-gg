@@ -71,10 +71,15 @@
       "name": "Heimdallr",
       "kind": "god",
       "date": "2026-12-10"
+    },
+    {
+      "name": "Maman Brigitte",
+      "kind": "god",
+      "date": "2026-12-16"
     }
   ],
   "last_run": {
-    "date": "2026-12-14",
+    "date": "2026-12-20",
     "status": "nothing-new",
     "excluded": [],
     "skipped": [
@@ -95,11 +100,6 @@
       },
       {
         "name": "Skadi",
-        "kind": "god",
-        "why": "no page yet (HTTP 404)"
-      },
-      {
-        "name": "Maman Brigitte",
         "kind": "god",
         "why": "no page yet (HTTP 404)"
       }

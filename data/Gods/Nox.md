@@ -124,6 +124,7 @@ abilities:
   - 90.0
   details:
   - Cancels the channeled abilities of enemy gods on cast
+  - Exit damage does not trigger item effects
   - 'Damage: 90 | 160 | 230 | 300 | 370'
   - 'Damage Scaling: 110% Intelligence'
   - 'Exit Damage: 50% of the Explosion Damage'
@@ -134,6 +135,7 @@ abilities:
   - 'Cooldown: 13 seconds'
   - 'Cost: 70 | 75 | 80 | 85 | 90 mana'
   detail_kinds:
+  - null
   - null
   - magical
   - magical
@@ -231,7 +233,7 @@ aspects:
     fears when exiting an ally, but does no damage. Night Terror does less damage
     but spawns a dome of darkness on hit which Weakens and Slows enemies inside.
 source_url: https://wiki.smite2.com/w/Nox
-last_verified: '2026-12-10'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Nox Basic Attack

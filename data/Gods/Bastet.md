@@ -190,7 +190,7 @@ abilities:
 - slot: Ultimate
   name: Cat Call
   cooldown:
-  - 90.0
+  - 105.0
   cost:
   - 90.0
   - 95.0
@@ -205,7 +205,7 @@ abilities:
     first enemy hit
   - When you cast Pounce, cats follow you through the Leap
   - 'Cat Dash Damage: 25 | 50 | 75 | 100 | 125'
-  - 'Cat Dash Damage Scaling: 50% Strength'
+  - 'Cat Dash Damage Scaling: 40% Strength'
   - 'Cat Attack Damage: 2 | 4 | 6 | 8 | 10'
   - 'Cat Attack Damage Scaling: 20% Strength'
   - 'Slow: 12 | 14 | 16 | 18 | 20%'
@@ -213,7 +213,7 @@ abilities:
   - 'Strength Buff: 21 | 27 | 33 | 39 | 45'
   - 'Buff Duration: 10 seconds'
   - 'Cats Dash Range: 3.2 meters'
-  - 'Cooldown: 90 seconds'
+  - 'Cooldown: 105 seconds'
   - 'Cost: 90 | 95 | 100 | 105 | 110'
   detail_kinds:
   - null
@@ -241,7 +241,7 @@ aspects:
     Whip deals less damage but Disarms bleeding enemies. Ensnaring Claw Stuns instead
     of Rooting. Cat Call becomes Huntress of Bast.
 source_url: https://wiki.smite2.com/w/Bastet
-last_verified: '2026-12-10'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Bastet Basic Attack

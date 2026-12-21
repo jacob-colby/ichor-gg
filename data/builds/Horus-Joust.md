@@ -38,26 +38,26 @@ builds:
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Shield Splitter:
-      total: 0.57
-      efficiency: 0.58
+      total: 0.61
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.56
     Freya's Tears:
       total: 0.55
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
       total: 0.73
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.56
-    win_rate: 0.5764
-    matches: 870
+    pick_rate: 0.57
+    win_rate: 0.4963
+    matches: 215
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.5
-    win_rate: 0.55
-    matches: 777
+    pick_rate: 0.54
+    win_rate: 0.41
+    matches: 204
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -117,32 +117,32 @@ builds:
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Shield Splitter:
-      total: 0.55
-      efficiency: 0.58
+      total: 0.59
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield of the Phoenix:
       total: 0.68
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.79
     Runeforged Hammer:
-      total: 0.53
-      efficiency: 0.55
+      total: 0.54
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.51
     Amanita Charm:
-      total: 0.75
-      efficiency: 0.68
+      total: 0.76
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -156,7 +156,7 @@ builds:
   - Avenging Blade
   - Jotunn's Revenge
   - Void Stone
-  - The Reaper
+  - Amanita Charm
   flex_slots:
   - Stone of Binding
   - Void Stone
@@ -165,8 +165,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.58
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -190,7 +190,7 @@ builds:
       fit: 0.66
     Avenging Blade:
       total: 0.58
-      efficiency: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -206,12 +206,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.67
-    The Reaper:
+    Amanita Charm:
       total: 0.67
-      efficiency: 0.57
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
-      fit: 0.77
+      fit: 0.65
   starter: *id001
   relic: *id002
 - source: suggested
@@ -243,17 +243,17 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.53
-      efficiency: 0.51
+      total: 0.54
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.56
     Toxic Blade:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.71
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Tyrfing:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -274,7 +274,7 @@ builds:
       fit: 0.69
     Amanita Charm:
       total: 0.66
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -294,8 +294,8 @@ builds:
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -309,8 +309,8 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.71
+      total: 0.57
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -321,14 +321,14 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.5
     Shield of the Phoenix:
       total: 0.69
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.81
@@ -340,7 +340,7 @@ builds:
       fit: 0.66
     Freya's Tears:
       total: 0.59
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -381,26 +381,26 @@ builds:
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.6
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Shield Splitter:
-      total: 0.57
-      efficiency: 0.58
+      total: 0.61
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.56
     Freya's Tears:
       total: 0.55
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
       total: 0.73
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -410,82 +410,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.53
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Kinetic Cuirass
-  - Shield Splitter
-  - Shell of Rebuke
-  - Freya's Tears
-  - Draconic Scale
-  - Amanita Charm
-  flex_slots:
-  - Draconic Scale
-  - Shell of Rebuke
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
-  - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Kinetic Cuirass:
-      total: 0.6
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.6
-    Shield Splitter:
-      total: 0.57
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
-    Shell of Rebuke:
-      total: 0.37
-      efficiency: 0.4
-      win: 0.5
-      pick: 0.0
-      fit: 0.34
-    Freya's Tears:
-      total: 0.55
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Draconic Scale:
-      total: 0.52
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.5
-    Amanita Charm:
-      total: 0.73
-      efficiency: 0.68
-      win: 0.5
-      pick: 0.0
-      fit: 0.78
-  swaps:
-  - added: Draconic Scale
-    removed: Erosion
-    reason: Conquest community 74% win over 62 matches (vs 55% on this god), taking
-      the model's weakest slot from Erosion
-  - added: Shell of Rebuke
-    removed: Jotunn's Revenge
-    reason: Conquest community 63% win over 186 matches (vs 55% on this god), taking
-      the model's weakest slot from Jotunn's Revenge
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -135,7 +135,7 @@ abilities:
   - 'Full Channel Damage Scaling: 30% Strength'
   - 'Slow: 15 | 17.5 | 20 | 22.5 | 25%'
   - 'Slow Duration: 1.5 seconds'
-  - 'Self Slow: 10%'
+  - 'Self Slow: 7.5%'
   - 'Range: 8.8 meters'
   - 'Cone Angle: 60 degrees'
   - 'Knockback Radius: 3.2 meters'
@@ -168,7 +168,7 @@ abilities:
 - slot: 3rd Ability
   name: The Bifrost
   cooldown:
-  - 1.5
+  - 1.2
   cost:
   - 10.0
   details:
@@ -182,7 +182,7 @@ abilities:
   - 'Minimum Travel Delay: 0.8 seconds'
   - 'Maximum Travel Delay: 3.5 seconds'
   - 'Maximum Travel Cooldown: 210 | 180 | 150 | 120 | 90 seconds'
-  - 'Cooldown: 1.5 seconds'
+  - 'Cooldown: 1.2 seconds'
   - 'Cost: 10 mana'
   detail_kinds:
   - null
@@ -260,7 +260,7 @@ aspects:
     by a short range projectile. Percing Sight now knocks enemies toward you. Gjallajorn
     now provides a heal over time when fully channeled.
 source_url: https://wiki.smite2.com/w/Heimdallr
-last_verified: '2026-12-10'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Heimdallr Basic Attack
