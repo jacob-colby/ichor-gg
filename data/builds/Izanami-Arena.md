@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.63
-    win_rate: 0.5333
-    matches: 258
+    win_rate: 0.54
+    matches: 302
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.64
     win_rate: 0.57
-    matches: 262
+    matches: 307
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,7 +677,7 @@ builds:
   swaps:
   - added: Silverbranch Bow
     removed: Jotunn's Revenge
-    reason: Conquest community 68% win over 78 matches (vs 54% on this god), taking
+    reason: Conquest community 68% win over 86 matches (vs 54% on this god), taking
       the model's weakest slot from Jotunn's Revenge
   borrowed_from: Conquest
   starter: *id001

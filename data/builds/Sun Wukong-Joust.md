@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.76
-    win_rate: 0.5308
-    matches: 410
+    pick_rate: 0.78
+    win_rate: 0.5323
+    matches: 498
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.35
-    win_rate: 0.46
-    matches: 189
+    pick_rate: 0.34
+    win_rate: 0.47
+    matches: 217
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -479,7 +479,7 @@ builds:
   swaps:
   - added: Shifter's Shield
     removed: Shield Splitter
-    reason: Conquest community 60% win over 130 matches (vs 49% on this god), taking
+    reason: Conquest community 59% win over 153 matches (vs 50% on this god), taking
       the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001

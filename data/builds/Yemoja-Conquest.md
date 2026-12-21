@@ -5,160 +5,160 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Downpour
-  aspect_pick_rate: 0.25
-  aspect_win_rate: 0.49
+  aspect_pick_rate: 0.24
+  aspect_win_rate: 0.5
   slot_order:
   - name: Spear of Desolation
     pick_rate: 0.22
-    win_rate: 0.51
+    win_rate: 0.53
     alternates:
     - name: Chandra's Grace
-      pick_rate: 0.18
-      win_rate: 0.56
+      pick_rate: 0.16
+      win_rate: 0.59
     - name: Circe's Hexstone
-      pick_rate: 0.09
-      win_rate: 0.5
+      pick_rate: 0.1
+      win_rate: 0.58
   - name: Freya's Tears
-    pick_rate: 0.19
-    win_rate: 0.49
+    pick_rate: 0.23
+    win_rate: 0.57
     alternates:
     - name: Soul Gem
-      pick_rate: 0.13
-      win_rate: 0.56
-    - name: Spear of Desolation
       pick_rate: 0.12
+      win_rate: 0.61
+    - name: Spear of Desolation
+      pick_rate: 0.11
       win_rate: 0.52
   - name: Rod of Tahuti
     pick_rate: 0.1
-    win_rate: 0.55
+    win_rate: 0.61
     alternates:
     - name: Freya's Tears
       pick_rate: 0.19
       win_rate: 0.47
-    - name: Stampede
+    - name: Genji's Guard
       pick_rate: 0.07
-      win_rate: 0.29
+      win_rate: 0.5
   - name: Shell of Rebuke
-    pick_rate: 0.09
-    win_rate: 0.5
+    pick_rate: 0.1
+    win_rate: 0.55
     alternates:
-    - name: Chronos' Pendant
-      pick_rate: 0.09
-      win_rate: 0.35
     - name: Freya's Tears
-      pick_rate: 0.09
-      win_rate: 0.76
-  - name: Stampede
-    pick_rate: 0.05
-    win_rate: 0.6
+      pick_rate: 0.08
+      win_rate: 0.68
+    - name: Chronos' Pendant
+      pick_rate: 0.08
+      win_rate: 0.39
+  - name: Genji's Guard
+    pick_rate: 0.04
+    win_rate: 0.3
     alternates:
     - name: Shell of Rebuke
-      pick_rate: 0.05
-      win_rate: 0.6
-    - name: Genji's Guard
-      pick_rate: 0.05
-      win_rate: 0.33
-  - name: Gem
-    pick_rate: 0.03
-    win_rate: 0.4
-    alternates:
-    - name: The World Stone
-      pick_rate: 0.03
-      win_rate: 0.6
-    - name: Engraved Guard
-      pick_rate: 0.02
+      pick_rate: 0.06
       win_rate: 0.5
+    - name: Stampede
+      pick_rate: 0.04
+      win_rate: 0.6
+  - name: Olmec Blue
+    pick_rate: 0.03
+    win_rate: 0.67
+    alternates:
+    - name: Gem
+      pick_rate: 0.02
+      win_rate: 0.4
+    - name: The World Stone
+      pick_rate: 0.02
+      win_rate: 0.6
   community_starters:
   - name: Bluestone Pendant
-    pick_rate: 0.39
-    win_rate: 0.41
+    pick_rate: 0.37
+    win_rate: 0.43
   - name: Bluestone Brooch
-    pick_rate: 0.31
-    win_rate: 0.53
+    pick_rate: 0.32
+    win_rate: 0.57
   - name: Selflessness
     pick_rate: 0.08
-    win_rate: 0.44
+    win_rate: 0.42
   community_relics:
   - name: Phantom Shell
-    pick_rate: 0.49
-    win_rate: 0.43
+    pick_rate: 0.45
+    win_rate: 0.44
   - name: Aegis of Acceleration
-    pick_rate: 0.23
-    win_rate: 0.61
+    pick_rate: 0.24
+    win_rate: 0.56
   - name: Purification Beads
-    pick_rate: 0.17
-    win_rate: 0.3
+    pick_rate: 0.2
+    win_rate: 0.47
   starter_sightings:
   - name: Bluestone Pendant
-    pick_rate: 0.39
-    win_rate: 0.41
+    pick_rate: 0.37
+    win_rate: 0.43
   - name: Bluestone Brooch
-    pick_rate: 0.31
-    win_rate: 0.53
+    pick_rate: 0.32
+    win_rate: 0.57
   - name: Selflessness
     pick_rate: 0.08
-    win_rate: 0.44
+    win_rate: 0.42
   - name: Archmage's Gem
     pick_rate: 0.06
-    win_rate: 0.75
+    win_rate: 0.77
   - name: Heroism
     pick_rate: 0.06
-    win_rate: 0.73
+    win_rate: 0.67
   - name: Conduit Gem
     pick_rate: 0.05
-    win_rate: 0.5
+    win_rate: 0.45
   - name: Sands Of Time
     pick_rate: 0.03
     win_rate: 0.0
   - name: War Flag
-    pick_rate: 0.01
-    win_rate: 0.0
-  - name: Sundering Axe
-    pick_rate: 0.005
+    pick_rate: 0.009
     win_rate: 0.0
   - name: Warrior's Axe
-    pick_rate: 0.005
+    pick_rate: 0.009
+    win_rate: 0.0
+  - name: Sundering Axe
+    pick_rate: 0.004
     win_rate: 0.0
   relic_sightings:
   - name: Phantom Shell
-    pick_rate: 0.49
-    win_rate: 0.43
+    pick_rate: 0.45
+    win_rate: 0.44
   - name: Aegis of Acceleration
-    pick_rate: 0.23
-    win_rate: 0.61
+    pick_rate: 0.24
+    win_rate: 0.56
   - name: Purification Beads
-    pick_rate: 0.17
-    win_rate: 0.3
+    pick_rate: 0.2
+    win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.09
-    win_rate: 0.65
-  - name: Agility Relic
-    pick_rate: 0.01
-    win_rate: 0.5
+    win_rate: 0.57
   - name: Blink Rune
     pick_rate: 0.01
+    win_rate: 0.67
+  - name: Agility Relic
+    pick_rate: 0.009
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/yemoja/
-  last_verified: '2026-12-20'
-  god_win_rate: 0.47150259067357514
-  god_matches_won: 91
-  god_matches_played: 193
+  last_verified: '2026-12-21'
+  god_win_rate: 0.48917748917748916
+  god_matches_won: 113
+  god_matches_played: 231
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-20'
-  god_matches_analyzed: 5565
+  god_window_end: '2026-12-21'
+  god_matches_analyzed: 6229
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.7
-    win_rate: 0.4631
-    matches: 135
+    pick_rate: 0.69
+    win_rate: 0.4949
+    matches: 159
     basis: community
   relic:
     name: Phantom Shell
-    pick_rate: 0.49
-    win_rate: 0.43
-    matches: 95
+    pick_rate: 0.45
+    win_rate: 0.44
+    matches: 104
     basis: community
 - source: suggested
   archetype: core
@@ -168,17 +168,17 @@ builds:
   - Freya's Tears
   - Draconic Scale
   - Amanita Charm
-  - Stampede
+  - Erosion
   flex_slots:
-  - Draconic Scale
   - Breastplate of Valor
+  - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Erosion — magical protection
-    swap_item: Erosion
+    swap: Eye of Providence — magical protection
+    swap_item: Eye of Providence
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -191,76 +191,75 @@ builds:
     Oni Hunter''s Garb, Xibalban Effigy, Helm of Darkness, Lotus Sickle, Screeching
     Gargoyle, Midgardian Mail, Phoenix Feather, Stone of Binding, Gladiator''s Shield,
     Mantle Of Discord, Magi''s Cloak, Ragnarok''s Wake, Prophetic Cloak, Void Stone,
-    Void Shield, Genji''s Guard, Hussar''s Wings, Glorious Pridwen.'
+    Void Shield, Hussar''s Wings, Glorious Pridwen, Genji''s Guard.'
   slot_scores:
     Breastplate of Valor:
-      total: 0.5
+      total: 0.53
       efficiency: 0.63
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.36
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.58
       efficiency: 0.61
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.67
     Freya's Tears:
-      total: 0.53
+      total: 0.57
       efficiency: 0.61
-      win: 0.49
-      pick: 0.26
+      win: 0.57
+      pick: 0.31
       fit: 0.56
     Draconic Scale:
-      total: 0.5
+      total: 0.53
       efficiency: 0.54
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.57
     Amanita Charm:
-      total: 0.55
+      total: 0.59
       efficiency: 0.69
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.57
-    Stampede:
-      total: 0.51
-      efficiency: 0.51
-      win: 0.6
-      pick: 0.11
-      fit: 0.37
+    Erosion:
+      total: 0.53
+      efficiency: 0.52
+      win: 0.58
+      pick: 0.0
+      fit: 0.57
   community_ordered:
   - Freya's Tears
-  - Stampede
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.7
-    win_rate: 0.4631
-    matches: 135
+    pick_rate: 0.69
+    win_rate: 0.4949
+    matches: 159
     basis: community
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.49
-    win_rate: 0.43
-    matches: 95
+    pick_rate: 0.45
+    win_rate: 0.44
+    matches: 104
     basis: community
 - source: suggested
   archetype: bruiser
   slot_order:
   - Kinetic Cuirass
   - Freya's Tears
+  - Draconic Scale
   - Rod of Tahuti
   - Amanita Charm
-  - Stampede
   - Soul Gem
   flex_slots:
   - Freya's Tears
-  - Stampede
+  - Draconic Scale
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -276,48 +275,47 @@ builds:
     Scale, Soul Locket, Erosion, Bancroft''s Talon, Oni Hunter''s Garb, Rod of Asclepius,
     Shifter''s Shield, Lifebinder, Lotus Sickle, Regrowth Striders, Glorious Pridwen,
     Gladiator''s Shield, Sphere of Negation, Helm of Darkness, Ragnarok''s Wake, Umbral
-    Link, Genji''s Guard, Spirit Robe.'
+    Link, Spirit Robe, Genji''s Guard.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.57
       efficiency: 0.61
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.65
     Freya's Tears:
-      total: 0.52
+      total: 0.56
       efficiency: 0.61
-      win: 0.49
-      pick: 0.26
+      win: 0.57
+      pick: 0.31
       fit: 0.5
+    Draconic Scale:
+      total: 0.53
+      efficiency: 0.54
+      win: 0.58
+      pick: 0.0
+      fit: 0.55
     Rod of Tahuti:
-      total: 0.57
+      total: 0.59
       efficiency: 0.81
-      win: 0.55
+      win: 0.61
       pick: 0.16
       fit: 0.19
     Amanita Charm:
-      total: 0.59
+      total: 0.63
       efficiency: 0.69
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.85
-    Stampede:
-      total: 0.51
-      efficiency: 0.51
-      win: 0.6
-      pick: 0.11
-      fit: 0.38
     Soul Gem:
-      total: 0.59
+      total: 0.61
       efficiency: 0.58
-      win: 0.56
-      pick: 0.18
+      win: 0.61
+      pick: 0.16
       fit: 0.85
   community_ordered:
   - Freya's Tears
   - Rod of Tahuti
-  - Stampede
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -325,74 +323,73 @@ builds:
   archetype: anti-tank
   slot_order:
   - Screeching Gargoyle
+  - Stone of Binding
   - Kinetic Cuirass
   - Freya's Tears
-  - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
   - Screeching Gargoyle
-  - Freya's Tears
+  - Stone of Binding
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Stone of Binding — physical protection
-    swap_item: Stone of Binding
+    swap: Void Shield — physical protection
+    swap_item: Void Shield
   - vs_tag: sustain
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Gluttonous Grimoire, Amanita Charm, Kinetic Cuirass, Screeching
-    Gargoyle, Stone of Binding, The World Stone, Void Stone, Obsidian Shard, Void
-    Shield, Breastplate of Valor, Shield of the Phoenix, The Cosmic Horror, Spear
-    of the Magus, Draconic Scale, Dreamer''s Idol, Lotus Sickle, Oni Hunter''s Garb,
-    Erosion, Xibalban Effigy, Shifter''s Shield, Doom Orb, Helm of Darkness, Ragnarok''s
-    Wake, Gladiator''s Shield, Prophetic Cloak, Genji''s Guard.'
+    Gargoyle, Stone of Binding, Void Stone, Obsidian Shard, Void Shield, Breastplate
+    of Valor, Shield of the Phoenix, The Cosmic Horror, Spear of the Magus, Draconic
+    Scale, Dreamer''s Idol, Lotus Sickle, Oni Hunter''s Garb, Erosion, Xibalban Effigy,
+    Shifter''s Shield, Doom Orb, The World Stone, Helm of Darkness, Ragnarok''s Wake,
+    Gladiator''s Shield, Prophetic Cloak, Genji''s Guard.'
   slot_scores:
     Screeching Gargoyle:
-      total: 0.51
+      total: 0.55
       efficiency: 0.53
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.66
+    Stone of Binding:
+      total: 0.54
+      efficiency: 0.49
+      win: 0.58
+      pick: 0.0
+      fit: 0.7
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.55
       efficiency: 0.61
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.52
     Freya's Tears:
-      total: 0.51
+      total: 0.55
       efficiency: 0.61
-      win: 0.49
-      pick: 0.26
+      win: 0.57
+      pick: 0.31
       fit: 0.41
-    Spear of Desolation:
-      total: 0.52
-      efficiency: 0.59
-      win: 0.51
-      pick: 0.22
-      fit: 0.51
     Rod of Tahuti:
-      total: 0.6
+      total: 0.62
       efficiency: 0.81
-      win: 0.55
+      win: 0.61
       pick: 0.16
       fit: 0.4
     Soul Gem:
-      total: 0.56
+      total: 0.59
       efficiency: 0.58
-      win: 0.56
-      pick: 0.18
+      win: 0.61
+      pick: 0.16
       fit: 0.68
   community_ordered:
   - Freya's Tears
-  - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -428,42 +425,42 @@ builds:
     Sickle, Oni Hunter''s Garb, Bragi''s Harp, Screeching Gargoyle, Xibalban Effigy,
     Erosion, Eros'' Bow, Midgardian Mail, Shifter''s Shield, Helm of Darkness, Bracer
     of The Abyss, Stone of Binding, Ragnarok''s Wake, Gladiator''s Shield, Void Stone,
-    Void Shield, Genji''s Guard, Prophetic Cloak.'
+    Void Shield, Prophetic Cloak, Genji''s Guard.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.51
+      total: 0.54
       efficiency: 0.61
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.44
     Nimble Ring:
-      total: 0.47
+      total: 0.51
       efficiency: 0.57
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.32
     Bragi's Harp:
-      total: 0.46
+      total: 0.5
       efficiency: 0.48
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.46
     Freya's Tears:
-      total: 0.5
+      total: 0.53
       efficiency: 0.61
-      win: 0.49
-      pick: 0.26
+      win: 0.57
+      pick: 0.31
       fit: 0.33
     Eros' Bow:
-      total: 0.46
+      total: 0.49
       efficiency: 0.51
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.36
     Amanita Charm:
-      total: 0.52
+      total: 0.55
       efficiency: 0.69
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.34
   community_ordered:
@@ -476,12 +473,12 @@ builds:
   - Breastplate of Valor
   - Kinetic Cuirass
   - Freya's Tears
-  - Spear of Desolation
   - Rod of Tahuti
+  - Lotus Sickle
   - Soul Gem
   flex_slots:
   - Breastplate of Valor
-  - Spear of Desolation
+  - Lotus Sickle
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -499,49 +496,48 @@ builds:
     + fit + win/pick). Underrated for this god: Amanita Charm, Kinetic Cuirass, Breastplate
     of Valor, Shield of the Phoenix, Lotus Sickle, Screeching Gargoyle, Gluttonous
     Grimoire, Heartwood Charm, Gladiator''s Shield, Draconic Scale, Prophetic Cloak,
-    The Cosmic Horror, Oni Hunter''s Garb, Erosion, Genji''s Guard, Xibalban Effigy,
-    Shifter''s Shield, Gem of Focus, Helm of Darkness, Stone of Binding, Ragnarok''s
-    Wake, Regrowth Striders, Glorious Pridwen, Void Stone.'
+    The Cosmic Horror, Oni Hunter''s Garb, Erosion, Xibalban Effigy, Shifter''s Shield,
+    Gem of Focus, Helm of Darkness, Stone of Binding, Ragnarok''s Wake, Regrowth Striders,
+    Glorious Pridwen, Void Stone, Genji''s Guard, Chronos'' Pendant.'
   slot_scores:
     Breastplate of Valor:
-      total: 0.51
+      total: 0.55
       efficiency: 0.63
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.55
       efficiency: 0.61
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.52
     Freya's Tears:
-      total: 0.54
+      total: 0.57
       efficiency: 0.61
-      win: 0.49
-      pick: 0.26
+      win: 0.57
+      pick: 0.31
       fit: 0.6
-    Spear of Desolation:
-      total: 0.51
-      efficiency: 0.59
-      win: 0.51
-      pick: 0.22
-      fit: 0.42
     Rod of Tahuti:
-      total: 0.56
+      total: 0.58
       efficiency: 0.81
-      win: 0.55
+      win: 0.61
       pick: 0.16
       fit: 0.13
+    Lotus Sickle:
+      total: 0.53
+      efficiency: 0.57
+      win: 0.58
+      pick: 0.0
+      fit: 0.49
     Soul Gem:
-      total: 0.55
+      total: 0.57
       efficiency: 0.58
-      win: 0.56
-      pick: 0.18
+      win: 0.61
+      pick: 0.16
       fit: 0.59
   community_ordered:
   - Freya's Tears
-  - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -552,22 +548,22 @@ builds:
   - Berserker's Shield
   - Jotunn's Revenge
   - Kinetic Cuirass
+  - Freya's Tears
   - Shield Splitter
-  - Rod of Tahuti
-  - Soul Gem
+  - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
   - Kinetic Cuirass
+  - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Draconic Scale — magical protection
+    swap_item: Draconic Scale
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Breastplate of Valor — physical protection
+    swap_item: Breastplate of Valor
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -582,44 +578,43 @@ builds:
     Blade, Gladiator''s Shield, Pendulum Blade, Sanguine Lash, Genji''s Guard.'
   slot_scores:
     Berserker's Shield:
-      total: 0.52
+      total: 0.56
       efficiency: 0.72
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.31
     Jotunn's Revenge:
-      total: 0.52
+      total: 0.55
       efficiency: 0.65
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.51
+      total: 0.55
       efficiency: 0.61
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.46
+    Freya's Tears:
+      total: 0.54
+      efficiency: 0.61
+      win: 0.57
+      pick: 0.31
+      fit: 0.35
     Shield Splitter:
-      total: 0.52
+      total: 0.56
       efficiency: 0.65
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.45
-    Rod of Tahuti:
-      total: 0.57
-      efficiency: 0.81
-      win: 0.55
-      pick: 0.16
-      fit: 0.21
-    Soul Gem:
-      total: 0.53
-      efficiency: 0.58
-      win: 0.56
-      pick: 0.18
-      fit: 0.47
+    Amanita Charm:
+      total: 0.56
+      efficiency: 0.69
+      win: 0.58
+      pick: 0.0
+      fit: 0.36
   community_ordered:
-  - Rod of Tahuti
-  - Soul Gem
+  - Freya's Tears
   starter: *id001
   relic: *id002
 - source: suggested
@@ -628,22 +623,22 @@ builds:
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
-  - Spear of Desolation
+  - Freya's Tears
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
   - Kinetic Cuirass
-  - Spear of Desolation
+  - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -656,46 +651,46 @@ builds:
     the Magus, Erosion, Screeching Gargoyle, The Crusher, Eye of the Storm, Heartseeker,
     Shifter''s Shield, Tyrfing, Titan''s Bane, Triton''s Conch, Stone of Binding,
     Avenging Blade, Ethereal Staff, Bragi''s Harp, Wyrmskin Hide, Gladiator''s Shield,
-    Genji''s Guard, Sanguine Lash.'
+    Sanguine Lash, Genji''s Guard.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.55
       efficiency: 0.65
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.51
+      total: 0.55
       efficiency: 0.61
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.48
     Shield Splitter:
-      total: 0.52
+      total: 0.55
       efficiency: 0.65
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.43
-    Spear of Desolation:
-      total: 0.51
-      efficiency: 0.59
-      win: 0.51
-      pick: 0.22
-      fit: 0.4
+    Freya's Tears:
+      total: 0.54
+      efficiency: 0.61
+      win: 0.57
+      pick: 0.31
+      fit: 0.37
     Rod of Tahuti:
-      total: 0.58
+      total: 0.61
       efficiency: 0.81
-      win: 0.55
+      win: 0.61
       pick: 0.16
       fit: 0.3
     Soul Gem:
-      total: 0.55
+      total: 0.57
       efficiency: 0.58
-      win: 0.56
-      pick: 0.18
+      win: 0.61
+      pick: 0.16
       fit: 0.56
   community_ordered:
-  - Spear of Desolation
+  - Freya's Tears
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -735,39 +730,39 @@ builds:
     Feather.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.58
       efficiency: 0.61
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.67
     Freya's Tears:
-      total: 0.53
+      total: 0.57
       efficiency: 0.61
-      win: 0.49
-      pick: 0.26
+      win: 0.57
+      pick: 0.31
       fit: 0.56
     Draconic Scale:
-      total: 0.5
+      total: 0.53
       efficiency: 0.54
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.57
     Shifter's Shield:
-      total: 0.49
+      total: 0.52
       efficiency: 0.5
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.57
     Amanita Charm:
-      total: 0.55
+      total: 0.59
       efficiency: 0.69
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.57
     Erosion:
-      total: 0.49
+      total: 0.53
       efficiency: 0.52
-      win: 0.5
+      win: 0.58
       pick: 0.0
       fit: 0.57
   community_ordered:
@@ -792,72 +787,74 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-20'
-    matches: 38
-    wins: 19
-    win_share: 0.5
+    window_end: '2026-12-21'
+    matches: 63
+    wins: 38
+    win_share: 0.6
     aggregate:
-      aspect_matches: 49
-      aspect_win_rate: 0.49
-      no_aspect_matches: 144
-      no_aspect_win_rate: 0.465
+      aspect_matches: 56
+      aspect_win_rate: 0.5
+      no_aspect_matches: 175
+      no_aspect_win_rate: 0.486
     roles:
     - role: Mid
-      matches: 29
-      share: 0.76
+      matches: 47
+      share: 0.75
     - role: Solo
-      matches: 6
-      share: 0.16
-    - role: Support
-      matches: 2
-      share: 0.05
+      matches: 8
+      share: 0.13
     - role: Jungle
-      matches: 1
-      share: 0.03
+      matches: 5
+      share: 0.08
+    - role: Support
+      matches: 3
+      share: 0.05
     base_role: Support
     base_role_share: 0.05
     role_shift:
       role: Mid
-      share: 0.76
-      says: 'most Aspect of Downpour players do not play Support: Mid 76%, Support
+      share: 0.75
+      says: 'most Aspect of Downpour players do not play Support: Mid 75%, Support
         5%'
     items:
     - name: Spear of Desolation
       share: 0.95
     - name: Soul Gem
-      share: 0.79
+      share: 0.81
     - name: Rod of Tahuti
-      share: 0.68
+      share: 0.78
     - name: Chronos' Pendant
-      share: 0.61
+      share: 0.67
     - name: Obsidian Shard
-      share: 0.39
+      share: 0.43
     - name: The World Stone
-      share: 0.32
+      share: 0.3
     - name: Soul Reaver
-      share: 0.21
-    - name: Divine Ruin
+      share: 0.19
+    - name: Evil Eye
       share: 0.16
     starters:
     - name: Archmage's Gem
-      share: 0.32
+      share: 0.38
     - name: Bluestone Brooch
-      share: 0.29
+      share: 0.27
     - name: Conduit Gem
-      share: 0.18
-    - name: Sands Of Time
-      share: 0.13
+      share: 0.14
     - name: Bluestone Pendant
+      share: 0.1
+    - name: Sands Of Time
       share: 0.08
+    - name: Pendulum of the Ages
+      share: 0.03
     relics:
     - name: Aegis of Acceleration
-      share: 0.55
+      share: 0.57
     - name: Purification Beads
-      share: 0.39
+      share: 0.38
     - name: Phantom Shell
       share: 0.03
     matches_by_window:
-      ob50: 38
+      ob50: 63
       ob49: 176
       ob48: 162
 ---

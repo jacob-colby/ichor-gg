@@ -2160,991 +2160,1009 @@
   "start": "2026-12-01T11:30:00.000Z"
  },
  "ob50": {
-  "end": "2026-12-20T13:12:46.000Z",
+  "end": "2026-12-21T13:14:17.000Z",
   "rows": [
    {
     "aspect": "Aspect of the Passionate Storm",
     "god": "Ishtar",
-    "matches_played": 122,
-    "matches_won": 82
+    "matches_played": 137,
+    "matches_won": 91
    },
    {
     "aspect": "Aspect of Silent Night",
     "god": "Nox",
-    "matches_played": 212,
-    "matches_won": 134
-   },
-   {
-    "aspect": null,
-    "god": "Geb",
-    "matches_played": 432,
-    "matches_won": 261
-   },
-   {
-    "aspect": null,
-    "god": "Khepri",
-    "matches_played": 114,
-    "matches_won": 73
-   },
-   {
-    "aspect": "Aspect of War",
-    "god": "Athena",
-    "matches_played": 143,
-    "matches_won": 89
-   },
-   {
-    "aspect": null,
-    "god": "Poseidon",
-    "matches_played": 408,
-    "matches_won": 237
+    "matches_played": 233,
+    "matches_won": 145
    },
    {
     "aspect": null,
     "god": "Amaterasu",
-    "matches_played": 242,
-    "matches_won": 144
-   },
-   {
-    "aspect": "Aspect of Victorious Conquest",
-    "god": "Nike",
-    "matches_played": 145,
-    "matches_won": 88
+    "matches_played": 292,
+    "matches_won": 179
    },
    {
     "aspect": null,
-    "god": "Vulcan",
-    "matches_played": 441,
-    "matches_won": 252
-   },
-   {
-    "aspect": "Aspect of the Denmother",
-    "god": "Artio",
-    "matches_played": 206,
-    "matches_won": 122
-   },
-   {
-    "aspect": null,
-    "god": "Ra",
-    "matches_played": 572,
-    "matches_won": 322
-   },
-   {
-    "aspect": null,
-    "god": "Eset",
-    "matches_played": 152,
-    "matches_won": 91
-   },
-   {
-    "aspect": null,
-    "god": "Guan Yu",
-    "matches_played": 415,
-    "matches_won": 235
-   },
-   {
-    "aspect": null,
-    "god": "Mercury",
-    "matches_played": 374,
-    "matches_won": 212
-   },
-   {
-    "aspect": null,
-    "god": "Ymir",
-    "matches_played": 522,
-    "matches_won": 291
-   },
-   {
-    "aspect": null,
-    "god": "Pele",
-    "matches_played": 298,
-    "matches_won": 169
-   },
-   {
-    "aspect": null,
-    "god": "Baron Samedi",
-    "matches_played": 104,
-    "matches_won": 63
-   },
-   {
-    "aspect": null,
-    "god": "Hun Batz",
-    "matches_played": 184,
-    "matches_won": 107
+    "god": "Geb",
+    "matches_played": 542,
+    "matches_won": 320
    },
    {
     "aspect": "Aspect of Mischief",
     "god": "The Morrigan",
-    "matches_played": 29,
-    "matches_won": 20
+    "matches_played": 32,
+    "matches_won": 23
+   },
+   {
+    "aspect": "Aspect of the Denmother",
+    "god": "Artio",
+    "matches_played": 294,
+    "matches_won": 177
    },
    {
     "aspect": null,
-    "god": "Nu Wa",
-    "matches_played": 412,
-    "matches_won": 229
+    "god": "Khepri",
+    "matches_played": 136,
+    "matches_won": 84
    },
    {
     "aspect": null,
-    "god": "Cernunnos",
-    "matches_played": 216,
-    "matches_won": 124
-   },
-   {
-    "aspect": "Aspect of the Triumphant",
-    "god": "Ganesha",
-    "matches_played": 76,
-    "matches_won": 47
+    "god": "Mercury",
+    "matches_played": 466,
+    "matches_won": 268
    },
    {
     "aspect": null,
-    "god": "Apollo",
-    "matches_played": 514,
-    "matches_won": 280
+    "god": "Eset",
+    "matches_played": 187,
+    "matches_won": 112
    },
    {
     "aspect": null,
-    "god": "Ishtar",
-    "matches_played": 230,
-    "matches_won": 130
-   },
-   {
-    "aspect": null,
-    "god": "Odin",
-    "matches_played": 156,
-    "matches_won": 90
-   },
-   {
-    "aspect": null,
-    "god": "Cabrakan",
-    "matches_played": 201,
-    "matches_won": 114
-   },
-   {
-    "aspect": null,
-    "god": "Loki",
-    "matches_played": 481,
-    "matches_won": 261
+    "god": "Poseidon",
+    "matches_played": 482,
+    "matches_won": 272
    },
    {
     "aspect": "Aspect of Vigilance",
     "god": "Heimdallr",
-    "matches_played": 330,
-    "matches_won": 182
-   },
-   {
-    "aspect": null,
-    "god": "Tsukuyomi",
-    "matches_played": 436,
-    "matches_won": 237
-   },
-   {
-    "aspect": null,
-    "god": "Izanami",
-    "matches_played": 356,
-    "matches_won": 195
-   },
-   {
-    "aspect": "Aspect of Thermotherapy",
-    "god": "Ra",
-    "matches_played": 40,
-    "matches_won": 26
-   },
-   {
-    "aspect": null,
-    "god": "Rama",
-    "matches_played": 336,
-    "matches_won": 184
-   },
-   {
-    "aspect": null,
-    "god": "Artemis",
-    "matches_played": 341,
-    "matches_won": 186
-   },
-   {
-    "aspect": "Aspect of the Steel Wind",
-    "god": "Hachiman",
-    "matches_played": 299,
-    "matches_won": 164
-   },
-   {
-    "aspect": null,
-    "god": "Mordred",
-    "matches_played": 253,
-    "matches_won": 140
-   },
-   {
-    "aspect": null,
-    "god": "Xbalanque",
-    "matches_played": 277,
-    "matches_won": 152
-   },
-   {
-    "aspect": "Aspect of Laceration",
-    "god": "Khepri",
-    "matches_played": 189,
-    "matches_won": 106
-   },
-   {
-    "aspect": "Aspect of Revelry",
-    "god": "Bacchus",
-    "matches_played": 191,
-    "matches_won": 107
-   },
-   {
-    "aspect": null,
-    "god": "Zeus",
-    "matches_played": 345,
-    "matches_won": 187
-   },
-   {
-    "aspect": null,
-    "god": "Bastet",
-    "matches_played": 339,
-    "matches_won": 183
-   },
-   {
-    "aspect": null,
-    "god": "Nemesis",
-    "matches_played": 208,
-    "matches_won": 115
-   },
-   {
-    "aspect": null,
-    "god": "Cupid",
-    "matches_played": 462,
-    "matches_won": 245
-   },
-   {
-    "aspect": null,
-    "god": "Bellona",
-    "matches_played": 193,
-    "matches_won": 107
-   },
-   {
-    "aspect": null,
-    "god": "Danzaburou",
-    "matches_played": 275,
-    "matches_won": 149
-   },
-   {
-    "aspect": "Aspect of Wind",
-    "god": "Neith",
-    "matches_played": 108,
-    "matches_won": 62
-   },
-   {
-    "aspect": "Aspect of Fortification",
-    "god": "Vulcan",
-    "matches_played": 67,
-    "matches_won": 40
-   },
-   {
-    "aspect": null,
-    "god": "Susano",
-    "matches_played": 316,
-    "matches_won": 168
-   },
-   {
-    "aspect": null,
-    "god": "Hel",
-    "matches_played": 235,
-    "matches_won": 127
-   },
-   {
-    "aspect": "Aspect of the Wild",
-    "god": "Artemis",
-    "matches_played": 56,
-    "matches_won": 34
-   },
-   {
-    "aspect": null,
-    "god": "Ares",
-    "matches_played": 202,
-    "matches_won": 110
-   },
-   {
-    "aspect": null,
-    "god": "Janus",
-    "matches_played": 893,
-    "matches_won": 453
-   },
-   {
-    "aspect": null,
-    "god": "Hua Mulan",
-    "matches_played": 286,
-    "matches_won": 152
-   },
-   {
-    "aspect": null,
-    "god": "Medusa",
-    "matches_played": 366,
-    "matches_won": 192
-   },
-   {
-    "aspect": null,
-    "god": "Princess Bari",
-    "matches_played": 256,
-    "matches_won": 136
-   },
-   {
-    "aspect": null,
-    "god": "Ullr",
-    "matches_played": 413,
-    "matches_won": 214
-   },
-   {
-    "aspect": null,
-    "god": "Sun Wukong",
-    "matches_played": 474,
-    "matches_won": 243
-   },
-   {
-    "aspect": "Aspect of Reaping",
-    "god": "Thanatos",
-    "matches_played": 146,
-    "matches_won": 80
-   },
-   {
-    "aspect": null,
-    "god": "Anubis",
-    "matches_played": 153,
-    "matches_won": 83
-   },
-   {
-    "aspect": null,
-    "god": "Xing Tian",
-    "matches_played": 368,
-    "matches_won": 189
-   },
-   {
-    "aspect": null,
-    "god": "Aphrodite",
-    "matches_played": 102,
-    "matches_won": 57
-   },
-   {
-    "aspect": null,
-    "god": "Scylla",
-    "matches_played": 367,
-    "matches_won": 188
-   },
-   {
-    "aspect": null,
-    "god": "Ratatoskr",
-    "matches_played": 277,
-    "matches_won": 144
-   },
-   {
-    "aspect": null,
-    "god": "Thor",
-    "matches_played": 487,
-    "matches_won": 246
-   },
-   {
-    "aspect": null,
-    "god": "Hades",
-    "matches_played": 140,
-    "matches_won": 76
-   },
-   {
-    "aspect": null,
-    "god": "Ah Puch",
-    "matches_played": 103,
-    "matches_won": 57
-   },
-   {
-    "aspect": "Aspect of Shamash",
-    "god": "Gilgamesh",
-    "matches_played": 103,
-    "matches_won": 57
-   },
-   {
-    "aspect": null,
-    "god": "Chronos",
-    "matches_played": 178,
-    "matches_won": 94
-   },
-   {
-    "aspect": "Aspect of the Trident",
-    "god": "Poseidon",
-    "matches_played": 72,
-    "matches_won": 41
-   },
-   {
-    "aspect": null,
-    "god": "Aladdin",
-    "matches_played": 302,
-    "matches_won": 154
-   },
-   {
-    "aspect": "Aspect of Prowess",
-    "god": "Achilles",
-    "matches_played": 32,
-    "matches_won": 20
-   },
-   {
-    "aspect": null,
-    "god": "Cu Chulainn",
-    "matches_played": 448,
-    "matches_won": 223
-   },
-   {
-    "aspect": null,
-    "god": "Sobek",
-    "matches_played": 416,
-    "matches_won": 206
-   },
-   {
-    "aspect": "Aspect of the Thickbark",
-    "god": "Ratatoskr",
-    "matches_played": 136,
-    "matches_won": 72
-   },
-   {
-    "aspect": null,
-    "god": "Horus",
-    "matches_played": 375,
-    "matches_won": 186
-   },
-   {
-    "aspect": null,
-    "god": "Nut",
-    "matches_played": 255,
-    "matches_won": 129
-   },
-   {
-    "aspect": null,
-    "god": "Athena",
-    "matches_played": 380,
-    "matches_won": 188
-   },
-   {
-    "aspect": null,
-    "god": "Agni",
     "matches_played": 389,
-    "matches_won": 192
+    "matches_won": 221
    },
    {
-    "aspect": null,
-    "god": "Thanatos",
-    "matches_played": 334,
-    "matches_won": 166
-   },
-   {
-    "aspect": null,
-    "god": "Neith",
-    "matches_played": 168,
-    "matches_won": 87
-   },
-   {
-    "aspect": null,
-    "god": "Jing Wei",
-    "matches_played": 265,
-    "matches_won": 133
-   },
-   {
-    "aspect": null,
-    "god": "Hercules",
-    "matches_played": 127,
-    "matches_won": 67
-   },
-   {
-    "aspect": null,
-    "god": "Kukulkan",
-    "matches_played": 349,
-    "matches_won": 172
-   },
-   {
-    "aspect": null,
-    "god": "The Morrigan",
-    "matches_played": 211,
-    "matches_won": 107
-   },
-   {
-    "aspect": null,
-    "god": "Hecate",
-    "matches_played": 169,
-    "matches_won": 87
-   },
-   {
-    "aspect": null,
-    "god": "Nox",
-    "matches_played": 239,
-    "matches_won": 120
-   },
-   {
-    "aspect": null,
-    "god": "Da Ji",
-    "matches_played": 206,
-    "matches_won": 104
-   },
-   {
-    "aspect": null,
-    "god": "Fenrir",
-    "matches_played": 202,
+    "aspect": "Aspect of Victorious Conquest",
+    "god": "Nike",
+    "matches_played": 172,
     "matches_won": 102
    },
    {
     "aspect": null,
-    "god": "Hachiman",
-    "matches_played": 577,
-    "matches_won": 275
+    "god": "Nu Wa",
+    "matches_played": 482,
+    "matches_won": 271
    },
    {
     "aspect": null,
-    "god": "Discordia",
-    "matches_played": 392,
-    "matches_won": 190
+    "god": "Vulcan",
+    "matches_played": 505,
+    "matches_won": 282
    },
    {
     "aspect": null,
-    "god": "Ravana",
-    "matches_played": 357,
-    "matches_won": 173
+    "god": "Ra",
+    "matches_played": 689,
+    "matches_won": 379
    },
    {
     "aspect": null,
-    "god": "Jormungandr",
-    "matches_played": 144,
-    "matches_won": 74
-   },
-   {
-    "aspect": "Aspect of Relentless Spite",
-    "god": "Xing Tian",
-    "matches_played": 100,
-    "matches_won": 53
+    "god": "Cupid",
+    "matches_played": 548,
+    "matches_won": 301
    },
    {
     "aspect": null,
-    "god": "Kumbhakarna",
-    "matches_played": 529,
-    "matches_won": 251
+    "god": "Guan Yu",
+    "matches_played": 497,
+    "matches_won": 274
    },
    {
-    "aspect": "Aspect of Justice",
-    "god": "Nemesis",
-    "matches_played": 78,
+    "aspect": "Aspect of the Wild",
+    "god": "Artemis",
+    "matches_played": 67,
     "matches_won": 42
    },
    {
-    "aspect": "Aspect of Agony",
-    "god": "Loki",
-    "matches_played": 139,
-    "matches_won": 71
+    "aspect": null,
+    "god": "Ishtar",
+    "matches_played": 276,
+    "matches_won": 156
+   },
+   {
+    "aspect": "Aspect of War",
+    "god": "Athena",
+    "matches_played": 167,
+    "matches_won": 97
+   },
+   {
+    "aspect": "Aspect of Laceration",
+    "god": "Khepri",
+    "matches_played": 221,
+    "matches_won": 126
    },
    {
     "aspect": null,
-    "god": "Sylvanus",
-    "matches_played": 223,
-    "matches_won": 110
-   },
-   {
-    "aspect": null,
-    "god": "Merlin",
-    "matches_played": 449,
-    "matches_won": 211
-   },
-   {
-    "aspect": null,
-    "god": "Ganesha",
-    "matches_played": 188,
-    "matches_won": 93
-   },
-   {
-    "aspect": "Aspect of Divergence",
-    "god": "Hel",
-    "matches_played": 79,
-    "matches_won": 42
-   },
-   {
-    "aspect": "Aspect of the Unyielding",
-    "god": "Jormungandr",
-    "matches_played": 42,
-    "matches_won": 24
-   },
-   {
-    "aspect": "Aspect of Pandemonium",
-    "god": "Merlin",
-    "matches_played": 38,
-    "matches_won": 22
-   },
-   {
-    "aspect": null,
-    "god": "Achilles",
-    "matches_played": 148,
-    "matches_won": 74
-   },
-   {
-    "aspect": "Aspect of Thunderstruck",
-    "god": "Thor",
-    "matches_played": 160,
-    "matches_won": 79
-   },
-   {
-    "aspect": null,
-    "god": "Artio",
-    "matches_played": 123,
-    "matches_won": 62
-   },
-   {
-    "aspect": null,
-    "god": "Awilix",
-    "matches_played": 180,
-    "matches_won": 88
-   },
-   {
-    "aspect": null,
-    "god": "Heimdallr",
-    "matches_played": 443,
-    "matches_won": 205
-   },
-   {
-    "aspect": null,
-    "god": "Kuzenbo",
-    "matches_played": 209,
-    "matches_won": 101
-   },
-   {
-    "aspect": null,
-    "god": "Anhur",
-    "matches_played": 301,
-    "matches_won": 141
-   },
-   {
-    "aspect": "Aspect of the Cursed Crown",
-    "god": "Morgan Le Fay",
-    "matches_played": 64,
-    "matches_won": 34
-   },
-   {
-    "aspect": null,
-    "god": "Ne Zha",
-    "matches_played": 271,
+    "god": "Hun Batz",
+    "matches_played": 224,
     "matches_won": 127
    },
    {
     "aspect": null,
-    "god": "Chiron",
-    "matches_played": 324,
-    "matches_won": 150
-   },
-   {
-    "aspect": "Aspect of the Fragmented",
-    "god": "Osiris",
-    "matches_played": 23,
-    "matches_won": 14
-   },
-   {
-    "aspect": "Aspect of Reverberation",
-    "god": "Ares",
-    "matches_played": 56,
-    "matches_won": 30
-   },
-   {
-    "aspect": "Aspect of Hysteria",
     "god": "Baron Samedi",
-    "matches_played": 115,
-    "matches_won": 57
-   },
-   {
-    "aspect": "Aspect of the Squall",
-    "god": "Kukulkan",
-    "matches_played": 48,
-    "matches_won": 26
-   },
-   {
-    "aspect": null,
-    "god": "Chaac",
-    "matches_played": 72,
-    "matches_won": 37
-   },
-   {
-    "aspect": "Aspect of Pride",
-    "god": "Anhur",
-    "matches_played": 68,
-    "matches_won": 35
-   },
-   {
-    "aspect": "Aspect of Conflagration",
-    "god": "Sol",
-    "matches_played": 258,
-    "matches_won": 118
-   },
-   {
-    "aspect": "Aspect of Spirits",
-    "god": "Kuzenbo",
-    "matches_played": 135,
-    "matches_won": 64
-   },
-   {
-    "aspect": null,
-    "god": "Sol",
-    "matches_played": 133,
-    "matches_won": 63
-   },
-   {
-    "aspect": null,
-    "god": "Bacchus",
-    "matches_played": 154,
+    "matches_played": 122,
     "matches_won": 72
    },
    {
-    "aspect": "Aspect of Heartbreak",
+    "aspect": null,
+    "god": "Izanami",
+    "matches_played": 413,
+    "matches_won": 227
+   },
+   {
+    "aspect": "Aspect of Revelry",
+    "god": "Bacchus",
+    "matches_played": 211,
+    "matches_won": 120
+   },
+   {
+    "aspect": null,
+    "god": "Xbalanque",
+    "matches_played": 340,
+    "matches_won": 188
+   },
+   {
+    "aspect": null,
     "god": "Aphrodite",
-    "matches_played": 201,
-    "matches_won": 92
+    "matches_played": 132,
+    "matches_won": 77
+   },
+   {
+    "aspect": null,
+    "god": "Nemesis",
+    "matches_played": 232,
+    "matches_won": 130
+   },
+   {
+    "aspect": null,
+    "god": "Ymir",
+    "matches_played": 603,
+    "matches_won": 323
+   },
+   {
+    "aspect": null,
+    "god": "Pele",
+    "matches_played": 364,
+    "matches_won": 199
+   },
+   {
+    "aspect": null,
+    "god": "Odin",
+    "matches_played": 195,
+    "matches_won": 110
+   },
+   {
+    "aspect": null,
+    "god": "Apollo",
+    "matches_played": 611,
+    "matches_won": 325
+   },
+   {
+    "aspect": "Aspect of the Steel Wind",
+    "god": "Hachiman",
+    "matches_played": 381,
+    "matches_won": 206
+   },
+   {
+    "aspect": null,
+    "god": "Cabrakan",
+    "matches_played": 223,
+    "matches_won": 124
+   },
+   {
+    "aspect": null,
+    "god": "Loki",
+    "matches_played": 557,
+    "matches_won": 296
+   },
+   {
+    "aspect": null,
+    "god": "Rama",
+    "matches_played": 403,
+    "matches_won": 217
+   },
+   {
+    "aspect": null,
+    "god": "Ares",
+    "matches_played": 235,
+    "matches_won": 130
+   },
+   {
+    "aspect": null,
+    "god": "Tsukuyomi",
+    "matches_played": 513,
+    "matches_won": 273
+   },
+   {
+    "aspect": null,
+    "god": "Bastet",
+    "matches_played": 393,
+    "matches_won": 211
+   },
+   {
+    "aspect": null,
+    "god": "Mordred",
+    "matches_played": 304,
+    "matches_won": 165
+   },
+   {
+    "aspect": null,
+    "god": "Zeus",
+    "matches_played": 398,
+    "matches_won": 213
+   },
+   {
+    "aspect": "Aspect of Wind",
+    "god": "Neith",
+    "matches_played": 124,
+    "matches_won": 71
+   },
+   {
+    "aspect": null,
+    "god": "Hel",
+    "matches_played": 284,
+    "matches_won": 154
+   },
+   {
+    "aspect": null,
+    "god": "Cernunnos",
+    "matches_played": 261,
+    "matches_won": 142
+   },
+   {
+    "aspect": null,
+    "god": "Danzaburou",
+    "matches_played": 318,
+    "matches_won": 171
+   },
+   {
+    "aspect": null,
+    "god": "Susano",
+    "matches_played": 373,
+    "matches_won": 199
+   },
+   {
+    "aspect": null,
+    "god": "Artemis",
+    "matches_played": 397,
+    "matches_won": 211
+   },
+   {
+    "aspect": "Aspect of Fortification",
+    "god": "Vulcan",
+    "matches_played": 72,
+    "matches_won": 43
+   },
+   {
+    "aspect": null,
+    "god": "Medusa",
+    "matches_played": 445,
+    "matches_won": 235
+   },
+   {
+    "aspect": null,
+    "god": "Hua Mulan",
+    "matches_played": 329,
+    "matches_won": 176
+   },
+   {
+    "aspect": null,
+    "god": "Janus",
+    "matches_played": 1062,
+    "matches_won": 542
+   },
+   {
+    "aspect": "Aspect of the Triumphant",
+    "god": "Ganesha",
+    "matches_played": 91,
+    "matches_won": 53
+   },
+   {
+    "aspect": null,
+    "god": "Sun Wukong",
+    "matches_played": 567,
+    "matches_won": 294
+   },
+   {
+    "aspect": null,
+    "god": "Jing Wei",
+    "matches_played": 332,
+    "matches_won": 175
+   },
+   {
+    "aspect": null,
+    "god": "Ratatoskr",
+    "matches_played": 340,
+    "matches_won": 179
+   },
+   {
+    "aspect": "Aspect of Prowess",
+    "god": "Achilles",
+    "matches_played": 38,
+    "matches_won": 24
+   },
+   {
+    "aspect": null,
+    "god": "Horus",
+    "matches_played": 443,
+    "matches_won": 229
+   },
+   {
+    "aspect": null,
+    "god": "Bellona",
+    "matches_played": 236,
+    "matches_won": 126
+   },
+   {
+    "aspect": null,
+    "god": "Hades",
+    "matches_played": 157,
+    "matches_won": 86
+   },
+   {
+    "aspect": null,
+    "god": "Princess Bari",
+    "matches_played": 298,
+    "matches_won": 156
+   },
+   {
+    "aspect": null,
+    "god": "Ullr",
+    "matches_played": 524,
+    "matches_won": 267
+   },
+   {
+    "aspect": "Aspect of the Thickbark",
+    "god": "Ratatoskr",
+    "matches_played": 158,
+    "matches_won": 86
+   },
+   {
+    "aspect": "Aspect of Reaping",
+    "god": "Thanatos",
+    "matches_played": 160,
+    "matches_won": 87
+   },
+   {
+    "aspect": null,
+    "god": "Scylla",
+    "matches_played": 443,
+    "matches_won": 226
+   },
+   {
+    "aspect": null,
+    "god": "Hercules",
+    "matches_played": 149,
+    "matches_won": 81
+   },
+   {
+    "aspect": null,
+    "god": "Thanatos",
+    "matches_played": 392,
+    "matches_won": 201
+   },
+   {
+    "aspect": null,
+    "god": "Agni",
+    "matches_played": 455,
+    "matches_won": 231
+   },
+   {
+    "aspect": "Aspect of Shamash",
+    "god": "Gilgamesh",
+    "matches_played": 130,
+    "matches_won": 71
+   },
+   {
+    "aspect": null,
+    "god": "Anubis",
+    "matches_played": 169,
+    "matches_won": 90
+   },
+   {
+    "aspect": null,
+    "god": "Xing Tian",
+    "matches_played": 437,
+    "matches_won": 220
+   },
+   {
+    "aspect": null,
+    "god": "Hachiman",
+    "matches_played": 652,
+    "matches_won": 321
+   },
+   {
+    "aspect": null,
+    "god": "Da Ji",
+    "matches_played": 246,
+    "matches_won": 127
+   },
+   {
+    "aspect": null,
+    "god": "Cu Chulainn",
+    "matches_played": 524,
+    "matches_won": 260
+   },
+   {
+    "aspect": null,
+    "god": "Sobek",
+    "matches_played": 503,
+    "matches_won": 250
+   },
+   {
+    "aspect": "Aspect of the Unyielding",
+    "god": "Jormungandr",
+    "matches_played": 49,
+    "matches_won": 29
+   },
+   {
+    "aspect": null,
+    "god": "Thor",
+    "matches_played": 604,
+    "matches_won": 297
+   },
+   {
+    "aspect": null,
+    "god": "Aladdin",
+    "matches_played": 366,
+    "matches_won": 184
+   },
+   {
+    "aspect": null,
+    "god": "Nut",
+    "matches_played": 303,
+    "matches_won": 153
    },
    {
     "aspect": "Aspect of Fulmination",
     "god": "Chaac",
-    "matches_played": 20,
-    "matches_won": 12
+    "matches_played": 23,
+    "matches_won": 15
    },
    {
     "aspect": null,
-    "god": "Yemoja",
-    "matches_played": 144,
-    "matches_won": 67
+    "god": "Kukulkan",
+    "matches_played": 417,
+    "matches_won": 207
    },
    {
     "aspect": null,
-    "god": "Morgan Le Fay",
-    "matches_played": 140,
-    "matches_won": 65
+    "god": "Fenrir",
+    "matches_played": 251,
+    "matches_won": 128
+   },
+   {
+    "aspect": "Aspect of Thunderstruck",
+    "god": "Thor",
+    "matches_played": 197,
+    "matches_won": 102
    },
    {
     "aspect": null,
-    "god": "Gilgamesh",
-    "matches_played": 98,
+    "god": "Ah Puch",
+    "matches_played": 115,
+    "matches_won": 62
+   },
+   {
+    "aspect": null,
+    "god": "The Morrigan",
+    "matches_played": 254,
+    "matches_won": 129
+   },
+   {
+    "aspect": null,
+    "god": "Kumbhakarna",
+    "matches_played": 619,
+    "matches_won": 300
+   },
+   {
+    "aspect": null,
+    "god": "Discordia",
+    "matches_played": 452,
+    "matches_won": 222
+   },
+   {
+    "aspect": null,
+    "god": "Nox",
+    "matches_played": 257,
+    "matches_won": 130
+   },
+   {
+    "aspect": null,
+    "god": "Artio",
+    "matches_played": 149,
+    "matches_won": 78
+   },
+   {
+    "aspect": "Aspect of Relentless Spite",
+    "god": "Xing Tian",
+    "matches_played": 129,
+    "matches_won": 68
+   },
+   {
+    "aspect": null,
+    "god": "Athena",
+    "matches_played": 452,
+    "matches_won": 220
+   },
+   {
+    "aspect": "Aspect of Reverberation",
+    "god": "Ares",
+    "matches_played": 66,
+    "matches_won": 37
+   },
+   {
+    "aspect": null,
+    "god": "Hecate",
+    "matches_played": 197,
+    "matches_won": 100
+   },
+   {
+    "aspect": null,
+    "god": "Ganesha",
+    "matches_played": 219,
+    "matches_won": 110
+   },
+   {
+    "aspect": "Aspect of Divergence",
+    "god": "Hel",
+    "matches_played": 91,
+    "matches_won": 49
+   },
+   {
+    "aspect": "Aspect of Justice",
+    "god": "Nemesis",
+    "matches_played": 91,
+    "matches_won": 49
+   },
+   {
+    "aspect": "Aspect of the Trident",
+    "god": "Poseidon",
+    "matches_played": 87,
     "matches_won": 47
    },
    {
     "aspect": null,
-    "god": "Charon",
-    "matches_played": 136,
-    "matches_won": 63
-   },
-   {
-    "aspect": null,
-    "god": "Kali",
-    "matches_played": 78,
-    "matches_won": 38
-   },
-   {
-    "aspect": null,
-    "god": "Cerberus",
-    "matches_played": 125,
-    "matches_won": 58
-   },
-   {
-    "aspect": "Aspect of the Sickle",
-    "god": "Izanami",
-    "matches_played": 53,
-    "matches_won": 27
-   },
-   {
-    "aspect": null,
-    "god": "Atlas",
-    "matches_played": 138,
-    "matches_won": 63
-   },
-   {
-    "aspect": "Aspect of Unbound Destruction",
-    "god": "Kali",
-    "matches_played": 27,
-    "matches_won": 15
-   },
-   {
-    "aspect": "Aspect of Relativity",
-    "god": "Chronos",
-    "matches_played": 25,
-    "matches_won": 14
-   },
-   {
-    "aspect": "Aspect of the Rakshasa King",
     "god": "Ravana",
-    "matches_played": 43,
-    "matches_won": 22
-   },
-   {
-    "aspect": "Aspect of Vindication",
-    "god": "Bellona",
-    "matches_played": 21,
-    "matches_won": 12
+    "matches_played": 433,
+    "matches_won": 209
    },
    {
     "aspect": null,
-    "god": "Nike",
-    "matches_played": 123,
-    "matches_won": 55
+    "god": "Jormungandr",
+    "matches_played": 173,
+    "matches_won": 88
    },
    {
-    "aspect": null,
-    "god": "Ix Chel",
-    "matches_played": 146,
-    "matches_won": 64
-   },
-   {
-    "aspect": "Aspect of Righteous Flame",
-    "god": "Ne Zha",
-    "matches_played": 114,
-    "matches_won": 51
-   },
-   {
-    "aspect": "Aspect of Downpour",
-    "god": "Yemoja",
+    "aspect": "Aspect of Thermotherapy",
+    "god": "Ra",
     "matches_played": 49,
-    "matches_won": 24
+    "matches_won": 28
    },
    {
-    "aspect": "Aspect of Fellowship",
-    "god": "Danzaburou",
-    "matches_played": 36,
-    "matches_won": 18
+    "aspect": null,
+    "god": "Chronos",
+    "matches_played": 208,
+    "matches_won": 104
    },
    {
-    "aspect": "Aspect of the Nightstalker",
-    "god": "Xbalanque",
-    "matches_played": 29,
-    "matches_won": 15
+    "aspect": null,
+    "god": "Ne Zha",
+    "matches_played": 326,
+    "matches_won": 156
    },
    {
-    "aspect": "Aspect of the Falcon",
-    "god": "Horus",
-    "matches_played": 2,
-    "matches_won": 2
+    "aspect": null,
+    "god": "Chiron",
+    "matches_played": 371,
+    "matches_won": 176
    },
    {
-    "aspect": "Aspect of Combustion",
-    "god": "Agni",
-    "matches_played": 20,
-    "matches_won": 11
+    "aspect": null,
+    "god": "Neith",
+    "matches_played": 195,
+    "matches_won": 95
+   },
+   {
+    "aspect": null,
+    "god": "Kuzenbo",
+    "matches_played": 242,
+    "matches_won": 116
+   },
+   {
+    "aspect": null,
+    "god": "Merlin",
+    "matches_played": 534,
+    "matches_won": 245
+   },
+   {
+    "aspect": null,
+    "god": "Gilgamesh",
+    "matches_played": 123,
+    "matches_won": 62
+   },
+   {
+    "aspect": "Aspect of the Squall",
+    "god": "Kukulkan",
+    "matches_played": 55,
+    "matches_won": 30
+   },
+   {
+    "aspect": null,
+    "god": "Heimdallr",
+    "matches_played": 516,
+    "matches_won": 236
+   },
+   {
+    "aspect": null,
+    "god": "Yemoja",
+    "matches_played": 175,
+    "matches_won": 85
+   },
+   {
+    "aspect": "Aspect of Agony",
+    "god": "Loki",
+    "matches_played": 164,
+    "matches_won": 80
+   },
+   {
+    "aspect": "Aspect of Pandemonium",
+    "god": "Merlin",
+    "matches_played": 41,
+    "matches_won": 23
+   },
+   {
+    "aspect": null,
+    "god": "Sylvanus",
+    "matches_played": 288,
+    "matches_won": 134
+   },
+   {
+    "aspect": null,
+    "god": "Achilles",
+    "matches_played": 187,
+    "matches_won": 89
+   },
+   {
+    "aspect": null,
+    "god": "Anhur",
+    "matches_played": 381,
+    "matches_won": 173
+   },
+   {
+    "aspect": "Aspect of Spirits",
+    "god": "Kuzenbo",
+    "matches_played": 154,
+    "matches_won": 74
    },
    {
     "aspect": "Aspect of the Storm Front",
     "god": "Susano",
-    "matches_played": 49,
-    "matches_won": 23
+    "matches_played": 70,
+    "matches_won": 36
    },
    {
-    "aspect": "Aspect of the Death March",
-    "god": "Ah Puch",
-    "matches_played": 42,
-    "matches_won": 20
+    "aspect": "Aspect of Pride",
+    "god": "Anhur",
+    "matches_played": 79,
+    "matches_won": 40
+   },
+   {
+    "aspect": "Aspect of Conflagration",
+    "god": "Sol",
+    "matches_played": 288,
+    "matches_won": 131
+   },
+   {
+    "aspect": null,
+    "god": "Morgan Le Fay",
+    "matches_played": 168,
+    "matches_won": 79
+   },
+   {
+    "aspect": null,
+    "god": "Awilix",
+    "matches_played": 217,
+    "matches_won": 99
+   },
+   {
+    "aspect": "Aspect of Combustion",
+    "god": "Agni",
+    "matches_played": 28,
+    "matches_won": 16
+   },
+   {
+    "aspect": null,
+    "god": "Sol",
+    "matches_played": 143,
+    "matches_won": 67
+   },
+   {
+    "aspect": null,
+    "god": "Ix Chel",
+    "matches_played": 176,
+    "matches_won": 81
+   },
+   {
+    "aspect": null,
+    "god": "Charon",
+    "matches_played": 153,
+    "matches_won": 71
+   },
+   {
+    "aspect": null,
+    "god": "Nike",
+    "matches_played": 153,
+    "matches_won": 71
+   },
+   {
+    "aspect": "Aspect of the Cursed Crown",
+    "god": "Morgan Le Fay",
+    "matches_played": 77,
+    "matches_won": 38
+   },
+   {
+    "aspect": null,
+    "god": "Bacchus",
+    "matches_played": 183,
+    "matches_won": 83
+   },
+   {
+    "aspect": "Aspect of Heartbreak",
+    "god": "Aphrodite",
+    "matches_played": 226,
+    "matches_won": 100
+   },
+   {
+    "aspect": null,
+    "god": "Chaac",
+    "matches_played": 85,
+    "matches_won": 41
+   },
+   {
+    "aspect": "Aspect of Relativity",
+    "god": "Chronos",
+    "matches_played": 29,
+    "matches_won": 16
+   },
+   {
+    "aspect": "Aspect of the Fragmented",
+    "god": "Osiris",
+    "matches_played": 29,
+    "matches_won": 16
    },
    {
     "aspect": "Aspect of the Mother's Light",
     "god": "Ix Chel",
-    "matches_played": 78,
-    "matches_won": 34
+    "matches_played": 100,
+    "matches_won": 47
    },
    {
-    "aspect": "Aspect of Harmony",
-    "god": "Apollo",
-    "matches_played": 14,
-    "matches_won": 8
+    "aspect": "Aspect of Fellowship",
+    "god": "Danzaburou",
+    "matches_played": 40,
+    "matches_won": 21
+   },
+   {
+    "aspect": "Aspect of Downpour",
+    "god": "Yemoja",
+    "matches_played": 56,
+    "matches_won": 28
+   },
+   {
+    "aspect": "Aspect of the Sickle",
+    "god": "Izanami",
+    "matches_played": 66,
+    "matches_won": 32
+   },
+   {
+    "aspect": "Aspect of Vindication",
+    "god": "Bellona",
+    "matches_played": 23,
+    "matches_won": 13
+   },
+   {
+    "aspect": null,
+    "god": "Cerberus",
+    "matches_played": 153,
+    "matches_won": 68
+   },
+   {
+    "aspect": null,
+    "god": "Atlas",
+    "matches_played": 163,
+    "matches_won": 72
+   },
+   {
+    "aspect": "Aspect of Hysteria",
+    "god": "Baron Samedi",
+    "matches_played": 141,
+    "matches_won": 63
    },
    {
     "aspect": "Aspect of Shining Mist",
     "god": "Nu Wa",
-    "matches_played": 14,
-    "matches_won": 8
+    "matches_played": 19,
+    "matches_won": 11
    },
    {
-    "aspect": "Aspect of Obsidian",
-    "god": "Pele",
-    "matches_played": 38,
+    "aspect": "Aspect of Righteous Flame",
+    "god": "Ne Zha",
+    "matches_played": 148,
+    "matches_won": 65
+   },
+   {
+    "aspect": "Aspect of Unbound Destruction",
+    "god": "Kali",
+    "matches_played": 35,
     "matches_won": 18
+   },
+   {
+    "aspect": "Aspect of the Heroic Tutor",
+    "god": "Chiron",
+    "matches_played": 22,
+    "matches_won": 12
+   },
+   {
+    "aspect": null,
+    "god": "Kali",
+    "matches_played": 103,
+    "matches_won": 45
    },
    {
     "aspect": "Aspect of the Lifewarden",
     "god": "Eset",
-    "matches_played": 56,
-    "matches_won": 25
+    "matches_played": 67,
+    "matches_won": 30
    },
    {
-    "aspect": "Aspect of the Devourer",
-    "god": "Scylla",
+    "aspect": "Aspect of Harmony",
+    "god": "Apollo",
+    "matches_played": 16,
+    "matches_won": 9
+   },
+   {
+    "aspect": "Aspect of the Death March",
+    "god": "Ah Puch",
+    "matches_played": 50,
+    "matches_won": 23
+   },
+   {
+    "aspect": "Aspect of the Watchful Pride",
+    "god": "Bastet",
+    "matches_played": 50,
+    "matches_won": 23
+   },
+   {
+    "aspect": "Aspect of the Rakshasa King",
+    "god": "Ravana",
+    "matches_played": 67,
+    "matches_won": 29
+   },
+   {
+    "aspect": "Aspect of Prey",
+    "god": "Sobek",
     "matches_played": 31,
     "matches_won": 15
    },
    {
     "aspect": "Aspect of the General",
     "god": "Guan Yu",
-    "matches_played": 22,
-    "matches_won": 11
+    "matches_played": 29,
+    "matches_won": 14
    },
    {
-    "aspect": "Aspect of the Watchful Pride",
-    "god": "Bastet",
+    "aspect": "Aspect of the Devourer",
+    "god": "Scylla",
+    "matches_played": 37,
+    "matches_won": 17
+   },
+   {
+    "aspect": "Aspect of Obsidian",
+    "god": "Pele",
+    "matches_played": 40,
+    "matches_won": 18
+   },
+   {
+    "aspect": "Aspect of the Nightstalker",
+    "god": "Xbalanque",
     "matches_played": 35,
     "matches_won": 16
    },
    {
-    "aspect": "Aspect of the Gilded Victor",
-    "god": "Discordia",
-    "matches_played": 16,
-    "matches_won": 8
+    "aspect": "Aspect of the Falcon",
+    "god": "Horus",
+    "matches_played": 4,
+    "matches_won": 3
    },
    {
-    "aspect": "Aspect of Strife",
-    "god": "Cernunnos",
-    "matches_played": 20,
-    "matches_won": 9
-   },
-   {
-    "aspect": "Aspect of Disruption",
-    "god": "Hun Batz",
-    "matches_played": 20,
-    "matches_won": 9
-   },
-   {
-    "aspect": "Aspect of Transformation",
-    "god": "Sun Wukong",
-    "matches_played": 66,
+    "aspect": "Aspect of the Last Call",
+    "god": "Maman Brigitte",
+    "matches_played": 61,
     "matches_won": 24
-   },
-   {
-    "aspect": "Aspect of Rage",
-    "god": "Mordred",
-    "matches_played": 23,
-    "matches_won": 10
-   },
-   {
-    "aspect": null,
-    "god": "Osiris",
-    "matches_played": 51,
-    "matches_won": 19
    },
    {
     "aspect": "Aspect of the Rude Awakening",
     "god": "Kumbhakarna",
-    "matches_played": 55,
-    "matches_won": 20
+    "matches_played": 68,
+    "matches_won": 26
    },
    {
-    "aspect": "Aspect of the Warped",
-    "god": "Cu Chulainn",
-    "matches_played": 39,
-    "matches_won": 15
+    "aspect": "Aspect of Transformation",
+    "god": "Sun Wukong",
+    "matches_played": 72,
+    "matches_won": 27
    },
    {
-    "aspect": "Aspect of Souls",
-    "god": "Cerberus",
-    "matches_played": 21,
-    "matches_won": 9
+    "aspect": "Aspect of Strife",
+    "god": "Cernunnos",
+    "matches_played": 25,
+    "matches_won": 11
+   },
+   {
+    "aspect": "Aspect of Disruption",
+    "god": "Hun Batz",
+    "matches_played": 25,
+    "matches_won": 11
+   },
+   {
+    "aspect": "Aspect of Rage",
+    "god": "Mordred",
+    "matches_played": 25,
+    "matches_won": 11
    },
    {
     "aspect": "Aspect of Grover's Wrath",
     "god": "Sylvanus",
-    "matches_played": 43,
-    "matches_won": 16
+    "matches_played": 50,
+    "matches_won": 19
+   },
+   {
+    "aspect": "Aspect of Souls",
+    "god": "Cerberus",
+    "matches_played": 29,
+    "matches_won": 12
+   },
+   {
+    "aspect": "Aspect of the Warped",
+    "god": "Cu Chulainn",
+    "matches_played": 66,
+    "matches_won": 23
+   },
+   {
+    "aspect": null,
+    "god": "Osiris",
+    "matches_played": 73,
+    "matches_won": 25
    },
    {
     "aspect": null,
     "god": "Maman Brigitte",
-    "matches_played": 468,
-    "matches_won": 131
+    "matches_played": 520,
+    "matches_won": 145
+   },
+   {
+    "aspect": "Aspect of the Gilded Victor",
+    "god": "Discordia",
+    "matches_played": 19,
+    "matches_won": 8
    },
    {
     "aspect": "Aspect of the Unburdened",
@@ -3153,34 +3171,28 @@
     "matches_won": 3
    },
    {
-    "aspect": "Aspect of Preservation",
-    "god": "Hercules",
-    "matches_played": 5,
-    "matches_won": 3
-   },
-   {
-    "aspect": "Aspect of Prey",
-    "god": "Sobek",
-    "matches_played": 23,
-    "matches_won": 9
-   },
-   {
     "aspect": "Aspect of Loyalty",
     "god": "Fenrir",
     "matches_played": 14,
     "matches_won": 6
    },
    {
-    "aspect": "Aspect of the Cosmos",
-    "god": "Nut",
-    "matches_played": 3,
-    "matches_won": 2
+    "aspect": "Aspect of the Tollkeeper",
+    "god": "Charon",
+    "matches_played": 35,
+    "matches_won": 12
+   },
+   {
+    "aspect": "Aspect of Ferocity",
+    "god": "Da Ji",
+    "matches_played": 18,
+    "matches_won": 7
    },
    {
     "aspect": "Aspect of Ruin",
     "god": "Hecate",
-    "matches_played": 19,
-    "matches_won": 7
+    "matches_played": 22,
+    "matches_won": 8
    },
    {
     "aspect": "Aspect of Valor",
@@ -3195,39 +3207,33 @@
     "matches_won": 4
    },
    {
-    "aspect": "Aspect of the Rotund Jotunn",
-    "god": "Cabrakan",
-    "matches_played": 16,
-    "matches_won": 6
-   },
-   {
-    "aspect": "Aspect of the Tollkeeper",
-    "god": "Charon",
-    "matches_played": 32,
-    "matches_won": 10
-   },
-   {
-    "aspect": "Aspect of Ferocity",
-    "god": "Da Ji",
-    "matches_played": 13,
-    "matches_won": 5
-   },
-   {
-    "aspect": "Aspect of Calamity",
-    "god": "Geb",
-    "matches_played": 7,
+    "aspect": "Aspect of Preservation",
+    "god": "Hercules",
+    "matches_played": 6,
     "matches_won": 3
    },
    {
-    "aspect": "Aspect of the Heroic Tutor",
-    "god": "Chiron",
-    "matches_played": 12,
-    "matches_won": 4
+    "aspect": "Aspect of the Rotund Jotunn",
+    "god": "Cabrakan",
+    "matches_played": 20,
+    "matches_won": 7
+   },
+   {
+    "aspect": "Aspect of the Cosmos",
+    "god": "Nut",
+    "matches_played": 7,
+    "matches_won": 3
    },
    {
     "aspect": "Aspect of Mangetsu",
     "god": "Tsukuyomi",
     "matches_played": 8,
+    "matches_won": 3
+   },
+   {
+    "aspect": "Aspect of Calamity",
+    "god": "Geb",
+    "matches_played": 9,
     "matches_won": 3
    },
    {
@@ -3237,15 +3243,15 @@
     "matches_won": 2
    },
    {
+    "aspect": "Aspect of Precision",
+    "god": "Rama",
+    "matches_played": 8,
+    "matches_won": 2
+   },
+   {
     "aspect": "Aspect of Shattering",
     "god": "Ymir",
     "matches_played": 5,
-    "matches_won": 1
-   },
-   {
-    "aspect": "Aspect of Precision",
-    "god": "Rama",
-    "matches_played": 6,
     "matches_won": 1
    }
   ],

@@ -319,7 +319,12 @@
     "value": "aspect-of-agony"
    }
   ],
-  "maman-brigitte": [],
+  "maman-brigitte": [
+   {
+    "name": "Aspect of the Last Call",
+    "value": "aspect-of-the-last-call"
+   }
+  ],
   "medusa": [],
   "mercury": [],
   "merlin": [
@@ -673,7 +678,7 @@
    "start": "2026-12-01T11:30:00.000Z"
   },
   "ob50": {
-   "end": "2026-12-20T13:12:46.000Z",
+   "end": "2026-12-21T13:14:17.000Z",
    "start": "2026-12-15T11:30:00.000Z"
   }
  }

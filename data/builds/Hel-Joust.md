@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.43
-    win_rate: 0.5219
-    matches: 135
+    pick_rate: 0.44
+    win_rate: 0.5175
+    matches: 165
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.42
-    win_rate: 0.59
-    matches: 132
+    pick_rate: 0.44
+    win_rate: 0.6
+    matches: 165
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Book of Thoth
     removed: Lotus Sickle
-    reason: Conquest community 63% win over 104 matches (vs 54% on this god), taking
+    reason: Conquest community 63% win over 120 matches (vs 54% on this god), taking
       the model's weakest slot from Lotus Sickle
   borrowed_from: Conquest
   starter: *id001

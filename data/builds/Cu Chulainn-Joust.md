@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.92
-    win_rate: 0.4835
-    matches: 448
+    pick_rate: 0.91
+    win_rate: 0.479
+    matches: 537
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.37
-    win_rate: 0.38
-    matches: 180
+    pick_rate: 0.35
+    win_rate: 0.37
+    matches: 206
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -416,13 +416,13 @@ builds:
   archetype: hybrid
   slot_order:
   - Golden Blade
+  - Brawler’s Beat Stick
   - Toxic Blade
   - Berserker's Shield
-  - Tyrfing
   - Hide of the Nemean Lion
   - Amanita Charm
   flex_slots:
-  - Tyrfing
+  - Brawler’s Beat Stick
   - Hide of the Nemean Lion
   situational_swaps:
   - vs_tag: heavy_cc
@@ -446,6 +446,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.54
+    Brawler’s Beat Stick:
+      total: 0.43
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.41
     Toxic Blade:
       total: 0.53
       efficiency: 0.46
@@ -458,12 +464,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.39
-    Tyrfing:
-      total: 0.53
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
     Hide of the Nemean Lion:
       total: 0.38
       efficiency: 0.54
@@ -479,8 +479,12 @@ builds:
   swaps:
   - added: Hide of the Nemean Lion
     removed: Shield Splitter
-    reason: Conquest community 68% win over 49 matches (vs 49% on this god), taking
+    reason: Conquest community 64% win over 53 matches (vs 48% on this god), taking
       the model's weakest slot from Shield Splitter
+  - added: Brawler’s Beat Stick
+    removed: Tyrfing
+    reason: Conquest community 57% win over 148 matches (vs 48% on this god), taking
+      the model's weakest slot from Tyrfing
   borrowed_from: Conquest
   starter: *id001
   relic: *id002
