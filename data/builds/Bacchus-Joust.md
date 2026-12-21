@@ -6,15 +6,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
-  - Brawler’s Beat Stick
   - Kinetic Cuirass
+  - Shield Splitter
   - Freya's Tears
   - Draconic Scale
   - Amanita Charm
   - Erosion
   flex_slots:
   - Draconic Scale
-  - Brawler’s Beat Stick
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -26,26 +26,26 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Brawler’s Beat Stick:
-      total: 0.56
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.66
     Kinetic Cuirass:
       total: 0.66
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.71
+    Shield Splitter:
+      total: 0.57
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
     Freya's Tears:
       total: 0.58
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -57,7 +57,7 @@ builds:
       fit: 0.61
     Amanita Charm:
       total: 0.79
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.89
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.42
-    win_rate: 0.5514
-    matches: 546
+    pick_rate: 0.35
+    win_rate: 0.5903
+    matches: 121
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.35
-    win_rate: 0.5
-    matches: 455
+    pick_rate: 0.39
+    win_rate: 0.52
+    matches: 135
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -105,8 +105,8 @@ builds:
     swap: Glorious Pridwen — physical protection
     swap_item: Glorious Pridwen
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Lifesteal bruiser skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
@@ -118,13 +118,13 @@ builds:
       fit: 0.69
     Shield of the Phoenix:
       total: 0.7
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.83
     Freya's Tears:
       total: 0.55
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -135,8 +135,8 @@ builds:
       pick: 0.0
       fit: 0.59
     Amanita Charm:
-      total: 0.8
-      efficiency: 0.68
+      total: 0.81
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.92
@@ -177,8 +177,8 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Screeching Gargoyle:
-      total: 0.58
-      efficiency: 0.52
+      total: 0.59
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.58
-      efficiency: 0.47
+      total: 0.57
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.47
     Tyrfing:
-      total: 0.53
+      total: 0.54
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -273,8 +273,8 @@ builds:
       pick: 0.0
       fit: 0.67
     Amanita Charm:
-      total: 0.66
-      efficiency: 0.68
+      total: 0.67
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -284,14 +284,14 @@ builds:
   archetype: cooldown
   slot_order:
   - Genji's Guard
-  - Breastplate of Valor
+  - Jotunn's Revenge
   - Kinetic Cuirass
   - Gladiator's Shield
   - Freya's Tears
   - Soul Gem
   flex_slots:
   - Gladiator's Shield
-  - Breastplate of Valor
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -310,18 +310,18 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.58
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.45
-    Breastplate of Valor:
+    Jotunn's Revenge:
       total: 0.54
-      efficiency: 0.63
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.45
+      fit: 0.42
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.57
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -334,7 +334,7 @@ builds:
       fit: 0.67
     Freya's Tears:
       total: 0.6
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -356,7 +356,7 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Jotunn's Revenge
   - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
@@ -376,7 +376,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -399,14 +399,14 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
       total: 0.68
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -418,12 +418,12 @@ builds:
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
-  - Spear of Desolation
+  - Death Metal
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Shield Splitter
-  - Spear of Desolation
+  - Jotunn's Revenge
+  - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -435,8 +435,8 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
@@ -453,20 +453,20 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.51
-      efficiency: 0.58
+      total: 0.55
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.44
-    Spear of Desolation:
+    Death Metal:
       total: 0.49
-      efficiency: 0.6
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
-      fit: 0.38
+      fit: 0.33
     Rod of Tahuti:
       total: 0.56
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.31
@@ -481,15 +481,15 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Brawler’s Beat Stick
   - Kinetic Cuirass
+  - Shield Splitter
   - Freya's Tears
   - Draconic Scale
   - Amanita Charm
   - Erosion
   flex_slots:
   - Draconic Scale
-  - Brawler’s Beat Stick
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -501,26 +501,26 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
-    Brawler’s Beat Stick:
-      total: 0.56
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.66
     Kinetic Cuirass:
       total: 0.66
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.71
+    Shield Splitter:
+      total: 0.57
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
     Freya's Tears:
       total: 0.58
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -532,7 +532,7 @@ builds:
       fit: 0.61
     Amanita Charm:
       total: 0.79
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.89
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.64
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Kinetic Cuirass
+  - Freya's Tears
+  - Draconic Scale
+  - Amanita Charm
+  - Erosion
+  - Shogun's Ofuda
+  flex_slots:
+  - Draconic Scale
+  - Shogun's Ofuda
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Kinetic Cuirass:
+      total: 0.66
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.71
+    Freya's Tears:
+      total: 0.58
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
+    Draconic Scale:
+      total: 0.57
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.61
+    Amanita Charm:
+      total: 0.79
+      efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.89
+    Erosion:
+      total: 0.58
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
+    Shogun's Ofuda:
+      total: 0.43
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+  swaps:
+  - added: Shogun's Ofuda
+    removed: Shield Splitter
+    reason: Conquest community 68% win over 41 matches (vs 52% on this god), taking
+      the model's weakest slot from Shield Splitter
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

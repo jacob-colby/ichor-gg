@@ -319,6 +319,7 @@
     "value": "aspect-of-agony"
    }
   ],
+  "maman-brigitte": [],
   "medusa": [],
   "mercury": [],
   "merlin": [
@@ -493,16 +494,8 @@
     "value": "aspect-of-revelry"
    },
    {
-    "name": "Aspect of Transformation",
-    "value": "aspect-of-transformation"
-   },
-   {
     "name": "Aspect of the Passionate Storm",
     "value": "aspect-of-the-passionate-storm"
-   },
-   {
-    "name": "Aspect of the Sickle",
-    "value": "aspect-of-the-sickle"
    }
   ],
   "thor": [
@@ -542,7 +535,12 @@
     "value": "aspect-of-downpour"
    }
   ],
-  "ymir": [],
+  "ymir": [
+   {
+    "name": "Aspect of Shattering",
+    "value": "aspect-of-shattering"
+   }
+  ],
   "zeus": []
  },
  "census_from": {
@@ -605,6 +603,7 @@
   "kumbhakarna": "2026-12-11T00:18:56.000Z",
   "kuzenbo": "2026-12-10T20:17:40.000Z",
   "loki": "2026-12-10T23:33:59.000Z",
+  "maman-brigitte": "2026-12-17T01:06:40.000Z",
   "medusa": "2026-12-10T23:02:53.000Z",
   "mercury": "2026-12-10T21:43:37.000Z",
   "merlin": "2026-12-10T23:31:17.000Z",
@@ -644,7 +643,7 @@
   "ymir": "2026-12-11T00:05:45.000Z",
   "zeus": "2026-12-10T22:50:01.000Z"
  },
- "complete_from": "2026-11-03T11:30:13.083Z",
+ "complete_from": "2026-11-17T11:30:00.000Z",
  "division": "obsidian",
  "refiled": [
   {
@@ -665,17 +664,17 @@
   }
  ],
  "windows": {
-  "ob47": {
-   "end": "2026-11-17T11:29:23.093Z",
-   "start": "2026-11-03T11:30:13.083Z"
-  },
   "ob48": {
    "end": "2026-12-01T11:30:00.000Z",
    "start": "2026-11-17T11:30:00.000Z"
   },
   "ob49": {
-   "end": "2026-12-13T13:15:09.000Z",
+   "end": "2026-12-15T11:30:00.000Z",
    "start": "2026-12-01T11:30:00.000Z"
+  },
+  "ob50": {
+   "end": "2026-12-20T13:12:46.000Z",
+   "start": "2026-12-15T11:30:00.000Z"
   }
  }
 }

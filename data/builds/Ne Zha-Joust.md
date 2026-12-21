@@ -38,20 +38,20 @@ builds:
       pick: 0.0
       fit: 1.0
     The Reaper:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.75
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 1.0
     Pendulum Blade:
-      total: 0.71
-      efficiency: 0.43
+      total: 0.72
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:
       total: 0.69
-      efficiency: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.88
@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.98
   starter: &id001
-    base: Leather Cowl
-    upgrade: Hunter's Cowl
-    pick_rate: 0.34
-    win_rate: 0.535
-    matches: 489
+    base: Bumba's Cudgel
+    upgrade: Bumba's Hammer
+    pick_rate: 0.28
+    win_rate: 0.3811
+    matches: 108
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.42
-    win_rate: 0.47
-    matches: 604
+    pick_rate: 0.39
+    win_rate: 0.43
+    matches: 150
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -99,8 +99,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -129,14 +129,14 @@ builds:
       pick: 0.0
       fit: 0.63
     The Reaper:
-      total: 0.62
-      efficiency: 0.52
+      total: 0.61
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.72
     The Crusher:
-      total: 0.54
-      efficiency: 0.51
+      total: 0.53
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -184,19 +184,19 @@ builds:
       fit: 0.78
     The Reaper:
       total: 0.66
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.81
     Pendulum Blade:
-      total: 0.6
-      efficiency: 0.43
+      total: 0.61
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.78
     The Crusher:
       total: 0.58
-      efficiency: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -207,7 +207,7 @@ builds:
       pick: 0.0
       fit: 0.66
     Heartseeker:
-      total: 0.6
+      total: 0.61
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -221,11 +221,11 @@ builds:
   - Kinetic Cuirass
   - Shield Splitter
   - Shield of the Phoenix
+  - Runeforged Hammer
   - Amanita Charm
-  - Erosion
   flex_slots:
-  - Shield Splitter
-  - Erosion
+  - Jotunn's Revenge
+  - Runeforged Hammer
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -255,29 +255,29 @@ builds:
       pick: 0.0
       fit: 0.62
     Shield Splitter:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.59
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.53
     Shield of the Phoenix:
       total: 0.67
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.77
+    Runeforged Hammer:
+      total: 0.54
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.51
     Amanita Charm:
       total: 0.77
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.85
-    Erosion:
-      total: 0.53
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
   starter: *id001
   relic: *id002
 - source: suggested
@@ -300,8 +300,8 @@ builds:
     swap: Screeching Gargoyle — magical protection
     swap_item: Screeching Gargoyle
   - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -315,25 +315,25 @@ builds:
       pick: 0.0
       fit: 1.0
     The Reaper:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.75
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 1.0
     Pendulum Blade:
-      total: 0.71
-      efficiency: 0.43
+      total: 0.72
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:
       total: 0.73
-      efficiency: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.95
     Titan's Bane:
-      total: 0.71
+      total: 0.72
       efficiency: 0.48
       win: 0.5
       pick: 0.0
@@ -376,13 +376,13 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.55
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.64
     Toxic Blade:
       total: 0.65
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -393,8 +393,8 @@ builds:
       pick: 0.0
       fit: 0.74
     The Reaper:
-      total: 0.62
-      efficiency: 0.57
+      total: 0.61
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -406,7 +406,7 @@ builds:
       fit: 0.99
     Silverbranch Bow:
       total: 0.57
-      efficiency: 0.49
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -416,21 +416,21 @@ builds:
   archetype: cooldown
   slot_order:
   - Chandra's Grace
-  - Genji's Guard
   - Jotunn's Revenge
   - Hydra's Lament
+  - Damaru
   - Arondight
   - Pendulum Blade
   flex_slots:
   - Arondight
-  - Genji's Guard
+  - Damaru
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
+    swap: Genji's Guard — magical protection
+    swap_item: Genji's Guard
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -442,16 +442,10 @@ builds:
   slot_scores:
     Chandra's Grace:
       total: 0.6
-      efficiency: 0.45
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.75
-    Genji's Guard:
-      total: 0.5
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.5
     Jotunn's Revenge:
       total: 0.75
       efficiency: 0.65
@@ -464,15 +458,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.75
+    Damaru:
+      total: 0.51
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.5
     Arondight:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Pendulum Blade:
       total: 0.64
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -513,20 +513,20 @@ builds:
       pick: 0.0
       fit: 1.0
     The Reaper:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.75
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 1.0
     Pendulum Blade:
-      total: 0.71
-      efficiency: 0.43
+      total: 0.72
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:
       total: 0.69
-      efficiency: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.88

@@ -26,8 +26,8 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
@@ -44,20 +44,20 @@ builds:
       pick: 0.0
       fit: 0.59
     Shield Splitter:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.6
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.55
     Freya's Tears:
       total: 0.52
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.44
     Amanita Charm:
       total: 0.73
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -71,29 +71,29 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.8
-    win_rate: 0.55
-    matches: 579
+    win_rate: 0.5335
+    matches: 229
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.43
-    win_rate: 0.56
-    matches: 311
+    pick_rate: 0.49
+    win_rate: 0.48
+    matches: 140
     basis: community
     borrowed_from: Conquest
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Toxic Blade
+  - Golden Blade
   - Berserker's Shield
   - Kinetic Cuirass
   - Shield Splitter
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
-  - Toxic Blade
-  - Shield Splitter
+  - Berserker's Shield
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -105,17 +105,17 @@ builds:
     swap: Glorious Pridwen — physical protection
     swap_item: Glorious Pridwen
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: Lifesteal bruiser skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Toxic Blade:
+    Golden Blade:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
-      fit: 0.62
+      fit: 0.55
     Berserker's Shield:
       total: 0.57
       efficiency: 0.72
@@ -129,20 +129,20 @@ builds:
       pick: 0.0
       fit: 0.57
     Shield Splitter:
-      total: 0.54
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.49
     Shield of the Phoenix:
       total: 0.65
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.72
     Amanita Charm:
       total: 0.74
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -152,14 +152,14 @@ builds:
   archetype: anti-tank
   slot_order:
   - Stone of Binding
+  - Avenging Blade
   - Toxic Blade
   - Jotunn's Revenge
-  - Void Shield
   - Void Stone
   - Amanita Charm
   flex_slots:
+  - Jotunn's Revenge
   - Void Stone
-  - Void Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -182,24 +182,24 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.67
-    Toxic Blade:
-      total: 0.59
-      efficiency: 0.47
+    Avenging Blade:
+      total: 0.57
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
-      fit: 0.72
+      fit: 0.66
+    Toxic Blade:
+      total: 0.59
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.73
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.49
-    Void Shield:
-      total: 0.57
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
     Void Stone:
       total: 0.57
       efficiency: 0.47
@@ -208,7 +208,7 @@ builds:
       fit: 0.67
     Amanita Charm:
       total: 0.67
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -244,12 +244,12 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.58
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.71
     Berserker's Shield:
-      total: 0.58
+      total: 0.59
       efficiency: 0.72
       win: 0.5
       pick: 0.0
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.48
     Tyrfing:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -274,7 +274,7 @@ builds:
       fit: 0.69
     Amanita Charm:
       total: 0.67
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -284,14 +284,14 @@ builds:
   archetype: cooldown
   slot_order:
   - Genji's Guard
-  - Breastplate of Valor
+  - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield of the Phoenix
   - Gladiator's Shield
   - Freya's Tears
   flex_slots:
   - Gladiator's Shield
-  - Breastplate of Valor
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -303,23 +303,23 @@ builds:
     swap: Glorious Pridwen — physical protection
     swap_item: Glorious Pridwen
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
       total: 0.56
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.41
-    Breastplate of Valor:
+    Jotunn's Revenge:
       total: 0.52
-      efficiency: 0.63
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.41
+      fit: 0.39
     Kinetic Cuirass:
       total: 0.55
       efficiency: 0.61
@@ -328,7 +328,7 @@ builds:
       fit: 0.49
     Shield of the Phoenix:
       total: 0.67
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -340,7 +340,7 @@ builds:
       fit: 0.62
     Freya's Tears:
       total: 0.58
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -369,8 +369,8 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
@@ -387,20 +387,20 @@ builds:
       pick: 0.0
       fit: 0.59
     Shield Splitter:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.6
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.55
     Freya's Tears:
       total: 0.52
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.44
     Amanita Charm:
       total: 0.73
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.77

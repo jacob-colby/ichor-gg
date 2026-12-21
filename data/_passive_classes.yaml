@@ -606,8 +606,20 @@ items:
     classes: [C5, A1]
     note: "the same \"first ability cast +20% cap-ignoring penetration, 10s\" clause as Obsidian Shard"
   Totem of Death:
-    classes: [B2, C1]
-    note: "10% of the target's MISSING health per echo, once per second — the target's health state, of which a build score has none"
+    variants:
+      - match: "equal to 8%"
+        patch: Open Beta 47
+        classes: [B2, C1]
+        note: "8% of the target's MISSING health per echo, once per second — the target's health state, of which a build score has none"
+      # Open Beta 50 (wiki, 2026-12-15) moved the printed +55 Intelligence into
+      # an Adaptive Stat line (+40 Strength or +55 Intelligence), which
+      # `price_adaptive` reprices, so the A1 clause is priced; and the echo hit
+      # became 25 + 4% of missing health, the same B2/C1 shape as before.
+      - match: "equal to 25 + 4%"
+        patch: Open Beta 50
+        classes: [A1, B2, C1]
+        priced: [A1]
+        note: "Adaptive Stat priced; 25 + 4% of the target's MISSING health per echo, once per second — the target's health state, of which a build score has none"
   Toxic Blade:
     classes: [D2, C2]
     note: "25% anti-heal and -7% attack speed on the target per attack hit; +7% attack speed to you, 3 stacks, 5s"

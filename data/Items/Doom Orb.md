@@ -4,7 +4,7 @@ name: Doom Orb
 tier: 3
 cost: 2700
 stats:
-  Intelligence: '70'
+  Intelligence: '75'
   Max Mana: '200'
   Mana Regen: '2'
   Penetration: '10'
@@ -15,7 +15,7 @@ builds_from:
 - Oracle Staff
 builds_into: []
 source_url: https://wiki.smite2.com/w/Doom_Orb
-last_verified: '2026-12-10'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 Kill or Assist a Minion: +1 Stack. Kill or Assist a God: +5 Stacks. Per Stack: +8 Intelligence Max 5 Stacks. Stacks last 15s. Stacks fall off one at a time

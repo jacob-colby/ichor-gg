@@ -8,13 +8,13 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Magi's Cloak
+  - Shield Splitter
   - Freya's Tears
   - Mantle Of Discord
   - Amanita Charm
-  - Erosion
   flex_slots:
-  - Freya's Tears
-  - Erosion
+  - Magi's Cloak
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -43,9 +43,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.64
+    Shield Splitter:
+      total: 0.57
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
     Freya's Tears:
       total: 0.58
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -57,29 +63,23 @@ builds:
       fit: 0.64
     Amanita Charm:
       total: 0.77
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.86
-    Erosion:
-      total: 0.56
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.61
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.45
-    win_rate: 0.5216
-    matches: 813
+    win_rate: 0.5522
+    matches: 235
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.42
-    win_rate: 0.5
-    matches: 759
+    pick_rate: 0.5
+    win_rate: 0.48
+    matches: 262
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -118,7 +118,7 @@ builds:
       fit: 0.69
     Shield of the Phoenix:
       total: 0.7
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -136,7 +136,7 @@ builds:
       fit: 0.79
     Amanita Charm:
       total: 0.79
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.89
@@ -177,8 +177,8 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Screeching Gargoyle:
-      total: 0.58
-      efficiency: 0.52
+      total: 0.59
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -190,7 +190,7 @@ builds:
       fit: 0.72
     Toxic Blade:
       total: 0.58
-      efficiency: 0.4
+      efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.76
@@ -207,7 +207,7 @@ builds:
       pick: 0.0
       fit: 0.68
     Soul Gem:
-      total: 0.73
+      total: 0.72
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -221,10 +221,10 @@ builds:
   - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
+  - Shield of the Phoenix
   - Amanita Charm
-  - Soul Gem
   flex_slots:
-  - Soul Gem
+  - Toxic Blade
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -234,8 +234,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -243,14 +243,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
-      efficiency: 0.51
+      total: 0.58
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.64
     Toxic Blade:
-      total: 0.57
-      efficiency: 0.47
+      total: 0.56
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -266,32 +266,32 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.47
-    Amanita Charm:
-      total: 0.65
-      efficiency: 0.68
-      win: 0.5
-      pick: 0.0
-      fit: 0.62
-    Soul Gem:
+    Shield of the Phoenix:
       total: 0.57
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.55
+    Amanita Charm:
+      total: 0.65
+      efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.62
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: cooldown
   slot_order:
   - Genji's Guard
-  - Breastplate of Valor
+  - Jotunn's Revenge
   - Kinetic Cuirass
   - Gladiator's Shield
   - Freya's Tears
   - Soul Gem
   flex_slots:
   - Gladiator's Shield
-  - Breastplate of Valor
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -310,18 +310,18 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.58
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.45
-    Breastplate of Valor:
+    Jotunn's Revenge:
       total: 0.54
-      efficiency: 0.63
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.45
+      fit: 0.42
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.57
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -334,7 +334,7 @@ builds:
       fit: 0.67
     Freya's Tears:
       total: 0.6
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -356,8 +356,8 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
+  - Toxic Blade
   - Jotunn's Revenge
-  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -376,13 +376,13 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.56
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.6
     Toxic Blade:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -399,14 +399,14 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
       total: 0.66
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -459,8 +459,8 @@ builds:
       pick: 0.0
       fit: 0.48
     Shield Splitter:
-      total: 0.51
-      efficiency: 0.58
+      total: 0.55
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -483,13 +483,13 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Magi's Cloak
+  - Shield Splitter
   - Freya's Tears
   - Mantle Of Discord
   - Amanita Charm
-  - Erosion
   flex_slots:
-  - Freya's Tears
-  - Erosion
+  - Magi's Cloak
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -518,9 +518,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.64
+    Shield Splitter:
+      total: 0.57
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
     Freya's Tears:
       total: 0.58
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -532,16 +538,10 @@ builds:
       fit: 0.64
     Amanita Charm:
       total: 0.77
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.86
-    Erosion:
-      total: 0.56
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.61
   starter: *id001
   relic: *id002
 ---

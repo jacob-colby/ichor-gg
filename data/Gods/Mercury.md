@@ -12,9 +12,15 @@ base_stats:
   health:
     base: 619.0
     per_level: 94.0
+  health_regen:
+    base: 1.7
+    per_level: 0.2
   mana:
     base: 296.0
     per_level: 42.0
+  mana_regen:
+    base: 1.46
+    per_level: 0.13
   physical_prot:
     base: 18.76
     per_level: 2.76
@@ -24,18 +30,12 @@ base_stats:
   attack_speed:
     base: 1.0
     per_level: 1.51
-  move_speed:
-    base: 383.0
-    per_level: 0.0
   attack_power:
     base: 47.95
     per_level: 2.59
-  health_regen:
-    base: 1.7
-    per_level: 0.2
-  mana_regen:
-    base: 1.46
-    per_level: 0.13
+  move_speed:
+    base: 383.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Mercury Basic Attack
@@ -46,14 +46,14 @@ abilities:
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 1.92 meters'
   - 'Cone Angle: 120 degrees'
-  description: Deal Physical Damage to an enemy in front of you
-  damage_type: physical
   detail_kinds:
   - null
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Deal Physical Damage to an enemy in front of you
 - slot: Passive
   name: Fastest God Alive
   details:
@@ -63,13 +63,13 @@ abilities:
     Damage Bonus
   - 'Max Stacks: 500'
   - 'Max Damage Boost: 25%'
-  description: For every 1 centimeter traveled, gain a 0.05% Damage Bonus on your
-    next Attack
   detail_kinds:
   - null
   - null
   - buff
   - buff
+  description: For every 1 centimeter traveled, gain a 0.05% Damage Bonus on your
+    next Attack
 - slot: 1st Ability
   name: Made You Look
   cooldown:
@@ -83,15 +83,12 @@ abilities:
   details:
   - This ability can Critically Hit, apply Ability Item effects, and apply Attack
     Item effects
-  - 'Damage: 80 | 115 | 150 | 185 | 220'
-  - 'Damage Scaling: 70% Basic Attack Damage'
+  - 'Damage: 90 | 125 | 160 | 195 | 230'
+  - 'Damage Scaling: 80% Basic Attack Damage'
   - 'Range: 7.68 meters'
   - 'Radius: 1.4 | 1.6 | 1.8 | 2 | 2.2 meters'
   - 'Cooldown: 11 | 10.5 | 10 | 9.5 | 9 seconds'
   - 'Cost: 50 mana'
-  description: Move in the blink of an eye, dealing Physical Damage to every enemy
-    within a target area
-  damage_type: physical
   detail_kinds:
   - null
   - physical
@@ -100,6 +97,9 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Move in the blink of an eye, dealing Physical Damage to every enemy
+    within a target area
 - slot: 2nd Ability
   name: Maximum Velocity
   cooldown:
@@ -121,7 +121,6 @@ abilities:
   - 'Movement Speed: 2 | 4 | 6 | 8 | 10%'
   - 'Cooldown: 14 | 13.5 | 13 | 12.5 | 12 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
-  description: Gain increased Attack Speed and become Slow Immune for the duration
   detail_kinds:
   - buff
   - buff
@@ -129,6 +128,7 @@ abilities:
   - buff
   - mechanic
   - mechanic
+  description: Gain increased Attack Speed and become Slow Immune for the duration
 - slot: 3rd Ability
   name: Special Delivery
   cooldown:
@@ -152,11 +152,6 @@ abilities:
   - 'Radius: 0.48 meters'
   - 'Cooldown: 15 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
-  description: Dash forward, Knocking aside minions and dealing Physical Damage to
-    them. Grab the first enemy god encountered, Spinning them. The enemy god takes
-    Physical Damage every 0.25 seconds until the effect ends. They are then Thrown
-    in the direction you are facing
-  damage_type: physical
   detail_kinds:
   - debuff
   - null
@@ -169,6 +164,11 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Dash forward, Knocking aside minions and dealing Physical Damage to
+    them. Grab the first enemy god encountered, Spinning them. The enemy god takes
+    Physical Damage every 0.25 seconds until the effect ends. They are then Thrown
+    in the direction you are facing
 - slot: Ultimate
   name: Sonic Boom
   cooldown:
@@ -197,10 +197,6 @@ abilities:
   - 'Radius: 2.59 meters'
   - 'Cooldown: 90 | 85 | 80 | 75 | 70 seconds'
   - 'Cost: 80 | 85 | 90 | 95 | 100 mana'
-  description: Gather energy for a powerful Dash . The range increases as you charge.
-    Dash forward, dealing Physical Damage and Spinning enemies hit along the Dash
-    . Gain Movement Speed after the Dash that scales based on the energy gathered
-  damage_type: physical
   detail_kinds:
   - debuff
   - mechanic
@@ -215,9 +211,13 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Gather energy for a powerful Dash . The range increases as you charge.
+    Dash forward, dealing Physical Damage and Spinning enemies hit along the Dash
+    . Gain Movement Speed after the Dash that scales based on the energy gathered
 aspects: []
 source_url: https://wiki.smite2.com/w/Mercury
-last_verified: '2026-08-01'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Mercury Basic Attack

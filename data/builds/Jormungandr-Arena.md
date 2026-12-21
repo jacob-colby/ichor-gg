@@ -13,7 +13,7 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Golden Blade
   - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.55
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -44,7 +44,7 @@ builds:
       pick: 0.0
       fit: 0.44
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -56,44 +56,44 @@ builds:
       pick: 0.0
       fit: 0.51
     Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.56
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Amanita Charm:
-      total: 0.68
-      efficiency: 0.68
+      total: 0.69
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.69
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.62
-    win_rate: 0.511
-    matches: 414
+    pick_rate: 0.6
+    win_rate: 0.5418
+    matches: 112
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
-    pick_rate: 0.37
-    win_rate: 0.54
-    matches: 247
+    name: Sundering Arc
+    pick_rate: 0.35
+    win_rate: 0.56
+    matches: 65
     basis: community
     borrowed_from: Conquest
 - source: suggested
   archetype: bruiser
   slot_order:
   - Golden Blade
-  - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
+  - Shield Splitter
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
   - Kinetic Cuirass
-  - Toxic Blade
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -105,23 +105,17 @@ builds:
     swap: Glorious Pridwen — physical protection
     swap_item: Glorious Pridwen
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: Lifesteal bruiser skew (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
       total: 0.57
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.63
-    Toxic Blade:
-      total: 0.54
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.61
     Berserker's Shield:
       total: 0.59
       efficiency: 0.72
@@ -134,15 +128,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.52
+    Shield Splitter:
+      total: 0.54
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.43
     Shield of the Phoenix:
-      total: 0.62
-      efficiency: 0.57
+      total: 0.63
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.68
     Amanita Charm:
       total: 0.7
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.56
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -189,14 +189,14 @@ builds:
       pick: 0.0
       fit: 0.65
     Avenging Blade:
-      total: 0.55
-      efficiency: 0.48
+      total: 0.56
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.63
     Toxic Blade:
-      total: 0.59
-      efficiency: 0.47
+      total: 0.58
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -224,7 +224,7 @@ builds:
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
-  - Shield of the Phoenix
+  - Toxic Blade
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -234,8 +234,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Magi's Cloak — physical protection
-    swap_item: Magi's Cloak
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -243,14 +243,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
-      efficiency: 0.51
+      total: 0.58
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.64
     Toxic Blade:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -267,14 +267,14 @@ builds:
       pick: 0.0
       fit: 0.47
     Shield of the Phoenix:
-      total: 0.56
-      efficiency: 0.57
+      total: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.56
     Amanita Charm:
       total: 0.65
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -285,13 +285,13 @@ builds:
   slot_order:
   - Genji's Guard
   - Berserker's Shield
-  - Breastplate of Valor
+  - Jotunn's Revenge
   - Kinetic Cuirass
   - Freya's Tears
   - Soul Gem
   flex_slots:
   - Kinetic Cuirass
-  - Breastplate of Valor
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.55
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.39
@@ -320,12 +320,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.36
-    Breastplate of Valor:
+    Jotunn's Revenge:
       total: 0.51
-      efficiency: 0.63
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.39
+      fit: 0.37
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
@@ -334,7 +334,7 @@ builds:
       fit: 0.46
     Freya's Tears:
       total: 0.56
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -375,8 +375,8 @@ builds:
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.52
-      efficiency: 0.51
+      total: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -399,14 +399,14 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
       total: 0.66
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -418,12 +418,12 @@ builds:
   - Golden Blade
   - Toxic Blade
   - Berserker's Shield
-  - Jotunn's Revenge
   - Kinetic Cuirass
+  - Shield Splitter
   - Soul Gem
   flex_slots:
+  - Toxic Blade
   - Golden Blade
-  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -441,14 +441,14 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.5
-      efficiency: 0.51
+      total: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.49
     Toxic Blade:
       total: 0.52
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -458,18 +458,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.34
-    Jotunn's Revenge:
-      total: 0.49
-      efficiency: 0.65
-      win: 0.5
-      pick: 0.0
-      fit: 0.33
     Kinetic Cuirass:
       total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.44
+    Shield Splitter:
+      total: 0.52
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
     Soul Gem:
       total: 0.66
       efficiency: 0.58
@@ -488,7 +488,7 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Golden Blade
   - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
@@ -508,7 +508,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.55
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -519,7 +519,7 @@ builds:
       pick: 0.0
       fit: 0.44
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -531,14 +531,14 @@ builds:
       pick: 0.0
       fit: 0.51
     Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.56
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Amanita Charm:
-      total: 0.68
-      efficiency: 0.68
+      total: 0.69
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.69

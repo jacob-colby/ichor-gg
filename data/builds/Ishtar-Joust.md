@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.57
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -51,13 +51,13 @@ builds:
       fit: 0.78
     Dominance:
       total: 0.57
-      efficiency: 0.48
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.66
     Riptalon:
       total: 0.59
-      efficiency: 0.36
+      efficiency: 0.37
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.69
-    win_rate: 0.5667
-    matches: 825
+    pick_rate: 0.65
+    win_rate: 0.6062
+    matches: 229
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.58
-    win_rate: 0.56
-    matches: 694
+    win_rate: 0.61
+    matches: 204
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -123,7 +123,7 @@ builds:
       pick: 0.0
       fit: 0.25
     Tyrfing:
-      total: 0.51
+      total: 0.52
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -136,7 +136,7 @@ builds:
       fit: 0.44
     The Reaper:
       total: 0.59
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -184,7 +184,7 @@ builds:
       fit: 0.6
     Rage:
       total: 0.53
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -196,7 +196,7 @@ builds:
       fit: 0.72
     Riptalon:
       total: 0.58
-      efficiency: 0.36
+      efficiency: 0.37
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.88
     Deathbringer:
-      total: 0.51
-      efficiency: 0.44
+      total: 0.49
+      efficiency: 0.41
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -231,8 +231,8 @@ builds:
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Pharaoh's Curse — magical protection
-    swap_item: Pharaoh's Curse
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -244,18 +244,18 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.54
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.56
     Phoenix Feather:
-      total: 0.56
+      total: 0.57
       efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.58
     Berserker's Shield:
-      total: 0.59
+      total: 0.6
       efficiency: 0.72
       win: 0.5
       pick: 0.0
@@ -274,7 +274,7 @@ builds:
       fit: 0.5
     Amanita Charm:
       total: 0.71
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -284,14 +284,14 @@ builds:
   archetype: anti-tank
   slot_order:
   - Toxic Blade
-  - Tekko-Kagi
+  - Tyrfing
   - Riptalon
   - Silverbranch Bow
   - The Crusher
   - Heartseeker
   flex_slots:
   - The Crusher
-  - Tekko-Kagi
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -310,16 +310,16 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.65
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.86
-    Tekko-Kagi:
+    Tyrfing:
       total: 0.55
-      efficiency: 0.49
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.61
+      fit: 0.55
     Riptalon:
       total: 0.71
       efficiency: 0.45
@@ -327,14 +327,14 @@ builds:
       pick: 0.0
       fit: 0.97
     Silverbranch Bow:
-      total: 0.56
-      efficiency: 0.49
+      total: 0.57
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.63
     The Crusher:
-      total: 0.56
-      efficiency: 0.51
+      total: 0.55
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -356,8 +356,8 @@ builds:
   - Riptalon
   - Demon Blade
   flex_slots:
-  - Demon Blade
   - Toxic Blade
+  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -376,13 +376,13 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.56
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.67
     Toxic Blade:
       total: 0.54
-      efficiency: 0.36
+      efficiency: 0.35
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -394,18 +394,18 @@ builds:
       fit: 0.77
     Qin's Blade:
       total: 0.55
-      efficiency: 0.39
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.7
     Riptalon:
       total: 0.61
-      efficiency: 0.36
+      efficiency: 0.37
       win: 0.5
       pick: 0.0
       fit: 0.85
     Demon Blade:
-      total: 0.55
+      total: 0.54
       efficiency: 0.39
       win: 0.5
       pick: 0.0
@@ -420,10 +420,10 @@ builds:
   - Jotunn's Revenge
   - Tyrfing
   - Hydra's Lament
-  - Demon Blade
+  - Qin's Blade
   flex_slots:
-  - Demon Blade
   - Lernaean Bow
+  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Talisman of Purification — CC-immunity / cleanse
@@ -448,18 +448,18 @@ builds:
       fit: 0.4
     Chandra's Grace:
       total: 0.51
-      efficiency: 0.45
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.58
     Jotunn's Revenge:
       total: 0.52
-      efficiency: 0.61
+      efficiency: 0.62
       win: 0.5
       pick: 0.0
       fit: 0.43
     Tyrfing:
-      total: 0.5
+      total: 0.51
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -470,12 +470,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.53
-    Demon Blade:
+    Qin's Blade:
       total: 0.44
-      efficiency: 0.39
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
-      fit: 0.49
+      fit: 0.47
   starter: *id001
   relic: *id002
 - source: suggested
@@ -508,7 +508,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.57
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -526,13 +526,13 @@ builds:
       fit: 0.78
     Dominance:
       total: 0.57
-      efficiency: 0.48
+      efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.66
     Riptalon:
       total: 0.59
-      efficiency: 0.36
+      efficiency: 0.37
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -542,6 +542,82 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.87
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Golden Blade
+  - Tyrfing
+  - Riptalon
+  - Silverbranch Bow
+  - Demon Blade
+  - Deathbringer
+  flex_slots:
+  - Deathbringer
+  - Silverbranch Bow
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Golden Blade:
+      total: 0.57
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.68
+    Tyrfing:
+      total: 0.66
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.78
+    Riptalon:
+      total: 0.59
+      efficiency: 0.37
+      win: 0.5
+      pick: 0.0
+      fit: 0.82
+    Silverbranch Bow:
+      total: 0.42
+      efficiency: 0.41
+      win: 0.5
+      pick: 0.0
+      fit: 0.44
+    Demon Blade:
+      total: 0.63
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.87
+    Deathbringer:
+      total: 0.48
+      efficiency: 0.41
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
+  swaps:
+  - added: Silverbranch Bow
+    removed: Dominance
+    reason: Conquest community 78% win over 46 matches (vs 60% on this god), taking
+      the model's weakest slot from Dominance
+  - added: Deathbringer
+    removed: Lernaean Bow
+    reason: Conquest community 75% win over 70 matches (vs 60% on this god), taking
+      the model's weakest slot from Lernaean Bow
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -80,7 +80,7 @@ abilities:
   - May Dash again within 2 seconds
   - May use Attacks and Abilities between Dashes
   - 'Damage: 60 | 90 | 120 | 150 | 180'
-  - 'Damage Scaling: 45% Strength'
+  - 'Damage Scaling: 50% Strength'
   - 'Range: 4.8 meters'
   - 'Radius: 1.6 meters'
   - 'Cooldown: 11 seconds'
@@ -112,7 +112,7 @@ abilities:
   - 'Damage: 70 | 100 | 130 | 160 | 190'
   - 'Damage Scaling: 40% Strength + 25% Intelligence'
   - 'Center Damage: 85 | 145 | 205 | 265 | 325'
-  - 'Center Damage Scaling: 90% Strength + 75% Intelligence'
+  - 'Center Damage Scaling: 100% Strength + 85% Intelligence'
   - 'Slow: 30%'
   - 'Slow Duration: 2 seconds'
   - 'Range: 5.6 meters'
@@ -220,7 +220,7 @@ aspects:
     Nemesis's and the enemy god's current Health as long as Nemesis has less than
     the target.
 source_url: https://wiki.smite2.com/w/Nemesis
-last_verified: '2026-11-02'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Nemesis Basic Attack

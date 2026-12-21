@@ -58,7 +58,7 @@ abilities:
   detail_kinds:
   - buff
   - buff
-  description: MARK ATTACKERS When Critically Hit or taking more than 25% of your
+  description: Mark Attackers When Critically Hit or taking more than 25% of your
     Health in a single blow, become , reducing active cooldowns and Marking the enemy
     who triggered this effect. While , you cannot be Critically Hit or send another
     Mark.
@@ -111,10 +111,10 @@ abilities:
   - Ricochet Stuns Marked enemies
   - Divebomb Knocks Away Marked enemies
   - Sunbreaker Slows Marked enemies more
-  - 'Bonus Damage: 0 | 2 | 2.5 | 3 | 3.5 | 4% for every 10% Missing Health'
-  - 'Bonus Stun Duration: 0 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 seconds'
-  - 'Bonus Knockback: 0 | 25 | 30 | 35 | 40 | 45%'
-  - 'Bonus Slow Duration: 0 | 0.3 | 0.35 | 0.4 | 0.45 | 0.5 seconds'
+  - 'Bonus Damage: 2 | 2.5 | 3 | 3.5 | 4% for every 10% Missing Health'
+  - 'Bonus Stun Duration: 0.1 | 0.2 | 0.3 | 0.4 | 0.5 seconds'
+  - 'Bonus Knockback: 25 | 30 | 35 | 40 | 45%'
+  - 'Bonus Slow Duration: 0.3 | 0.35 | 0.4 | 0.45 | 0.5 seconds'
   - 'Range: 8.8 meters'
   - 'Radius: 1.6 meters'
   - 'Cooldown: 14 seconds'
@@ -211,7 +211,7 @@ aspects:
     Mark of the Golden Crow on its first hit. If already marked, the mark spreads.
     Attacks hitting marked targets bounce to a nearby enemy.
 source_url: https://wiki.smite2.com/w/Hou_Yi
-last_verified: '2026-11-17'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Hou Yi Basic Attack

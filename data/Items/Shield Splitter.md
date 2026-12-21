@@ -5,8 +5,8 @@ tier: 3
 cost: 2400
 stats:
   Strength: '45'
-  Physical Protection: '15'
-  Magical Protection: '15'
+  Physical Protection: '20'
+  Magical Protection: '20'
 passive: 'On Use: Fire a projectile 11.2m forward. +40 (+5 per Level) True Damage
   If an enemy is Shielded: -70% Shield You gain a Shield equal to the amount of Shield
   reduced Cooldown: 15s You can own up to 3 active items at once'
@@ -15,7 +15,7 @@ builds_from:
 - Engraved Guard
 builds_into: []
 source_url: https://wiki.smite2.com/w/Shield_Splitter
-last_verified: '2026-11-02'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 On Use: Fire a projectile 11.2m forward. +40 (+5 per Level) True Damage If an enemy is Shielded: -70% Shield You gain a Shield equal to the amount of Shield reduced Cooldown: 15s You can own up to 3 active items at once

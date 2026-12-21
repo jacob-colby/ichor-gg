@@ -33,10 +33,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.57
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.71
     Jotunn's Revenge:
       total: 0.52
       efficiency: 0.65
@@ -44,14 +44,14 @@ builds:
       pick: 0.0
       fit: 0.39
     Tyrfing:
-      total: 0.57
+      total: 0.58
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.61
     The Reaper:
       total: 0.63
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -71,15 +71,15 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.36
-    win_rate: 0.4869
-    matches: 320
+    win_rate: 0.48
+    matches: 112
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.51
-    win_rate: 0.5
-    matches: 453
+    win_rate: 0.53
+    matches: 159
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -135,8 +135,8 @@ builds:
       pick: 0.0
       fit: 0.42
     The Reaper:
-      total: 0.59
-      efficiency: 0.57
+      total: 0.58
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -178,13 +178,13 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.56
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.69
     Rage:
-      total: 0.48
-      efficiency: 0.49
+      total: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.46
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.7
     Deathbringer:
-      total: 0.45
-      efficiency: 0.44
+      total: 0.44
+      efficiency: 0.41
       win: 0.5
       pick: 0.0
       fit: 0.46
@@ -224,7 +224,7 @@ builds:
   - The Crusher
   - Heartseeker
   flex_slots:
-  - Tyrfing
+  - Heartseeker
   - The Crusher
   situational_swaps:
   - vs_tag: heavy_cc
@@ -243,11 +243,11 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.54
-      efficiency: 0.44
+      total: 0.53
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.63
+      fit: 0.64
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.65
@@ -261,14 +261,14 @@ builds:
       pick: 0.0
       fit: 0.44
     The Reaper:
-      total: 0.61
-      efficiency: 0.57
+      total: 0.6
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.64
     The Crusher:
-      total: 0.47
-      efficiency: 0.51
+      total: 0.46
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -310,16 +310,16 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.49
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.47
     Toxic Blade:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.67
+      fit: 0.68
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
@@ -334,13 +334,13 @@ builds:
       fit: 0.44
     The Reaper:
       total: 0.58
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.6
     Amanita Charm:
       total: 0.68
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -352,12 +352,12 @@ builds:
   - Toxic Blade
   - Jotunn's Revenge
   - The Reaper
-  - Tekko-Kagi
+  - Silverbranch Bow
   - The Crusher
   - Heartseeker
   flex_slots:
+  - Silverbranch Bow
   - The Crusher
-  - Tekko-Kagi
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -376,10 +376,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.62
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.8
+      fit: 0.81
     Jotunn's Revenge:
       total: 0.58
       efficiency: 0.65
@@ -387,20 +387,20 @@ builds:
       pick: 0.0
       fit: 0.5
     The Reaper:
-      total: 0.69
-      efficiency: 0.57
+      total: 0.68
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.8
-    Tekko-Kagi:
+    Silverbranch Bow:
       total: 0.54
-      efficiency: 0.49
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.58
     The Crusher:
       total: 0.54
-      efficiency: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -442,10 +442,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.6
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.76
+      fit: 0.77
     Tyrfing:
       total: 0.59
       efficiency: 0.54
@@ -453,14 +453,14 @@ builds:
       pick: 0.0
       fit: 0.64
     Qin's Blade:
-      total: 0.5
-      efficiency: 0.39
+      total: 0.51
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.61
     The Reaper:
       total: 0.58
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.88
     Silverbranch Bow:
-      total: 0.51
-      efficiency: 0.49
+      total: 0.52
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -508,13 +508,13 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.5
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.56
+      fit: 0.57
     Chandra's Grace:
       total: 0.49
-      efficiency: 0.45
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -525,7 +525,7 @@ builds:
       pick: 0.0
       fit: 0.48
     Tyrfing:
-      total: 0.47
+      total: 0.48
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.47
     Pendulum Blade:
-      total: 0.45
-      efficiency: 0.43
+      total: 0.46
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -579,26 +579,26 @@ builds:
       pick: 0.0
       fit: 0.38
     Death Metal:
-      total: 0.57
-      efficiency: 0.62
+      total: 0.61
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.51
     Bragi's Harp:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.61
     Spear of Desolation:
-      total: 0.53
-      efficiency: 0.6
+      total: 0.52
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.45
     Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.82
+      total: 0.57
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.34
@@ -639,11 +639,11 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
-      efficiency: 0.44
+      total: 0.52
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.61
+      fit: 0.62
     Tyrfing:
       total: 0.53
       efficiency: 0.54
@@ -651,25 +651,25 @@ builds:
       pick: 0.0
       fit: 0.52
     Death Metal:
-      total: 0.59
-      efficiency: 0.62
+      total: 0.63
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.55
     Bragi's Harp:
-      total: 0.56
-      efficiency: 0.47
+      total: 0.57
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.65
     Rod of Tahuti:
       total: 0.57
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.33
     Soul Gem:
-      total: 0.7
+      total: 0.69
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -706,10 +706,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.57
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.71
     Jotunn's Revenge:
       total: 0.52
       efficiency: 0.65
@@ -717,14 +717,14 @@ builds:
       pick: 0.0
       fit: 0.39
     Tyrfing:
-      total: 0.57
+      total: 0.58
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.61
     The Reaper:
       total: 0.63
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.7

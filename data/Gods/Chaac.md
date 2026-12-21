@@ -67,7 +67,7 @@ abilities:
   - heal
   - heal
   - heal
-  description: FREE CAST AFTER HITS After 5 successful Basic Attacks, the next ability
+  description: Free Cast After Hits After 5 successful Basic Attacks, the next ability
     you use costs 0 mana, has Lower Cooldown , and Heals you
 - slot: 1st Ability
   name: Thunder Strike
@@ -234,7 +234,7 @@ aspects:
 - name: Aspect of Fulmination
   kit_changes: Rain Dance no longer heals but damages enemies in the area instead.
 source_url: https://wiki.smite2.com/w/Chaac
-last_verified: '2026-11-02'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 - Chaac Basic Attack

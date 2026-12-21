@@ -7,14 +7,14 @@ builds:
   archetype: core
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
+  - Hydra's Lament
   - Pendulum Blade
   - The Crusher
   - Heartseeker
   - Soul Gem
   flex_slots:
   - The Crusher
-  - Transcendence
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -37,21 +37,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.9
-    Transcendence:
-      total: 0.44
-      efficiency: 0.5
+    Hydra's Lament:
+      total: 0.62
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
-      fit: 0.38
+      fit: 0.68
     Pendulum Blade:
-      total: 0.66
-      efficiency: 0.43
+      total: 0.67
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.9
     The Crusher:
-      total: 0.65
-      efficiency: 0.51
+      total: 0.64
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -63,23 +63,23 @@ builds:
       fit: 0.89
     Soul Gem:
       total: 0.75
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.97
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.77
-    win_rate: 0.5152
-    matches: 790
+    pick_rate: 0.85
+    win_rate: 0.5275
+    matches: 257
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.69
-    win_rate: 0.51
-    matches: 708
+    pick_rate: 0.63
+    win_rate: 0.49
+    matches: 190
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -88,7 +88,7 @@ builds:
   - Book of Thoth
   - Jotunn's Revenge
   - Transcendence
-  - Spear of Desolation
+  - Death Metal
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
@@ -102,8 +102,8 @@ builds:
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
   - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
+    swap: Shield Splitter — physical protection
+    swap_item: Shield Splitter
   - vs_tag: sustain
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
@@ -111,8 +111,8 @@ builds:
     data).
   slot_scores:
     Book of Thoth:
-      total: 0.43
-      efficiency: 0.48
+      total: 0.44
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.39
@@ -128,21 +128,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.39
-    Spear of Desolation:
+    Death Metal:
       total: 0.61
-      efficiency: 0.6
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
-      fit: 0.61
+      fit: 0.57
     Rod of Tahuti:
       total: 0.69
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.57
     Soul Gem:
-      total: 0.75
-      efficiency: 0.53
+      total: 0.74
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.96
@@ -151,19 +151,19 @@ builds:
 - source: suggested
   archetype: burst
   slot_order:
+  - Book of Thoth
   - Jotunn's Revenge
   - Spear of Desolation
-  - Pendulum Blade
+  - The Cosmic Horror
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Dreamer's Idol
-  - Pendulum Blade
+  - The Cosmic Horror
+  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -176,6 +176,12 @@ builds:
   rationale: Ability / burst skew (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Book of Thoth:
+      total: 0.36
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.22
     Jotunn's Revenge:
       total: 0.72
       efficiency: 0.65
@@ -183,32 +189,26 @@ builds:
       pick: 0.0
       fit: 0.78
     Spear of Desolation:
-      total: 0.69
-      efficiency: 0.6
+      total: 0.68
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.78
-    Pendulum Blade:
-      total: 0.6
-      efficiency: 0.43
+    The Cosmic Horror:
+      total: 0.65
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.78
     Rod of Tahuti:
-      total: 0.69
-      efficiency: 0.82
+      total: 0.68
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.56
-    Dreamer's Idol:
-      total: 0.65
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.76
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -219,13 +219,13 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - Magi's Cloak
   - Shield Splitter
   - Shield of the Phoenix
+  - Runeforged Hammer
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
-  - Magi's Cloak
+  - Jotunn's Revenge
+  - Runeforged Hammer
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -254,27 +254,27 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.6
-    Magi's Cloak:
-      total: 0.52
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.51
     Shield Splitter:
-      total: 0.54
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.5
     Shield of the Phoenix:
       total: 0.66
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.75
+    Runeforged Hammer:
+      total: 0.52
+      efficiency: 0.57
+      win: 0.5
+      pick: 0.0
+      fit: 0.48
     Amanita Charm:
-      total: 0.74
-      efficiency: 0.68
+      total: 0.75
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -284,14 +284,14 @@ builds:
   archetype: anti-tank
   slot_order:
   - Jotunn's Revenge
-  - Spear of Desolation
   - Pendulum Blade
   - The Crusher
+  - Titan's Bane
   - Heartseeker
   - Soul Gem
   flex_slots:
+  - Titan's Bane
   - Pendulum Blade
-  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -314,21 +314,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.93
-    Spear of Desolation:
-      total: 0.67
-      efficiency: 0.6
-      win: 0.5
-      pick: 0.0
-      fit: 0.74
     Pendulum Blade:
       total: 0.68
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.93
     The Crusher:
-      total: 0.7
-      efficiency: 0.51
+      total: 0.69
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.89
+    Titan's Bane:
+      total: 0.69
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.89
@@ -339,8 +339,8 @@ builds:
       pick: 0.0
       fit: 0.99
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -375,8 +375,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.45
+      total: 0.59
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -387,13 +387,13 @@ builds:
       pick: 0.0
       fit: 0.63
     Toxic Blade:
-      total: 0.63
-      efficiency: 0.44
+      total: 0.62
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.82
     Tyrfing:
-      total: 0.62
+      total: 0.63
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: cooldown
   slot_order:
-  - Chronos' Pendant
   - Jotunn's Revenge
   - Hydra's Lament
   - Spear of Desolation
+  - The Cosmic Horror
   - Pendulum Blade
   - Soul Gem
   flex_slots:
+  - Hydra's Lament
   - Pendulum Blade
-  - Chronos' Pendant
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -440,12 +440,6 @@ builds:
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
-    Chronos' Pendant:
-      total: 0.61
-      efficiency: 0.56
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
     Jotunn's Revenge:
       total: 0.75
       efficiency: 0.65
@@ -459,20 +453,26 @@ builds:
       pick: 0.0
       fit: 0.75
     Spear of Desolation:
-      total: 0.73
-      efficiency: 0.6
+      total: 0.72
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 0.85
+    The Cosmic Horror:
+      total: 0.68
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.85
     Pendulum Blade:
       total: 0.64
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.85
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -488,7 +488,7 @@ builds:
   - The Crusher
   - Heartseeker
   flex_slots:
-  - Tyrfing
+  - The Crusher
   - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
@@ -526,13 +526,13 @@ builds:
       fit: 0.7
     The Reaper:
       total: 0.7
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.89
     The Crusher:
       total: 0.62
-      efficiency: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -550,16 +550,16 @@ builds:
   - Jotunn's Revenge
   - Death Metal
   - Spear of Desolation
+  - The Cosmic Horror
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Dreamer's Idol
   - Death Metal
+  - The Cosmic Horror
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -579,32 +579,32 @@ builds:
       pick: 0.0
       fit: 0.69
     Death Metal:
-      total: 0.59
-      efficiency: 0.56
+      total: 0.63
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
       fit: 0.61
     Spear of Desolation:
-      total: 0.65
-      efficiency: 0.6
+      total: 0.64
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    The Cosmic Horror:
+      total: 0.61
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.69
     Rod of Tahuti:
-      total: 0.69
-      efficiency: 0.82
+      total: 0.68
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.56
-    Dreamer's Idol:
-      total: 0.65
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.76
     Soul Gem:
-      total: 0.77
-      efficiency: 0.53
+      total: 0.76
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -614,14 +614,14 @@ builds:
   archetype: model
   slot_order:
   - Jotunn's Revenge
-  - Transcendence
+  - Hydra's Lament
   - Pendulum Blade
   - The Crusher
   - Heartseeker
   - Soul Gem
   flex_slots:
   - The Crusher
-  - Transcendence
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -644,23 +644,23 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.9
-    Transcendence:
-      total: 0.44
+    Hydra's Lament:
+      total: 0.62
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.0
+      fit: 0.68
+    Pendulum Blade:
+      total: 0.67
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 0.9
+    The Crusher:
+      total: 0.64
       efficiency: 0.5
       win: 0.5
       pick: 0.0
-      fit: 0.38
-    Pendulum Blade:
-      total: 0.66
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.9
-    The Crusher:
-      total: 0.65
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
       fit: 0.79
     Heartseeker:
       total: 0.67
@@ -670,82 +670,10 @@ builds:
       fit: 0.89
     Soul Gem:
       total: 0.75
-      efficiency: 0.53
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.97
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Jotunn's Revenge
-  - Pendulum Blade
-  - The Crusher
-  - Heartseeker
-  - Dreamer's Idol
-  - Soul Gem
-  flex_slots:
-  - The Crusher
-  - Dreamer's Idol
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Jotunn's Revenge:
-      total: 0.77
-      efficiency: 0.65
-      win: 0.5
-      pick: 0.0
-      fit: 0.9
-    Pendulum Blade:
-      total: 0.66
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.9
-    The Crusher:
-      total: 0.65
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.79
-    Heartseeker:
-      total: 0.67
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.89
-    Dreamer's Idol:
-      total: 0.58
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.62
-    Soul Gem:
-      total: 0.75
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.97
-  swaps:
-  - added: Dreamer's Idol
-    removed: Transcendence
-    reason: Conquest community 69% win over 51 matches (vs 51% on this god), taking
-      the model's weakest slot from Transcendence
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

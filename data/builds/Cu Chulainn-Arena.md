@@ -8,17 +8,17 @@ builds:
   slot_order:
   - Golden Blade
   - Lernaean Bow
-  - Toxic Blade
   - Berserker's Shield
+  - Shield Splitter
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Lernaean Bow
   - Tyrfing
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Kinetic Cuirass — magical protection
     swap_item: Kinetic Cuirass
@@ -26,14 +26,14 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: Top weighted-score core (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
       total: 0.58
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -43,18 +43,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.58
-    Toxic Blade:
-      total: 0.53
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.39
+    Shield Splitter:
+      total: 0.52
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.38
     Tyrfing:
       total: 0.53
       efficiency: 0.54
@@ -63,37 +63,37 @@ builds:
       fit: 0.52
     Amanita Charm:
       total: 0.62
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.56
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.87
-    win_rate: 0.4797
-    matches: 1608
+    pick_rate: 0.92
+    win_rate: 0.4835
+    matches: 448
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.38
-    win_rate: 0.47
-    matches: 702
+    pick_rate: 0.37
+    win_rate: 0.38
+    matches: 180
     basis: community
     borrowed_from: Conquest
 - source: suggested
   archetype: bruiser
   slot_order:
   - Golden Blade
-  - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
+  - Shield Splitter
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
   - Kinetic Cuirass
-  - Toxic Blade
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -102,26 +102,20 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Mantle Of Discord — physical protection
+    swap_item: Mantle Of Discord
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: Lifesteal bruiser skew (efficiency + fit). Arena — math + mode profile
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
-      efficiency: 0.51
+      total: 0.57
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.61
-    Toxic Blade:
-      total: 0.53
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -134,15 +128,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.5
+    Shield Splitter:
+      total: 0.54
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
     Shield of the Phoenix:
       total: 0.59
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.61
     Amanita Charm:
-      total: 0.69
-      efficiency: 0.68
+      total: 0.7
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -151,15 +151,15 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
+  - Golden Blade
   - Avenging Blade
   - Toxic Blade
-  - Berserker's Shield
   - Jotunn's Revenge
   - The Reaper
   - Heartseeker
   flex_slots:
   - Heartseeker
-  - Berserker's Shield
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -168,32 +168,32 @@ builds:
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Void Shield — physical protection
-    swap_item: Void Shield
+    swap: Stone of Binding — physical protection
+    swap_item: Stone of Binding
   - vs_tag: sustain
     swap: Contagion — anti-heal
     swap_item: Contagion
   rationale: Full-penetration anti-tank skew (efficiency + fit). Arena — math + mode
     profile (no meta win/pick data).
   slot_scores:
+    Golden Blade:
+      total: 0.52
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.51
     Avenging Blade:
-      total: 0.56
-      efficiency: 0.48
+      total: 0.57
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.65
     Toxic Blade:
       total: 0.6
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.74
-    Berserker's Shield:
-      total: 0.51
-      efficiency: 0.72
-      win: 0.5
-      pick: 0.0
-      fit: 0.3
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
@@ -202,7 +202,7 @@ builds:
       fit: 0.45
     The Reaper:
       total: 0.66
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -243,14 +243,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.6
-      efficiency: 0.51
+      total: 0.61
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.7
     Toxic Blade:
       total: 0.59
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Tyrfing:
-      total: 0.56
+      total: 0.57
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -273,8 +273,8 @@ builds:
       pick: 0.0
       fit: 0.73
     Amanita Charm:
-      total: 0.59
-      efficiency: 0.68
+      total: 0.6
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.52
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.34
@@ -328,7 +328,7 @@ builds:
       fit: 0.38
     Shield of the Phoenix:
       total: 0.63
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -340,7 +340,7 @@ builds:
       fit: 0.45
     Freya's Tears:
       total: 0.5
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.4
@@ -351,17 +351,17 @@ builds:
   slot_order:
   - Golden Blade
   - Lernaean Bow
-  - Toxic Blade
   - Berserker's Shield
+  - Shield Splitter
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Lernaean Bow
   - Tyrfing
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Kinetic Cuirass — magical protection
     swap_item: Kinetic Cuirass
@@ -369,14 +369,14 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: The model's own answer — no meta signal (efficiency + fit). Arena — math
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
       total: 0.58
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -386,12 +386,72 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.58
-    Toxic Blade:
-      total: 0.53
-      efficiency: 0.47
+    Berserker's Shield:
+      total: 0.56
+      efficiency: 0.72
       win: 0.5
       pick: 0.0
-      fit: 0.59
+      fit: 0.39
+    Shield Splitter:
+      total: 0.52
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.38
+    Tyrfing:
+      total: 0.53
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
+    Amanita Charm:
+      total: 0.62
+      efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Golden Blade
+  - Lernaean Bow
+  - Berserker's Shield
+  - Tyrfing
+  - Hide of the Nemean Lion
+  - Amanita Charm
+  flex_slots:
+  - Tyrfing
+  - Hide of the Nemean Lion
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Golden Blade:
+      total: 0.58
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
+    Lernaean Bow:
+      total: 0.53
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
@@ -404,12 +464,24 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.52
+    Hide of the Nemean Lion:
+      total: 0.38
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.22
     Amanita Charm:
       total: 0.62
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.56
+  swaps:
+  - added: Hide of the Nemean Lion
+    removed: Shield Splitter
+    reason: Conquest community 68% win over 49 matches (vs 49% on this god), taking
+      the model's weakest slot from Shield Splitter
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

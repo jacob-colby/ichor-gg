@@ -6,15 +6,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
-  - Lernaean Bow
   - Toxic Blade
   - Tyrfing
   - The Reaper
   - Riptalon
+  - Silverbranch Bow
   - Demon Blade
   flex_slots:
   - Demon Blade
-  - Lernaean Bow
+  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -31,36 +31,36 @@ builds:
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Lernaean Bow:
-      total: 0.52
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
     Toxic Blade:
-      total: 0.59
-      efficiency: 0.44
+      total: 0.61
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.74
+      fit: 0.79
     Tyrfing:
-      total: 0.59
+      total: 0.62
       efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.65
+      fit: 0.69
     The Reaper:
-      total: 0.66
-      efficiency: 0.57
+      total: 0.65
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.74
     Riptalon:
-      total: 0.66
+      total: 0.69
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.88
+      fit: 0.92
+    Silverbranch Bow:
+      total: 0.53
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
     Demon Blade:
       total: 0.55
       efficiency: 0.39
@@ -70,29 +70,29 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.66
-    win_rate: 0.4868
-    matches: 964
+    pick_rate: 0.58
+    win_rate: 0.4648
+    matches: 508
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.57
-    win_rate: 0.46
-    matches: 832
+    pick_rate: 0.58
+    win_rate: 0.5
+    matches: 508
     basis: community
     borrowed_from: Conquest
 - source: suggested
   archetype: mana-stack
   slot_order:
+  - Toxic Blade
   - Jotunn's Revenge
   - Transcendence
   - Tyrfing
-  - Hydra's Lament
   - The Reaper
   - Heartseeker
   flex_slots:
-  - Hydra's Lament
+  - Toxic Blade
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -105,17 +105,23 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: mana-stack (efficiency + fit). Joust — math + mode profile (no meta win/pick
     data).
   slot_scores:
+    Toxic Blade:
+      total: 0.5
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.46
+      fit: 0.45
     Transcendence:
       total: 0.37
       efficiency: 0.5
@@ -123,20 +129,14 @@ builds:
       pick: 0.0
       fit: 0.25
     Tyrfing:
-      total: 0.51
+      total: 0.53
       efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.48
-    Hydra's Lament:
-      total: 0.49
-      efficiency: 0.55
-      win: 0.5
-      pick: 0.0
-      fit: 0.44
+      fit: 0.51
     The Reaper:
       total: 0.59
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -177,29 +177,29 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.58
-      efficiency: 0.44
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.72
+      fit: 0.76
     Rage:
-      total: 0.49
-      efficiency: 0.49
+      total: 0.48
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.48
     Tyrfing:
-      total: 0.57
+      total: 0.59
       efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.6
+      fit: 0.64
     Riptalon:
-      total: 0.65
+      total: 0.67
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.85
+      fit: 0.89
     Demon Blade:
       total: 0.56
       efficiency: 0.39
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.73
     Deathbringer:
-      total: 0.46
-      efficiency: 0.44
+      total: 0.44
+      efficiency: 0.41
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -221,11 +221,11 @@ builds:
   - Jotunn's Revenge
   - Tyrfing
   - The Reaper
-  - The Crusher
+  - Silverbranch Bow
   - Heartseeker
   flex_slots:
-  - Tyrfing
-  - The Crusher
+  - Heartseeker
+  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -243,11 +243,11 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.54
-      efficiency: 0.44
+      total: 0.55
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.64
+      fit: 0.67
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.65
@@ -255,20 +255,20 @@ builds:
       pick: 0.0
       fit: 0.48
     Tyrfing:
-      total: 0.49
+      total: 0.51
       efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.45
+      fit: 0.48
     The Reaper:
-      total: 0.62
-      efficiency: 0.57
+      total: 0.61
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.66
-    The Crusher:
-      total: 0.48
-      efficiency: 0.51
+    Silverbranch Bow:
+      total: 0.47
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -287,7 +287,7 @@ builds:
   - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
-  - The Reaper
+  - Riptalon
   - Amanita Charm
   flex_slots:
   - Kinetic Cuirass
@@ -309,17 +309,17 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.5
-      efficiency: 0.51
+      total: 0.52
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
-      fit: 0.49
+      fit: 0.51
     Toxic Blade:
-      total: 0.58
-      efficiency: 0.47
+      total: 0.59
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.69
+      fit: 0.73
     Berserker's Shield:
       total: 0.57
       efficiency: 0.72
@@ -331,33 +331,33 @@ builds:
       efficiency: 0.61
       win: 0.5
       pick: 0.0
-      fit: 0.47
-    The Reaper:
+      fit: 0.46
+    Riptalon:
       total: 0.59
-      efficiency: 0.57
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.61
+      fit: 0.73
     Amanita Charm:
       total: 0.69
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.69
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: anti-tank
   slot_order:
   - Toxic Blade
-  - The Reaper
-  - Tekko-Kagi
+  - Tyrfing
+  - Riptalon
   - Silverbranch Bow
   - The Crusher
   - Heartseeker
   flex_slots:
-  - Silverbranch Bow
-  - Tekko-Kagi
+  - Tyrfing
+  - The Crusher
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -375,32 +375,32 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.64
-      efficiency: 0.44
+      total: 0.65
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.84
-    The Reaper:
-      total: 0.71
-      efficiency: 0.57
-      win: 0.5
-      pick: 0.0
-      fit: 0.85
-    Tekko-Kagi:
+      fit: 0.88
+    Tyrfing:
       total: 0.55
-      efficiency: 0.49
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.61
+      fit: 0.56
+    Riptalon:
+      total: 0.72
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.99
     Silverbranch Bow:
-      total: 0.55
-      efficiency: 0.49
+      total: 0.57
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
-      fit: 0.62
+      fit: 0.65
     The Crusher:
-      total: 0.56
-      efficiency: 0.51
+      total: 0.55
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -442,13 +442,13 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.52
-      efficiency: 0.45
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.58
+      fit: 0.57
     Toxic Blade:
       total: 0.62
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -457,10 +457,10 @@ builds:
       efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.68
+      fit: 0.67
     The Reaper:
       total: 0.59
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -471,11 +471,11 @@ builds:
       pick: 0.0
       fit: 0.91
     Silverbranch Bow:
-      total: 0.53
-      efficiency: 0.49
+      total: 0.54
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
-      fit: 0.58
+      fit: 0.57
   starter: *id001
   relic: *id002
 - source: suggested
@@ -488,7 +488,7 @@ builds:
   - Hydra's Lament
   - Pendulum Blade
   flex_slots:
-  - Tyrfing
+  - Chandra's Grace
   - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -507,14 +507,14 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.5
-      efficiency: 0.44
+      total: 0.52
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.57
+      fit: 0.6
     Chandra's Grace:
-      total: 0.5
-      efficiency: 0.45
+      total: 0.49
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -525,11 +525,11 @@ builds:
       pick: 0.0
       fit: 0.5
     Tyrfing:
-      total: 0.47
+      total: 0.49
       efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.41
+      fit: 0.44
     Hydra's Lament:
       total: 0.52
       efficiency: 0.55
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.48
     Pendulum Blade:
-      total: 0.46
-      efficiency: 0.43
+      total: 0.47
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -547,15 +547,15 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Lernaean Bow
   - Toxic Blade
   - Tyrfing
   - The Reaper
   - Riptalon
+  - Silverbranch Bow
   - Demon Blade
   flex_slots:
   - Demon Blade
-  - Lernaean Bow
+  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -572,36 +572,36 @@ builds:
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
-    Lernaean Bow:
-      total: 0.52
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
     Toxic Blade:
-      total: 0.59
-      efficiency: 0.44
+      total: 0.61
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.74
+      fit: 0.79
     Tyrfing:
-      total: 0.59
+      total: 0.62
       efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.65
+      fit: 0.69
     The Reaper:
-      total: 0.66
-      efficiency: 0.57
+      total: 0.65
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.74
     Riptalon:
-      total: 0.66
+      total: 0.69
       efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.88
+      fit: 0.92
+    Silverbranch Bow:
+      total: 0.53
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
     Demon Blade:
       total: 0.55
       efficiency: 0.39

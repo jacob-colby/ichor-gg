@@ -33,10 +33,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.57
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.71
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.65
@@ -51,12 +51,12 @@ builds:
       fit: 0.56
     The Reaper:
       total: 0.62
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.67
     Riptalon:
-      total: 0.63
+      total: 0.64
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.49
-    win_rate: 0.5143
-    matches: 439
+    pick_rate: 0.47
+    win_rate: 0.5009
+    matches: 130
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.67
-    win_rate: 0.53
-    matches: 600
+    win_rate: 0.5
+    matches: 185
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -135,8 +135,8 @@ builds:
       pick: 0.0
       fit: 0.42
     The Reaper:
-      total: 0.59
-      efficiency: 0.57
+      total: 0.58
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -153,7 +153,7 @@ builds:
   slot_order:
   - Toxic Blade
   - Rage
-  - Jotunn's Revenge
+  - Tyrfing
   - Riptalon
   - Demon Blade
   - Deathbringer
@@ -178,37 +178,37 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.56
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.68
     Rage:
-      total: 0.46
-      efficiency: 0.49
+      total: 0.45
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.42
-    Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
+    Tyrfing:
+      total: 0.54
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.41
+      fit: 0.53
     Riptalon:
-      total: 0.62
+      total: 0.63
       efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.8
     Demon Blade:
-      total: 0.52
+      total: 0.51
       efficiency: 0.39
       win: 0.5
       pick: 0.0
       fit: 0.64
     Deathbringer:
-      total: 0.43
-      efficiency: 0.44
+      total: 0.42
+      efficiency: 0.41
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.54
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -255,20 +255,20 @@ builds:
       pick: 0.0
       fit: 0.46
     Tyrfing:
-      total: 0.49
+      total: 0.5
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.45
     The Reaper:
-      total: 0.61
-      efficiency: 0.57
+      total: 0.6
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.64
     The Crusher:
-      total: 0.47
-      efficiency: 0.51
+      total: 0.46
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -283,15 +283,15 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Golden Blade
   - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
+  - Shield Splitter
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
   - Kinetic Cuirass
-  - Golden Blade
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -308,20 +308,14 @@ builds:
   rationale: Lifesteal bruiser skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.47
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.43
     Toxic Blade:
       total: 0.57
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.67
+      fit: 0.68
     Berserker's Shield:
-      total: 0.55
+      total: 0.56
       efficiency: 0.72
       win: 0.5
       pick: 0.0
@@ -332,15 +326,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.43
+    Shield Splitter:
+      total: 0.48
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.3
     Shield of the Phoenix:
       total: 0.58
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.59
     Amanita Charm:
       total: 0.67
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -351,13 +351,13 @@ builds:
   slot_order:
   - Toxic Blade
   - Jotunn's Revenge
+  - Tyrfing
   - Riptalon
   - Silverbranch Bow
-  - The Crusher
   - Heartseeker
   flex_slots:
   - Silverbranch Bow
-  - The Crusher
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -376,7 +376,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.61
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -386,6 +386,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.52
+    Tyrfing:
+      total: 0.51
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.48
     Riptalon:
       total: 0.67
       efficiency: 0.45
@@ -394,18 +400,12 @@ builds:
       fit: 0.89
     Silverbranch Bow:
       total: 0.53
-      efficiency: 0.49
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.57
-    The Crusher:
-      total: 0.52
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
     Heartseeker:
-      total: 0.54
+      total: 0.55
       efficiency: 0.45
       win: 0.5
       pick: 0.0
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.59
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -460,7 +460,7 @@ builds:
       fit: 0.6
     The Reaper:
       total: 0.58
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -472,7 +472,7 @@ builds:
       fit: 0.85
     Silverbranch Bow:
       total: 0.51
-      efficiency: 0.49
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -508,13 +508,13 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.51
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.58
+      fit: 0.59
     Chandra's Grace:
-      total: 0.49
-      efficiency: 0.45
+      total: 0.48
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -525,7 +525,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Tyrfing:
-      total: 0.47
+      total: 0.48
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -538,7 +538,7 @@ builds:
       fit: 0.46
     Pendulum Blade:
       total: 0.46
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -547,7 +547,7 @@ builds:
 - source: suggested
   archetype: intelligence
   slot_order:
-  - Toxic Blade
+  - Jotunn's Revenge
   - Death Metal
   - Bragi's Harp
   - Spear of Desolation
@@ -555,7 +555,7 @@ builds:
   - Soul Gem
   flex_slots:
   - Spear of Desolation
-  - Toxic Blade
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -567,43 +567,43 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: Off-type Intelligence build — this kit scales on it (efficiency + fit).
     Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    Toxic Blade:
+    Jotunn's Revenge:
       total: 0.51
-      efficiency: 0.44
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.59
+      fit: 0.36
     Death Metal:
-      total: 0.56
-      efficiency: 0.62
+      total: 0.6
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.5
     Bragi's Harp:
       total: 0.54
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.6
     Spear of Desolation:
-      total: 0.53
-      efficiency: 0.6
+      total: 0.52
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.46
     Rod of Tahuti:
       total: 0.58
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.35
     Soul Gem:
-      total: 0.75
+      total: 0.74
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -620,15 +620,15 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Jotunn's Revenge
   - Tyrfing
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Sphere of Negation — magical protection
-    swap_item: Sphere of Negation
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -651,20 +651,20 @@ builds:
       pick: 0.0
       fit: 0.51
     Death Metal:
-      total: 0.57
-      efficiency: 0.62
+      total: 0.61
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.53
     Bragi's Harp:
       total: 0.55
-      efficiency: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.63
     Rod of Tahuti:
       total: 0.56
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.31
@@ -706,10 +706,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.57
-      efficiency: 0.44
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.71
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.65
@@ -724,12 +724,12 @@ builds:
       fit: 0.56
     The Reaper:
       total: 0.62
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.67
     Riptalon:
-      total: 0.63
+      total: 0.64
       efficiency: 0.45
       win: 0.5
       pick: 0.0

@@ -39,7 +39,7 @@ builds:
       fit: 0.74
     Freya's Tears:
       total: 0.59
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -56,8 +56,8 @@ builds:
       pick: 0.0
       fit: 0.64
     Amanita Charm:
-      total: 0.8
-      efficiency: 0.68
+      total: 0.81
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.92
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.54
-    win_rate: 0.5689
-    matches: 1075
+    pick_rate: 0.5
+    win_rate: 0.6164
+    matches: 264
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Agility Relic
-    pick_rate: 0.55
-    win_rate: 0.58
-    matches: 1095
+    pick_rate: 0.48
+    win_rate: 0.62
+    matches: 253
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -118,7 +118,7 @@ builds:
       fit: 0.73
     Shield of the Phoenix:
       total: 0.71
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -136,7 +136,7 @@ builds:
       fit: 0.63
     Amanita Charm:
       total: 0.82
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.96
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Screeching Gargoyle:
       total: 0.58
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -243,20 +243,20 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Brawler’s Beat Stick:
-      total: 0.47
-      efficiency: 0.45
+      total: 0.48
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.49
+      fit: 0.5
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.55
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.48
     Bracer of The Abyss:
       total: 0.39
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.25
@@ -267,14 +267,14 @@ builds:
       pick: 0.0
       fit: 0.31
     Bragi's Harp:
-      total: 0.46
-      efficiency: 0.47
+      total: 0.47
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.45
     Amanita Charm:
       total: 0.67
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -283,15 +283,15 @@ builds:
 - source: suggested
   archetype: cooldown
   slot_order:
+  - Screeching Gargoyle
   - Genji's Guard
-  - Breastplate of Valor
   - Kinetic Cuirass
   - Shield of the Phoenix
   - Gladiator's Shield
   - Freya's Tears
   flex_slots:
   - Gladiator's Shield
-  - Breastplate of Valor
+  - Screeching Gargoyle
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -308,27 +308,27 @@ builds:
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    Genji's Guard:
-      total: 0.58
-      efficiency: 0.71
+    Screeching Gargoyle:
+      total: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
-      fit: 0.45
-    Breastplate of Valor:
-      total: 0.54
-      efficiency: 0.63
+      fit: 0.55
+    Genji's Guard:
+      total: 0.58
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.57
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield of the Phoenix:
-      total: 0.69
-      efficiency: 0.57
+      total: 0.7
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -340,7 +340,7 @@ builds:
       fit: 0.67
     Freya's Tears:
       total: 0.6
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -356,7 +356,7 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Jotunn's Revenge
   - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
@@ -376,10 +376,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.56
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.65
+      fit: 0.66
     Berserker's Shield:
       total: 0.53
       efficiency: 0.72
@@ -387,7 +387,7 @@ builds:
       pick: 0.0
       fit: 0.33
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.53
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -399,14 +399,14 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
       total: 0.68
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -422,7 +422,7 @@ builds:
   - Shield Splitter
   - Soul Gem
   flex_slots:
-  - Shield Splitter
+  - Jotunn's Revenge
   - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
@@ -442,10 +442,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.53
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.59
+      fit: 0.6
     Berserker's Shield:
       total: 0.5
       efficiency: 0.72
@@ -459,19 +459,19 @@ builds:
       pick: 0.0
       fit: 0.36
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.55
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.48
     Shield Splitter:
-      total: 0.5
-      efficiency: 0.58
+      total: 0.54
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.43
     Soul Gem:
-      total: 0.7
+      total: 0.69
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -514,7 +514,7 @@ builds:
       fit: 0.74
     Freya's Tears:
       total: 0.59
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -531,8 +531,8 @@ builds:
       pick: 0.0
       fit: 0.64
     Amanita Charm:
-      total: 0.8
-      efficiency: 0.68
+      total: 0.81
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.92

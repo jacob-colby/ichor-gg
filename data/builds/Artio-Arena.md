@@ -44,42 +44,42 @@ builds:
       pick: 0.0
       fit: 0.55
     Shield Splitter:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.6
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.55
     Freya's Tears:
       total: 0.53
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.45
     Mantle Of Discord:
-      total: 0.54
+      total: 0.53
       efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
     Amanita Charm:
       total: 0.72
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.75
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.43
-    win_rate: 0.5156
-    matches: 398
+    pick_rate: 0.39
+    win_rate: 0.5792
+    matches: 128
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.37
-    win_rate: 0.47
-    matches: 343
+    pick_rate: 0.41
+    win_rate: 0.55
+    matches: 135
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -117,32 +117,32 @@ builds:
       pick: 0.0
       fit: 0.6
     Magi's Cloak:
-      total: 0.52
+      total: 0.51
       efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.51
     Shield Splitter:
-      total: 0.54
-      efficiency: 0.58
+      total: 0.58
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.51
     Shield of the Phoenix:
       total: 0.66
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.75
     Runeforged Hammer:
-      total: 0.52
-      efficiency: 0.55
+      total: 0.53
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.49
     Amanita Charm:
       total: 0.74
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -177,8 +177,8 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Screeching Gargoyle:
-      total: 0.56
-      efficiency: 0.52
+      total: 0.57
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -189,8 +189,8 @@ builds:
       pick: 0.0
       fit: 0.66
     Avenging Blade:
-      total: 0.57
-      efficiency: 0.48
+      total: 0.58
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -207,7 +207,7 @@ builds:
       pick: 0.0
       fit: 0.64
     Soul Gem:
-      total: 0.71
+      total: 0.7
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -243,14 +243,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.51
+      total: 0.59
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.65
     Toxic Blade:
-      total: 0.58
-      efficiency: 0.47
+      total: 0.57
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -268,7 +268,7 @@ builds:
       fit: 0.54
     Amanita Charm:
       total: 0.64
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -294,8 +294,8 @@ builds:
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -309,8 +309,8 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.71
+      total: 0.57
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -321,7 +321,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -334,7 +334,7 @@ builds:
       fit: 0.66
     Freya's Tears:
       total: 0.59
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -350,44 +350,38 @@ builds:
   archetype: strength
   slot_order:
   - Golden Blade
-  - Toxic Blade
   - Berserker's Shield
   - Jotunn's Revenge
   - Kinetic Cuirass
+  - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Toxic Blade
+  - Golden Blade
   - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: Off-type Strength build — this kit scales on it (efficiency + fit). Arena
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
       total: 0.54
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.56
-    Toxic Blade:
-      total: 0.53
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.6
     Berserker's Shield:
-      total: 0.52
+      total: 0.53
       efficiency: 0.72
       win: 0.5
       pick: 0.0
@@ -404,9 +398,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.47
+    Shield Splitter:
+      total: 0.56
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.47
     Amanita Charm:
       total: 0.65
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -419,10 +419,10 @@ builds:
   - Kinetic Cuirass
   - Magi's Cloak
   - Shield Splitter
-  - Spear of Desolation
+  - Death Metal
   - Soul Gem
   flex_slots:
-  - Spear of Desolation
+  - Death Metal
   - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
@@ -435,8 +435,8 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
@@ -459,19 +459,19 @@ builds:
       pick: 0.0
       fit: 0.46
     Shield Splitter:
-      total: 0.5
-      efficiency: 0.58
+      total: 0.54
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.43
-    Spear of Desolation:
-      total: 0.5
-      efficiency: 0.6
+    Death Metal:
+      total: 0.49
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
-      fit: 0.39
+      fit: 0.34
     Soul Gem:
-      total: 0.7
+      total: 0.69
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -519,26 +519,26 @@ builds:
       pick: 0.0
       fit: 0.55
     Shield Splitter:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.6
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.55
     Freya's Tears:
       total: 0.53
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.45
     Mantle Of Discord:
-      total: 0.54
+      total: 0.53
       efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
     Amanita Charm:
       total: 0.72
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.75

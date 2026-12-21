@@ -44,20 +44,20 @@ builds:
       pick: 0.0
       fit: 0.59
     Shield Splitter:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.59
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.54
     Freya's Tears:
       total: 0.52
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.44
     Amanita Charm:
       total: 0.73
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.47
-    win_rate: 0.5366
-    matches: 405
+    pick_rate: 0.44
+    win_rate: 0.5157
+    matches: 121
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.33
-    win_rate: 0.54
-    matches: 284
+    pick_rate: 0.35
+    win_rate: 0.61
+    matches: 97
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -92,7 +92,7 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Heartseeker
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -123,13 +123,13 @@ builds:
       pick: 0.0
       fit: 0.44
     Shield Splitter:
-      total: 0.5
-      efficiency: 0.58
+      total: 0.53
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.41
     Transcendence:
-      total: 0.37
+      total: 0.36
       efficiency: 0.5
       win: 0.5
       pick: 0.0
@@ -142,7 +142,7 @@ builds:
       fit: 0.54
     Amanita Charm:
       total: 0.65
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -158,12 +158,12 @@ builds:
   - Freya's Tears
   - Amanita Charm
   flex_slots:
+  - Freya's Tears
   - Genji's Guard
-  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -178,7 +178,7 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.48
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.26
@@ -189,26 +189,26 @@ builds:
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.46
     Shield Splitter:
-      total: 0.48
-      efficiency: 0.58
+      total: 0.52
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.38
     Freya's Tears:
-      total: 0.49
-      efficiency: 0.6
+      total: 0.5
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.38
     Amanita Charm:
       total: 0.66
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -220,11 +220,11 @@ builds:
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
+  - Shield of the Phoenix
   - Runeforged Hammer
-  - The Reaper
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Jotunn's Revenge
   - Runeforged Hammer
   situational_swaps:
   - vs_tag: heavy_cc
@@ -234,8 +234,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
+    swap: Glorious Pridwen — physical protection
+    swap_item: Glorious Pridwen
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -255,26 +255,26 @@ builds:
       pick: 0.0
       fit: 0.57
     Shield Splitter:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
-    Runeforged Hammer:
-      total: 0.51
-      efficiency: 0.55
+    Shield of the Phoenix:
+      total: 0.65
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
-      fit: 0.47
-    The Reaper:
-      total: 0.65
+      fit: 0.72
+    Runeforged Hammer:
+      total: 0.52
       efficiency: 0.57
       win: 0.5
       pick: 0.0
-      fit: 0.73
+      fit: 0.47
     Amanita Charm:
-      total: 0.74
-      efficiency: 0.68
+      total: 0.75
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -285,12 +285,12 @@ builds:
   slot_order:
   - Screeching Gargoyle
   - Stone of Binding
+  - Avenging Blade
   - Jotunn's Revenge
-  - Void Shield
   - Void Stone
   - Amanita Charm
   flex_slots:
-  - Void Shield
+  - Avenging Blade
   - Screeching Gargoyle
   situational_swaps:
   - vs_tag: heavy_cc
@@ -309,8 +309,8 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Screeching Gargoyle:
-      total: 0.57
-      efficiency: 0.52
+      total: 0.58
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -320,18 +320,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.69
+    Avenging Blade:
+      total: 0.58
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
     Jotunn's Revenge:
       total: 0.59
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.52
-    Void Shield:
-      total: 0.58
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.69
     Void Stone:
       total: 0.58
       efficiency: 0.47
@@ -339,8 +339,8 @@ builds:
       pick: 0.0
       fit: 0.69
     Amanita Charm:
-      total: 0.68
-      efficiency: 0.68
+      total: 0.69
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -376,10 +376,10 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.6
-      efficiency: 0.47
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.74
+      fit: 0.75
     Berserker's Shield:
       total: 0.57
       efficiency: 0.72
@@ -406,7 +406,7 @@ builds:
       fit: 0.73
     Amanita Charm:
       total: 0.66
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.56
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -460,7 +460,7 @@ builds:
       fit: 0.48
     Shield of the Phoenix:
       total: 0.67
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -472,7 +472,7 @@ builds:
       fit: 0.62
     Freya's Tears:
       total: 0.58
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -489,7 +489,7 @@ builds:
   - Soul Gem
   flex_slots:
   - Jotunn's Revenge
-  - Shield Splitter
+  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -519,20 +519,20 @@ builds:
       pick: 0.0
       fit: 0.46
     Shield Splitter:
-      total: 0.49
-      efficiency: 0.58
+      total: 0.52
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.4
     Spear of Desolation:
-      total: 0.52
-      efficiency: 0.6
+      total: 0.51
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.43
     Rod of Tahuti:
       total: 0.57
-      efficiency: 0.82
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.33
@@ -550,12 +550,12 @@ builds:
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
-  - Spear of Desolation
+  - Death Metal
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Shield Splitter
-  - Spear of Desolation
+  - Jotunn's Revenge
+  - Death Metal
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -585,25 +585,25 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.51
-      efficiency: 0.58
+      total: 0.55
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.44
-    Spear of Desolation:
+    Death Metal:
       total: 0.49
-      efficiency: 0.6
+      efficiency: 0.64
       win: 0.5
       pick: 0.0
-      fit: 0.38
+      fit: 0.33
     Rod of Tahuti:
-      total: 0.56
-      efficiency: 0.82
+      total: 0.55
+      efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.3
     Soul Gem:
-      total: 0.71
+      total: 0.7
       efficiency: 0.58
       win: 0.5
       pick: 0.0
@@ -651,20 +651,20 @@ builds:
       pick: 0.0
       fit: 0.59
     Shield Splitter:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.59
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.54
     Freya's Tears:
       total: 0.52
-      efficiency: 0.6
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.44
     Amanita Charm:
       total: 0.73
-      efficiency: 0.68
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.77

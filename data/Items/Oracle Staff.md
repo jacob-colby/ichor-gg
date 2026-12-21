@@ -4,7 +4,7 @@ name: Oracle Staff
 tier: 2
 cost: 950
 stats:
-  Intelligence: '20'
+  Intelligence: '25'
   Max Mana: '150'
   Mana Regen: '1'
 passive: 'Kill or Assist a God: +25% Mana'
@@ -22,7 +22,7 @@ builds_into:
 - The World Stone
 - The World Stone
 source_url: https://wiki.smite2.com/w/Oracle_Staff
-last_verified: '2026-11-02'
+last_verified: '2026-12-20'
 ---
 <!-- WIKI:START -->
 Kill or Assist a God: +25% Mana
