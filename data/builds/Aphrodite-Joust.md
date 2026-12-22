@@ -71,15 +71,15 @@ builds:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.4
-    win_rate: 0.5477
-    matches: 143
+    win_rate: 0.494
+    matches: 309
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.39
-    win_rate: 0.46
-    matches: 140
+    win_rate: 0.48
+    matches: 301
     basis: community
     borrowed_from: Conquest
 - source: suggested

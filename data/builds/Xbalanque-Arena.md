@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.82
-    win_rate: 0.5729
-    matches: 308
+    pick_rate: 0.81
+    win_rate: 0.5467
+    matches: 634
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.54
-    win_rate: 0.55
-    matches: 202
+    pick_rate: 0.56
+    win_rate: 0.51
+    matches: 438
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,6 +674,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.87
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Golden Blade
+  - Lernaean Bow
+  - Tyrfing
+  - Riptalon
+  - Silverbranch Bow
+  - Demon Blade
+  flex_slots:
+  - Lernaean Bow
+  - Silverbranch Bow
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Golden Blade:
+      total: 0.65
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.83
+    Lernaean Bow:
+      total: 0.61
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.74
+    Tyrfing:
+      total: 0.69
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.83
+    Riptalon:
+      total: 0.63
+      efficiency: 0.37
+      win: 0.5
+      pick: 0.0
+      fit: 0.9
+    Silverbranch Bow:
+      total: 0.47
+      efficiency: 0.41
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
+    Demon Blade:
+      total: 0.63
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.87
+  swaps:
+  - added: Silverbranch Bow
+    removed: Qin's Blade
+    reason: Conquest community 62% win over 180 matches (vs 53% on this god), taking
+      the model's weakest slot from Qin's Blade
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

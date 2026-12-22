@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.83
-    win_rate: 0.5902
-    matches: 457
+    pick_rate: 0.85
+    win_rate: 0.5853
+    matches: 961
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.52
-    win_rate: 0.56
-    matches: 287
+    pick_rate: 0.54
+    win_rate: 0.54
+    matches: 610
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -613,14 +613,14 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
+  - Genji's Guard
   - Kinetic Cuirass
   - Shell of Rebuke
   - Freya's Tears
-  - Draconic Scale
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Draconic Scale
+  - Genji's Guard
   - Shell of Rebuke
   situational_swaps:
   - vs_tag: heavy_cc
@@ -638,6 +638,12 @@ builds:
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
+    Genji's Guard:
+      total: 0.5
+      efficiency: 0.7
+      win: 0.5
+      pick: 0.0
+      fit: 0.29
     Kinetic Cuirass:
       total: 0.63
       efficiency: 0.61
@@ -656,12 +662,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.49
-    Draconic Scale:
-      total: 0.54
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
     Amanita Charm:
       total: 0.76
       efficiency: 0.69
@@ -675,10 +675,14 @@ builds:
       pick: 0.0
       fit: 0.58
   swaps:
-  - added: Shell of Rebuke
+  - added: Genji's Guard
     removed: Stygian Anchor
-    reason: Conquest community 70% win over 83 matches (vs 59% on this god), taking
+    reason: Conquest community 82% win over 34 matches (vs 58% on this god), taking
       the model's weakest slot from Stygian Anchor
+  - added: Shell of Rebuke
+    removed: Draconic Scale
+    reason: Conquest community 66% win over 170 matches (vs 58% on this god), taking
+      the model's weakest slot from Draconic Scale
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

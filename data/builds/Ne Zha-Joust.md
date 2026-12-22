@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.98
   starter: &id001
-    base: Leather Cowl
-    upgrade: Hunter's Cowl
+    base: Bumba's Cudgel
+    upgrade: Bumba's Hammer
     pick_rate: 0.28
-    win_rate: 0.52
-    matches: 133
+    win_rate: 0.4929
+    matches: 269
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.38
-    win_rate: 0.44
-    matches: 180
+    pick_rate: 0.41
+    win_rate: 0.47
+    matches: 394
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Deathbringer
     removed: Titan's Bane
-    reason: Conquest community 59% win over 133 matches (vs 47% on this god), taking
+    reason: Conquest community 57% win over 260 matches (vs 47% on this god), taking
       the model's weakest slot from Titan's Bane
   borrowed_from: Conquest
   starter: *id001

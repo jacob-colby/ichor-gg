@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.91
-    win_rate: 0.479
-    matches: 537
+    pick_rate: 0.9
+    win_rate: 0.4729
+    matches: 1055
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.35
-    win_rate: 0.37
-    matches: 206
+    pick_rate: 0.39
+    win_rate: 0.42
+    matches: 457
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,82 +410,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.59
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Golden Blade
-  - Brawler’s Beat Stick
-  - Toxic Blade
-  - Berserker's Shield
-  - Hide of the Nemean Lion
-  - Amanita Charm
-  flex_slots:
-  - Brawler’s Beat Stick
-  - Hide of the Nemean Lion
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Golden Blade:
-      total: 0.53
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
-    Brawler’s Beat Stick:
-      total: 0.43
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.41
-    Toxic Blade:
-      total: 0.53
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.61
-    Berserker's Shield:
-      total: 0.56
-      efficiency: 0.72
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
-    Hide of the Nemean Lion:
-      total: 0.38
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.22
-    Amanita Charm:
-      total: 0.64
-      efficiency: 0.69
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
-  swaps:
-  - added: Hide of the Nemean Lion
-    removed: Shield Splitter
-    reason: Conquest community 64% win over 53 matches (vs 48% on this god), taking
-      the model's weakest slot from Shield Splitter
-  - added: Brawler’s Beat Stick
-    removed: Tyrfing
-    reason: Conquest community 57% win over 148 matches (vs 48% on this god), taking
-      the model's weakest slot from Tyrfing
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
