@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.9
   starter: &id001
-    base: Selflessness
-    upgrade: Heroism
-    pick_rate: 0.31
-    win_rate: 0.6161
-    matches: 152
+    base: Conduit Gem
+    upgrade: Archmage's Gem
+    pick_rate: 0.3
+    win_rate: 0.514
+    matches: 314
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
+    name: Phantom Shell
     pick_rate: 0.31
-    win_rate: 0.54
-    matches: 152
+    win_rate: 0.58
+    matches: 325
     basis: community
     borrowed_from: Conquest
 - source: suggested

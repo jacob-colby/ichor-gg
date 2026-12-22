@@ -9,178 +9,178 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Hydra's Lament
-    pick_rate: 0.44
-    win_rate: 0.44
+    pick_rate: 0.43
+    win_rate: 0.5
     alternates:
     - name: Jotunn's Revenge
-      pick_rate: 0.3
-      win_rate: 0.51
+      pick_rate: 0.31
+      win_rate: 0.47
     - name: Oath-Sworn Spear
       pick_rate: 0.07
-      win_rate: 0.44
+      win_rate: 0.48
   - name: Jotunn's Revenge
-    pick_rate: 0.24
-    win_rate: 0.51
+    pick_rate: 0.21
+    win_rate: 0.52
     alternates:
     - name: Hydra's Lament
-      pick_rate: 0.35
-      win_rate: 0.5
+      pick_rate: 0.33
+      win_rate: 0.47
     - name: Dagger of Frenzy
-      pick_rate: 0.22
-      win_rate: 0.3
-  - name: Dagger of Frenzy
-    pick_rate: 0.13
-    win_rate: 0.39
+      pick_rate: 0.2
+      win_rate: 0.41
+  - name: Blinking Abyss
+    pick_rate: 0.15
+    win_rate: 0.56
     alternates:
-    - name: Blinking Abyss
-      pick_rate: 0.12
-      win_rate: 0.44
+    - name: Dagger of Frenzy
+      pick_rate: 0.11
+      win_rate: 0.41
     - name: The Crusher
-      pick_rate: 0.12
-      win_rate: 0.46
+      pick_rate: 0.11
+      win_rate: 0.41
   - name: Heartseeker
-    pick_rate: 0.29
+    pick_rate: 0.32
     win_rate: 0.5
     alternates:
     - name: Blinking Abyss
-      pick_rate: 0.13
-      win_rate: 0.41
+      pick_rate: 0.11
+      win_rate: 0.49
     - name: The Crusher
-      pick_rate: 0.08
-      win_rate: 0.67
+      pick_rate: 0.09
+      win_rate: 0.6
   - name: Titan's Bane
-    pick_rate: 0.12
-    win_rate: 0.56
+    pick_rate: 0.11
+    win_rate: 0.54
     alternates:
     - name: Heartseeker
-      pick_rate: 0.11
-      win_rate: 0.5
+      pick_rate: 0.12
+      win_rate: 0.6
     - name: The Crusher
-      pick_rate: 0.11
-      win_rate: 0.52
-  - name: Blinking Abyss
+      pick_rate: 0.09
+      win_rate: 0.62
+  - name: Skeggox
     pick_rate: 0.05
-    win_rate: 0.36
+    win_rate: 0.38
     alternates:
     - name: Titan's Bane
-      pick_rate: 0.07
+      pick_rate: 0.06
       win_rate: 0.75
-    - name: Lucerne Hammer
+    - name: Blinking Abyss
       pick_rate: 0.05
-      win_rate: 0.64
+      win_rate: 0.5
   community_starters:
   - name: Hunter's Cowl
     pick_rate: 0.26
-    win_rate: 0.52
+    win_rate: 0.6
   - name: Bumba's Hammer
     pick_rate: 0.23
-    win_rate: 0.6
+    win_rate: 0.55
   - name: Bumba's Cudgel
-    pick_rate: 0.18
-    win_rate: 0.35
+    pick_rate: 0.21
+    win_rate: 0.38
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.59
+    pick_rate: 0.54
+    win_rate: 0.51
+  - name: Aegis of Acceleration
+    pick_rate: 0.24
     win_rate: 0.46
   - name: Blink Rune
     pick_rate: 0.21
-    win_rate: 0.47
-  - name: Aegis of Acceleration
-    pick_rate: 0.19
-    win_rate: 0.44
+    win_rate: 0.45
   starter_sightings:
   - name: Hunter's Cowl
     pick_rate: 0.26
-    win_rate: 0.52
+    win_rate: 0.6
   - name: Bumba's Hammer
     pick_rate: 0.23
-    win_rate: 0.6
+    win_rate: 0.55
   - name: Bumba's Cudgel
-    pick_rate: 0.18
-    win_rate: 0.35
+    pick_rate: 0.21
+    win_rate: 0.38
   - name: Leather Cowl
-    pick_rate: 0.16
-    win_rate: 0.29
+    pick_rate: 0.15
+    win_rate: 0.4
   - name: Bumba's Spear
-    pick_rate: 0.05
-    win_rate: 0.7
-  - name: Gilded Arrow
-    pick_rate: 0.05
-    win_rate: 0.3
+    pick_rate: 0.04
+    win_rate: 0.74
   - name: Bumba's Golden Dagger
     pick_rate: 0.03
-    win_rate: 0.43
+    win_rate: 0.25
+  - name: Gilded Arrow
+    pick_rate: 0.02
+    win_rate: 0.27
+  - name: Bluestone Pendant
+    pick_rate: 0.01
+    win_rate: 0.5
   - name: Sharpshooter's Arrow
     pick_rate: 0.01
-    win_rate: 0.33
-  - name: Bluestone Pendant
-    pick_rate: 0.009
-    win_rate: 0.0
+    win_rate: 0.17
   - name: Archmage's Gem
-    pick_rate: 0.005
-    win_rate: 0.0
+    pick_rate: 0.006
+    win_rate: 0.33
   - name: Bluestone Brooch
-    pick_rate: 0.005
+    pick_rate: 0.006
     win_rate: 1.0
-  - name: Selflessness
-    pick_rate: 0.005
-    win_rate: 0.0
   - name: War Banner
-    pick_rate: 0.005
-    win_rate: 1.0
+    pick_rate: 0.004
+    win_rate: 0.5
+  - name: Selflessness
+    pick_rate: 0.002
+    win_rate: 0.0
   - name: Warrior's Axe
-    pick_rate: 0.005
+    pick_rate: 0.002
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.59
+    pick_rate: 0.54
+    win_rate: 0.51
+  - name: Aegis of Acceleration
+    pick_rate: 0.24
     win_rate: 0.46
   - name: Blink Rune
     pick_rate: 0.21
-    win_rate: 0.47
-  - name: Aegis of Acceleration
-    pick_rate: 0.19
-    win_rate: 0.44
+    win_rate: 0.45
   - name: Phantom Shell
-    pick_rate: 0.01
-    win_rate: 0.0
+    pick_rate: 0.009
+    win_rate: 0.25
   - name: Sundering Arc
-    pick_rate: 0.005
-    win_rate: 1.0
+    pick_rate: 0.009
+    win_rate: 0.75
   source_url: https://smitebrain.com/gods/awilix/
-  last_verified: '2026-12-21'
-  god_win_rate: 0.45622119815668205
-  god_matches_won: 99
-  god_matches_played: 217
+  last_verified: '2026-12-22'
+  god_win_rate: 0.4871244635193133
+  god_matches_won: 227
+  god_matches_played: 466
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-21'
-  god_matches_analyzed: 6229
+  god_window_end: '2026-12-22'
+  god_matches_analyzed: 13407
   starter:
-    base: Leather Cowl
-    upgrade: Hunter's Cowl
-    pick_rate: 0.42
-    win_rate: 0.4324
-    matches: 91
+    base: Bumba's Cudgel
+    upgrade: Bumba's Hammer
+    pick_rate: 0.44
+    win_rate: 0.4689
+    matches: 205
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.59
-    win_rate: 0.46
-    matches: 128
+    pick_rate: 0.54
+    win_rate: 0.51
+    matches: 252
     basis: community
 - source: suggested
   archetype: core
   slot_order:
   - Jotunn's Revenge
+  - Transcendence
   - Eye of the Storm
-  - The Reaper
   - The Crusher
   - Heartseeker
   - Titan's Bane
   flex_slots:
   - Eye of the Storm
-  - The Reaper
+  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -198,44 +198,44 @@ builds:
     this god: Eye of the Storm, The Reaper, Pendulum Blade, Avatar''s Parashu, Tyrfing,
     Tekko-Kagi, Arondight, Runeforged Hammer, Shield Splitter, Transcendence, Avenging
     Blade, Dominance, Golden Blade, Bloodforge, Lernaean Bow, Rage, Silverbranch Bow,
-    Barbed Carver, Toxic Blade, Devourer''s Gauntlet, Riptalon, Deathbringer, Oath-Sworn
-    Spear, Demon Blade, Sanguine Lash.'
+    Barbed Carver, Toxic Blade, Devourer''s Gauntlet, Oath-Sworn Spear, Riptalon,
+    Deathbringer, Demon Blade, Sanguine Lash.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.62
+      total: 0.63
       efficiency: 0.65
-      win: 0.51
-      pick: 0.33
+      win: 0.52
+      pick: 0.29
       fit: 1.0
+    Transcendence:
+      total: 0.48
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
     Eye of the Storm:
       total: 0.55
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.91
-    The Reaper:
-      total: 0.54
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.91
     The Crusher:
-      total: 0.57
+      total: 0.61
       efficiency: 0.5
-      win: 0.52
-      pick: 0.24
+      win: 0.62
+      pick: 0.19
       fit: 1.0
     Heartseeker:
       total: 0.56
       efficiency: 0.45
       win: 0.5
-      pick: 0.48
+      pick: 0.53
       fit: 1.0
     Titan's Bane:
-      total: 0.58
+      total: 0.57
       efficiency: 0.48
-      win: 0.56
-      pick: 0.26
+      win: 0.54
+      pick: 0.24
       fit: 1.0
   community_ordered:
   - Jotunn's Revenge
@@ -243,17 +243,17 @@ builds:
   - Heartseeker
   - Titan's Bane
   starter: &id001
-    base: Leather Cowl
-    upgrade: Hunter's Cowl
-    pick_rate: 0.42
-    win_rate: 0.4324
-    matches: 91
+    base: Bumba's Cudgel
+    upgrade: Bumba's Hammer
+    pick_rate: 0.44
+    win_rate: 0.4689
+    matches: 205
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.59
-    win_rate: 0.46
-    matches: 128
+    pick_rate: 0.54
+    win_rate: 0.51
+    matches: 252
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -265,7 +265,7 @@ builds:
   - Heartseeker
   - Titan's Bane
   flex_slots:
-  - The Crusher
+  - Titan's Bane
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -290,14 +290,14 @@ builds:
     Jotunn's Revenge:
       total: 0.58
       efficiency: 0.65
-      win: 0.51
-      pick: 0.33
+      win: 0.52
+      pick: 0.29
       fit: 0.71
     Hydra's Lament:
-      total: 0.51
+      total: 0.53
       efficiency: 0.55
-      win: 0.44
-      pick: 0.44
+      win: 0.5
+      pick: 0.43
       fit: 0.63
     Transcendence:
       total: 0.46
@@ -306,22 +306,22 @@ builds:
       pick: 0.0
       fit: 0.39
     The Crusher:
-      total: 0.51
+      total: 0.55
       efficiency: 0.5
-      win: 0.52
-      pick: 0.24
+      win: 0.62
+      pick: 0.19
       fit: 0.57
     Heartseeker:
-      total: 0.52
+      total: 0.53
       efficiency: 0.45
       win: 0.5
-      pick: 0.48
+      pick: 0.53
       fit: 0.77
     Titan's Bane:
-      total: 0.52
+      total: 0.51
       efficiency: 0.48
-      win: 0.56
-      pick: 0.26
+      win: 0.54
+      pick: 0.24
       fit: 0.57
   community_ordered:
   - Jotunn's Revenge
@@ -335,13 +335,13 @@ builds:
   archetype: burst
   slot_order:
   - Jotunn's Revenge
+  - Hydra's Lament
   - Transcendence
-  - Eye of the Storm
   - The Crusher
   - Heartseeker
   - Titan's Bane
   flex_slots:
-  - Eye of the Storm
+  - Hydra's Lament
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -366,41 +366,42 @@ builds:
     Jotunn's Revenge:
       total: 0.59
       efficiency: 0.65
-      win: 0.51
-      pick: 0.33
+      win: 0.52
+      pick: 0.29
       fit: 0.78
+    Hydra's Lament:
+      total: 0.52
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.43
+      fit: 0.54
     Transcendence:
       total: 0.43
       efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.22
-    Eye of the Storm:
-      total: 0.5
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
     The Crusher:
-      total: 0.52
+      total: 0.56
       efficiency: 0.5
-      win: 0.52
-      pick: 0.24
+      win: 0.62
+      pick: 0.19
       fit: 0.66
     Heartseeker:
       total: 0.52
       efficiency: 0.45
       win: 0.5
-      pick: 0.48
+      pick: 0.53
       fit: 0.76
     Titan's Bane:
-      total: 0.53
+      total: 0.52
       efficiency: 0.48
-      win: 0.56
-      pick: 0.26
+      win: 0.54
+      pick: 0.24
       fit: 0.66
   community_ordered:
   - Jotunn's Revenge
+  - Hydra's Lament
   - The Crusher
   - Heartseeker
   - Titan's Bane
@@ -409,15 +410,15 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Berserker's Shield
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
   - Shield of the Phoenix
+  - The Crusher
   - Amanita Charm
   flex_slots:
+  - The Crusher
   - Shield of the Phoenix
-  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -426,8 +427,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Draconic Scale — physical protection
-    swap_item: Draconic Scale
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -439,17 +440,11 @@ builds:
     Bloodforge, Golden Blade, Regrowth Striders, Glorious Pridwen, Gladiator''s Shield,
     Hussar''s Wings, Spirit Robe.'
   slot_scores:
-    Berserker's Shield:
-      total: 0.51
-      efficiency: 0.66
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.65
-      win: 0.51
-      pick: 0.33
+      win: 0.52
+      pick: 0.29
       fit: 0.44
     Kinetic Cuirass:
       total: 0.54
@@ -469,6 +464,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.73
+    The Crusher:
+      total: 0.54
+      efficiency: 0.5
+      win: 0.62
+      pick: 0.19
+      fit: 0.5
     Amanita Charm:
       total: 0.6
       efficiency: 0.69
@@ -477,6 +478,7 @@ builds:
       fit: 0.86
   community_ordered:
   - Jotunn's Revenge
+  - The Crusher
   starter: *id001
   relic: *id002
 - source: suggested
@@ -507,15 +509,15 @@ builds:
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Eye of the Storm, The Reaper, Avatar''s Parashu, Pendulum Blade,
     Tekko-Kagi, Avenging Blade, Tyrfing, Silverbranch Bow, Arondight, Toxic Blade,
-    Runeforged Hammer, Riptalon, Shield Splitter, Transcendence, Dominance, Bloodforge,
-    Oath-Sworn Spear, Golden Blade, Lernaean Bow, Rage, Barbed Carver, Screeching
+    Runeforged Hammer, Riptalon, Shield Splitter, Transcendence, Oath-Sworn Spear,
+    Dominance, Bloodforge, Golden Blade, Lernaean Bow, Rage, Barbed Carver, Screeching
     Gargoyle, Devourer''s Gauntlet, Deathbringer, Sanguine Lash.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.62
+      total: 0.63
       efficiency: 0.65
-      win: 0.51
-      pick: 0.33
+      win: 0.52
+      pick: 0.29
       fit: 1.0
     Eye of the Storm:
       total: 0.56
@@ -530,22 +532,22 @@ builds:
       pick: 0.0
       fit: 0.94
     The Crusher:
-      total: 0.57
+      total: 0.61
       efficiency: 0.5
-      win: 0.52
-      pick: 0.24
+      win: 0.62
+      pick: 0.19
       fit: 1.0
     Heartseeker:
       total: 0.56
       efficiency: 0.45
       win: 0.5
-      pick: 0.48
+      pick: 0.53
       fit: 1.0
     Titan's Bane:
-      total: 0.58
+      total: 0.57
       efficiency: 0.48
-      win: 0.56
-      pick: 0.26
+      win: 0.54
+      pick: 0.24
       fit: 1.0
   community_ordered:
   - Jotunn's Revenge
@@ -557,15 +559,15 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Golden Blade
   - Jotunn's Revenge
   - Tyrfing
   - Riptalon
   - Silverbranch Bow
-  - Titan's Bane
+  - The Crusher
+  - Heartseeker
   flex_slots:
-  - Titan's Bane
-  - Golden Blade
+  - Silverbranch Bow
+  - Heartseeker
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -586,17 +588,11 @@ builds:
     Runeforged Hammer, Barbed Carver, Odysseus'' Bow, Demon Blade, Vital Amplifier,
     Hastened Fatalis, The Executioner.'
   slot_scores:
-    Golden Blade:
-      total: 0.49
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.69
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.65
-      win: 0.51
-      pick: 0.33
+      win: 0.52
+      pick: 0.29
       fit: 0.37
     Tyrfing:
       total: 0.53
@@ -616,15 +612,22 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.69
-    Titan's Bane:
-      total: 0.5
-      efficiency: 0.48
-      win: 0.56
-      pick: 0.26
+    The Crusher:
+      total: 0.53
+      efficiency: 0.5
+      win: 0.62
+      pick: 0.19
       fit: 0.43
+    Heartseeker:
+      total: 0.49
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.53
+      fit: 0.53
   community_ordered:
   - Jotunn's Revenge
-  - Titan's Bane
+  - The Crusher
+  - Heartseeker
   starter: *id001
   relic: *id002
 - source: suggested
@@ -634,10 +637,10 @@ builds:
   - Hydra's Lament
   - Arondight
   - Pendulum Blade
+  - The Crusher
   - Heartseeker
-  - Titan's Bane
   flex_slots:
-  - Titan's Bane
+  - Pendulum Blade
   - Heartseeker
   situational_swaps:
   - vs_tag: heavy_cc
@@ -663,14 +666,14 @@ builds:
     Jotunn's Revenge:
       total: 0.6
       efficiency: 0.65
-      win: 0.51
-      pick: 0.33
+      win: 0.52
+      pick: 0.29
       fit: 0.85
     Hydra's Lament:
-      total: 0.53
+      total: 0.55
       efficiency: 0.55
-      win: 0.44
-      pick: 0.44
+      win: 0.5
+      pick: 0.43
       fit: 0.75
     Arondight:
       total: 0.51
@@ -684,23 +687,23 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.85
+    The Crusher:
+      total: 0.53
+      efficiency: 0.5
+      win: 0.62
+      pick: 0.19
+      fit: 0.45
     Heartseeker:
       total: 0.49
       efficiency: 0.45
       win: 0.5
-      pick: 0.48
+      pick: 0.53
       fit: 0.55
-    Titan's Bane:
-      total: 0.5
-      efficiency: 0.48
-      win: 0.56
-      pick: 0.26
-      fit: 0.45
   community_ordered:
   - Jotunn's Revenge
   - Hydra's Lament
+  - The Crusher
   - Heartseeker
-  - Titan's Bane
   starter: *id001
   relic: *id002
 - source: suggested
@@ -736,10 +739,10 @@ builds:
     Gauntlet, Riptalon, Sanguine Lash, Deathbringer, Demon Blade.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.62
+      total: 0.63
       efficiency: 0.65
-      win: 0.51
-      pick: 0.33
+      win: 0.52
+      pick: 0.29
       fit: 1.0
     Eye of the Storm:
       total: 0.55
@@ -754,22 +757,22 @@ builds:
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.57
+      total: 0.61
       efficiency: 0.5
-      win: 0.52
-      pick: 0.24
+      win: 0.62
+      pick: 0.19
       fit: 1.0
     Heartseeker:
       total: 0.56
       efficiency: 0.45
       win: 0.5
-      pick: 0.48
+      pick: 0.53
       fit: 1.0
     Titan's Bane:
-      total: 0.58
+      total: 0.57
       efficiency: 0.48
-      win: 0.56
-      pick: 0.26
+      win: 0.54
+      pick: 0.24
       fit: 1.0
   community_ordered:
   - Jotunn's Revenge

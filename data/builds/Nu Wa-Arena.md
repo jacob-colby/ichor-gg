@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.76
-    win_rate: 0.5818
-    matches: 381
+    pick_rate: 0.75
+    win_rate: 0.596
+    matches: 883
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Purification Beads
+    name: Aegis of Acceleration
     pick_rate: 0.49
-    win_rate: 0.55
-    matches: 245
+    win_rate: 0.61
+    matches: 577
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,6 +674,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Ancient Signet
+  - Spear of Desolation
+  - The Cosmic Horror
+  - Rod of Tahuti
+  - Dreamer's Idol
+  - Soul Gem
+  flex_slots:
+  - The Cosmic Horror
+  - Ancient Signet
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Talisman of Purification — CC-immunity / cleanse
+    swap_item: Talisman of Purification
+  - vs_tag: magic_heavy
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
+  - vs_tag: physical_heavy
+    swap: Helm of Radiance — physical protection
+    swap_item: Helm of Radiance
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Ancient Signet:
+      total: 0.54
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
+    Spear of Desolation:
+      total: 0.79
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    The Cosmic Horror:
+      total: 0.76
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Rod of Tahuti:
+      total: 0.8
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
+    Dreamer's Idol:
+      total: 0.76
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.99
+    Soul Gem:
+      total: 0.76
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+  swaps:
+  - added: Ancient Signet
+    removed: Obsidian Shard
+    reason: Conquest community 63% win over 447 matches (vs 58% on this god), taking
+      the model's weakest slot from Obsidian Shard
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

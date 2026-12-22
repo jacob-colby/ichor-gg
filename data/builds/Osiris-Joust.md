@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.43
-    win_rate: 0.3949
-    matches: 44
+    pick_rate: 0.38
+    win_rate: 0.4187
+    matches: 74
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Phantom Shell
-    pick_rate: 0.27
-    win_rate: 0.44
-    matches: 28
+    name: Sundering Arc
+    pick_rate: 0.3
+    win_rate: 0.39
+    matches: 58
     basis: community
     borrowed_from: Conquest
 - source: suggested
