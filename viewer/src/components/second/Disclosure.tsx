@@ -4,11 +4,14 @@
 import type { ReactNode } from "react";
 import { ChevronGlyph } from "./art";
 
-export function Disclosure({ title, hint, children, testId, defaultOpen = false }: {
+export function Disclosure({ title, hint, children, testId, defaultOpen = false, onToggle }: {
   title: string; hint?: string; children: ReactNode; testId?: string; defaultOpen?: boolean;
+  /** Told when it opens or closes, for content that loads on opening. */
+  onToggle?: (open: boolean) => void;
 }) {
   return (
-    <details className="disclosure group" data-testid={testId} open={defaultOpen || undefined}>
+    <details className="disclosure group" data-testid={testId} open={defaultOpen || undefined}
+      onToggle={onToggle && ((e) => onToggle(e.currentTarget.open))}>
       <summary className="press flex min-h-14 cursor-pointer items-center gap-3 py-2">
         <span className="min-w-0 flex-1">
           <span className="block font-cond text-[22px] font-extrabold uppercase text-ink">{title}</span>

@@ -594,7 +594,8 @@ class _Origin:
         """What the job's earlier steps leave in the tree: data, the index, the
         side-by-side pages, and an HTML cache that must never be committed."""
         for rel in ("data/community.json", "viewer/public/index.json",
-                    "viewer/public/side_by_side/thor.json", "docs/CURRENT.md"):
+                    "viewer/public/side_by_side/thor.json", "viewer/public/matches/ob50/thor.json",
+                    "docs/CURRENT.md"):
             _write(root / rel, value + "\n")
         _write(root / "data" / "_cache" / f"{value}.html", "<html/>\n")
 

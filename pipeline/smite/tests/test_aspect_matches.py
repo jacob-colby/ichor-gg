@@ -592,16 +592,18 @@ def _four_window_store(root):
                                             for w, s in FOUR.items()})
 
 
-def test_retention_keeps_the_current_patch_and_the_two_before_it():
-    """Jacob, issue 180: a rolling window of three patch windows."""
-    assert am.RETAINED_WINDOWS == 3
-    assert am.retention_drops({"windows": copy.deepcopy(FOUR)}) == ["ob44"]
+def test_retention_keeps_the_current_patch_and_the_three_before_it():
+    """Jacob, 2026-12-23: "current plus three" (was plus two, issue 180)."""
+    assert am.RETAINED_WINDOWS == 4
+    assert am.retention_drops({"windows": copy.deepcopy(FOUR)}) == []
     assert am.retention_drops({"windows": copy.deepcopy(META["windows"])}) == []
     five = {**FOUR, "ob48": {"start": "2026-11-17T11:30:00.000Z", "end": None}}
-    assert am.retention_drops({"windows": five}) == ["ob44", "ob45"]
+    assert am.retention_drops({"windows": five}) == ["ob44"]
+    assert am.retention_drops({"windows": five}, keep=3) == ["ob44", "ob45"]
 
 
-def test_a_new_patch_drops_the_oldest_window_and_nothing_claims_it_after(tmp_path):
+def test_a_new_patch_drops_the_oldest_window_and_nothing_claims_it_after(tmp_path, monkeypatch):
+    monkeypatch.setattr(am, "RETAINED_WINDOWS", 3)              # so the four-window store is one over
     _four_window_store(tmp_path)
     logged = []
     out = am.refresh(_census_fake(), ["Tsukuyomi"], tmp_path, window_ids=["ob47"],
@@ -625,11 +627,12 @@ def test_retention_moves_a_census_claim_up_to_the_oldest_window_kept(tmp_path):
     _four_window_store(tmp_path)
     meta, aggregate = am.load_meta(tmp_path), am.load_aggregate(tmp_path)
     meta["census_from"] = {"a": "2026-09-30T00:00:00.000Z", "b": "2026-11-04T00:00:00.000Z"}
-    am.apply_retention(tmp_path, meta, aggregate, am.retention_drops(meta))
+    am.apply_retention(tmp_path, meta, aggregate, am.retention_drops(meta, keep=3))
     assert meta["census_from"] == {"a": FOUR["ob45"]["start"], "b": "2026-11-04T00:00:00.000Z"}
 
 
-def test_a_refused_run_drops_no_window(tmp_path):
+def test_a_refused_run_drops_no_window(tmp_path, monkeypatch):
+    monkeypatch.setattr(am, "RETAINED_WINDOWS", 3)
     _four_window_store(tmp_path)
     before = {p: p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
     with pytest.raises(am.FeedCollapse):
