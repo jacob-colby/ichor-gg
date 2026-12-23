@@ -9,115 +9,115 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Rage
-    pick_rate: 0.69
-    win_rate: 0.56
+    pick_rate: 0.7
+    win_rate: 0.57
     alternates:
     - name: Devourer's Gauntlet
-      pick_rate: 0.15
-      win_rate: 0.56
+      pick_rate: 0.14
+      win_rate: 0.57
     - name: Hydra's Lament
       pick_rate: 0.05
       win_rate: 0.72
   - name: Dagger of Frenzy
-    pick_rate: 0.61
-    win_rate: 0.57
+    pick_rate: 0.6
+    win_rate: 0.58
     alternates:
     - name: Deathbringer
-      pick_rate: 0.1
-      win_rate: 0.61
+      pick_rate: 0.11
+      win_rate: 0.59
     - name: Rage
       pick_rate: 0.07
-      win_rate: 0.68
+      win_rate: 0.67
   - name: Deathbringer
-    pick_rate: 0.62
+    pick_rate: 0.6
     win_rate: 0.6
     alternates:
     - name: Dagger of Frenzy
-      pick_rate: 0.09
-      win_rate: 0.58
+      pick_rate: 0.11
+      win_rate: 0.57
     - name: Musashi's Dual Swords
       pick_rate: 0.05
-      win_rate: 0.68
+      win_rate: 0.67
   - name: Musashi's Dual Swords
-    pick_rate: 0.18
+    pick_rate: 0.16
     win_rate: 0.59
     alternates:
     - name: Deathbringer
       pick_rate: 0.13
-      win_rate: 0.53
+      win_rate: 0.55
     - name: Dominance
-      pick_rate: 0.09
-      win_rate: 0.68
+      pick_rate: 0.1
+      win_rate: 0.66
   - name: Titan's Bane
     pick_rate: 0.09
-    win_rate: 0.56
+    win_rate: 0.57
     alternates:
     - name: Dominance
-      pick_rate: 0.08
-      win_rate: 0.61
+      pick_rate: 0.07
+      win_rate: 0.6
     - name: Avatar's Parashu
-      pick_rate: 0.08
-      win_rate: 0.66
+      pick_rate: 0.07
+      win_rate: 0.65
   - name: Skeggox
     pick_rate: 0.05
-    win_rate: 0.56
+    win_rate: 0.57
     alternates:
-    - name: Avatar's Parashu
-      pick_rate: 0.04
-      win_rate: 0.7
     - name: Blinking Abyss
       pick_rate: 0.04
-      win_rate: 0.73
+      win_rate: 0.75
+    - name: Avatar's Parashu
+      pick_rate: 0.04
+      win_rate: 0.65
   community_starters:
   - name: Sharpshooter's Arrow
     pick_rate: 0.4
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Hunter's Cowl
     pick_rate: 0.21
     win_rate: 0.7
   - name: Gilded Arrow
-    pick_rate: 0.18
-    win_rate: 0.43
+    pick_rate: 0.17
+    win_rate: 0.45
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.71
-    win_rate: 0.56
+    pick_rate: 0.72
+    win_rate: 0.57
   - name: Aegis of Acceleration
-    pick_rate: 0.23
+    pick_rate: 0.21
     win_rate: 0.63
   - name: Blink Rune
     pick_rate: 0.04
-    win_rate: 0.5
+    win_rate: 0.45
   starter_sightings:
   - name: Sharpshooter's Arrow
     pick_rate: 0.4
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Hunter's Cowl
     pick_rate: 0.21
     win_rate: 0.7
   - name: Gilded Arrow
-    pick_rate: 0.18
-    win_rate: 0.43
+    pick_rate: 0.17
+    win_rate: 0.45
   - name: Leather Cowl
-    pick_rate: 0.09
-    win_rate: 0.54
+    pick_rate: 0.1
+    win_rate: 0.5
   - name: Bumba's Spear
     pick_rate: 0.05
-    win_rate: 0.6
-  - name: Bumba's Hammer
-    pick_rate: 0.03
-    win_rate: 0.7
+    win_rate: 0.62
   - name: Bumba's Golden Dagger
+    pick_rate: 0.03
+    win_rate: 0.32
+  - name: Bumba's Hammer
     pick_rate: 0.02
-    win_rate: 0.36
+    win_rate: 0.72
   - name: Bumba's Cudgel
-    pick_rate: 0.01
-    win_rate: 0.4
+    pick_rate: 0.009
+    win_rate: 0.36
+  - name: Conduit Gem
+    pick_rate: 0.002
+    win_rate: 0.5
   - name: Death's Toll
     pick_rate: 0.002
-    win_rate: 0.0
-  - name: Conduit Gem
-    pick_rate: 0.001
     win_rate: 0.0
   - name: Heroism
     pick_rate: 0.001
@@ -130,57 +130,57 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.71
-    win_rate: 0.56
+    pick_rate: 0.72
+    win_rate: 0.57
   - name: Aegis of Acceleration
-    pick_rate: 0.23
+    pick_rate: 0.21
     win_rate: 0.63
   - name: Blink Rune
     pick_rate: 0.04
-    win_rate: 0.5
+    win_rate: 0.45
   - name: Agility Relic
     pick_rate: 0.02
-    win_rate: 0.62
+    win_rate: 0.67
   - name: Sundering Arc
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.29
   - name: Phantom Shell
     pick_rate: 0.004
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/mercury/
-  last_verified: '2026-12-22'
-  god_win_rate: 0.570334928229665
-  god_matches_won: 596
-  god_matches_played: 1045
+  last_verified: '2026-12-23'
+  god_win_rate: 0.5750202757502028
+  god_matches_won: 709
+  god_matches_played: 1233
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-22'
-  god_matches_analyzed: 13407
+  god_window_end: '2026-12-23'
+  god_matches_analyzed: 15515
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.58
-    win_rate: 0.5334
-    matches: 606
+    pick_rate: 0.57
+    win_rate: 0.5482
+    matches: 703
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.71
-    win_rate: 0.56
-    matches: 742
+    pick_rate: 0.72
+    win_rate: 0.57
+    matches: 888
     basis: community
 - source: suggested
   archetype: core
   slot_order:
   - Jotunn's Revenge
+  - Transcendence
   - Tyrfing
   - Hydra's Lament
-  - Eye of the Storm
-  - The Crusher
+  - Dominance
   - Avatar's Parashu
   flex_slots:
-  - The Crusher
-  - Eye of the Storm
+  - Dominance
+  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -207,6 +207,12 @@ builds:
       win: 0.59
       pick: 0.0
       fit: 0.84
+    Transcendence:
+      total: 0.5
+      efficiency: 0.5
+      win: 0.59
+      pick: 0.0
+      fit: 0.38
     Tyrfing:
       total: 0.57
       efficiency: 0.54
@@ -219,39 +225,34 @@ builds:
       win: 0.72
       pick: 0.05
       fit: 0.65
-    Eye of the Storm:
-      total: 0.55
-      efficiency: 0.54
-      win: 0.59
-      pick: 0.0
-      fit: 0.66
-    The Crusher:
-      total: 0.55
-      efficiency: 0.5
-      win: 0.59
-      pick: 0.0
-      fit: 0.76
-    Avatar's Parashu:
-      total: 0.57
+    Dominance:
+      total: 0.56
       efficiency: 0.47
       win: 0.66
       pick: 0.17
+      fit: 0.56
+    Avatar's Parashu:
+      total: 0.56
+      efficiency: 0.47
+      win: 0.65
+      pick: 0.15
       fit: 0.66
   community_ordered:
   - Hydra's Lament
+  - Dominance
   - Avatar's Parashu
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.58
-    win_rate: 0.5334
-    matches: 606
+    pick_rate: 0.57
+    win_rate: 0.5482
+    matches: 703
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.71
-    win_rate: 0.56
-    matches: 742
+    pick_rate: 0.72
+    win_rate: 0.57
+    matches: 888
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -260,15 +261,15 @@ builds:
   - Transcendence
   - Tyrfing
   - Hydra's Lament
+  - Dominance
   - Heartseeker
-  - Avatar's Parashu
   flex_slots:
   - Tyrfing
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -309,21 +310,21 @@ builds:
       win: 0.72
       pick: 0.05
       fit: 0.59
+    Dominance:
+      total: 0.55
+      efficiency: 0.47
+      win: 0.66
+      pick: 0.17
+      fit: 0.5
     Heartseeker:
       total: 0.53
       efficiency: 0.45
       win: 0.59
       pick: 0.0
       fit: 0.72
-    Avatar's Parashu:
-      total: 0.53
-      efficiency: 0.47
-      win: 0.66
-      pick: 0.17
-      fit: 0.43
   community_ordered:
   - Hydra's Lament
-  - Avatar's Parashu
+  - Dominance
   starter: *id001
   relic: *id002
 - source: suggested
@@ -389,10 +390,10 @@ builds:
       pick: 0.0
       fit: 0.6
     Avatar's Parashu:
-      total: 0.55
+      total: 0.54
       efficiency: 0.47
-      win: 0.66
-      pick: 0.17
+      win: 0.65
+      pick: 0.15
       fit: 0.5
   community_ordered:
   - Hydra's Lament
@@ -537,8 +538,8 @@ builds:
     Avatar's Parashu:
       total: 0.58
       efficiency: 0.47
-      win: 0.66
-      pick: 0.17
+      win: 0.65
+      pick: 0.15
       fit: 0.76
   community_ordered:
   - Hydra's Lament
@@ -555,8 +556,8 @@ builds:
   - Riptalon
   - Silverbranch Bow
   flex_slots:
+  - Silverbranch Bow
   - Riptalon
-  - Dominance
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -596,9 +597,9 @@ builds:
       pick: 0.05
       fit: 0.34
     Dominance:
-      total: 0.53
+      total: 0.55
       efficiency: 0.47
-      win: 0.61
+      win: 0.66
       pick: 0.17
       fit: 0.53
     Riptalon:
@@ -622,18 +623,18 @@ builds:
   archetype: cooldown
   slot_order:
   - Jotunn's Revenge
+  - Tyrfing
   - Hydra's Lament
   - Damaru
   - Arondight
   - Pendulum Blade
-  - Avatar's Parashu
   flex_slots:
-  - Avatar's Parashu
   - Damaru
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Talisman of Purification — CC-immunity / cleanse
-    swap_item: Talisman of Purification
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
@@ -657,6 +658,12 @@ builds:
       win: 0.59
       pick: 0.0
       fit: 0.76
+    Tyrfing:
+      total: 0.52
+      efficiency: 0.54
+      win: 0.59
+      pick: 0.0
+      fit: 0.4
     Hydra's Lament:
       total: 0.62
       efficiency: 0.55
@@ -681,15 +688,8 @@ builds:
       win: 0.59
       pick: 0.0
       fit: 0.76
-    Avatar's Parashu:
-      total: 0.52
-      efficiency: 0.47
-      win: 0.66
-      pick: 0.17
-      fit: 0.31
   community_ordered:
   - Hydra's Lament
-  - Avatar's Parashu
   starter: *id001
   relic: *id002
 - source: suggested
@@ -751,7 +751,7 @@ builds:
     Titan's Bane:
       total: 0.55
       efficiency: 0.48
-      win: 0.56
+      win: 0.57
       pick: 0.19
       fit: 0.76
     Heartseeker:

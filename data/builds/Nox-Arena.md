@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.87
   starter: &id001
-    base: Conduit Gem
-    upgrade: Archmage's Gem
-    pick_rate: 0.3
-    win_rate: 0.514
-    matches: 314
+    base: Selflessness
+    upgrade: Heroism
+    pick_rate: 0.31
+    win_rate: 0.6013
+    matches: 371
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.31
     win_rate: 0.58
-    matches: 325
+    matches: 371
     basis: community
     borrowed_from: Conquest
 - source: suggested

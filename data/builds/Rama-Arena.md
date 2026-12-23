@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.76
-    win_rate: 0.5311
-    matches: 658
+    pick_rate: 0.77
+    win_rate: 0.5253
+    matches: 774
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.64
-    win_rate: 0.54
-    matches: 554
+    pick_rate: 0.63
+    win_rate: 0.53
+    matches: 633
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -613,15 +613,15 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
+  - Lernaean Bow
   - Toxic Blade
   - Tyrfing
-  - Dominance
   - The Reaper
   - Riptalon
-  - Demon Blade
+  - Silverbranch Bow
   flex_slots:
-  - Demon Blade
-  - Dominance
+  - Lernaean Bow
+  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -638,6 +638,12 @@ builds:
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
+    Lernaean Bow:
+      total: 0.56
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
     Toxic Blade:
       total: 0.58
       efficiency: 0.43
@@ -650,12 +656,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.65
-    Dominance:
-      total: 0.51
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
     The Reaper:
       total: 0.63
       efficiency: 0.56
@@ -668,21 +668,17 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.87
-    Demon Blade:
-      total: 0.55
-      efficiency: 0.39
+    Silverbranch Bow:
+      total: 0.51
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
-      fit: 0.7
+      fit: 0.52
   swaps:
-  - added: Demon Blade
+  - added: Silverbranch Bow
     removed: Golden Blade
-    reason: Conquest community 66% win over 95 matches (vs 55% on this god), taking
+    reason: Conquest community 61% win over 191 matches (vs 54% on this god), taking
       the model's weakest slot from Golden Blade
-  - added: Dominance
-    removed: Lernaean Bow
-    reason: Conquest community 61% win over 320 matches (vs 55% on this god), taking
-      the model's weakest slot from Lernaean Bow
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

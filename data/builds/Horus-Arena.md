@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.52
-    win_rate: 0.5546
-    matches: 477
+    win_rate: 0.5446
+    matches: 565
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.53
-    win_rate: 0.47
-    matches: 487
+    pick_rate: 0.52
+    win_rate: 0.48
+    matches: 565
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -479,7 +479,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Jotunn's Revenge
-    reason: Conquest community 69% win over 110 matches (vs 54% on this god), taking
+    reason: Conquest community 64% win over 130 matches (vs 54% on this god), taking
       the model's weakest slot from Jotunn's Revenge
   borrowed_from: Conquest
   starter: *id001
