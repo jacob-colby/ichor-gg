@@ -2719,10 +2719,10 @@ few nights; a deferral is a `::warning::`, not a red run. Evidence and
 numbers: `aspect_matches`' docstring, "THE 2026-12 SOURCE" and "A RUN'S
 BUDGET".
 
-**The store keeps three patch windows, and the no-aspect feed is a census
+**The store keeps four patch windows, and the no-aspect feed is a census
 (2026-12-10, issue 180; lever 1, ported from #158).** Retention is Jacob's
-rolling window: the current patch and the two before it, the oldest dropped
-when a new patch lands. The first run to register OB49 drops OB44-OB46, and
+rolling window: the current patch and the three before it (two before it until
+2026-12-23), the oldest dropped when a new patch lands. The first run to register OB49 drops OB44-OB46, and
 on a local run of it the shown aspect entries went 80 -> 75 (Amaterasu,
 Chronos, Cupid, Da Ji, Horus lost their pooled reach; Hercules gained;
 Tsukuyomi still shown on 52). Every god's no-aspect feed is now walked whole,
@@ -2754,7 +2754,7 @@ Tsukuyomi's listed items do, two of which the wiki dates to OB44, before his
 pool); and a snapshot holds no passive text, so a passive change is never
 flagged. A god's own balance change is not guarded at all (5 of the 78 read a
 window older than one). **The walk has no depth limit: it reaches as far back
-as the store holds, so the retention policy (three windows since 2026-12-10) is also its reach-back
+as the store holds, so the retention policy (four windows since 2026-12-23) is also its reach-back
 limit** — measured 2026-11-09, dropping OB44 and OB45 would hide 8 of the 13 it adds, Tsukuyomi
 among them. Options measured, the wiki cross-check and the numbers:
 `aspect_matches`' docstring; the Tsukuyomi read is pinned on a frozen copy of
@@ -3963,9 +3963,11 @@ constructed. Gods are still not snapshotted. The rules and reasons are in the
 `snapshots.py` and `patch_feed.py` docstrings.
 
 **The per-aspect match store is append-only within a window and lives in git**
-(`data/Analysis/aspect_matches/`, 2026-11-08); since 2026-12-10 it keeps
-three patch windows and a run that registers a fourth drops the oldest
-(RETENTION in the module docstring). `python -m smite.aspect_matches
+(`data/Analysis/aspect_matches/`, 2026-11-08); since 2026-12-23 it keeps
+four patch windows and a run that registers a fifth drops the oldest
+(RETENTION in the module docstring). The god page's "Recent matches" is this
+store reshaped: `python -m smite.recent_matches` writes `viewer/public/matches/`
+and feeds nothing back. `python -m smite.aspect_matches
 refresh` is the daily job's step: it validates every page before writing
 anything (`FeedCollapse`), and a refusal sets the step's `rejected` output and
 turns the run red at the end, without costing the day's other data — the next
@@ -4002,8 +4004,8 @@ default-ON one (`price_crit_multipliers`, `price_conversions`,
 **Use `npm run build`, not `tsc --noEmit`** — the latter misses errors that the
 project reference build catches.
 
-Tests: `cd pipeline && python -m pytest smite/tests -q` (1779) ·
-`cd viewer && npm test -- --run` (1127).
+Tests: `cd pipeline && python -m pytest smite/tests -q` (1784) ·
+`cd viewer && npm test -- --run` (1142).
 
 **A new patch's community window lands by itself** (Jacob, 2026-11-08; done
 2026-11-09). No test pins a value the live window moves, daily (2026-11-07) or
@@ -4141,7 +4143,7 @@ signal, and `stats_refresh` logs a `[patch sources]` cross-check against
 | Gods at 0% coverage | **Live in [CURRENT.md](CURRENT.md).** Dated readings, newest first. 3 — Cernunnos, Cupid, Mercury. (2026-11-08, the #124 refresh alone, which touched only `data/` and `viewer/public/`; recorded, not investigated.) Cernunnos is on it for the third reading running, 6 pairs and none matching. Cupid and Mercury are back, at 5 pairs each, after reading 20% on 2026-11-06 — the same two that were on it on 2026-11-03. Ah Puch, Athena, Atlas, Gilgamesh and Mordred now read 60%, 20%, 40%, 33% and 33%. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 6 — Ah Puch, Athena, Atlas, Cernunnos, Gilgamesh, Mordred (2026-11-06, the #117 refresh to the OB47 window alone, which changed no code, weights or tags; recorded, not investigated.) Each of the six has 5 or 6 community pairs and matches none, so one item either way moves a god on or off this row. Cernunnos is the only one carried over: Cupid, Guan Yu and Mercury now read 20%, 60% and 20%, on 5 pairs each. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 4 — Cernunnos, Cupid, Guan Yu, Mercury (2026-11-03, OB47; not investigated in that pass). On the 25 Aug – 7 Sep window it was 1, Mercury: The community window rebuilding (see Community sample) took Khepri off it, to 20% coverage; Mercury is the one god that crossed into it fresh, at 0.0% coverage and 0.0% win-weighted (`n=5` pairs, none matching). That is the third consecutive refresh window in which the single occupant of this row has been a different god — Ares/Yemoja, then Khepri, now Mercury — which is the strongest available sign that this row tracks the DATA and not the model. CHECKED THAT THIS IS REAL: all 90 gods are still in `validate.compute`'s per-god denominator, so nobody left by dropping out of the measure, which is the failure mode this row would otherwise hide |
 | Expert claims | 4 recorded · 3 resolved · 1 open (1 open by decision) |
 | Item effect-tag coverage | 132 of 140 buildable tagged · 8 reviewed, no tag warranted · 0 unreviewed |
-| Tests | 1779 pipeline · 1127 viewer |
+| Tests | 1784 pipeline · 1142 viewer |
 
 A row that opens **Live in [CURRENT.md](CURRENT.md).** is DAILY: its live figure
 is generated into [`docs/CURRENT.md`](CURRENT.md) by `python -m smite.doc_figures

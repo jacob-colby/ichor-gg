@@ -298,10 +298,12 @@ aspect feed.
   * Nothing in the notes reads it: `community_aspects` reads aspect records
     and the aggregate, never a no-aspect record.
 
-RETENTION (`RETAINED_WINDOWS`, `retention_drops`, `apply_retention`; Jacob,
-issue 180, 2026-11-27: "a rolling window, keeping the current patch window
-plus the two before it, and dropping the oldest window when a new patch
-lands"). A run that registers a fourth window drops the oldest: its files, its
+RETENTION (`RETAINED_WINDOWS`, `retention_drops`, `apply_retention`). FOUR
+windows since 2026-12-23 (Jacob: "Let's do current plus three"), so the god
+page's recent matches (`recent_matches`) reach three patches back; three before
+that (Jacob, issue 180, 2026-11-27: "a rolling window, keeping the current
+patch window plus the two before it, and dropping the oldest window when a new
+patch lands"). A run that registers a fifth window drops the oldest: its files, its
 registry entry and its aggregate rows, and moves `complete_from` and every
 `census_from` up to the oldest window kept, so nothing claims an instant the
 store no longer holds. It happens at write time, after every page validated,
@@ -414,7 +416,7 @@ THE BUILD-NOTE ENTRY (`community_aspects:` in each Conquest note), per aspect:
     of its own: it reaches as far back as the store holds, so the retention
     policy is also its reach-back limit. Measured 2026-11-09: dropping OB44
     hides Da Ji and Horus; dropping OB45 too hides 8 of the 13, Tsukuyomi
-    among them. Since 2026-12-10 the store keeps three windows (RETENTION),
+    among them. Since 2026-12-23 the store keeps four windows (RETENTION; three from 12-10),
     so a pool reaches back two patches at most.
   * `MIN_MATCHES` IS `tierlist.MIN_MATCHES` (30), imported, not restated — the
     repo's existing floor below which "the interval is so wide the god is
@@ -498,9 +500,9 @@ NONE_PAGES = 1
 #: aspect feed (THE NO-ASPECT CENSUS). `meta["census_from"][slug]` is the
 #: instant from which that god's no-aspect matches are all in the store.
 NONE_CENSUS = True
-#: Windows the store keeps: the current patch and the two before it; the
-#: oldest is dropped when a new patch lands (RETENTION; Jacob, issue 180).
-RETAINED_WINDOWS = 3
+#: Windows the store keeps: the current patch and the three before it; the
+#: oldest is dropped when a new patch lands (RETENTION; Jacob, 2026-12-23).
+RETAINED_WINDOWS = 4
 #: The newest two windows get their split index refreshed each run: the
 #: current one is still growing, and the one before is what the fallback reads.
 WINDOWS_REFRESHED = 2

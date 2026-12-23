@@ -71,8 +71,8 @@ starts again on the first nightly run after the port (`aspect_matches`, THE
 NO-ASPECT CENSUS), and this report is thin until it has run a while. The
 no-aspect records already stored before it are the ten-match daily SAMPLE,
 which leans to the time of day the job runs; the report reads them with the
-census records and does not tell them apart. The store keeps three windows
-(`aspect_matches`, RETENTION), so `--windows all` pools at most three patches.
+census records and does not tell them apart. The store keeps four windows
+(`aspect_matches`, RETENTION), so `--windows all` pools at most four patches.
 
 THE FIRST READING ON IT (2026-12-10, a local store after two runs of the
 port: 186 OB49 base-kit matches, 40 gods' census started; data restored, not

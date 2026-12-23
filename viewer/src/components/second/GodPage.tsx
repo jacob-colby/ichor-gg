@@ -62,6 +62,7 @@ import { CompareDetail } from "./CompareDetail";
 import { WhyPanel } from "./WhyPanel";
 import { useWide } from "./useWide";
 import { Disclosure } from "./Disclosure";
+import { RecentMatches } from "./RecentMatches";
 import type { RecentGod } from "../command/recents";
 
 const sameOrder = (a: string[] = [], b: string[] = []) => a.length === b.length && a.every((x, i) => x === b[i]);
@@ -540,6 +541,8 @@ export function GodPage({ god, data, onView }: {
 
         {/* ── One tap away ── */}
         <div className="mt-6 divide-y divide-line border-y border-line">
+          <RecentMatches key={god.name} god={god.name} mode={mode} aspect={aspectName} filters={q.matches}
+            onChange={(matches) => setQ((p) => ({ ...p, matches }))} />
           {!wide && (
             <Disclosure title="Most picked" testId="picked-disclosure"
               hint={!topPicked.length ? `No Conquest record for ${god.name} yet`

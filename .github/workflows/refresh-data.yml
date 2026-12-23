@@ -115,7 +115,7 @@ jobs:
       # cap are deferred whole to the next run with a ::warning:: (aspect) or
       # ::notice:: (census), not a red run (2026-12-10, see
       # smite/aspect_matches.py, A RUN'S BUDGET and THE NO-ASPECT CENSUS). The
-      # store keeps three patch windows and drops the oldest when a patch
+      # store keeps four patch windows and drops the oldest when a patch
       # lands; `git add data` stages the deletion (RETENTION). All or nothing: a page it does not
       # trust writes nothing, and the walk recovers the day on the next run, so
       # a refusal must not cost the rest of the day's data. It sets `rejected`
@@ -209,6 +209,9 @@ jobs:
           # Criterion 2's side-by-side, per god, for the god page. A diagnostic:
           # it reads the builds just written and feeds nothing back.
           python -m smite.side_by_side --json
+          # The god page's recent matches: the match store above, reshaped for
+          # the viewer. Reads only what is on disk and feeds nothing back.
+          python -m smite.recent_matches
 
       # THE FIGURES THIS REFRESH MOVES, WRITTEN BY THE REFRESH. docs/STATE.md
       # section 7 carried every figure a community refresh moves as hand-kept
@@ -361,7 +364,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # The HTML cache is a fetch artifact, not data — committing it would
           # add tens of MB a day for nothing.
-          git add data viewer/public/index.json viewer/public/side_by_side docs/CURRENT.md
+          git add data viewer/public/index.json viewer/public/side_by_side viewer/public/matches docs/CURRENT.md
           git reset -q -- data/_cache
           if git diff --cached --quiet; then
             echo "No change — SmiteBrain's window hasn't moved."

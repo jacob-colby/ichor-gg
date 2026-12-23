@@ -31,6 +31,7 @@ import { navigate, toHash } from "../../lib/useHashRoute";
 import { Art, CloseGlyph, SearchGlyph } from "./art";
 import { Sheet } from "./Sheet";
 import { useWide } from "./useWide";
+import { selectCls } from "./controls";
 import { Em, PageHead, Seam } from "./PageParts";
 import { buildReceipt, gold, signedGold } from "./receipt";
 
@@ -152,8 +153,6 @@ function Choice({ on, label, count, onClick }: { on: boolean; label: string; cou
     </button>
   );
 }
-
-const selectCls = "h-11 w-full rounded-[10px] border border-line bg-surface px-3 text-copy text-ink focus:border-accent";
 
 function Filters({ shelf, set, items, pool }: {
   shelf: Shelf; set: (p: Partial<Shelf>) => void; items: Item[]; pool: Item[];
