@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.59
-    win_rate: 0.5515
-    matches: 559
+    pick_rate: 0.61
+    win_rate: 0.5472
+    matches: 658
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.51
     win_rate: 0.56
-    matches: 483
+    matches: 550
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -548,14 +548,14 @@ builds:
   archetype: hybrid
   slot_order:
   - Lernaean Bow
-  - The Executioner
   - Tyrfing
   - The Reaper
   - Riptalon
   - Silverbranch Bow
+  - Demon Blade
   flex_slots:
+  - Demon Blade
   - Silverbranch Bow
-  - The Executioner
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -578,12 +578,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.7
-    The Executioner:
-      total: 0.35
-      efficiency: 0.31
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
     Tyrfing:
       total: 0.62
       efficiency: 0.54
@@ -608,15 +602,17 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.45
+    Demon Blade:
+      total: 0.59
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.79
   swaps:
   - added: Silverbranch Bow
     removed: Golden Blade
-    reason: Conquest community 64% win over 256 matches (vs 56% on this god), taking
+    reason: Conquest community 65% win over 281 matches (vs 56% on this god), taking
       the model's weakest slot from Golden Blade
-  - added: The Executioner
-    removed: Demon Blade
-    reason: Conquest community 64% win over 199 matches (vs 56% on this god), taking
-      the model's weakest slot from Demon Blade
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

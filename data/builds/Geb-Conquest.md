@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Calamity
   aspect_pick_rate: 0.01
-  aspect_win_rate: 0.36
+  aspect_win_rate: 0.38
   slot_order:
   - name: Chandra's Grace
     pick_rate: 0.38
@@ -19,42 +19,42 @@ builds:
       pick_rate: 0.09
       win_rate: 0.57
   - name: Stampede
-    pick_rate: 0.16
-    win_rate: 0.6
+    pick_rate: 0.17
+    win_rate: 0.61
     alternates:
     - name: Freya's Tears
       pick_rate: 0.16
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Chandra's Grace
       pick_rate: 0.15
-      win_rate: 0.63
+      win_rate: 0.62
   - name: Freya's Tears
     pick_rate: 0.25
     win_rate: 0.6
     alternates:
     - name: Stampede
       pick_rate: 0.14
-      win_rate: 0.59
+      win_rate: 0.58
     - name: Genji's Guard
       pick_rate: 0.12
-      win_rate: 0.47
+      win_rate: 0.49
   - name: Shell of Rebuke
     pick_rate: 0.15
-    win_rate: 0.66
+    win_rate: 0.67
     alternates:
     - name: Freya's Tears
       pick_rate: 0.14
-      win_rate: 0.65
+      win_rate: 0.67
     - name: Genji's Guard
       pick_rate: 0.08
-      win_rate: 0.68
+      win_rate: 0.65
   - name: Genji's Guard
     pick_rate: 0.03
-    win_rate: 0.82
+    win_rate: 0.8
     alternates:
     - name: Shell of Rebuke
-      pick_rate: 0.08
-      win_rate: 0.64
+      pick_rate: 0.07
+      win_rate: 0.66
     - name: Freya's Tears
       pick_rate: 0.07
       win_rate: 0.7
@@ -67,119 +67,122 @@ builds:
       win_rate: 0.59
     - name: Engraved Guard
       pick_rate: 0.02
-      win_rate: 0.44
+      win_rate: 0.43
   community_starters:
   - name: Selflessness
-    pick_rate: 0.55
+    pick_rate: 0.54
     win_rate: 0.55
   - name: Heroism
-    pick_rate: 0.3
+    pick_rate: 0.31
     win_rate: 0.65
   - name: War Flag
     pick_rate: 0.04
-    win_rate: 0.6
+    win_rate: 0.58
   community_relics:
   - name: Phantom Shell
-    pick_rate: 0.54
+    pick_rate: 0.53
     win_rate: 0.54
   - name: Blink Rune
     pick_rate: 0.35
     win_rate: 0.63
   - name: Sundering Arc
     pick_rate: 0.05
-    win_rate: 0.58
+    win_rate: 0.59
   starter_sightings:
   - name: Selflessness
-    pick_rate: 0.55
+    pick_rate: 0.54
     win_rate: 0.55
   - name: Heroism
-    pick_rate: 0.3
+    pick_rate: 0.31
     win_rate: 0.65
   - name: War Flag
     pick_rate: 0.04
-    win_rate: 0.6
+    win_rate: 0.58
   - name: Sands Of Time
     pick_rate: 0.02
-    win_rate: 0.52
+    win_rate: 0.48
   - name: Archmage's Gem
     pick_rate: 0.01
-    win_rate: 0.67
+    win_rate: 0.64
   - name: Bluestone Pendant
     pick_rate: 0.01
-    win_rate: 0.42
+    win_rate: 0.38
   - name: Conduit Gem
     pick_rate: 0.01
-    win_rate: 0.73
+    win_rate: 0.68
   - name: War Banner
     pick_rate: 0.01
-    win_rate: 0.67
+    win_rate: 0.74
   - name: Bluestone Brooch
     pick_rate: 0.009
-    win_rate: 0.6
-  - name: Warrior's Axe
-    pick_rate: 0.009
-    win_rate: 0.6
+    win_rate: 0.58
   - name: Pendulum of the Ages
-    pick_rate: 0.007
-    win_rate: 0.25
+    pick_rate: 0.008
+    win_rate: 0.3
+  - name: Warrior's Axe
+    pick_rate: 0.008
+    win_rate: 0.55
   - name: Sundering Axe
-    pick_rate: 0.005
+    pick_rate: 0.007
     win_rate: 0.67
   - name: Bumba's Cudgel
-    pick_rate: 0.004
+    pick_rate: 0.003
     win_rate: 0.0
   - name: Gilded Arrow
-    pick_rate: 0.004
-    win_rate: 0.25
-  - name: Sharpshooter's Arrow
     pick_rate: 0.003
-    win_rate: 0.33
+    win_rate: 0.25
   - name: Bumba's Hammer
     pick_rate: 0.002
     win_rate: 0.5
   - name: Death's Embrace
     pick_rate: 0.002
     win_rate: 0.5
+  - name: Sharpshooter's Arrow
+    pick_rate: 0.002
+    win_rate: 0.33
+  - name: Hunter's Cowl
+    pick_rate: 0.001
+    win_rate: 1.0
   relic_sightings:
   - name: Phantom Shell
-    pick_rate: 0.54
+    pick_rate: 0.53
     win_rate: 0.54
   - name: Blink Rune
     pick_rate: 0.35
     win_rate: 0.63
   - name: Sundering Arc
     pick_rate: 0.05
-    win_rate: 0.58
+    win_rate: 0.59
+  - name: Aegis of Acceleration
+    pick_rate: 0.03
+    win_rate: 0.71
   - name: Purification Beads
     pick_rate: 0.03
-    win_rate: 0.56
-  - name: Aegis of Acceleration
-    pick_rate: 0.02
-    win_rate: 0.71
+    win_rate: 0.59
   - name: Agility Relic
     pick_rate: 0.01
-    win_rate: 0.75
+    win_rate: 0.71
   source_url: https://smitebrain.com/gods/geb/
-  last_verified: '2026-12-22'
-  god_win_rate: 0.5805309734513274
-  god_matches_won: 656
-  god_matches_played: 1130
+  last_verified: '2026-12-23'
+  god_win_rate: 0.5821237585943468
+  god_matches_won: 762
+  god_matches_played: 1309
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-22'
-  god_matches_analyzed: 13407
+  god_window_end: '2026-12-23'
+  god_matches_analyzed: 15515
   starter:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.85
-    win_rate: 0.5853
-    matches: 961
+    win_rate: 0.5865
+    matches: 1113
     basis: community
   relic:
     name: Phantom Shell
-    pick_rate: 0.54
+    pick_rate: 0.53
     win_rate: 0.54
-    matches: 610
+    matches: 694
     basis: community
 - source: suggested
   archetype: core
@@ -222,9 +225,9 @@ builds:
       pick: 0.0
       fit: 0.29
     Genji's Guard:
-      total: 0.66
+      total: 0.65
       efficiency: 0.7
-      win: 0.82
+      win: 0.8
       pick: 0.06
       fit: 0.29
     Kinetic Cuirass:
@@ -258,14 +261,14 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.85
-    win_rate: 0.5853
-    matches: 961
+    win_rate: 0.5865
+    matches: 1113
     basis: community
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.54
+    pick_rate: 0.53
     win_rate: 0.54
-    matches: 610
+    matches: 694
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -281,8 +284,8 @@ builds:
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Oni Hunter's Garb — magical protection
     swap_item: Oni Hunter's Garb
@@ -307,9 +310,9 @@ builds:
       pick: 0.0
       fit: 0.2
     Genji's Guard:
-      total: 0.65
+      total: 0.64
       efficiency: 0.7
-      win: 0.82
+      win: 0.8
       pick: 0.06
       fit: 0.23
     Kinetic Cuirass:
@@ -381,9 +384,9 @@ builds:
       pick: 0.0
       fit: 0.63
     Genji's Guard:
-      total: 0.66
+      total: 0.65
       efficiency: 0.7
-      win: 0.82
+      win: 0.8
       pick: 0.06
       fit: 0.27
     Shield of the Phoenix:
@@ -461,9 +464,9 @@ builds:
       pick: 0.0
       fit: 0.68
     Genji's Guard:
-      total: 0.65
+      total: 0.64
       efficiency: 0.7
-      win: 0.82
+      win: 0.8
       pick: 0.06
       fit: 0.21
     Freya's Tears:
@@ -529,9 +532,9 @@ builds:
       pick: 0.0
       fit: 0.49
     Genji's Guard:
-      total: 0.65
+      total: 0.64
       efficiency: 0.7
-      win: 0.82
+      win: 0.8
       pick: 0.06
       fit: 0.21
     Nimble Ring:
@@ -603,9 +606,9 @@ builds:
       pick: 0.0
       fit: 0.38
     Genji's Guard:
-      total: 0.68
+      total: 0.67
       efficiency: 0.7
-      win: 0.82
+      win: 0.8
       pick: 0.06
       fit: 0.38
     Kinetic Cuirass:
@@ -680,9 +683,9 @@ builds:
       pick: 0.0
       fit: 0.35
     Genji's Guard:
-      total: 0.65
+      total: 0.64
       efficiency: 0.7
-      win: 0.82
+      win: 0.8
       pick: 0.06
       fit: 0.22
     Jotunn's Revenge:
@@ -727,8 +730,8 @@ builds:
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Freya's Tears — magical protection
     swap_item: Freya's Tears
@@ -756,9 +759,9 @@ builds:
       pick: 0.0
       fit: 0.36
     Genji's Guard:
-      total: 0.65
+      total: 0.64
       efficiency: 0.7
-      win: 0.82
+      win: 0.8
       pick: 0.06
       fit: 0.18
     Jotunn's Revenge:
@@ -904,9 +907,9 @@ builds:
       pick: 0.0
       fit: 0.65
     Genji's Guard:
-      total: 0.66
+      total: 0.65
       efficiency: 0.7
-      win: 0.82
+      win: 0.8
       pick: 0.06
       fit: 0.29
     Freya's Tears:
@@ -916,9 +919,9 @@ builds:
       pick: 0.39
       fit: 0.49
     Shell of Rebuke:
-      total: 0.51
+      total: 0.52
       efficiency: 0.41
-      win: 0.66
+      win: 0.67
       pick: 0.25
       fit: 0.39
     Draconic Scale:
@@ -940,11 +943,11 @@ builds:
   swaps:
   - added: Genji's Guard
     removed: Shifter's Shield
-    reason: community 82% win over 34 matches (vs 58% on this god), taking the model's
+    reason: community 80% win over 39 matches (vs 58% on this god), taking the model's
       weakest slot from Shifter's Shield
   - added: Shell of Rebuke
     removed: Erosion
-    reason: community 66% win over 170 matches (vs 58% on this god), taking the model's
+    reason: community 67% win over 196 matches (vs 58% on this god), taking the model's
       weakest slot from Erosion
   starter: *id001
   relic: *id002
@@ -968,25 +971,25 @@ community_aspects:
     patches: OB48–OB50
     window_rule: pooled back
     window_start: '2026-11-17'
-    window_end: '2026-12-22'
-    matches: 30
-    wins: 15
-    win_share: 0.5
+    window_end: '2026-12-23'
+    matches: 31
+    wins: 16
+    win_share: 0.52
     aggregate:
-      aspect_matches: 41
-      aspect_win_rate: 0.39
-      no_aspect_matches: 5019
-      no_aspect_win_rate: 0.562
+      aspect_matches: 43
+      aspect_win_rate: 0.395
+      no_aspect_matches: 5196
+      no_aspect_win_rate: 0.563
     roles:
     - role: Carry
       matches: 14
-      share: 0.47
+      share: 0.45
     - role: Solo
-      matches: 9
-      share: 0.3
+      matches: 10
+      share: 0.32
     - role: Support
       matches: 5
-      share: 0.17
+      share: 0.16
     - role: Jungle
       matches: 1
       share: 0.03
@@ -994,19 +997,19 @@ community_aspects:
       matches: 1
       share: 0.03
     base_role: Support Carry
-    base_role_share: 0.63
+    base_role_share: 0.61
     role_shift: null
     items:
     - name: Devourer's Gauntlet
-      share: 0.53
+      share: 0.52
     - name: Dagger of Frenzy
-      share: 0.43
+      share: 0.42
     - name: Deathbringer
-      share: 0.33
+      share: 0.32
     - name: Dominance
-      share: 0.33
+      share: 0.32
     - name: Demon Blade
-      share: 0.3
+      share: 0.29
       changed:
         patch: OB48–OB49
         exact: false
@@ -1015,24 +1018,24 @@ community_aspects:
         says: its stats moved between Ichor's OB47 and OB49 item data, at a patch
           not recorded; up to 1 of the 9 matches that bought it are older
     - name: Qin's Blade
-      share: 0.3
+      share: 0.29
     - name: Berserker's Shield
-      share: 0.23
+      share: 0.26
     - name: Shogun's Ofuda
-      share: 0.23
+      share: 0.26
     starters:
     - name: Sharpshooter's Arrow
-      share: 0.4
+      share: 0.39
     - name: Death's Embrace
-      share: 0.17
+      share: 0.16
     - name: Gilded Arrow
       share: 0.1
-    - name: Death's Toll
-      share: 0.07
     - name: Hunter's Cowl
-      share: 0.07
+      share: 0.1
+    - name: Death's Toll
+      share: 0.06
     - name: Selflessness
-      share: 0.07
+      share: 0.06
     - name: Heroism
       share: 0.03
     - name: Sundering Axe
@@ -1043,13 +1046,13 @@ community_aspects:
       share: 0.03
     relics:
     - name: Agility Relic
-      share: 0.47
+      share: 0.48
     - name: Purification Beads
       share: 0.23
     - name: Aegis of Acceleration
       share: 0.13
     matches_by_window:
-      ob50: 10
+      ob50: 11
       ob49: 8
       ob48: 12
 ---

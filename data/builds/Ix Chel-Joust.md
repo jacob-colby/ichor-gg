@@ -71,15 +71,15 @@ builds:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.51
-    win_rate: 0.4471
-    matches: 263
+    win_rate: 0.4376
+    matches: 300
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.36
+    pick_rate: 0.35
     win_rate: 0.5
-    matches: 185
+    matches: 206
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Lotus Sickle
-    reason: Conquest community 66% win over 62 matches (vs 47% on this god), taking
+    reason: Conquest community 63% win over 65 matches (vs 46% on this god), taking
       the model's weakest slot from Lotus Sickle
   borrowed_from: Conquest
   starter: *id001

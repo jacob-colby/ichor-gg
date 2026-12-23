@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.76
-    win_rate: 0.5311
-    matches: 658
+    pick_rate: 0.77
+    win_rate: 0.5253
+    matches: 774
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.64
-    win_rate: 0.54
-    matches: 554
+    pick_rate: 0.63
+    win_rate: 0.53
+    matches: 633
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -615,13 +615,13 @@ builds:
   slot_order:
   - Toxic Blade
   - Tyrfing
-  - Dominance
   - The Reaper
   - Riptalon
+  - Silverbranch Bow
   - Demon Blade
   flex_slots:
   - Demon Blade
-  - Dominance
+  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -650,12 +650,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.65
-    Dominance:
-      total: 0.51
-      efficiency: 0.47
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
     The Reaper:
       total: 0.63
       efficiency: 0.56
@@ -668,6 +662,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.87
+    Silverbranch Bow:
+      total: 0.51
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
     Demon Blade:
       total: 0.55
       efficiency: 0.39
@@ -675,9 +675,9 @@ builds:
       pick: 0.0
       fit: 0.7
   swaps:
-  - added: Dominance
+  - added: Silverbranch Bow
     removed: Jotunn's Revenge
-    reason: Conquest community 61% win over 320 matches (vs 55% on this god), taking
+    reason: Conquest community 61% win over 191 matches (vs 54% on this god), taking
       the model's weakest slot from Jotunn's Revenge
   borrowed_from: Conquest
   starter: *id001

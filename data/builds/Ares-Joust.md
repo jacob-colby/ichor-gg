@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.47
-    win_rate: 0.5928
-    matches: 305
+    pick_rate: 0.48
+    win_rate: 0.5763
+    matches: 355
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Blink Rune
-    pick_rate: 0.34
-    win_rate: 0.57
-    matches: 221
+    pick_rate: 0.35
+    win_rate: 0.56
+    matches: 259
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -545,7 +545,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Draconic Scale
-    reason: Conquest community 68% win over 71 matches (vs 55% on this god), taking
+    reason: Conquest community 67% win over 81 matches (vs 54% on this god), taking
       the model's weakest slot from Draconic Scale
   borrowed_from: Conquest
   starter: *id001
