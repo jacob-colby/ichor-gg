@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.59
-    win_rate: 0.569
-    matches: 234
+    pick_rate: 0.61
+    win_rate: 0.5472
+    matches: 658
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.52
-    win_rate: 0.54
-    matches: 206
+    pick_rate: 0.51
+    win_rate: 0.56
+    matches: 550
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -547,15 +547,15 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
-  - The Executioner
+  - Toxic Blade
   - Tyrfing
   - The Reaper
   - Riptalon
   - Silverbranch Bow
   - Demon Blade
   flex_slots:
+  - Toxic Blade
   - Silverbranch Bow
-  - The Executioner
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -567,17 +567,17 @@ builds:
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    The Executioner:
-      total: 0.35
-      efficiency: 0.31
+    Toxic Blade:
+      total: 0.55
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.39
+      fit: 0.68
     Tyrfing:
       total: 0.62
       efficiency: 0.54
@@ -611,12 +611,8 @@ builds:
   swaps:
   - added: Silverbranch Bow
     removed: Lernaean Bow
-    reason: Conquest community 66% win over 131 matches (vs 55% on this god), taking
+    reason: Conquest community 65% win over 281 matches (vs 56% on this god), taking
       the model's weakest slot from Lernaean Bow
-  - added: The Executioner
-    removed: Toxic Blade
-    reason: Conquest community 67% win over 91 matches (vs 55% on this god), taking
-      the model's weakest slot from Toxic Blade
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.68
-    win_rate: 0.5075
-    matches: 607
+    pick_rate: 0.67
+    win_rate: 0.484
+    matches: 1676
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.62
-    win_rate: 0.51
-    matches: 554
+    pick_rate: 0.63
+    win_rate: 0.49
+    matches: 1576
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Spear of Desolation
+  - The Cosmic Horror
+  - Obsidian Shard
+  - Rod of Tahuti
+  - Dreamer's Idol
+  - Soul Gem
+  flex_slots:
+  - Obsidian Shard
+  - Dreamer's Idol
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Talisman of Purification — CC-immunity / cleanse
+    swap_item: Talisman of Purification
+  - vs_tag: magic_heavy
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
+  - vs_tag: physical_heavy
+    swap: Helm of Radiance — physical protection
+    swap_item: Helm of Radiance
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Spear of Desolation:
+      total: 0.79
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    The Cosmic Horror:
+      total: 0.76
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Obsidian Shard:
+      total: 0.71
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.88
+    Rod of Tahuti:
+      total: 0.79
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.78
+    Dreamer's Idol:
+      total: 0.66
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.78
+    Soul Gem:
+      total: 0.76
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+  swaps:
+  - added: Dreamer's Idol
+    removed: Lotus Sickle
+    reason: Conquest community 63% win over 175 matches (vs 49% on this god), taking
+      the model's weakest slot from Lotus Sickle
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

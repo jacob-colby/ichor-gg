@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.83
-    win_rate: 0.6035
-    matches: 364
+    pick_rate: 0.85
+    win_rate: 0.5865
+    matches: 1113
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.52
-    win_rate: 0.58
-    matches: 228
+    pick_rate: 0.53
+    win_rate: 0.54
+    matches: 694
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,6 +608,82 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.58
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Genji's Guard
+  - Kinetic Cuirass
+  - Shell of Rebuke
+  - Freya's Tears
+  - Amanita Charm
+  - Erosion
+  flex_slots:
+  - Genji's Guard
+  - Shell of Rebuke
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Genji's Guard:
+      total: 0.5
+      efficiency: 0.7
+      win: 0.5
+      pick: 0.0
+      fit: 0.29
+    Kinetic Cuirass:
+      total: 0.63
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
+    Shell of Rebuke:
+      total: 0.4
+      efficiency: 0.41
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
+    Freya's Tears:
+      total: 0.55
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
+    Amanita Charm:
+      total: 0.76
+      efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.83
+    Erosion:
+      total: 0.55
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
+  swaps:
+  - added: Genji's Guard
+    removed: Stygian Anchor
+    reason: Conquest community 80% win over 39 matches (vs 58% on this god), taking
+      the model's weakest slot from Stygian Anchor
+  - added: Shell of Rebuke
+    removed: Draconic Scale
+    reason: Conquest community 67% win over 196 matches (vs 58% on this god), taking
+      the model's weakest slot from Draconic Scale
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

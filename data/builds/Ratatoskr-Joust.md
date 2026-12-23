@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 1.0
   starter: &id001
-    base: Bluestone Pendant
-    upgrade: Bluestone Brooch
-    pick_rate: 0.41
-    win_rate: 0.5598
-    matches: 169
+    base: Bumba's Cudgel
+    upgrade: Bumba's Hammer
+    pick_rate: 0.38
+    win_rate: 0.49
+    matches: 418
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.46
-    win_rate: 0.53
-    matches: 190
+    pick_rate: 0.48
+    win_rate: 0.5
+    matches: 528
     basis: community
     borrowed_from: Conquest
 - source: suggested
