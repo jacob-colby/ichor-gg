@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.92
-    win_rate: 0.4835
-    matches: 448
+    pick_rate: 0.89
+    win_rate: 0.4746
+    matches: 1202
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.37
-    win_rate: 0.38
-    matches: 180
+    pick_rate: 0.39
+    win_rate: 0.42
+    matches: 527
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -416,14 +416,14 @@ builds:
   archetype: hybrid
   slot_order:
   - Golden Blade
+  - Brawler’s Beat Stick
   - Toxic Blade
   - Berserker's Shield
   - Tyrfing
-  - Hide of the Nemean Lion
   - Amanita Charm
   flex_slots:
   - Tyrfing
-  - Hide of the Nemean Lion
+  - Brawler’s Beat Stick
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -446,6 +446,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.54
+    Brawler’s Beat Stick:
+      total: 0.43
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.41
     Toxic Blade:
       total: 0.53
       efficiency: 0.46
@@ -464,12 +470,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.52
-    Hide of the Nemean Lion:
-      total: 0.38
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.22
     Amanita Charm:
       total: 0.64
       efficiency: 0.69
@@ -477,9 +477,9 @@ builds:
       pick: 0.0
       fit: 0.59
   swaps:
-  - added: Hide of the Nemean Lion
+  - added: Brawler’s Beat Stick
     removed: Shield Splitter
-    reason: Conquest community 68% win over 49 matches (vs 49% on this god), taking
+    reason: Conquest community 53% win over 311 matches (vs 47% on this god), taking
       the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001

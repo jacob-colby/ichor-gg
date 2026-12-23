@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.43
-    win_rate: 0.4328
-    matches: 32
+    pick_rate: 0.41
+    win_rate: 0.4449
+    matches: 89
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Aegis of Acceleration
-    pick_rate: 0.24
-    win_rate: 0.39
-    matches: 18
+    name: Phantom Shell
+    pick_rate: 0.28
+    win_rate: 0.46
+    matches: 61
     basis: community
     borrowed_from: Conquest
 - source: suggested

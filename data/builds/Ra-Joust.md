@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.51
-    win_rate: 0.57
-    matches: 312
+    pick_rate: 0.57
+    win_rate: 0.5344
+    matches: 1036
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.47
-    win_rate: 0.56
-    matches: 288
+    pick_rate: 0.51
+    win_rate: 0.51
+    matches: 927
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Nimble Ring
     removed: Obsidian Shard
-    reason: Conquest community 68% win over 116 matches (vs 57% on this god), taking
+    reason: Conquest community 60% win over 400 matches (vs 53% on this god), taking
       the model's weakest slot from Obsidian Shard
   borrowed_from: Conquest
   starter: *id001
@@ -1217,13 +1217,13 @@ builds:
       pick: 0.0
       fit: 0.65
   swaps:
-  - added: Nimble Ring
-    removed: The Cosmic Horror
-    reason: Conquest community 68% win over 116 matches (vs 57% on this god), taking
-      the model's weakest slot from The Cosmic Horror
   - added: Obsidian Shard
+    removed: The Cosmic Horror
+    reason: Conquest community 62% win over 309 matches (vs 53% on this god), taking
+      the model's weakest slot from The Cosmic Horror
+  - added: Nimble Ring
     removed: Rod of Tahuti
-    reason: Conquest community 68% win over 104 matches (vs 57% on this god), taking
+    reason: Conquest community 60% win over 400 matches (vs 53% on this god), taking
       the model's weakest slot from Rod of Tahuti
   borrowed_from: Conquest
   starter: *id001

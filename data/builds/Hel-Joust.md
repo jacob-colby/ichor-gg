@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.43
-    win_rate: 0.5219
-    matches: 135
+    pick_rate: 0.45
+    win_rate: 0.5233
+    matches: 391
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.42
-    win_rate: 0.59
-    matches: 132
+    pick_rate: 0.46
+    win_rate: 0.57
+    matches: 400
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,78 +542,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.93
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Book of Thoth
-  - Kinetic Cuirass
-  - Freya's Tears
-  - Spear of Desolation
-  - Rod of Tahuti
-  - Soul Gem
-  flex_slots:
-  - Freya's Tears
-  - Book of Thoth
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
-  - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Book of Thoth:
-      total: 0.34
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.18
-    Kinetic Cuirass:
-      total: 0.58
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
-    Freya's Tears:
-      total: 0.52
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.44
-    Spear of Desolation:
-      total: 0.53
-      efficiency: 0.59
-      win: 0.5
-      pick: 0.0
-      fit: 0.47
-    Rod of Tahuti:
-      total: 0.58
-      efficiency: 0.81
-      win: 0.5
-      pick: 0.0
-      fit: 0.34
-    Soul Gem:
-      total: 0.75
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.93
-  swaps:
-  - added: Book of Thoth
-    removed: Lotus Sickle
-    reason: Conquest community 63% win over 104 matches (vs 54% on this god), taking
-      the model's weakest slot from Lotus Sickle
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

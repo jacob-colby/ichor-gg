@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.65
-    win_rate: 0.6062
-    matches: 229
+    pick_rate: 0.64
+    win_rate: 0.5742
+    matches: 658
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.58
-    win_rate: 0.61
-    matches: 204
+    win_rate: 0.57
+    matches: 596
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -550,11 +550,11 @@ builds:
   - Golden Blade
   - Lernaean Bow
   - Tyrfing
+  - Riptalon
   - Silverbranch Bow
   - Demon Blade
-  - Deathbringer
   flex_slots:
-  - Deathbringer
+  - Riptalon
   - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
@@ -590,6 +590,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.78
+    Riptalon:
+      total: 0.59
+      efficiency: 0.37
+      win: 0.5
+      pick: 0.0
+      fit: 0.82
     Silverbranch Bow:
       total: 0.42
       efficiency: 0.41
@@ -602,21 +608,11 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.87
-    Deathbringer:
-      total: 0.48
-      efficiency: 0.41
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
   swaps:
   - added: Silverbranch Bow
     removed: Dominance
-    reason: Conquest community 78% win over 46 matches (vs 60% on this god), taking
+    reason: Conquest community 66% win over 144 matches (vs 57% on this god), taking
       the model's weakest slot from Dominance
-  - added: Deathbringer
-    removed: Riptalon
-    reason: Conquest community 75% win over 70 matches (vs 60% on this god), taking
-      the model's weakest slot from Riptalon
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.57
-    win_rate: 0.4963
-    matches: 215
+    pick_rate: 0.52
+    win_rate: 0.5446
+    matches: 565
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.54
-    win_rate: 0.41
-    matches: 204
+    pick_rate: 0.52
+    win_rate: 0.48
+    matches: 565
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,6 +410,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.75
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Kinetic Cuirass
+  - Magi's Cloak
+  - Shield Splitter
+  - Shell of Rebuke
+  - Freya's Tears
+  - Amanita Charm
+  flex_slots:
+  - Magi's Cloak
+  - Shell of Rebuke
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Kinetic Cuirass:
+      total: 0.61
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.6
+    Magi's Cloak:
+      total: 0.53
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.54
+    Shield Splitter:
+      total: 0.61
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
+    Shell of Rebuke:
+      total: 0.38
+      efficiency: 0.41
+      win: 0.5
+      pick: 0.0
+      fit: 0.34
+    Freya's Tears:
+      total: 0.55
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
+    Amanita Charm:
+      total: 0.72
+      efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.75
+  swaps:
+  - added: Shell of Rebuke
+    removed: Jotunn's Revenge
+    reason: Conquest community 64% win over 130 matches (vs 54% on this god), taking
+      the model's weakest slot from Jotunn's Revenge
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
