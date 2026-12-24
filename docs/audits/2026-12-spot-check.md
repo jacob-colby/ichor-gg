@@ -125,6 +125,26 @@ from the pull request.
   better on six items alone and trade-off weighted.
 - **Erosion is still counted as zero** on both Support gods.
 
+## A reviewer's answers (2026-12-24)
+
+A friend of Jacob's who plays the game read five of the ten god pages on
+production and answered in his own words. **This is his opinion, recorded as
+given.** He says it rests on what other people build. The finding beside each
+answer is from the files above and the per-match store
+(`data/Analysis/aspect_matches/`), read on main `58d85879`, whose side-by-side
+files are identical to this packet's for these five gods. Nothing in the model
+was changed.
+
+| God | His answer (quoted) | Which build it fits | Finding |
+|---|---|---|---|
+| Mercury | "might be a little less than okay since i believe he really relies on crit in his build for damage" | Ichor's | **Supported.** Ichor's six has no crit (crit EV 1.00); the community's is 100% crit at 1.85x and does 46% more 10s sustained damage. Already stated in the community-better reasons (damage style; Pendulum Blade). The ranking puts the crit items 20th to 34th. Repeats the community record; the duel agrees with it independently. |
+| Nox | "confusing her aspect v non aspect in the builds. it brings in both of those worlds when it should be one or the other" | Both | **Supported, and a defect.** In the per-match store, Nox players without her aspect play Mid (90%) and build full Intelligence; Aspect of Silent Night players play Support (99%) and build protection (Freya's Tears 72%). Ichor's six mixes the two: no Nox player in either group buys Kinetic Cuirass, Gluttonous Grimoire or Helm of Darkness. Cause on Ichor's side: her role is "Mid Support", and `scoring._role_stat_map` (which `fit_map` reads) takes the larger of the Mid and Support stat weights for every stat, so protections are weighted like a Support's beside a Mid's Intelligence. All five "Mid Support" gods (Nox, Ix Chel, Hel, Aphrodite, Baron Samedi) get this same half-protection six. The community six is also pooled across both groups (Gauntlet of Thebes and Freya's Tears come from aspect players). New: the record shows it only if split by aspect. |
+| Ullr | "decent but i think it gets a little too tapped into attack damage/speed. his power is ability based" | Ichor's | **Supported.** Ichor builds basic attacks (Lernaean Bow, Tyrfing, Riptalon, Demon Blade), the community abilities (Transcendence, Hydra's Lament, The Crusher), and Ichor has about half the burst at six. Already stated in the community-better reasons (damage style). Repeats the community record. |
+| Hachiman | "taps too much into power rather than attack dmg/speed. but this one is actually not bad, would really benefit from devs gauntlet in current meta" | Ichor's | **Partly.** Ichor does less damage (5 to 12% less) with less crit (15% against 35%), as he says. But its verdict is "Ichor better" on survival (28 to 48% more effective health, mostly The Reaper's heal on the fight's one kill). Devourer's Gauntlet in place of The Reaper gains 4% damage and loses 20% survival. Whether that trade is worth it is the verdict's missing exchange rate between damage and survival, so this one is taste as much as numbers. Not a community-better god, so not in those reasons. Repeats the community record (Devourer's Gauntlet is its first item at 58%). |
+| Merlin | "solid but incorporates pen too late into the build imo" | Ichor's | **Partly.** Ichor buys Obsidian Shard sixth where the community buys it fourth, and is 13% behind on burst against the tank at six. But Ichor carries more penetration overall (Spear of the Magus third), and Merlin's verdict comes from survival at 2 and 4 items (Soul Gem second in the community build), not from penetration. A build-order point the community-better reasons do not make. New in that it is about order. |
+
+**Five not yet judged:** Ne Zha, Sun Wukong, Cu Chulainn, Athena, Ymir.
+
 # Per god
 
 ## Hachiman (Carry)
