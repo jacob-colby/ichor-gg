@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.65
-    win_rate: 0.5712
-    matches: 606
+    pick_rate: 0.66
+    win_rate: 0.56
+    matches: 685
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.52
+    pick_rate: 0.53
     win_rate: 0.57
-    matches: 485
+    matches: 550
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.98
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Jotunn's Revenge
+  - The Reaper
+  - Pendulum Blade
+  - Titan's Bane
+  - Heartseeker
+  - Avatar's Parashu
+  flex_slots:
+  - Heartseeker
+  - Titan's Bane
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Talisman of Purification — CC-immunity / cleanse
+    swap_item: Talisman of Purification
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Jotunn's Revenge:
+      total: 0.83
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    The Reaper:
+      total: 0.75
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Pendulum Blade:
+      total: 0.72
+      efficiency: 0.44
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Titan's Bane:
+      total: 0.68
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.88
+    Heartseeker:
+      total: 0.72
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.98
+    Avatar's Parashu:
+      total: 0.72
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.98
+  swaps:
+  - added: Titan's Bane
+    removed: The Crusher
+    reason: Conquest community 68% win over 73 matches (vs 56% on this god), taking
+      the model's weakest slot from The Crusher
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

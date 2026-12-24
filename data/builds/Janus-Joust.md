@@ -71,15 +71,15 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.67
-    win_rate: 0.484
-    matches: 1676
+    win_rate: 0.4803
+    matches: 1881
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.49
-    matches: 1576
+    matches: 1769
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Dreamer's Idol
     removed: Lotus Sickle
-    reason: Conquest community 63% win over 175 matches (vs 49% on this god), taking
+    reason: Conquest community 64% win over 197 matches (vs 49% on this god), taking
       the model's weakest slot from Lotus Sickle
   borrowed_from: Conquest
   starter: *id001

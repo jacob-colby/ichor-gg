@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.53
-    win_rate: 0.4549
-    matches: 432
+    win_rate: 0.4585
+    matches: 479
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.54
+    pick_rate: 0.55
     win_rate: 0.51
-    matches: 441
+    matches: 497
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,7 +677,7 @@ builds:
   swaps:
   - added: Titan's Bane
     removed: Lernaean Bow
-    reason: Conquest community 59% win over 155 matches (vs 49% on this god), taking
+    reason: Conquest community 58% win over 172 matches (vs 49% on this god), taking
       the model's weakest slot from Lernaean Bow
   borrowed_from: Conquest
   starter: *id001
@@ -1352,7 +1352,7 @@ builds:
   swaps:
   - added: Titan's Bane
     removed: Transcendence
-    reason: Conquest community 59% win over 155 matches (vs 49% on this god), taking
+    reason: Conquest community 58% win over 172 matches (vs 49% on this god), taking
       the model's weakest slot from Transcendence
   borrowed_from: Conquest
   starter: *id001

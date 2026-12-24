@@ -9,22 +9,22 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Shifter's Shield
-    pick_rate: 0.28
+    pick_rate: 0.29
     win_rate: 0.5
     alternates:
     - name: Devourer's Gauntlet
       pick_rate: 0.19
-      win_rate: 0.55
+      win_rate: 0.54
     - name: Runeforged Hammer
       pick_rate: 0.07
-      win_rate: 0.41
+      win_rate: 0.43
   - name: Brawler’s Beat Stick
-    pick_rate: 0.16
-    win_rate: 0.5
+    pick_rate: 0.17
+    win_rate: 0.51
     alternates:
     - name: Shifter's Shield
-      pick_rate: 0.18
-      win_rate: 0.58
+      pick_rate: 0.17
+      win_rate: 0.56
     - name: Genji's Guard
       pick_rate: 0.09
       win_rate: 0.49
@@ -33,86 +33,86 @@ builds:
     win_rate: 0.47
     alternates:
     - name: Brawler’s Beat Stick
-      pick_rate: 0.1
-      win_rate: 0.54
+      pick_rate: 0.11
+      win_rate: 0.52
     - name: Genji's Guard
       pick_rate: 0.09
-      win_rate: 0.48
+      win_rate: 0.49
   - name: Genji's Guard
     pick_rate: 0.09
-    win_rate: 0.53
+    win_rate: 0.54
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.15
-      win_rate: 0.53
+      pick_rate: 0.16
+      win_rate: 0.52
     - name: Sundering Echo
       pick_rate: 0.07
-      win_rate: 0.58
+      win_rate: 0.6
   - name: Sundering Echo
     pick_rate: 0.06
-    win_rate: 0.65
+    win_rate: 0.64
     alternates:
     - name: Freya's Tears
       pick_rate: 0.07
       win_rate: 0.64
-    - name: Hide of the Nemean Lion
+    - name: Brawler’s Beat Stick
       pick_rate: 0.04
-      win_rate: 0.52
+      win_rate: 0.54
   - name: Medal of Defense
     pick_rate: 0.05
     win_rate: 0.42
     alternates:
     - name: Hide of the Nemean Lion
-      pick_rate: 0.04
-      win_rate: 0.67
+      pick_rate: 0.03
+      win_rate: 0.68
     - name: Sage's Ring
       pick_rate: 0.03
-      win_rate: 0.71
+      win_rate: 0.69
   community_starters:
   - name: Bluestone Brooch
     pick_rate: 0.43
-    win_rate: 0.64
+    win_rate: 0.63
   - name: Bluestone Pendant
     pick_rate: 0.34
     win_rate: 0.39
-  - name: Warrior's Axe
+  - name: Sundering Axe
     pick_rate: 0.07
-    win_rate: 0.48
+    win_rate: 0.7
   community_relics:
   - name: Sundering Arc
     pick_rate: 0.48
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Phantom Shell
     pick_rate: 0.18
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.14
-    win_rate: 0.56
+    win_rate: 0.54
   starter_sightings:
   - name: Bluestone Brooch
     pick_rate: 0.43
-    win_rate: 0.64
+    win_rate: 0.63
   - name: Bluestone Pendant
     pick_rate: 0.34
     win_rate: 0.39
+  - name: Sundering Axe
+    pick_rate: 0.07
+    win_rate: 0.7
   - name: Warrior's Axe
     pick_rate: 0.07
-    win_rate: 0.48
-  - name: Sundering Axe
-    pick_rate: 0.06
-    win_rate: 0.68
+    win_rate: 0.46
   - name: Selflessness
     pick_rate: 0.02
     win_rate: 0.39
   - name: Bumba's Cudgel
     pick_rate: 0.01
-    win_rate: 0.56
+    win_rate: 0.6
   - name: Bumba's Hammer
     pick_rate: 0.01
-    win_rate: 0.89
+    win_rate: 0.9
   - name: Hunter's Cowl
     pick_rate: 0.01
-    win_rate: 0.45
+    win_rate: 0.5
   - name: Heroism
     pick_rate: 0.006
     win_rate: 0.6
@@ -120,12 +120,15 @@ builds:
     pick_rate: 0.006
     win_rate: 0.2
   - name: Leather Cowl
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.5
   - name: Archmage's Gem
-    pick_rate: 0.004
+    pick_rate: 0.003
     win_rate: 0.67
   - name: Conduit Gem
+    pick_rate: 0.003
+    win_rate: 0.33
+  - name: Pendulum of the Ages
     pick_rate: 0.002
     win_rate: 0.5
   - name: Sands Of Time
@@ -146,43 +149,43 @@ builds:
   relic_sightings:
   - name: Sundering Arc
     pick_rate: 0.48
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Phantom Shell
     pick_rate: 0.18
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.14
-    win_rate: 0.56
+    win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.12
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Blink Rune
     pick_rate: 0.05
-    win_rate: 0.61
+    win_rate: 0.6
   - name: Agility Relic
     pick_rate: 0.02
     win_rate: 0.55
   source_url: https://smitebrain.com/gods/hua-mulan/
-  last_verified: '2026-12-23'
-  god_win_rate: 0.536144578313253
-  god_matches_won: 445
-  god_matches_played: 830
+  last_verified: '2026-12-24'
+  god_win_rate: 0.5307692307692308
+  god_matches_won: 483
+  god_matches_played: 910
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-23'
-  god_matches_analyzed: 15515
+  god_window_end: '2026-12-24'
+  god_matches_analyzed: 17050
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.77
-    win_rate: 0.5296
-    matches: 639
+    win_rate: 0.524
+    matches: 701
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.48
-    win_rate: 0.54
-    matches: 398
+    win_rate: 0.53
+    matches: 437
     basis: community
 - source: suggested
   archetype: core
@@ -218,39 +221,39 @@ builds:
     Heartseeker, Sanguine Lash, Runeforged Hammer, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
-      total: 0.53
+      total: 0.54
       efficiency: 0.7
-      win: 0.53
+      win: 0.54
       pick: 0.15
       fit: 0.27
     Berserker's Shield:
       total: 0.55
       efficiency: 0.72
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.59
     Shield Splitter:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.55
     Hide of the Nemean Lion:
       total: 0.55
       efficiency: 0.54
-      win: 0.67
-      pick: 0.12
+      win: 0.68
+      pick: 0.09
       fit: 0.31
     Amanita Charm:
       total: 0.55
       efficiency: 0.69
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.49
   community_ordered:
@@ -260,14 +263,14 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.77
-    win_rate: 0.5296
-    matches: 639
+    win_rate: 0.524
+    matches: 701
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.48
-    win_rate: 0.54
-    matches: 398
+    win_rate: 0.53
+    matches: 437
     basis: community
 - source: suggested
   archetype: bruiser
@@ -299,43 +302,43 @@ builds:
     Kinetic Cuirass, The Reaper, Phoenix Feather, Jotunn''s Revenge, Yogi''s Necklace,
     Bloodforge, Golden Blade, Tyrfing, Draconic Scale, Chandra''s Grace, Hydra''s
     Lament, Erosion, Riptalon, Avenging Blade, Regrowth Striders, Wyrmskin Hide, Glorious
-    Pridwen, Gladiator''s Shield, Runeforged Hammer, Umbral Link, Sanguine Lash, Spirit
+    Pridwen, Runeforged Hammer, Gladiator''s Shield, Umbral Link, Sanguine Lash, Spirit
     Robe.'
   slot_scores:
     Berserker's Shield:
       total: 0.55
       efficiency: 0.72
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.54
       efficiency: 0.61
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.57
     Shield Splitter:
-      total: 0.53
+      total: 0.54
       efficiency: 0.65
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.49
     Shield of the Phoenix:
-      total: 0.54
+      total: 0.55
       efficiency: 0.58
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.72
     Hide of the Nemean Lion:
       total: 0.55
       efficiency: 0.54
-      win: 0.67
-      pick: 0.12
+      win: 0.68
+      pick: 0.09
       fit: 0.33
     Amanita Charm:
       total: 0.59
       efficiency: 0.69
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.77
   community_ordered:
@@ -376,39 +379,39 @@ builds:
     Blade, Runeforged Hammer, Oath-Sworn Spear.'
   slot_scores:
     Genji's Guard:
-      total: 0.52
+      total: 0.53
       efficiency: 0.7
-      win: 0.53
+      win: 0.54
       pick: 0.15
       fit: 0.2
     Berserker's Shield:
-      total: 0.53
+      total: 0.54
       efficiency: 0.72
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.31
     Jotunn's Revenge:
-      total: 0.53
+      total: 0.54
       efficiency: 0.65
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.52
+      total: 0.53
       efficiency: 0.65
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.42
     Hide of the Nemean Lion:
-      total: 0.53
+      total: 0.54
       efficiency: 0.54
-      win: 0.67
-      pick: 0.12
+      win: 0.68
+      pick: 0.09
       fit: 0.24
     Amanita Charm:
       total: 0.53
       efficiency: 0.69
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.37
   community_ordered:
@@ -452,37 +455,37 @@ builds:
     Golden Blade:
       total: 0.5
       efficiency: 0.52
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.56
     Genji's Guard:
-      total: 0.52
+      total: 0.53
       efficiency: 0.7
-      win: 0.53
+      win: 0.54
       pick: 0.15
       fit: 0.21
     Berserker's Shield:
-      total: 0.55
+      total: 0.56
       efficiency: 0.72
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.45
     Tyrfing:
-      total: 0.5
+      total: 0.51
       efficiency: 0.54
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.55
     Hide of the Nemean Lion:
-      total: 0.53
+      total: 0.54
       efficiency: 0.54
-      win: 0.67
-      pick: 0.12
+      win: 0.68
+      pick: 0.09
       fit: 0.24
     Amanita Charm:
       total: 0.53
       efficiency: 0.69
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.38
   community_ordered:
@@ -500,8 +503,8 @@ builds:
   - Hide of the Nemean Lion
   - Amanita Charm
   flex_slots:
-  - Freya's Tears
   - Jotunn's Revenge
+  - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -525,21 +528,21 @@ builds:
     Hammer.'
   slot_scores:
     Genji's Guard:
-      total: 0.55
+      total: 0.56
       efficiency: 0.7
-      win: 0.53
+      win: 0.54
       pick: 0.15
       fit: 0.41
     Berserker's Shield:
-      total: 0.53
+      total: 0.54
       efficiency: 0.72
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.32
     Jotunn's Revenge:
       total: 0.52
       efficiency: 0.65
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.39
     Freya's Tears:
@@ -551,13 +554,13 @@ builds:
     Hide of the Nemean Lion:
       total: 0.54
       efficiency: 0.54
-      win: 0.67
-      pick: 0.12
+      win: 0.68
+      pick: 0.09
       fit: 0.25
     Amanita Charm:
-      total: 0.53
+      total: 0.54
       efficiency: 0.69
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.39
   community_ordered:
@@ -602,19 +605,19 @@ builds:
     Berserker's Shield:
       total: 0.55
       efficiency: 0.72
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.59
     Shield Splitter:
-      total: 0.54
+      total: 0.55
       efficiency: 0.65
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.55
     Freya's Tears:
@@ -624,15 +627,15 @@ builds:
       pick: 0.31
       fit: 0.44
     Draconic Scale:
-      total: 0.49
+      total: 0.5
       efficiency: 0.54
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.49
     Amanita Charm:
       total: 0.55
       efficiency: 0.69
-      win: 0.52
+      win: 0.53
       pick: 0.0
       fit: 0.49
   community_ordered:

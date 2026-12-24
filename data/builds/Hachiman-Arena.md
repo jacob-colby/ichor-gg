@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.53
-    win_rate: 0.4923
-    matches: 1181
+    pick_rate: 0.52
+    win_rate: 0.4912
+    matches: 1295
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.49
-    matches: 1225
+    matches: 1370
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,6 +608,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.92
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Golden Blade
+  - Toxic Blade
+  - Tyrfing
+  - The Reaper
+  - Riptalon
+  - Deathbringer
+  flex_slots:
+  - Golden Blade
+  - Deathbringer
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Sanguine Lash — magical protection
+    swap_item: Sanguine Lash
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Golden Blade:
+      total: 0.57
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    Toxic Blade:
+      total: 0.6
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.77
+    Tyrfing:
+      total: 0.62
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    The Reaper:
+      total: 0.65
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.0
+      fit: 0.74
+    Riptalon:
+      total: 0.69
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.92
+    Deathbringer:
+      total: 0.43
+      efficiency: 0.41
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
+  swaps:
+  - added: Deathbringer
+    removed: Lernaean Bow
+    reason: Conquest community 60% win over 274 matches (vs 51% on this god), taking
+      the model's weakest slot from Lernaean Bow
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

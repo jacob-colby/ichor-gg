@@ -71,15 +71,15 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.81
-    win_rate: 0.5174
-    matches: 634
+    win_rate: 0.5193
+    matches: 693
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.64
     win_rate: 0.5
-    matches: 501
+    matches: 548
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -681,13 +681,13 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Pendulum Blade
-  - The Crusher
+  - Obsidian Shard
   - Heartseeker
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - The Crusher
   - Rod of Tahuti
+  - Obsidian Shard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -716,12 +716,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.9
-    The Crusher:
-      total: 0.64
-      efficiency: 0.5
+    Obsidian Shard:
+      total: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
-      fit: 0.79
+      fit: 0.52
     Heartseeker:
       total: 0.67
       efficiency: 0.45
@@ -743,8 +743,12 @@ builds:
   swaps:
   - added: Rod of Tahuti
     removed: Hydra's Lament
-    reason: Conquest community 57% win over 266 matches (vs 51% on this god), taking
+    reason: Conquest community 57% win over 300 matches (vs 51% on this god), taking
       the model's weakest slot from Hydra's Lament
+  - added: Obsidian Shard
+    removed: The Crusher
+    reason: Conquest community 58% win over 205 matches (vs 51% on this god), taking
+      the model's weakest slot from The Crusher
   borrowed_from: Conquest
   starter: *id001
   relic: *id002
