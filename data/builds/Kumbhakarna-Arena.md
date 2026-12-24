@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.6
-    win_rate: 0.4977
-    matches: 961
+    pick_rate: 0.59
+    win_rate: 0.4927
+    matches: 1042
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.52
     win_rate: 0.47
-    matches: 833
+    matches: 918
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.62
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Genji's Guard
+  - Kinetic Cuirass
+  - Magi's Cloak
+  - Freya's Tears
+  - Hussar's Wings
+  - Amanita Charm
+  flex_slots:
+  - Magi's Cloak
+  - Genji's Guard
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
+  - vs_tag: magic_heavy
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Genji's Guard:
+      total: 0.52
+      efficiency: 0.7
+      win: 0.5
+      pick: 0.0
+      fit: 0.34
+    Kinetic Cuirass:
+      total: 0.67
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.72
+    Magi's Cloak:
+      total: 0.57
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.63
+    Freya's Tears:
+      total: 0.58
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
+    Hussar's Wings:
+      total: 0.61
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.82
+    Amanita Charm:
+      total: 0.78
+      efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.87
+  swaps:
+  - added: Genji's Guard
+    removed: Erosion
+    reason: Conquest community 55% win over 318 matches (vs 49% on this god), taking
+      the model's weakest slot from Erosion
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

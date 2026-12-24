@@ -1,7 +1,7 @@
 {"columns":["t","aspect","role","rank","won","items","starter","relic","enemies"],
 "aspects":["Aspect of Precision"],
 "roles":["Carry","Solo","Jungle","Mid"],
-"items":["Devourer's Gauntlet","Tyrfing","Odysseus' Bow","Silverbranch Bow","Axe","Leather Cowl","Aegis of Acceleration","Dagger of Frenzy","Dominance","Deathbringer","The Executioner","Manchu Bow","Sharpshooter's Arrow","Riptalon","Bow","Gilded Arrow","Purification Beads","Qin's Blade","Kopesh","Lernaean Bow","Sun Beam Bow","Titan's Bane","Death's Toll","Demon Blade","Berserker's Shield","Toxic Blade","Infused Axe","Bloodforge","Hunter's Bow","Hunter's Cowl","Hastened Fatalis","Agility Relic","Rage","Survivor's Sash","Musashi's Dual Swords","Blinking Abyss","Tekko-Kagi","Cursed Sickle","Bragi's Harp","Death's Embrace","Sabre","Skeggox","Avenging Blade","Mote of Chaos","Leviathan's Hide","Agility Greaves","Void Shard","Shogun's Ofuda","Talisman of Purification","Transcendence","Engraved Guard","The Reaper","Time-lock Aegis","Gluttonous Grimoire","Death Metal","Jotunn's Revenge","The Crusher","Heartseeker","Oath-Sworn Spear"],
+"items":["Devourer's Gauntlet","Tyrfing","Odysseus' Bow","Silverbranch Bow","Axe","Leather Cowl","Aegis of Acceleration","Dagger of Frenzy","Dominance","Deathbringer","The Executioner","Manchu Bow","Sharpshooter's Arrow","Riptalon","Bow","Gilded Arrow","Purification Beads","Qin's Blade","Kopesh","Lernaean Bow","Sun Beam Bow","Titan's Bane","Death's Toll","Demon Blade","Berserker's Shield","Toxic Blade","Infused Axe","Bloodforge","Hunter's Bow","Hunter's Cowl","Hastened Fatalis","Agility Relic","Rage","Survivor's Sash","Musashi's Dual Swords","Blinking Abyss","Tekko-Kagi","Cursed Sickle","Bragi's Harp","Death's Embrace","Sabre","Skeggox","Avenging Blade","Mote of Chaos","Leviathan's Hide","Agility Greaves","Void Shard","Shogun's Ofuda","Talisman of Purification","Transcendence","Engraved Guard","The Reaper","Time-lock Aegis","Gluttonous Grimoire","Death Metal","Jotunn's Revenge","The Crusher","Heartseeker","Oath-Sworn Spear","Barbed Carver","Medallion","Pharaoh's Curse","Sundering Arc"],
 "gods":["Cu Chulainn","Gilgamesh","Ishtar","Susano","Vulcan","Geb","Izanami","Pele","Ra","Thor","Artemis","Bastet","Kuzenbo","Sun Wukong","Ares","Cernunnos","Discordia","Loki","Amaterasu","Anhur","Bacchus","Janus","Ymir","Chiron","Heimdallr","Princess Bari","Ravana","Bellona","Cupid","Kumbhakarna","Zeus","Danzaburou","Horus","Xbalanque","Morgan Le Fay","Poseidon","Athena","Da Ji","Ix Chel","Nemesis","Ullr","Baron Samedi","Hachiman","The Morrigan","Agni","Hua Mulan","Sobek","Sol","Ganesha","Medusa","Merlin","Artio","Cabrakan","Hel","Aladdin","Khepri","Hun Batz","Yemoja","Kukulkan","Ne Zha","Nu Wa","Ratatoskr","Hercules","Sylvanus","Nike","Ah Puch","Nut","Aphrodite","Mercury","Nox","Thanatos","Xing Tian","Kali","Eset","Guan Yu","Tsukuyomi","Scylla","Charon","Apollo","Odin","Jormungandr","Hecate","Jing Wei","Achilles","Cerberus","Awilix","Fenrir","Mordred","Neith","Chronos","Atlas","Maman Brigitte","Anubis","Osiris","Hades","Chaac"],
 "games":[
 [1797343000,-1,0,3977,0,[0,1,2,3,4,-1],5,6,[0,1,2,3,4]],
@@ -329,5 +329,9 @@
 [1797956200,0,0,3851,1,[0,13,8,2,17,10],12,16,[2,8,61,3,71]],
 [1797978959,0,1,6743,1,[0,47,51,27,24,7],29,6,[42,80,8,75,71]],
 [1797983149,0,0,6132,0,[0,51,27,24,47,-1],29,16,[72,35,47,3,40]],
-[1797996228,0,0,4000,1,[36,32,9,23,19,58],12,6,[16,24,32,17,35]]
+[1797996228,0,0,4000,1,[36,32,9,23,19,58],12,6,[16,24,32,17,35]],
+[1798054975,0,0,5641,0,[0,51,27,59,60,14],29,6,[78,37,42,50,71]],
+[1798059256,0,1,3811,0,[44,24,47,17,61,-1],22,62,[83,78,82,47,57]],
+[1798074637,0,0,5843,1,[1,38,7,2,17,3],12,31,[91,88,26,3,33]],
+[1798075249,0,0,5230,1,[0,19,42,21,2,-1],29,6,[23,24,29,50,75]]
 ]}
