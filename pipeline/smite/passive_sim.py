@@ -260,10 +260,21 @@ def _tyrfing(sim, ev):
     st["until"] = ev.t + 4.0
 
 
+def qins_item_health_share(item_power):
+    """"+5% Target Item Health (+1% for every 60 Attack Damage and Strength
+    from your items)" (Open Beta 50 text, 2026-12-25 re-read): 5% plus 1% per
+    60 of item Strength and Attack Damage. READING, not measured: the
+    parenthetical sits after the item-health term and is read as scaling that
+    term only, continuously (not in whole steps of 60)."""
+    return 0.05 + 0.01 * item_power / 60.0
+
+
 def _qins(sim, ev):
-    # "Bonus Damage = +2% Target Base Health +5% Target Item Health" (physical)
-    sim.proc(0.02 * sim.target["base_health"] + 0.05 * sim.target["item_health"],
-             "physical", ev)
+    # "Bonus Damage = +2% Target Base Health & +5% Target Item Health (+1% for
+    # every 60 Attack Damage and Strength from your items)" (physical).
+    power = sim.item_totals.get("Strength", 0.0) + sim.item_totals.get("Attack Damage", 0.0)
+    sim.proc(0.02 * sim.target["base_health"]
+             + qins_item_health_share(power) * sim.target["item_health"], "physical", ev)
 
 
 def _golden_blade(sim, ev):
@@ -318,15 +329,12 @@ def _silverbranch(sim, ev):
         sim.proc(arrows * 0.25 * ev.raw, "physical", ev)
 
 
-def _riptalon(sim, ev):
-    # "While Above 50% Health: Attacks gain +10% Damage" — full-health branch.
-    ev.multiplier *= 1.10
-
-
 def _riptalon_bonus(sim, key, v):
-    # "While Below 50% Health: ... +7.5% Lifesteal". The DAMAGE branch keeps
-    # the module's full-health convention for offence; the lifesteal reads the
-    # fight's health bar, which is the only place a heal can land.
+    # "While Below 50% Health: Attacks gain +25% Damage +7.5% Lifesteal". The
+    # "While Above 50% Health: +10% Damage" clause this module used to run was
+    # removed from the item in the 2026-12-10 data (re-read 2026-12-25). The +25% DAMAGE keeps
+    # the module's full-health convention for offence, so it is not counted;
+    # the lifesteal reads the fight's health bar, the only place a heal lands.
     return v + 7.5 if sim.max_health and sim.hp < 0.5 * sim.max_health else v
 
 
@@ -400,12 +408,21 @@ def _hydra_ability(sim, ev):
 
 # ── Ability-hit procs ─────────────────────────────────────────────────────
 
+def soul_reaver_item_health_share(item_int):
+    """"+3% Target Item Health (+0.5% for every 80 Intelligence from your
+    items)" (Open Beta 50 text, 2026-12-25 re-read). READING, as Qin's Blade's:
+    the parenthetical scales the item-health term only, continuously."""
+    return 0.03 + 0.005 * item_int / 80.0
+
+
 def _soul_reaver(sim, ev):
     # "Ability Hit: +Bonus Magical Damage. Bonus Damage = +1.2% Target Base
-    # Health & +3% Target Item Health, dealt 4 times over 2s. Triggers once per
-    # Ability, per god." LITERAL READING: four instances of the stated amount,
-    # at 0.5s spacing; ticks past the window's end are not counted.
-    per_tick = 0.012 * sim.target["base_health"] + 0.03 * sim.target["item_health"]
+    # Health & +3% Target Item Health (+0.5% for every 80 Intelligence from
+    # your items), dealt 4 times over 2s. Triggers once per Ability, per god."
+    # LITERAL READING: four instances of the stated amount, at 0.5s spacing;
+    # ticks past the window's end are not counted.
+    share = soul_reaver_item_health_share(sim.item_totals.get("Intelligence", 0.0))
+    per_tick = 0.012 * sim.target["base_health"] + share * sim.target["item_health"]
     st = sim.item_state("Soul Reaver", fired=set())
     if ev.name in st["fired"]:
         return
@@ -649,12 +666,12 @@ def timed_stacks(state, t, duration):
     return state["stacks"]
 
 
-DOOM_ORB_DURATION = 10.0   # "Stacks last 10s"
+DOOM_ORB_DURATION = 15.0   # "Stacks last 15s" (10s before the 2026-12-10 data)
 
 
 def _doom_takedown(sim, kind):
     # "Kill or Assist a God: +5 Stacks. Per Stack: +8 Intelligence Max 5
-    # Stacks. Stacks last 10s. Stacks fall off one at a time". No minions in
+    # Stacks. Stacks last 15s. Stacks fall off one at a time". No minions in
     # the duel, so the minion clause never fires.
     st = sim.item_state("Doom Orb", stacks=0, expires=0.0)
     timed_stacks(st, sim.t, DOOM_ORB_DURATION)
@@ -713,13 +730,16 @@ def kinetic_shockwave(max_health):
     return 40.0 + 0.04 * max_health
 
 
+KINETIC_HITS = 4   # "Damaged by 4 Attacks from gods" (3 before the 2026-11-17 data)
+
+
 def _kinetic_taken(sim, hit):
-    # "Damaged by 3 Attacks from gods: Gain Kinetic. Stacks up to 2 times."
+    # "Damaged by 4 Attacks from gods: Gain Kinetic. Stacks up to 2 times."
     if hit["kind"] != "attack":
         return
     st = sim.item_state("Kinetic Cuirass", hits=0, kinetic=0)
     st["hits"] += 1
-    if st["hits"] == 3:
+    if st["hits"] == KINETIC_HITS:
         st["hits"], st["kinetic"] = 0, min(2, st["kinetic"] + 1)
 
 
@@ -1022,21 +1042,25 @@ def demon_blade_uptime(crit_chance, attacks_in_window):
     return 1.0 - (1.0 - crit_chance) ** attacks_in_window
 
 
+DEMON_BLADE_AS = 35.0
+
+
 def _demon_attack(sim, ev):
     st = sim.item_state("Demon Blade", times=[])
     sim.after(lambda: st["times"].append(ev.t))
 
 
 def _demon_bonus(sim, key, v):
-    # "Critically Strike: +30% Attack Speed for 3s." Crit is an expected
-    # value here, so the buff is too: +30% x P(a crit among the attacks made
+    # "Critically Strike: +35% Attack Speed for 3s." (30% before the
+    # 2026-12-10 data.) Crit is an expected value here, so the buff is too:
+    # +35% x P(a crit among the attacks made
     # in the last 3s), the probability read off the build's crit chance.
     st = sim.state.get("Demon Blade")
     if not st:
         return v
     n = sum(1 for t in st["times"] if sim.t - 3.0 < t <= sim.t)
     p = min(sim.base_stats.get("Critical Chance %", 0.0), 100.0) / 100.0
-    return v + 30.0 * demon_blade_uptime(p, n)
+    return v + DEMON_BLADE_AS * demon_blade_uptime(p, n)
 
 
 def _sanguine_active(sim):
@@ -1069,8 +1093,9 @@ REGISTRY = {
                              grants=_thoth_grants, converts=_thoth_converts, stacking=True),
     "Magi's Cloak": Passive(NOT_SIMULATED, "CC-immunity bubble every 90s",
                             ("the comparison contains no crowd control",)),
-    "Soul Reaver": Passive(SIMULATED, "each ability: 4 ticks of 1.2% base + 3% item health, magical",
+    "Soul Reaver": Passive(SIMULATED, "each ability: 4 ticks of 1.2% base + (3% + 0.5% per 80 item Int) item health, magical",
                            ("literal reading: four instances of the stated amount",
+                            "the +0.5% per 80 Intelligence scales the item-health term only",
                             "once per ability per god"),
                            on_ability=_soul_reaver),
     "Brawler’s Beat Stick": Passive(SIMULATED, "adaptive +35 Str / +50 Int; +2% Str/Int/protections per 1.5s in combat (5)",
@@ -1109,10 +1134,10 @@ REGISTRY = {
                                active_trigger="hit_taken", reduce_hit=_shell_reduce),
     "Silverbranch Bow": Passive(SIMULATED, "every 3rd attack: one arrow per whole attack/s, 25% of the swing each",
                                 on_attack=_silverbranch),
-    "Riptalon": Passive(SIMULATED, "attacks +10% damage above 50% health; +7.5% LS below 50%",
-                        ("damage: full-health branch (below 50% it is +25%)",
+    "Riptalon": Passive(SIMULATED, "below 50% health: +7.5% lifesteal (the +25% damage is not counted)",
+                        ("damage: offence is read at full health, so the below-50% +25% never applies",
                          "lifesteal: read off the fight's health bar"),
-                        on_attack=_riptalon, stat_bonus=_riptalon_bonus,
+                        stat_bonus=_riptalon_bonus,
                         bonus_keys=("Lifesteal %",), heals=True),
     "Heartseeker": Passive(SIMULATED, "ability hit: (2% of Strength)% of target max health, physical",
                            on_ability=_heartseeker),
@@ -1126,7 +1151,9 @@ REGISTRY = {
     "Tyrfing": Passive(SIMULATED, "attacks +15 physical, +15 per stack on god hit (6 at level 20)",
                        on_attack=_tyrfing),
     "Manchu Bow": Passive(SIMULATED, "attacks +10 physical", on_attack=_flat_on_attack(10.0)),
-    "Qin's Blade": Passive(SIMULATED, "attacks +2% base +5% item health, physical", on_attack=_qins),
+    "Qin's Blade": Passive(SIMULATED, "attacks +2% base + (5% + 1% per 60 item Str/AD) item health, physical",
+                           ("the +1% per 60 Strength and Attack Damage scales the item-health term only",),
+                           on_attack=_qins),
     "Golden Blade": Passive(SIMULATED, "attacks +10 + 20% item protections, physical", on_attack=_golden_blade),
     "Bragi's Harp": Passive(SIMULATED, "attacks +10 +3/level magical", on_attack=_bragi),
     "Bracer of The Abyss": Passive(SIMULATED, "+8 Attack Damage per god hit (8 stacks, 10s)", on_attack=_bracer),
@@ -1190,7 +1217,7 @@ REGISTRY = {
                     ("stacks are permanent: earlier fights by the game clock, plus takedowns in the window",),
                     on_takedown=_rage_takedown, stat_bonus=_rage_bonus,
                     bonus_keys=("Critical Chance %",), stacking=True),
-    "Doom Orb": Passive(SIMULATED, "kill/assist: +5 stacks of +8 Int (10s, fall off one at a time)",
+    "Doom Orb": Passive(SIMULATED, "kill/assist: +5 stacks of +8 Int (15s, fall off one at a time)",
                         ("no minions in the duel",), on_takedown=_doom_takedown,
                         stat_bonus=_doom_bonus, bonus_keys=("Intelligence",)),
     "The Reaper": Passive(SIMULATED, "heal 15% (kill) / 7.5% (assist) of the slain god's max health",
@@ -1202,7 +1229,7 @@ REGISTRY = {
     "Breastplate of Valor": Passive(SIMULATED, "per 1000 health lost (level 20): -1s ability cooldowns",
                                     ("cumulative real health lost; every ability",),
                                     on_hit_taken=_breastplate),
-    "Kinetic Cuirass": Passive(SIMULATED, "3 attacks taken: Kinetic (2); next attack +40 + 4% max health physical",
+    "Kinetic Cuirass": Passive(SIMULATED, "4 attacks taken: Kinetic (2); next attack +40 + 4% max health physical",
                                ("your Health read as max health",),
                                on_hit_taken=_kinetic_taken, on_attack=_kinetic_attack),
     "Draconic Scale": Passive(SIMULATED, "per hit taken: +4 protection vs that type (7, 1.5s, decay one at a time)",
@@ -1265,8 +1292,8 @@ REGISTRY = {
     "Hastened Fatalis": Passive(NOT_SIMULATED, "movement penalty reduction", ("no movement",)),
     "Musashi's Dual Swords": Passive(NOT_SIMULATED, "movement speed on crit", ("no movement",)),
     "Hussar's Wings": Passive(NOT_SIMULATED, "slow immunity", ("no movement",)),
-    "Demon Blade": Passive(SIMULATED, "+30% attack speed for 3s after a crit, as an expected value",
-                           ("buff = 30% x P(a crit among the attacks of the last 3s)",),
+    "Demon Blade": Passive(SIMULATED, "+35% attack speed for 3s after a crit, as an expected value",
+                           ("buff = 35% x P(a crit among the attacks of the last 3s)",),
                            on_attack=_demon_attack, stat_bonus=_demon_bonus,
                            bonus_keys=("Attack Speed %",)),
     "Eye of Providence": Passive(NOT_SIMULATED, "ward economy", ("no wards",)),
@@ -1379,8 +1406,14 @@ ACTIVE_REASON = "active item: no simulator written yet (every active in a compar
 #: text is a model change with its own measurement, so it is not done here:
 #: update the simulator, then the pin. An item dict with no text is not
 #: checked, so the toy-item tests and the frozen fixture read as before.
+#: 2026-12-25: Oath-Sworn Spear was re-read against the Open Beta 49 text and
+#: its pin moved with it, so the Open Beta 46 text is now the refused one. Seven
+#: more rules were re-read the same day (Kinetic Cuirass, Riptalon, Demon Blade,
+#: Qin's Blade, Soul Reaver, Doom Orb, Contagion: `tests/test_ob50_passives.py`
+#: holds each against the text frozen that day); they carry no pin, so a
+#: future text change to them is caught only by re-reading, as these were.
 TEXT_PINS = {
-    "Oath-Sworn Spear": "reduced by 5 for 4s. On God Kill or Assist: This effect increases by 1 ",
+    "Oath-Sworn Spear": "reduced by 6 for 4s. On God Kill or Assist: This effect increases by 2 ",
     "Bowl Drum": "+5 Strength or +10 Intelligence",
 }
 
@@ -1648,19 +1681,24 @@ def _shroud_heal(sim, ev):
     sim.heal(0.01 * sim.max_health)
 
 
+OATH_SWORN_START, OATH_SWORN_STEP, OATH_SWORN_CAP = 6.0, 2.0, 20.0   # Open Beta 49 text
+
+
 def _oath_sworn(sim, ev):
-    # "Ability Hit: Target's Physical Protection is reduced by 5 for 4s. On
-    # God Kill or Assist: This effect increases by 1 Physical Protection.
+    # "Ability Hit: Target's Physical Protection is reduced by 6 for 4s. On
+    # God Kill or Assist: This effect increases by 2 Physical Protection.
     # This effect caps at 20 total." Flat, so `add_flat_shred`; the growth is
     # the per-takedown counter below, and 20 is the cap on the whole effect.
-    st = sim.item_state("Oath-Sworn Spear", points=5.0)
+    # (5 and +1 through Open Beta 46; re-read 2026-12-25, so TEXT_PINS now
+    # carries the Open Beta 49 wording and refuses the old one.)
+    st = sim.item_state("Oath-Sworn Spear", points=OATH_SWORN_START)
     sim.after(lambda: sim.add_flat_shred("Oath-Sworn Spear", "physical",
                                          st["points"], 1, 4.0, ev.t))
 
 
 def _oath_sworn_takedown(sim, kind):
-    st = sim.item_state("Oath-Sworn Spear", points=5.0)
-    st["points"] = min(20.0, st["points"] + 1.0)
+    st = sim.item_state("Oath-Sworn Spear", points=OATH_SWORN_START)
+    st["points"] = min(OATH_SWORN_CAP, st["points"] + OATH_SWORN_STEP)
 
 
 # ── Attack-hit effects ────────────────────────────────────────────────────
@@ -1672,26 +1710,32 @@ def _deaths_embrace(sim, ev):
     sim.refund(0.33, 0.0)
 
 
+CONTAGION_LIFESTEAL_STACKS, CONTAGION_MAX_STACKS, CONTAGION_PER_STACK = 4, 8, 0.007
+
+
 def _contagion_taken(sim, hit):
     # "Damaged by an Attack or Ability: Apply +1 Stack of Contagion (1 per
     # hit)". The lifesteal clause ("If an enemy Lifesteals 100 Health from
-    # you: +5 Stacks") reads the TARGET's lifesteal healing, which the HEALING
-    # block does carry (`target_healed`), counted in whole 100s.
+    # you: Apply +4 Stacks Maximum 8 Stacks") reads the TARGET's lifesteal
+    # healing, which the HEALING block does carry (`target_healed`), counted in
+    # whole 100s. (+5 and no maximum before the 2026-11-17 data.)
     st = sim.item_state("Contagion", stacks=0, seen=0.0)
     st["stacks"] += 1
     steps = int((sim.target_healed - st["seen"]) // 100.0)
     if steps:
-        st["stacks"] += 5 * steps
+        st["stacks"] += CONTAGION_LIFESTEAL_STACKS * steps
         st["seen"] += 100.0 * steps
+    st["stacks"] = min(CONTAGION_MAX_STACKS, st["stacks"])
 
 
 def _contagion_attack(sim, ev):
     # "Attack or Hard Crowd Control an afflicted enemy: Deal Magical Damage =
-    # 1% Max Health per stack in a 4m radius Remove the Stacks". "Max Health"
-    # with no owner reads as OUR max health, as Kinetic Cuirass's does.
+    # 0.7% Max Health per stack in a 4m radius Remove the Stacks" (1% before
+    # the 2026-11-17 data). "Max Health" with no owner reads as OUR max
+    # health, as Kinetic Cuirass's does.
     st = sim.item_state("Contagion", stacks=0, seen=0.0)
     if st["stacks"]:
-        sim.proc(0.01 * sim.max_health * st["stacks"], "magical", ev)
+        sim.proc(CONTAGION_PER_STACK * sim.max_health * st["stacks"], "magical", ev)
         st["stacks"] = 0
 
 
@@ -2041,7 +2085,7 @@ REGISTRY.update({
                                grants=_adaptive(40.0, 70.0), on_attack=_deaths_embrace, heals=True),
     "Gladiator's Shield": Passive(SIMULATED, "ability: +10 + 40% of item protections, physical",
                                   ("one target, so once per cast",), on_ability=_gladiator),
-    "Oath-Sworn Spear": Passive(SIMULATED, "ability hit: -5 physical protection for 4s, +1 per takedown to a cap of 20",
+    "Oath-Sworn Spear": Passive(SIMULATED, "ability hit: -6 physical protection for 4s, +2 per takedown to a cap of 20",
                                 ("flat protection reduction, not a percentage shred",),
                                 on_ability=_oath_sworn, on_takedown=_oath_sworn_takedown),
     "Sundering Axe": Passive(SIMULATED, "adaptive +30 Str / +50 Int; damage a god: 150 + 10% of item protections true, +125 heal, every 8s",
@@ -2098,7 +2142,7 @@ REGISTRY.update({
     # ── Hits taken ──
     "Helm of Radiance": Passive(SIMULATED, "physical hit taken: +7 physical protection for 6s (4 stacks)",
                                 on_hit_taken=_helm_radiance_taken, prot_bonus=_helm_radiance_prot),
-    "Contagion": Passive(SIMULATED, "hits taken stack; an attack spends them for 1% of our max health each, magical",
+    "Contagion": Passive(SIMULATED, "hits taken stack (max 8); an attack spends them for 0.7% of our max health each, magical",
                          ("\"Max Health\" with no owner reads as ours, as Kinetic Cuirass's does",
                           "the hard-CC trigger is not in the comparison; the attack trigger is",
                           "the enemy's lifesteal clause reads the target's healing, in whole 100s"),

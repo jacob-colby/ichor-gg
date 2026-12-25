@@ -6,15 +6,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
-  - Golden Blade
   - Lernaean Bow
   - Tyrfing
   - Dominance
+  - Bloodforge
   - Riptalon
   - Demon Blade
   flex_slots:
+  - Bloodforge
   - Dominance
-  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -31,12 +31,6 @@ builds:
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.56
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
     Lernaean Bow:
       total: 0.56
       efficiency: 0.48
@@ -50,14 +44,20 @@ builds:
       pick: 0.0
       fit: 0.75
     Dominance:
-      total: 0.56
+      total: 0.55
       efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.64
+    Bloodforge:
+      total: 0.56
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
     Riptalon:
-      total: 0.59
-      efficiency: 0.37
+      total: 0.58
+      efficiency: 0.34
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -92,7 +92,7 @@ builds:
   - The Reaper
   - Heartseeker
   flex_slots:
-  - Toxic Blade
+  - Heartseeker
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -115,16 +115,16 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.56
+      fit: 0.55
     Jotunn's Revenge:
       total: 0.55
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.44
     Transcendence:
-      total: 0.37
-      efficiency: 0.5
+      total: 0.36
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.24
@@ -136,13 +136,13 @@ builds:
       fit: 0.49
     The Reaper:
       total: 0.58
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.6
     Heartseeker:
-      total: 0.5
-      efficiency: 0.45
+      total: 0.49
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -184,19 +184,19 @@ builds:
       fit: 0.6
     Rage:
       total: 0.53
-      efficiency: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.57
     Tyrfing:
-      total: 0.63
+      total: 0.62
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.71
     Riptalon:
-      total: 0.57
-      efficiency: 0.37
+      total: 0.56
+      efficiency: 0.34
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.88
     Deathbringer:
-      total: 0.49
-      efficiency: 0.41
+      total: 0.51
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.53
-      efficiency: 0.52
+      total: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.48
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.55
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -327,20 +327,20 @@ builds:
       pick: 0.0
       fit: 0.59
     Riptalon:
-      total: 0.71
-      efficiency: 0.45
+      total: 0.7
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.97
     Silverbranch Bow:
-      total: 0.56
+      total: 0.57
       efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.63
     Heartseeker:
-      total: 0.56
-      efficiency: 0.45
+      total: 0.55
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -356,7 +356,7 @@ builds:
   - Riptalon
   - Demon Blade
   flex_slots:
-  - Qin's Blade
+  - Golden Blade
   - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -376,31 +376,31 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.55
-      efficiency: 0.46
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.65
     Toxic Blade:
-      total: 0.54
-      efficiency: 0.35
+      total: 0.53
+      efficiency: 0.36
       win: 0.5
       pick: 0.0
-      fit: 0.72
+      fit: 0.71
     Tyrfing:
-      total: 0.65
+      total: 0.64
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.75
     Qin's Blade:
       total: 0.55
-      efficiency: 0.4
+      efficiency: 0.42
       win: 0.5
       pick: 0.0
       fit: 0.69
     Riptalon:
-      total: 0.6
-      efficiency: 0.37
+      total: 0.59
+      efficiency: 0.34
       win: 0.5
       pick: 0.0
       fit: 0.84
@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: cooldown
   slot_order:
-  - Lernaean Bow
   - Chandra's Grace
   - Jotunn's Revenge
   - Tyrfing
   - Hydra's Lament
+  - Qin's Blade
   - Demon Blade
   flex_slots:
   - Demon Blade
-  - Lernaean Bow
+  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Talisman of Purification — CC-immunity / cleanse
@@ -440,20 +440,14 @@ builds:
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    Lernaean Bow:
-      total: 0.44
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.4
     Chandra's Grace:
-      total: 0.51
+      total: 0.5
       efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.57
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.52
       efficiency: 0.62
       win: 0.5
       pick: 0.0
@@ -466,10 +460,16 @@ builds:
       fit: 0.47
     Hydra's Lament:
       total: 0.53
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
+    Qin's Blade:
+      total: 0.45
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.0
+      fit: 0.48
     Demon Blade:
       total: 0.45
       efficiency: 0.39
@@ -481,15 +481,15 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Golden Blade
   - Lernaean Bow
   - Tyrfing
   - Dominance
+  - Bloodforge
   - Riptalon
   - Demon Blade
   flex_slots:
+  - Bloodforge
   - Dominance
-  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -506,12 +506,6 @@ builds:
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.56
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
     Lernaean Bow:
       total: 0.56
       efficiency: 0.48
@@ -525,14 +519,20 @@ builds:
       pick: 0.0
       fit: 0.75
     Dominance:
-      total: 0.56
+      total: 0.55
       efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.64
+    Bloodforge:
+      total: 0.56
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
     Riptalon:
-      total: 0.59
-      efficiency: 0.37
+      total: 0.58
+      efficiency: 0.34
       win: 0.5
       pick: 0.0
       fit: 0.82

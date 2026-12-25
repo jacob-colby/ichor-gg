@@ -6,15 +6,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
+  - Toxic Blade
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
   - Runeforged Hammer
-  - Heartseeker
   - Amanita Charm
   flex_slots:
   - Runeforged Hammer
-  - Heartseeker
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -26,14 +26,20 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
+    Toxic Blade:
+      total: 0.53
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.66
     Jotunn's Revenge:
-      total: 0.56
-      efficiency: 0.65
+      total: 0.57
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -44,23 +50,17 @@ builds:
       pick: 0.0
       fit: 0.51
     Shield Splitter:
-      total: 0.57
+      total: 0.56
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Runeforged Hammer:
       total: 0.55
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.54
-    Heartseeker:
-      total: 0.55
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.64
     Amanita Charm:
       total: 0.69
       efficiency: 0.69
@@ -112,7 +112,7 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.57
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -124,19 +124,19 @@ builds:
       fit: 0.33
     Transcendence:
       total: 0.38
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.26
     Hydra's Lament:
-      total: 0.51
-      efficiency: 0.55
+      total: 0.5
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.46
     Heartseeker:
-      total: 0.52
-      efficiency: 0.45
+      total: 0.51
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -178,12 +178,12 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -195,14 +195,14 @@ builds:
       pick: 0.0
       fit: 0.52
     Runeforged Hammer:
-      total: 0.54
-      efficiency: 0.57
+      total: 0.53
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.51
     The Reaper:
-      total: 0.67
-      efficiency: 0.56
+      total: 0.66
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -244,37 +244,37 @@ builds:
   slot_scores:
     Avenging Blade:
       total: 0.61
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.74
     Toxic Blade:
       total: 0.59
-      efficiency: 0.39
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
-      fit: 0.79
+      fit: 0.78
     Jotunn's Revenge:
       total: 0.62
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.59
     The Reaper:
       total: 0.73
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.9
     The Crusher:
-      total: 0.58
-      efficiency: 0.5
+      total: 0.57
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.66
     Heartseeker:
-      total: 0.61
-      efficiency: 0.45
+      total: 0.59
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.76
@@ -309,8 +309,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
-      efficiency: 0.52
+      total: 0.56
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -321,7 +321,7 @@ builds:
       pick: 0.0
       fit: 0.85
     Berserker's Shield:
-      total: 0.57
+      total: 0.58
       efficiency: 0.72
       win: 0.5
       pick: 0.0
@@ -333,8 +333,8 @@ builds:
       pick: 0.0
       fit: 0.6
     Riptalon:
-      total: 0.64
-      efficiency: 0.45
+      total: 0.63
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -356,8 +356,8 @@ builds:
   - Hydra's Lament
   - Freya's Tears
   flex_slots:
-  - Hydra's Lament
   - Gladiator's Shield
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -375,32 +375,32 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.55
-      efficiency: 0.7
+      total: 0.54
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.4
     Jotunn's Revenge:
       total: 0.6
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.54
     Shield of the Phoenix:
-      total: 0.67
+      total: 0.68
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.77
     Gladiator's Shield:
       total: 0.53
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.62
     Hydra's Lament:
       total: 0.53
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
+  - Toxic Blade
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
   - Runeforged Hammer
-  - Heartseeker
   - Amanita Charm
   flex_slots:
   - Runeforged Hammer
-  - Heartseeker
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -435,14 +435,20 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Contagion — anti-heal
+    swap_item: Contagion
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
+    Toxic Blade:
+      total: 0.53
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.66
     Jotunn's Revenge:
-      total: 0.56
-      efficiency: 0.65
+      total: 0.57
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -453,23 +459,17 @@ builds:
       pick: 0.0
       fit: 0.51
     Shield Splitter:
-      total: 0.57
+      total: 0.56
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Runeforged Hammer:
       total: 0.55
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.54
-    Heartseeker:
-      total: 0.55
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.64
     Amanita Charm:
       total: 0.69
       efficiency: 0.69

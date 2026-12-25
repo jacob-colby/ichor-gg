@@ -8,7 +8,7 @@ refused passive is an explicit zero rather than a gap.
 """
 import pytest
 
-from smite import efficiency, recommend
+from smite import efficiency, passive_sim as ps, recommend
 
 
 @pytest.fixture(autouse=True)
@@ -141,7 +141,11 @@ def test_supersede_set_only_names_items_that_are_both(by_name):
     for name in efficiency.PASSIVE_SIM_SUPERSEDES:
         assert name in by_name, f"{name} is not an item any more"
         row = values.get(name)
-        assert row is not None and row["status"] in ("simulated", "partial"), \
+        # "no-context" (2026-12-25, Sun Beam Bow): the simulator still values
+        # it, but no shipped build holds it, so the re-measure had nothing to
+        # run. Under PASSIVE_SIM_DUAL "flag" its grant stands either way.
+        assert row is not None and (row["status"] in ("simulated", "partial") or (
+            row["status"] == "no-context" and ps.lookup(by_name[name]).status in ("simulated", "partial"))), \
             f"{name} is in the supersede set but passive_sim does not value it"
 
 

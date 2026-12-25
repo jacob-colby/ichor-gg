@@ -32,7 +32,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.68
+      total: 0.67
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -44,14 +44,14 @@ builds:
       pick: 0.0
       fit: 0.57
     Draconic Scale:
-      total: 0.59
-      efficiency: 0.54
+      total: 0.58
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.64
     Shifter's Shield:
       total: 0.57
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -117,20 +117,20 @@ builds:
       pick: 0.0
       fit: 0.73
     Shield of the Phoenix:
-      total: 0.71
+      total: 0.72
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.85
     Draconic Scale:
       total: 0.58
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.63
     Shifter's Shield:
-      total: 0.56
-      efficiency: 0.5
+      total: 0.57
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -189,7 +189,7 @@ builds:
       pick: 0.0
       fit: 0.71
     Kinetic Cuirass:
-      total: 0.58
+      total: 0.57
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -208,7 +208,7 @@ builds:
       fit: 0.71
     Soul Gem:
       total: 0.74
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.9
@@ -243,13 +243,13 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Brawler’s Beat Stick:
-      total: 0.48
-      efficiency: 0.46
+      total: 0.47
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.5
+      fit: 0.49
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -261,8 +261,8 @@ builds:
       pick: 0.0
       fit: 0.25
     Nimble Ring:
-      total: 0.44
-      efficiency: 0.57
+      total: 0.45
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.31
@@ -315,13 +315,13 @@ builds:
       pick: 0.0
       fit: 0.55
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.7
+      total: 0.57
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -334,7 +334,7 @@ builds:
       fit: 0.82
     Gladiator's Shield:
       total: 0.55
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -379,7 +379,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.66
+      fit: 0.65
     Berserker's Shield:
       total: 0.53
       efficiency: 0.72
@@ -387,8 +387,8 @@ builds:
       pick: 0.0
       fit: 0.33
     Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
+      total: 0.54
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -445,7 +445,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.6
+      fit: 0.59
     Berserker's Shield:
       total: 0.5
       efficiency: 0.72
@@ -454,12 +454,12 @@ builds:
       fit: 0.28
     Jotunn's Revenge:
       total: 0.51
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.36
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.43
     Soul Gem:
-      total: 0.69
-      efficiency: 0.58
+      total: 0.7
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.81
@@ -507,7 +507,7 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.68
+      total: 0.67
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -519,14 +519,14 @@ builds:
       pick: 0.0
       fit: 0.57
     Draconic Scale:
-      total: 0.59
-      efficiency: 0.54
+      total: 0.58
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.64
     Shifter's Shield:
       total: 0.57
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.64

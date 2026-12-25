@@ -6,15 +6,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
-  - Stygian Anchor
   - Kinetic Cuirass
   - Freya's Tears
   - Draconic Scale
+  - Shifter's Shield
   - Amanita Charm
   - Erosion
   flex_slots:
   - Draconic Scale
-  - Stygian Anchor
+  - Shifter's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -26,17 +26,11 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
   rationale: Top weighted-score core (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Stygian Anchor:
-      total: 0.53
-      efficiency: 0.44
-      win: 0.5
-      pick: 0.0
-      fit: 0.63
     Kinetic Cuirass:
       total: 0.64
       efficiency: 0.61
@@ -51,7 +45,13 @@ builds:
       fit: 0.51
     Draconic Scale:
       total: 0.55
-      efficiency: 0.54
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
+    Shifter's Shield:
+      total: 0.54
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -130,12 +130,12 @@ builds:
       fit: 0.45
     Draconic Scale:
       total: 0.54
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.55
     Amanita Charm:
-      total: 0.78
+      total: 0.79
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -158,7 +158,7 @@ builds:
   - Void Stone
   - Soul Gem
   flex_slots:
-  - Void Shield
+  - Screeching Gargoyle
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -189,7 +189,7 @@ builds:
       pick: 0.0
       fit: 0.7
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.7
     Soul Gem:
-      total: 0.73
-      efficiency: 0.58
+      total: 0.74
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.89
@@ -244,25 +244,25 @@ builds:
   slot_scores:
     Brawler’s Beat Stick:
       total: 0.47
-      efficiency: 0.46
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.49
+      fit: 0.48
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.46
     Bracer of The Abyss:
-      total: 0.38
+      total: 0.39
       efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.24
     Nimble Ring:
       total: 0.44
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.31
@@ -315,8 +315,8 @@ builds:
       pick: 0.0
       fit: 0.51
     Genji's Guard:
-      total: 0.56
-      efficiency: 0.7
+      total: 0.55
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -328,7 +328,7 @@ builds:
       fit: 0.49
     Gladiator's Shield:
       total: 0.53
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -339,8 +339,8 @@ builds:
       pick: 0.0
       fit: 0.55
     Soul Gem:
-      total: 0.71
-      efficiency: 0.58
+      total: 0.72
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.84
@@ -379,7 +379,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.63
+      fit: 0.62
     Berserker's Shield:
       total: 0.53
       efficiency: 0.72
@@ -387,13 +387,13 @@ builds:
       pick: 0.0
       fit: 0.33
     Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
+      total: 0.54
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.41
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -441,7 +441,7 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
+      total: 0.52
       efficiency: 0.46
       win: 0.5
       pick: 0.0
@@ -453,13 +453,13 @@ builds:
       pick: 0.0
       fit: 0.3
     Jotunn's Revenge:
-      total: 0.5
-      efficiency: 0.65
+      total: 0.51
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.35
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -472,7 +472,7 @@ builds:
       fit: 0.41
     Soul Gem:
       total: 0.69
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -481,15 +481,15 @@ builds:
 - source: suggested
   archetype: model
   slot_order:
-  - Stygian Anchor
   - Kinetic Cuirass
   - Freya's Tears
   - Draconic Scale
+  - Shifter's Shield
   - Amanita Charm
   - Erosion
   flex_slots:
   - Draconic Scale
-  - Stygian Anchor
+  - Shifter's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -501,17 +501,11 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
   rationale: The model's own answer — no meta signal (efficiency + fit). Joust — math
     + mode profile (no meta win/pick data).
   slot_scores:
-    Stygian Anchor:
-      total: 0.53
-      efficiency: 0.44
-      win: 0.5
-      pick: 0.0
-      fit: 0.63
     Kinetic Cuirass:
       total: 0.64
       efficiency: 0.61
@@ -526,7 +520,13 @@ builds:
       fit: 0.51
     Draconic Scale:
       total: 0.55
-      efficiency: 0.54
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
+    Shifter's Shield:
+      total: 0.54
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.57

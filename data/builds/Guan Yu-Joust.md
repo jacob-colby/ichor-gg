@@ -36,7 +36,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.6
+      fit: 0.59
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
@@ -44,7 +44,7 @@ builds:
       pick: 0.0
       fit: 0.39
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -62,7 +62,7 @@ builds:
       pick: 0.0
       fit: 0.45
     Amanita Charm:
-      total: 0.71
+      total: 0.72
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -115,15 +115,15 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.64
+      fit: 0.63
     Berserker's Shield:
-      total: 0.56
+      total: 0.57
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.41
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -153,20 +153,20 @@ builds:
   slot_order:
   - Screeching Gargoyle
   - Stone of Binding
-  - Avenging Blade
   - Toxic Blade
   - Jotunn's Revenge
+  - Void Stone
   - Amanita Charm
   flex_slots:
-  - Avenging Blade
   - Stone of Binding
+  - Void Stone
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Void Stone — magical protection
-    swap_item: Void Stone
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -188,24 +188,24 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.64
-    Avenging Blade:
-      total: 0.57
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
     Toxic Blade:
       total: 0.6
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.75
+      fit: 0.74
     Jotunn's Revenge:
-      total: 0.58
-      efficiency: 0.65
+      total: 0.59
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.51
+    Void Stone:
+      total: 0.57
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.66
     Amanita Charm:
       total: 0.66
       efficiency: 0.69
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.54
-      efficiency: 0.52
+      total: 0.53
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -253,7 +253,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.71
+      fit: 0.7
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -261,14 +261,14 @@ builds:
       pick: 0.0
       fit: 0.43
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Riptalon:
-      total: 0.57
-      efficiency: 0.45
+      total: 0.56
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -309,14 +309,14 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.56
-      efficiency: 0.7
+      total: 0.55
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.41
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
@@ -334,7 +334,7 @@ builds:
       fit: 0.77
     Gladiator's Shield:
       total: 0.53
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -379,7 +379,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.6
+      fit: 0.59
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
@@ -387,7 +387,7 @@ builds:
       pick: 0.0
       fit: 0.39
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -405,7 +405,7 @@ builds:
       pick: 0.0
       fit: 0.45
     Amanita Charm:
-      total: 0.71
+      total: 0.72
       efficiency: 0.69
       win: 0.5
       pick: 0.0

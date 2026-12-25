@@ -32,8 +32,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
-      efficiency: 0.52
+      total: 0.56
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -44,7 +44,7 @@ builds:
       pick: 0.0
       fit: 0.39
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -111,19 +111,19 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.59
-      efficiency: 0.52
+      total: 0.58
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.65
     Berserker's Shield:
-      total: 0.56
+      total: 0.57
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.41
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -141,7 +141,7 @@ builds:
       pick: 0.0
       fit: 0.75
     Amanita Charm:
-      total: 0.72
+      total: 0.73
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -190,24 +190,24 @@ builds:
       fit: 0.64
     Avenging Blade:
       total: 0.57
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.65
     Toxic Blade:
-      total: 0.59
+      total: 0.6
       efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.73
     Jotunn's Revenge:
-      total: 0.58
-      efficiency: 0.65
+      total: 0.59
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.51
     Amanita Charm:
-      total: 0.64
+      total: 0.65
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -243,13 +243,13 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.59
-      efficiency: 0.52
+      total: 0.58
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.66
     Toxic Blade:
-      total: 0.57
+      total: 0.58
       efficiency: 0.46
       win: 0.5
       pick: 0.0
@@ -267,7 +267,7 @@ builds:
       pick: 0.0
       fit: 0.58
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -309,14 +309,14 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.56
-      efficiency: 0.7
+      total: 0.55
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.41
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
@@ -334,7 +334,7 @@ builds:
       fit: 0.77
     Gladiator's Shield:
       total: 0.53
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -375,8 +375,8 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
-      efficiency: 0.52
+      total: 0.56
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -387,7 +387,7 @@ builds:
       pick: 0.0
       fit: 0.39
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0

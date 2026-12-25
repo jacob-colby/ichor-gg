@@ -86,24 +86,24 @@ builds:
   archetype: bruiser
   slot_order:
   - Kinetic Cuirass
-  - Shield of the Phoenix
   - Gladiator's Shield
   - Freya's Tears
-  - Hussar's Wings
   - Amanita Charm
+  - Erosion
+  - Soul Gem
   flex_slots:
-  - Freya's Tears
   - Gladiator's Shield
+  - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Glorious Pridwen — physical protection
-    swap_item: Glorious Pridwen
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
@@ -116,15 +116,9 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.65
-    Shield of the Phoenix:
-      total: 0.71
-      efficiency: 0.58
-      win: 0.5
-      pick: 0.0
-      fit: 0.84
     Gladiator's Shield:
       total: 0.54
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -134,15 +128,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.5
-    Hussar's Wings:
-      total: 0.58
-      efficiency: 0.4
-      win: 0.5
-      pick: 0.0
-      fit: 0.75
     Amanita Charm:
       total: 0.77
       efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.85
+    Erosion:
+      total: 0.54
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
+    Soul Gem:
+      total: 0.72
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -158,8 +158,8 @@ builds:
   - Void Stone
   - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
   - Void Shield
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -189,7 +189,7 @@ builds:
       pick: 0.0
       fit: 0.7
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.67
     Soul Gem:
-      total: 0.75
-      efficiency: 0.58
+      total: 0.76
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.93
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -256,7 +256,7 @@ builds:
       fit: 0.44
     Nimble Ring:
       total: 0.45
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.32
@@ -315,20 +315,20 @@ builds:
       pick: 0.0
       fit: 0.55
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.7
+      total: 0.57
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Gladiator's Shield:
-      total: 0.55
-      efficiency: 0.43
+      total: 0.56
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -339,8 +339,8 @@ builds:
       pick: 0.0
       fit: 0.6
     Soul Gem:
-      total: 0.71
-      efficiency: 0.58
+      total: 0.72
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.84
@@ -356,8 +356,8 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
   - Jotunn's Revenge
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -375,8 +375,8 @@ builds:
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
-      efficiency: 0.52
+      total: 0.55
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -388,12 +388,12 @@ builds:
       fit: 0.64
     Jotunn's Revenge:
       total: 0.54
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -442,18 +442,18 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.48
     Magi's Cloak:
-      total: 0.5
+      total: 0.49
       efficiency: 0.52
       win: 0.5
       pick: 0.0
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.47
     Soul Gem:
-      total: 0.69
-      efficiency: 0.58
+      total: 0.7
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.81

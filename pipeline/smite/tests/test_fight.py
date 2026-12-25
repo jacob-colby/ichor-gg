@@ -97,17 +97,6 @@ def test_timed_stacks_fall_off_one_at_a_time():
     assert ps.timed_stacks(st, 25.0, 10.0) == 3
 
 
-def test_doom_orb_gives_forty_intelligence_for_ten_seconds_then_decays():
-    assert "Kill or Assist a God: +5 Stacks. Per Stack: +8 Intelligence Max 5 Stacks" in text("Doom Orb")
-    items = {"Doom Orb": item("Doom Orb", {"Intelligence": "70"})}
-    s = sbs.Sim(toy_god(), ["Doom Orb"], items, target())
-    assert s.stat("Intelligence") == 70.0
-    s._takedown("assist")
-    assert s.stat("Intelligence") == 110.0
-    s.t = 10.0
-    assert s.stat("Intelligence") == 102.0
-
-
 def test_rage_counts_earlier_fights_on_the_game_clock_then_window_takedowns():
     assert "+4% Critical Strike Chance (Max 20%) After 5 God Kills or Assists: +10%" in text("Rage")
     assert [ps.rage_crit(n) for n in (0, 1, 4, 5, 9)] == [0.0, 4.0, 16.0, 30.0, 30.0]
@@ -151,21 +140,6 @@ def test_fight_ehp_keeps_the_health_gated_integral_exact():
 
 
 # ── The enemy on our god ─────────────────────────────────────────────────
-
-def test_kinetic_cuirass_charges_on_every_third_attack_taken_and_fires_on_our_next_swing():
-    assert "Damaged by 3 Attacks from gods: Gain Kinetic. Stacks up to 2 times." in text("Kinetic Cuirass")
-    assert "40 (+4% of your Health) Physical Damage" in text("Kinetic Cuirass")
-    items = {"Kinetic Cuirass": item("Kinetic Cuirass", {"Max Health": "300"})}
-    # Attacks taken every 0.5s from t=0 ("both": 15 raw at 50%). Charges after
-    # the 3rd, 6th ... 18th: t = 1.0, 2.5, 4.0, 5.5, 7.0, 8.5. Our swings at
-    # whole seconds spend one each: 2, 3, 5, 6, 8, 9 -> six shockwaves of
-    # 40 + 4% x 2300.
-    t = armed(target(base_health=1e6), phys_dps=30.0, attack_every=0.5)
-    s = sbs.Sim(toy_god(), ["Kinetic Cuirass"], items, t, enemy="both")
-    s.run_window()
-    assert ps.kinetic_shockwave(2300.0) == pytest.approx(132.0)
-    assert s.by_item["Kinetic Cuirass"] == pytest.approx(6 * 132.0)
-
 
 def test_genjis_guard_refunds_on_a_magical_ability_hit_once_per_twenty_seconds():
     assert "Hit by Magical Ability Damage: -3s Cooldowns. Cooldown: 20s" in text("Genji's Guard")

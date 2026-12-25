@@ -97,8 +97,8 @@
       "Soul Gem"
      ],
      "core @ Aspect of Combustion": [
-      "Book of Thoth",
       "Spear of Desolation",
+      "Doom Orb",
       "Obsidian Shard",
       "Rod of Tahuti",
       "Dreamer's Idol",
@@ -107,7 +107,7 @@
      "mana-stack": [
       "Bancroft's Talon",
       "Book of Thoth",
-      "Death Metal",
+      "Bragi's Harp",
       "Spear of Desolation",
       "Rod of Tahuti",
       "Dreamer's Idol"
@@ -115,10 +115,10 @@
      "mana-stack @ Aspect of Combustion": [
       "Bancroft's Talon",
       "Book of Thoth",
-      "Death Metal",
       "Bragi's Harp",
       "Spear of Desolation",
-      "Rod of Tahuti"
+      "Rod of Tahuti",
+      "Dreamer's Idol"
      ],
      "model": [
       "Spear of Desolation",
@@ -129,8 +129,8 @@
       "Soul Gem"
      ],
      "model @ Aspect of Combustion": [
-      "Book of Thoth",
       "Spear of Desolation",
+      "Doom Orb",
       "Obsidian Shard",
       "Rod of Tahuti",
       "Dreamer's Idol",
@@ -138,10 +138,10 @@
      ],
      "str-int": [
       "Jotunn's Revenge",
-      "Death Metal",
       "Spear of Desolation",
       "Rod of Tahuti",
       "Dreamer's Idol",
+      "Avatar's Parashu",
       "Soul Gem"
      ],
      "str-int @ Aspect of Combustion": [
@@ -231,8 +231,8 @@
       "Soul Gem"
      ],
      "burst @ Aspect of Combustion": [
+      "Book of Thoth",
       "Spear of Desolation",
-      "Spear of the Magus",
       "The World Stone",
       "Rod of Tahuti",
       "Obsidian Shard",
@@ -335,8 +335,8 @@
       "Obsidian Shard"
      ]
     },
-    "verdict": "level",
-    "verdict_unwithheld": "level"
+    "verdict": "community better",
+    "verdict_unwithheld": "community better"
    },
    "Joust": {
     "builds": {
@@ -439,17 +439,17 @@
      "mana-stack": [
       "Bancroft's Talon",
       "Book of Thoth",
-      "Death Metal",
       "Bragi's Harp",
       "Spear of Desolation",
+      "Obsidian Shard",
       "Rod of Tahuti"
      ],
      "mana-stack @ Aspect of Combustion": [
       "Bancroft's Talon",
       "Book of Thoth",
-      "Death Metal",
       "Bragi's Harp",
       "Spear of Desolation",
+      "Obsidian Shard",
       "Rod of Tahuti"
      ],
      "model": [
@@ -488,7 +488,7 @@
       "Jotunn's Revenge",
       "Tyrfing",
       "Bragi's Harp",
-      "Heartseeker",
+      "Spear of Desolation",
       "Rod of Tahuti",
       "Soul Gem"
      ],
@@ -496,7 +496,7 @@
       "Jotunn's Revenge",
       "Tyrfing",
       "Bragi's Harp",
-      "Heartseeker",
+      "Spear of Desolation",
       "Rod of Tahuti",
       "Soul Gem"
      ]
@@ -513,7 +513,7 @@
       "Toxic Blade",
       "Jotunn's Revenge",
       "Tyrfing",
-      "Riptalon",
+      "The Reaper",
       "Silverbranch Bow",
       "Heartseeker"
      ],
@@ -596,7 +596,7 @@
       "The Crusher"
      ],
      "attack-speed": [
-      "Golden Blade",
+      "Lernaean Bow",
       "Jotunn's Revenge",
       "Tyrfing",
       "Dominance",
@@ -624,7 +624,7 @@
       "Jotunn's Revenge",
       "Tyrfing",
       "Dominance",
-      "Riptalon",
+      "Tekko-Kagi",
       "Silverbranch Bow"
      ],
      "crit": [
@@ -636,10 +636,10 @@
       "Deathbringer"
      ],
      "hybrid": [
-      "Golden Blade",
       "Lernaean Bow",
       "Tyrfing",
       "Dominance",
+      "Tekko-Kagi",
       "Silverbranch Bow",
       "Demon Blade"
      ],
@@ -668,9 +668,9 @@
      "anti-tank": [
       "Toxic Blade",
       "Jotunn's Revenge",
-      "Riptalon",
+      "The Reaper",
+      "Tekko-Kagi",
       "Silverbranch Bow",
-      "The Crusher",
       "Heartseeker"
      ],
      "attack-speed": [
@@ -690,12 +690,12 @@
       "Amanita Charm"
      ],
      "cooldown": [
-      "Lernaean Bow",
       "Toxic Blade",
       "Chandra's Grace",
       "Jotunn's Revenge",
       "Tyrfing",
-      "Hydra's Lament"
+      "Hydra's Lament",
+      "Qin's Blade"
      ],
      "core": [
       "Lernaean Bow",
@@ -817,12 +817,12 @@
    "Conquest": {
     "builds": {
      "anti-tank": [
-      "Screeching Gargoyle",
+      "Stone of Binding",
       "Kinetic Cuirass",
       "Freya's Tears",
+      "Gluttonous Grimoire",
       "Spear of Desolation",
-      "Rod of Tahuti",
-      "Amanita Charm"
+      "Rod of Tahuti"
      ],
      "attack-speed": [
       "Kinetic Cuirass",
@@ -976,8 +976,8 @@
       "Amanita Charm"
      ],
      "bruiser": [
-      "Golden Blade",
       "Kinetic Cuirass",
+      "Magi's Cloak",
       "Shield Splitter",
       "Shield of the Phoenix",
       "Runeforged Hammer",
@@ -985,7 +985,7 @@
      ],
      "cooldown": [
       "Genji's Guard",
-      "Breastplate of Valor",
+      "Jotunn's Revenge",
       "Kinetic Cuirass",
       "Shield of the Phoenix",
       "Gladiator's Shield",
@@ -1054,8 +1054,8 @@
       "Amanita Charm"
      ],
      "core": [
-      "Genji's Guard",
       "Berserker's Shield",
+      "Shield Splitter",
       "Kinetic Cuirass",
       "Freya's Tears",
       "Hussar's Wings",
@@ -1109,7 +1109,7 @@
      ],
      "cooldown": [
       "Genji's Guard",
-      "Breastplate of Valor",
+      "Jotunn's Revenge",
       "Kinetic Cuirass",
       "Shield of the Phoenix",
       "Gladiator's Shield",
@@ -1185,7 +1185,7 @@
       "Toxic Blade",
       "Berserker's Shield",
       "Kinetic Cuirass",
-      "The Reaper",
+      "Shield of the Phoenix",
       "Amanita Charm"
      ],
      "bruiser @ Aspect of Strife": [
@@ -1248,7 +1248,7 @@
       "Toxic Blade",
       "Rage",
       "Jotunn's Revenge",
-      "Riptalon",
+      "The Reaper",
       "Demon Blade",
       "Deathbringer"
      ],
@@ -1300,27 +1300,27 @@
     "builds": {
      "anti-tank": [
       "Jotunn's Revenge",
-      "Transcendence",
       "The Reaper",
       "Tekko-Kagi",
+      "Silverbranch Bow",
       "The Crusher",
-      "Heartseeker"
+      "Deathbringer"
      ],
      "anti-tank @ Aspect of Strife": [
       "Avenging Blade",
       "Berserker's Shield",
       "Jotunn's Revenge",
-      "Transcendence",
       "The Reaper",
+      "Tekko-Kagi",
       "The Crusher"
      ],
      "attack-speed": [
-      "Berserker's Shield",
       "Jotunn's Revenge",
       "The Reaper",
       "Tekko-Kagi",
       "Riptalon",
-      "Silverbranch Bow"
+      "Silverbranch Bow",
+      "Deathbringer"
      ],
      "attack-speed @ Aspect of Strife": [
       "Golden Blade",
@@ -1335,7 +1335,7 @@
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
-      "The Reaper",
+      "Shield of the Phoenix",
       "Amanita Charm"
      ],
      "bruiser @ Aspect of Strife": [
@@ -1352,7 +1352,7 @@
       "Hydra's Lament",
       "The Reaper",
       "Tekko-Kagi",
-      "The Crusher"
+      "Deathbringer"
      ],
      "burst @ Aspect of Strife": [
       "Berserker's Shield",
@@ -1360,7 +1360,7 @@
       "Transcendence",
       "Hydra's Lament",
       "The Reaper",
-      "The Crusher"
+      "Deathbringer"
      ],
      "cooldown": [
       "Berserker's Shield",
@@ -1368,7 +1368,7 @@
       "Hydra's Lament",
       "Arondight",
       "The Reaper",
-      "Tekko-Kagi"
+      "Deathbringer"
      ],
      "cooldown @ Aspect of Strife": [
       "Chandra's Grace",
@@ -1376,7 +1376,7 @@
       "Jotunn's Revenge",
       "Transcendence",
       "Hydra's Lament",
-      "Arondight"
+      "Deathbringer"
      ],
      "core": [
       "Jotunn's Revenge",
@@ -1387,12 +1387,12 @@
       "Deathbringer"
      ],
      "core @ Aspect of Strife": [
-      "Golden Blade",
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Runeforged Hammer",
+      "The Reaper",
       "Riptalon",
-      "The Reaper"
+      "Deathbringer"
      ],
      "crit": [
       "Rage",
@@ -1416,22 +1416,22 @@
       "Hydra's Lament",
       "Dominance",
       "The Reaper",
-      "Heartseeker"
+      "Deathbringer"
      ],
      "mana-stack @ Aspect of Strife": [
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Transcendence",
       "Hydra's Lament",
-      "Runeforged Hammer",
-      "The Reaper"
+      "The Reaper",
+      "Deathbringer"
      ],
      "model": [
+      "Lernaean Bow",
       "Jotunn's Revenge",
       "Tyrfing",
       "The Reaper",
       "Tekko-Kagi",
-      "Riptalon",
       "Demon Blade"
      ],
      "model @ Aspect of Strife": [
@@ -1451,8 +1451,8 @@
      "anti-tank": [
       "Toxic Blade",
       "Jotunn's Revenge",
-      "Tyrfing",
       "The Reaper",
+      "Silverbranch Bow",
       "The Crusher",
       "Heartseeker"
      ],
@@ -1483,9 +1483,9 @@
      "bruiser": [
       "Toxic Blade",
       "Berserker's Shield",
+      "Jotunn's Revenge",
       "Kinetic Cuirass",
-      "Tyrfing",
-      "The Reaper",
+      "Shield of the Phoenix",
       "Amanita Charm"
      ],
      "bruiser @ Aspect of Strife": [
@@ -1545,10 +1545,10 @@
       "Riptalon"
      ],
      "crit": [
+      "Toxic Blade",
       "Rage",
       "Jotunn's Revenge",
-      "Tyrfing",
-      "Riptalon",
+      "The Reaper",
       "Demon Blade",
       "Deathbringer"
      ],
@@ -1626,19 +1626,19 @@
       "Amanita Charm"
      ],
      "burst": [
-      "Genji's Guard",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
       "Magi's Cloak",
       "Freya's Tears",
+      "Mantle Of Discord",
       "Amanita Charm"
      ],
      "cooldown": [
       "Genji's Guard",
-      "Breastplate of Valor",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
       "Shield of the Phoenix",
+      "Gladiator's Shield",
       "Freya's Tears"
      ],
      "core": [
@@ -1650,12 +1650,12 @@
       "Amanita Charm"
      ],
      "mana-stack": [
+      "Chandra's Grace",
+      "Genji's Guard",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
       "Shield Splitter",
-      "Transcendence",
-      "Heartseeker",
-      "Amanita Charm"
+      "Transcendence"
      ],
      "model": [
       "Jotunn's Revenge",
@@ -1736,8 +1736,8 @@
       "Amanita Charm"
      ]
     },
-    "verdict": "early-game build",
-    "verdict_unwithheld": "early-game build"
+    "verdict": "trade-off",
+    "verdict_unwithheld": "trade-off"
    },
    "Joust": {
     "builds": {
@@ -1790,12 +1790,12 @@
       "Erosion"
      ],
      "mana-stack": [
+      "Chandra's Grace",
+      "Genji's Guard",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
       "Shield Splitter",
-      "Transcendence",
-      "Heartseeker",
-      "Amanita Charm"
+      "Transcendence"
      ],
      "model": [
       "Jotunn's Revenge",
@@ -1856,8 +1856,8 @@
      ],
      "core": [
       "Jotunn's Revenge",
-      "Transcendence",
       "The Reaper",
+      "Pendulum Blade",
       "The Crusher",
       "Titan's Bane",
       "Heartseeker"
@@ -1872,8 +1872,8 @@
      ],
      "model": [
       "Jotunn's Revenge",
-      "Transcendence",
       "The Reaper",
+      "Pendulum Blade",
       "The Crusher",
       "Titan's Bane",
       "Heartseeker"
@@ -1917,8 +1917,8 @@
       "Heartseeker"
      ],
      "cooldown": [
-      "Genji's Guard",
       "Jotunn's Revenge",
+      "Hydra's Lament",
       "Damaru",
       "Arondight",
       "Freya's Tears",
@@ -1926,11 +1926,11 @@
      ],
      "core": [
       "Jotunn's Revenge",
-      "Transcendence",
       "The Reaper",
       "The Crusher",
       "Titan's Bane",
-      "Heartseeker"
+      "Heartseeker",
+      "Avatar's Parashu"
      ],
      "mana-stack": [
       "Jotunn's Revenge",
@@ -1963,9 +1963,9 @@
       "Heartseeker"
      ],
      "attack-speed": [
-      "Golden Blade",
       "Toxic Blade",
       "Tyrfing",
+      "Qin's Blade",
       "The Reaper",
       "Riptalon",
       "Silverbranch Bow"
@@ -2069,8 +2069,8 @@
      ],
      "core": [
       "Jotunn's Revenge",
-      "Transcendence",
       "The Reaper",
+      "Pendulum Blade",
       "The Crusher",
       "Titan's Bane",
       "Heartseeker"
@@ -2085,15 +2085,15 @@
      ],
      "model": [
       "Jotunn's Revenge",
-      "Transcendence",
       "The Reaper",
+      "Pendulum Blade",
       "The Crusher",
       "Titan's Bane",
       "Heartseeker"
      ]
     },
-    "verdict": "level",
-    "verdict_unwithheld": "level"
+    "verdict": "Ichor better",
+    "verdict_unwithheld": "Ichor better"
    },
    "Conquest": {
     "builds": {
@@ -2109,7 +2109,7 @@
       "Jotunn's Revenge",
       "Tyrfing",
       "The Reaper",
-      "Riptalon",
+      "Tekko-Kagi",
       "Silverbranch Bow",
       "Titan's Bane"
      ],
@@ -2117,7 +2117,7 @@
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
-      "The Reaper",
+      "Shield of the Phoenix",
       "Titan's Bane",
       "Amanita Charm"
      ],
@@ -2139,8 +2139,8 @@
      ],
      "core": [
       "Jotunn's Revenge",
+      "Transcendence",
       "The Reaper",
-      "The Crusher",
       "Titan's Bane",
       "Heartseeker",
       "Avatar's Parashu"
@@ -2176,9 +2176,9 @@
       "Heartseeker"
      ],
      "attack-speed": [
-      "Golden Blade",
       "Toxic Blade",
       "Tyrfing",
+      "Qin's Blade",
       "The Reaper",
       "Riptalon",
       "Silverbranch Bow"
@@ -2297,8 +2297,8 @@
       "Erosion"
      ],
      "str-int": [
-      "Golden Blade",
       "Toxic Blade",
+      "Berserker's Shield",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
       "Shield Splitter",
@@ -2314,7 +2314,7 @@
      ]
     },
     "verdict": "not enough simulated",
-    "verdict_unwithheld": "level"
+    "verdict_unwithheld": "community better"
    },
    "Conquest": {
     "builds": {
@@ -2387,7 +2387,7 @@
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
-      "Shield Splitter",
+      "Freya's Tears",
       "Amanita Charm"
      ]
     },
@@ -2424,9 +2424,9 @@
       "Genji's Guard",
       "Breastplate of Valor",
       "Kinetic Cuirass",
-      "Shield of the Phoenix",
       "Gladiator's Shield",
-      "Freya's Tears"
+      "Freya's Tears",
+      "Soul Gem"
      ],
      "core": [
       "Kinetic Cuirass",
@@ -2580,10 +2580,10 @@
       "Soul Gem"
      ],
      "cooldown": [
+      "Book of Thoth",
       "Chronos' Pendant",
-      "Gem of Focus",
       "Spear of Desolation",
-      "Heartwood Charm",
+      "Gem of Focus",
       "Rod of Tahuti",
       "Soul Gem"
      ],
@@ -2652,8 +2652,8 @@
      "cooldown": [
       "Chronos' Pendant",
       "Bragi's Harp",
-      "Heartwood Charm",
       "Spear of Desolation",
+      "Totem of Death",
       "Rod of Tahuti",
       "Soul Gem"
      ],
@@ -2668,9 +2668,9 @@
      "mana-stack": [
       "Bancroft's Talon",
       "Book of Thoth",
-      "Death Metal",
       "Bragi's Harp",
       "Spear of Desolation",
+      "Obsidian Shard",
       "Rod of Tahuti"
      ],
      "model": [

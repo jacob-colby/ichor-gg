@@ -208,16 +208,16 @@ builds:
     swap_item: Stygian Anchor
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Draconic Scale, Rod of Tahuti, Amanita Charm, Gluttonous Grimoire, Soul
-    Gem, Kinetic Cuirass, Genji''s Guard, Chronos'' Pendant, Shield of the Phoenix,
-    Lotus Sickle, Blood-Bound Book, Obsidian Shard, Helm of Radiance, The Cosmic Horror,
-    Helm of Darkness, Heartwood Charm, Erosion, Oni Hunter''s Garb, Spear of the Magus,
-    Shifter''s Shield, Screeching Gargoyle, Dreamer''s Idol, Ethereal Staff, Stone
-    of Binding, Ragnarok''s Wake, Spear of Desolation, Gladiator''s Shield, Prophetic
-    Cloak, Breastplate of Valor.'
+    Gem, Kinetic Cuirass, Genji''s Guard, Shield of the Phoenix, Chronos'' Pendant,
+    Lotus Sickle, Obsidian Shard, The Cosmic Horror, Helm of Radiance, Helm of Darkness,
+    Oni Hunter''s Garb, Erosion, Heartwood Charm, Spear of the Magus, Shifter''s Shield,
+    Screeching Gargoyle, Xibalban Effigy, Dreamer''s Idol, Gladiator''s Shield, Ethereal
+    Staff, Stone of Binding, Ragnarok''s Wake, Spear of Desolation, Prophetic Cloak,
+    Breastplate of Valor.'
   slot_scores:
     Genji's Guard:
       total: 0.53
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.53
       pick: 0.14
       fit: 0.28
@@ -235,7 +235,7 @@ builds:
       fit: 0.44
     Draconic Scale:
       total: 0.65
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.88
       pick: 0.06
       fit: 0.45
@@ -295,12 +295,12 @@ builds:
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Draconic
-    Scale, Rod of Tahuti, Genji''s Guard, Amanita Charm, Gluttonous Grimoire, Soul
-    Gem, Kinetic Cuirass, Death Metal, Lotus Sickle, Heartwood Charm, Blood-Bound
-    Book, Ancient Signet, Shield of the Phoenix, Obsidian Shard, Oni Hunter''s Garb,
-    Helm of Radiance, Polynomicon, Spear of the Magus, The Cosmic Horror, Helm of
-    Darkness, Doom Orb, Triton''s Conch, Erosion, Ethereal Staff, Bragi''s Harp, Soul
-    Reaver, Spear of Desolation, Breastplate of Valor, Gladiator''s Shield.'
+    Scale, Rod of Tahuti, Amanita Charm, Gluttonous Grimoire, Genji''s Guard, Soul
+    Gem, Kinetic Cuirass, Lotus Sickle, Death Metal, Heartwood Charm, Shield of the
+    Phoenix, Ancient Signet, Oni Hunter''s Garb, Obsidian Shard, Helm of Radiance,
+    Polynomicon, The Cosmic Horror, Spear of the Magus, Helm of Darkness, Doom Orb,
+    Erosion, Triton''s Conch, Soul Reaver, Ethereal Staff, Shifter''s Shield, Bragi''s
+    Harp, Spear of Desolation, Gladiator''s Shield, Breastplate of Valor.'
   slot_scores:
     Book of Thoth:
       total: 0.45
@@ -310,7 +310,7 @@ builds:
       fit: 0.24
     Genji's Guard:
       total: 0.53
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.53
       pick: 0.14
       fit: 0.26
@@ -321,8 +321,8 @@ builds:
       pick: 0.0
       fit: 0.43
     Draconic Scale:
-      total: 0.64
-      efficiency: 0.54
+      total: 0.63
+      efficiency: 0.53
       win: 0.88
       pick: 0.06
       fit: 0.33
@@ -349,13 +349,13 @@ builds:
   slot_order:
   - Genji's Guard
   - Kinetic Cuirass
-  - Death Metal
+  - Freya's Tears
   - Draconic Scale
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
   - Kinetic Cuirass
-  - Death Metal
+  - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -364,23 +364,23 @@ builds:
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Draconic Scale, Rod of Tahuti, Soul Gem, Gluttonous Grimoire, Amanita Charm,
-    Genji''s Guard, Kinetic Cuirass, Death Metal, Chronos'' Pendant, Shield of the
-    Phoenix, Lotus Sickle, Obsidian Shard, The Cosmic Horror, Spear of the Magus,
-    Heartwood Charm, Helm of Radiance, Screeching Gargoyle, Dreamer''s Idol, Erosion,
-    Helm of Darkness, Spear of Desolation, Doom Orb, Shifter''s Shield, Stone of Binding,
-    Ethereal Staff, Gladiator''s Shield, Triton''s Conch, Prophetic Cloak, Breastplate
+    Genji''s Guard, Kinetic Cuirass, Chronos'' Pendant, Shield of the Phoenix, The
+    Cosmic Horror, Obsidian Shard, Lotus Sickle, Spear of the Magus, Death Metal,
+    Heartwood Charm, Helm of Radiance, Dreamer''s Idol, Screeching Gargoyle, Erosion,
+    Helm of Darkness, Doom Orb, Spear of Desolation, Shifter''s Shield, Gladiator''s
+    Shield, Stone of Binding, Ragnarok''s Wake, Ethereal Staff, Triton''s Conch, Breastplate
     of Valor.'
   slot_scores:
     Genji's Guard:
       total: 0.53
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.53
       pick: 0.14
       fit: 0.25
@@ -390,15 +390,15 @@ builds:
       win: 0.54
       pick: 0.0
       fit: 0.44
-    Death Metal:
+    Freya's Tears:
       total: 0.5
-      efficiency: 0.64
-      win: 0.54
-      pick: 0.0
-      fit: 0.26
+      efficiency: 0.61
+      win: 0.49
+      pick: 0.2
+      fit: 0.37
     Draconic Scale:
-      total: 0.64
-      efficiency: 0.54
+      total: 0.63
+      efficiency: 0.53
       win: 0.88
       pick: 0.06
       fit: 0.34
@@ -410,12 +410,13 @@ builds:
       fit: 0.33
     Soul Gem:
       total: 0.54
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.54
       pick: 0.0
       fit: 0.62
   community_ordered:
   - Genji's Guard
+  - Freya's Tears
   - Draconic Scale
   - Rod of Tahuti
   starter: *id001
@@ -447,15 +448,15 @@ builds:
     swap_item: Stygian Anchor
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Draconic Scale, Rod of Tahuti, Amanita Charm, Soul Gem, Shield of the
-    Phoenix, Gluttonous Grimoire, Blood-Bound Book, Kinetic Cuirass, Genji''s Guard,
-    Phoenix Feather, Ethereal Staff, Yogi''s Necklace, Bancroft''s Talon, Soul Locket,
+    Phoenix, Gluttonous Grimoire, Kinetic Cuirass, Blood-Bound Book, Genji''s Guard,
+    Phoenix Feather, Ethereal Staff, Bancroft''s Talon, Yogi''s Necklace, Soul Locket,
     Chandra''s Grace, Rod of Asclepius, Lotus Sickle, Obsidian Shard, The Cosmic Horror,
-    Sphere of Negation, Erosion, Regrowth Striders, Helm of Darkness, Shifter''s Shield,
+    Sphere of Negation, Erosion, Shifter''s Shield, Helm of Darkness, Regrowth Striders,
     Glorious Pridwen, Gladiator''s Shield, Spear of Desolation, Umbral Link.'
   slot_scores:
     Genji's Guard:
       total: 0.53
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.53
       pick: 0.14
       fit: 0.27
@@ -467,7 +468,7 @@ builds:
       fit: 0.55
     Draconic Scale:
       total: 0.65
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.88
       pick: 0.06
       fit: 0.45
@@ -478,14 +479,14 @@ builds:
       pick: 0.13
       fit: 0.34
     Amanita Charm:
-      total: 0.59
+      total: 0.6
       efficiency: 0.69
       win: 0.54
       pick: 0.0
       fit: 0.75
     Soul Gem:
       total: 0.59
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.54
       pick: 0.0
       fit: 0.95
@@ -505,7 +506,7 @@ builds:
   - Draconic Scale
   - Rod of Tahuti
   flex_slots:
-  - Kinetic Cuirass
+  - Genji's Guard
   - Screeching Gargoyle
   situational_swaps:
   - vs_tag: heavy_cc
@@ -522,8 +523,8 @@ builds:
     swap_item: Stygian Anchor
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Draconic Scale, Rod of Tahuti, Gluttonous Grimoire, Soul Gem, Amanita
-    Charm, Genji''s Guard, Kinetic Cuirass, Screeching Gargoyle, Stone of Binding,
-    Obsidian Shard, The Cosmic Horror, Void Stone, Spear of the Magus, Void Shield,
+    Charm, Kinetic Cuirass, Genji''s Guard, Screeching Gargoyle, Stone of Binding,
+    Obsidian Shard, The Cosmic Horror, Spear of the Magus, Void Stone, Void Shield,
     Shield of the Phoenix, Dreamer''s Idol, Lotus Sickle, Doom Orb, Helm of Radiance,
     Spear of Desolation, Heartwood Charm, Helm of Darkness, Erosion, Shifter''s Shield,
     The World Stone, Ethereal Staff, Ragnarok''s Wake, Gladiator''s Shield, Breastplate
@@ -536,26 +537,26 @@ builds:
       pick: 0.0
       fit: 0.64
     Genji's Guard:
-      total: 0.53
-      efficiency: 0.7
+      total: 0.52
+      efficiency: 0.69
       win: 0.53
       pick: 0.14
       fit: 0.24
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
       win: 0.54
       pick: 0.0
       fit: 0.48
     Gluttonous Grimoire:
-      total: 0.55
-      efficiency: 0.58
+      total: 0.56
+      efficiency: 0.59
       win: 0.54
       pick: 0.0
       fit: 0.73
     Draconic Scale:
       total: 0.64
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.88
       pick: 0.06
       fit: 0.38
@@ -597,17 +598,17 @@ builds:
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Draconic Scale, Rod of Tahuti, Amanita Charm, Genji''s Guard, Gluttonous
-    Grimoire, Kinetic Cuirass, Soul Gem, Death Metal, Nimble Ring, Lotus Sickle, Shield
-    of the Phoenix, Blood-Bound Book, Bragi''s Harp, Obsidian Shard, Helm of Radiance,
-    Eros'' Bow, Ancient Signet, Screeching Gargoyle, Bracer of The Abyss, The Cosmic
-    Horror, Erosion, Helm of Darkness, Shifter''s Shield, Stone of Binding, Ethereal
-    Staff, Ragnarok''s Wake, Gladiator''s Shield, Spear of Desolation, Breastplate
+    this god: Draconic Scale, Rod of Tahuti, Amanita Charm, Gluttonous Grimoire, Soul
+    Gem, Genji''s Guard, Kinetic Cuirass, Nimble Ring, Shield of the Phoenix, Lotus
+    Sickle, Bragi''s Harp, Obsidian Shard, Helm of Radiance, Death Metal, Eros'' Bow,
+    The Cosmic Horror, Spear of the Magus, Bracer of The Abyss, Screeching Gargoyle,
+    Erosion, Helm of Darkness, Shifter''s Shield, Ethereal Staff, Ragnarok''s Wake,
+    Stone of Binding, Gladiator''s Shield, Soul Reaver, Spear of Desolation, Breastplate
     of Valor.'
   slot_scores:
     Nimble Ring:
       total: 0.49
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.54
       pick: 0.0
       fit: 0.33
@@ -619,7 +620,7 @@ builds:
       fit: 0.47
     Draconic Scale:
       total: 0.63
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.88
       pick: 0.06
       fit: 0.28
@@ -636,7 +637,7 @@ builds:
       pick: 0.0
       fit: 0.37
     Amanita Charm:
-      total: 0.52
+      total: 0.53
       efficiency: 0.69
       win: 0.54
       pick: 0.0
@@ -656,12 +657,12 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
   - Freya's Tears
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -673,16 +674,16 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Draconic Scale, Rod of Tahuti, Genji''s
-    Guard, Soul Gem, Amanita Charm, Kinetic Cuirass, Shield of the Phoenix, Gluttonous
-    Grimoire, Chronos'' Pendant, Lotus Sickle, Screeching Gargoyle, Heartwood Charm,
-    The Cosmic Horror, Gladiator''s Shield, Oni Hunter''s Garb, Prophetic Cloak, Erosion,
-    Obsidian Shard, Chandra''s Grace, Spear of Desolation, Breastplate of Valor, Xibalban
-    Effigy, Gem of Focus, Shifter''s Shield, Helm of Darkness, Stone of Binding, Ragnarok''s
-    Wake, Regrowth Striders, Glorious Pridwen.'
+    Guard, Soul Gem, Amanita Charm, Kinetic Cuirass, Gluttonous Grimoire, Shield of
+    the Phoenix, Chronos'' Pendant, Lotus Sickle, Screeching Gargoyle, The Cosmic
+    Horror, Heartwood Charm, Gladiator''s Shield, Oni Hunter''s Garb, Obsidian Shard,
+    Prophetic Cloak, Erosion, Spear of Desolation, Breastplate of Valor, Gem of Focus,
+    Chandra''s Grace, Shifter''s Shield, Helm of Darkness, Stone of Binding, Ragnarok''s
+    Wake, Regrowth Striders, Void Stone, Glorious Pridwen.'
   slot_scores:
     Genji's Guard:
       total: 0.55
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.53
       pick: 0.14
       fit: 0.4
@@ -700,7 +701,7 @@ builds:
       fit: 0.53
     Draconic Scale:
       total: 0.64
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.88
       pick: 0.06
       fit: 0.36
@@ -711,8 +712,8 @@ builds:
       pick: 0.13
       fit: 0.21
     Soul Gem:
-      total: 0.54
-      efficiency: 0.58
+      total: 0.55
+      efficiency: 0.59
       win: 0.54
       pick: 0.0
       fit: 0.66
@@ -730,11 +731,11 @@ builds:
   - Freya's Tears
   - Gluttonous Grimoire
   - Spear of Desolation
-  - Helm of Darkness
+  - The Cosmic Horror
   - Rod of Tahuti
   flex_slots:
   - Freya's Tears
-  - Helm of Darkness
+  - The Cosmic Horror
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -749,13 +750,13 @@ builds:
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Gluttonous Grimoire, Soul Gem, Kinetic Cuirass, Rod of
-    Tahuti, Amanita Charm, Spear of Desolation, Shield of the Phoenix, Helm of Darkness,
-    The Cosmic Horror, Genji''s Guard, Draconic Scale, Obsidian Shard, Lotus Sickle,
-    Erosion, Gladiator''s Shield, Shifter''s Shield, Screeching Gargoyle, Helm of
-    Radiance, Breastplate of Valor, Ethereal Staff, Spear of the Magus, Stone of Binding,
-    Heartwood Charm, Ragnarok''s Wake, Prophetic Cloak, Dreamer''s Idol, Chronos''
-    Pendant, Blood-Bound Book, Oni Hunter''s Garb.'
+    Underrated for this god: Gluttonous Grimoire, Soul Gem, Rod of Tahuti, Kinetic
+    Cuirass, Amanita Charm, Spear of Desolation, Shield of the Phoenix, The Cosmic
+    Horror, Helm of Darkness, Obsidian Shard, Genji''s Guard, Draconic Scale, Lotus
+    Sickle, Gladiator''s Shield, Erosion, Shifter''s Shield, Helm of Radiance, Screeching
+    Gargoyle, Breastplate of Valor, Ethereal Staff, Spear of the Magus, Stone of Binding,
+    Ragnarok''s Wake, Heartwood Charm, Dreamer''s Idol, Prophetic Cloak, Oni Hunter''s
+    Garb, Chronos'' Pendant, Xibalban Effigy.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.54
@@ -770,8 +771,8 @@ builds:
       pick: 0.2
       fit: 0.44
     Gluttonous Grimoire:
-      total: 0.54
-      efficiency: 0.58
+      total: 0.55
+      efficiency: 0.59
       win: 0.54
       pick: 0.0
       fit: 0.66
@@ -781,12 +782,12 @@ builds:
       win: 0.42
       pick: 0.12
       fit: 0.47
-    Helm of Darkness:
-      total: 0.49
-      efficiency: 0.5
+    The Cosmic Horror:
+      total: 0.5
+      efficiency: 0.52
       win: 0.54
       pick: 0.0
-      fit: 0.49
+      fit: 0.47
     Rod of Tahuti:
       total: 0.6
       efficiency: 0.81

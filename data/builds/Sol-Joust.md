@@ -50,8 +50,8 @@ builds:
       pick: 0.0
       fit: 0.58
     Obsidian Shard:
-      total: 0.54
-      efficiency: 0.53
+      total: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -63,7 +63,7 @@ builds:
       fit: 0.46
     Soul Gem:
       total: 0.79
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -92,7 +92,7 @@ builds:
   - Spear of Desolation
   - Rod of Tahuti
   flex_slots:
-  - Spear of Desolation
+  - Death Metal
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -111,8 +111,8 @@ builds:
     data).
   slot_scores:
     Bancroft's Talon:
-      total: 0.56
-      efficiency: 0.52
+      total: 0.57
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -123,8 +123,8 @@ builds:
       pick: 0.0
       fit: 0.28
     Death Metal:
-      total: 0.53
-      efficiency: 0.64
+      total: 0.5
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -196,7 +196,7 @@ builds:
       fit: 0.56
     Obsidian Shard:
       total: 0.52
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -208,7 +208,7 @@ builds:
       fit: 0.4
     Soul Gem:
       total: 0.79
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -255,7 +255,7 @@ builds:
       pick: 0.0
       fit: 0.36
     Rod of Tahuti:
-      total: 0.54
+      total: 0.55
       efficiency: 0.81
       win: 0.5
       pick: 0.0
@@ -273,8 +273,8 @@ builds:
       pick: 0.0
       fit: 0.41
     Soul Gem:
-      total: 0.72
-      efficiency: 0.58
+      total: 0.73
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.86
@@ -309,7 +309,7 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Spear of Desolation:
-      total: 0.62
+      total: 0.63
       efficiency: 0.59
       win: 0.5
       pick: 0.0
@@ -328,7 +328,7 @@ builds:
       fit: 0.56
     Obsidian Shard:
       total: 0.6
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -340,7 +340,7 @@ builds:
       fit: 0.56
     Soul Gem:
       total: 0.79
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -382,7 +382,7 @@ builds:
       fit: 0.4
     Nimble Ring:
       total: 0.53
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -406,7 +406,7 @@ builds:
       fit: 0.31
     Soul Gem:
       total: 0.72
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -442,13 +442,13 @@ builds:
   slot_scores:
     Chronos' Pendant:
       total: 0.5
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.44
     Heartwood Charm:
       total: 0.51
-      efficiency: 0.58
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -472,7 +472,7 @@ builds:
       fit: 0.26
     Soul Gem:
       total: 0.79
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -485,11 +485,11 @@ builds:
   - Jotunn's Revenge
   - Tyrfing
   - Bragi's Harp
-  - Rod of Tahuti
+  - Heartseeker
   - Soul Gem
   flex_slots:
-  - Bragi's Harp
   - Toxic Blade
+  - Heartseeker
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -511,10 +511,10 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.71
+      fit: 0.7
     Jotunn's Revenge:
-      total: 0.62
-      efficiency: 0.65
+      total: 0.63
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -530,15 +530,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.71
-    Rod of Tahuti:
-      total: 0.6
-      efficiency: 0.81
+    Heartseeker:
+      total: 0.56
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.39
+      fit: 0.69
     Soul Gem:
-      total: 0.77
-      efficiency: 0.58
+      total: 0.78
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.97
@@ -579,13 +579,13 @@ builds:
       pick: 0.0
       fit: 0.78
     Jotunn's Revenge:
-      total: 0.56
-      efficiency: 0.65
+      total: 0.57
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.48
     Tyrfing:
-      total: 0.62
+      total: 0.61
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -603,8 +603,8 @@ builds:
       pick: 0.0
       fit: 0.38
     Soul Gem:
-      total: 0.76
-      efficiency: 0.58
+      total: 0.77
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.94
@@ -657,8 +657,8 @@ builds:
       pick: 0.0
       fit: 0.58
     Obsidian Shard:
-      total: 0.54
-      efficiency: 0.53
+      total: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -670,7 +670,7 @@ builds:
       fit: 0.46
     Soul Gem:
       total: 0.79
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 1.0

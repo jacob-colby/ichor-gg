@@ -36,22 +36,22 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.81
+      fit: 0.8
     Jotunn's Revenge:
       total: 0.59
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.52
     Tyrfing:
-      total: 0.64
+      total: 0.63
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73
     The Reaper:
-      total: 0.62
-      efficiency: 0.51
+      total: 0.61
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -62,7 +62,7 @@ builds:
       pick: 0.0
       fit: 0.64
     Demon Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.39
       win: 0.5
       pick: 0.0
@@ -112,13 +112,13 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.59
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.52
     Transcendence:
       total: 0.39
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.28
@@ -130,19 +130,19 @@ builds:
       fit: 0.52
     Hydra's Lament:
       total: 0.52
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.49
     The Reaper:
-      total: 0.55
-      efficiency: 0.51
+      total: 0.54
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.59
     Heartseeker:
-      total: 0.54
-      efficiency: 0.45
+      total: 0.53
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -155,11 +155,11 @@ builds:
   - Jotunn's Revenge
   - Tyrfing
   - The Reaper
-  - The Crusher
+  - Pendulum Blade
   - Heartseeker
   flex_slots:
   - Tyrfing
-  - The Crusher
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -181,10 +181,10 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.69
+      fit: 0.68
     Jotunn's Revenge:
-      total: 0.6
-      efficiency: 0.65
+      total: 0.61
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -195,20 +195,20 @@ builds:
       pick: 0.0
       fit: 0.48
     The Reaper:
-      total: 0.58
-      efficiency: 0.51
+      total: 0.57
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.65
-    The Crusher:
+    Pendulum Blade:
       total: 0.5
-      efficiency: 0.5
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.5
+      fit: 0.56
     Heartseeker:
-      total: 0.53
-      efficiency: 0.45
+      total: 0.51
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -247,7 +247,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.73
+      fit: 0.72
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -267,13 +267,13 @@ builds:
       pick: 0.0
       fit: 0.41
     Shield of the Phoenix:
-      total: 0.59
+      total: 0.6
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.61
     Amanita Charm:
-      total: 0.71
+      total: 0.72
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -300,8 +300,8 @@ builds:
     swap: Screeching Gargoyle — magical protection
     swap_item: Screeching Gargoyle
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Amanita Charm — physical protection
+    swap_item: Amanita Charm
   - vs_tag: sustain
     swap: Contagion — anti-heal
     swap_item: Contagion
@@ -316,13 +316,13 @@ builds:
       fit: 0.91
     Jotunn's Revenge:
       total: 0.65
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.64
     The Reaper:
-      total: 0.68
-      efficiency: 0.51
+      total: 0.67
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -333,14 +333,14 @@ builds:
       pick: 0.0
       fit: 0.7
     The Crusher:
-      total: 0.6
-      efficiency: 0.5
+      total: 0.59
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.7
     Heartseeker:
-      total: 0.63
-      efficiency: 0.45
+      total: 0.62
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -349,15 +349,15 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Golden Blade
   - Toxic Blade
   - Tyrfing
+  - Qin's Blade
   - The Reaper
   - Riptalon
   - Silverbranch Bow
   flex_slots:
   - Silverbranch Bow
-  - Golden Blade
+  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -374,33 +374,33 @@ builds:
   rationale: Basic-attack DPS skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.53
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.59
     Toxic Blade:
       total: 0.62
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.82
+      fit: 0.81
     Tyrfing:
       total: 0.62
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.69
+    Qin's Blade:
+      total: 0.53
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
     The Reaper:
       total: 0.59
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.63
     Riptalon:
-      total: 0.69
-      efficiency: 0.45
+      total: 0.68
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.93
@@ -422,7 +422,7 @@ builds:
   - Hydra's Lament
   - Pendulum Blade
   flex_slots:
-  - Pendulum Blade
+  - Toxic Blade
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
@@ -454,7 +454,7 @@ builds:
       fit: 0.59
     Jotunn's Revenge:
       total: 0.62
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -466,13 +466,13 @@ builds:
       fit: 0.44
     Hydra's Lament:
       total: 0.55
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Pendulum Blade:
-      total: 0.51
-      efficiency: 0.44
+      total: 0.52
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -508,13 +508,13 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.56
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.46
     Death Metal:
-      total: 0.62
-      efficiency: 0.7
+      total: 0.59
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.41
     Soul Gem:
-      total: 0.72
-      efficiency: 0.52
+      total: 0.73
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.92
@@ -574,7 +574,7 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.55
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -585,8 +585,8 @@ builds:
       pick: 0.0
       fit: 0.58
     Death Metal:
-      total: 0.65
-      efficiency: 0.7
+      total: 0.62
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -603,8 +603,8 @@ builds:
       pick: 0.0
       fit: 0.41
     Soul Gem:
-      total: 0.67
-      efficiency: 0.52
+      total: 0.68
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -643,22 +643,22 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.81
+      fit: 0.8
     Jotunn's Revenge:
       total: 0.59
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.52
     Tyrfing:
-      total: 0.64
+      total: 0.63
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.73
     The Reaper:
-      total: 0.62
-      efficiency: 0.51
+      total: 0.61
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -669,7 +669,7 @@ builds:
       pick: 0.0
       fit: 0.64
     Demon Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.39
       win: 0.5
       pick: 0.0

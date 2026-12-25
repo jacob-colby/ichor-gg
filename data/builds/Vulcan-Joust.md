@@ -51,7 +51,7 @@ builds:
       fit: 0.66
     Obsidian Shard:
       total: 0.65
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.76
@@ -62,8 +62,8 @@ builds:
       pick: 0.0
       fit: 0.66
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -123,8 +123,8 @@ builds:
       pick: 0.0
       fit: 0.35
     Death Metal:
-      total: 0.58
-      efficiency: 0.64
+      total: 0.55
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -196,7 +196,7 @@ builds:
       fit: 0.7
     Obsidian Shard:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.5
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.59
+      total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -273,8 +273,8 @@ builds:
       pick: 0.0
       fit: 0.49
     Soul Gem:
-      total: 0.7
-      efficiency: 0.52
+      total: 0.71
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.88
@@ -328,7 +328,7 @@ builds:
       fit: 0.75
     Obsidian Shard:
       total: 0.69
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -339,8 +339,8 @@ builds:
       pick: 0.0
       fit: 0.75
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -382,7 +382,7 @@ builds:
       fit: 0.4
     Nimble Ring:
       total: 0.53
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -406,7 +406,7 @@ builds:
       fit: 0.32
     Soul Gem:
       total: 0.72
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.86
@@ -442,18 +442,18 @@ builds:
   slot_scores:
     Chronos' Pendant:
       total: 0.56
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.56
     Heartwood Charm:
       total: 0.57
-      efficiency: 0.58
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.56
     Spear of Desolation:
-      total: 0.67
+      total: 0.68
       efficiency: 0.59
       win: 0.5
       pick: 0.0
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.33
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -526,7 +526,7 @@ builds:
       fit: 0.66
     Obsidian Shard:
       total: 0.65
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.76
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.66
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0

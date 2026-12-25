@@ -13,7 +13,7 @@ builds:
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Kinetic Cuirass
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.63
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -44,13 +44,13 @@ builds:
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield Splitter:
-      total: 0.57
+      total: 0.56
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -102,8 +102,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Draconic Scale — physical protection
-    swap_item: Draconic Scale
+    swap: Mantle Of Discord — physical protection
+    swap_item: Mantle Of Discord
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -111,8 +111,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.6
-      efficiency: 0.52
+      total: 0.59
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -151,15 +151,15 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
-  - Golden Blade
   - Avenging Blade
   - Toxic Blade
   - Jotunn's Revenge
+  - Void Stone
   - The Reaper
   - Heartseeker
   flex_slots:
   - Heartseeker
-  - Golden Blade
+  - Void Stone
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -176,15 +176,9 @@ builds:
   rationale: Full-penetration anti-tank skew (efficiency + fit). Arena — math + mode
     profile (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.54
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
     Avenging Blade:
-      total: 0.6
-      efficiency: 0.49
+      total: 0.59
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -195,20 +189,26 @@ builds:
       pick: 0.0
       fit: 0.82
     Jotunn's Revenge:
-      total: 0.59
-      efficiency: 0.65
+      total: 0.6
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.54
+    Void Stone:
+      total: 0.54
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.61
     The Reaper:
       total: 0.7
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.84
     Heartseeker:
-      total: 0.58
-      efficiency: 0.45
+      total: 0.57
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -224,8 +224,8 @@ builds:
   - Riptalon
   - Amanita Charm
   flex_slots:
-  - Tyrfing
   - Berserker's Shield
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.65
-      efficiency: 0.52
+      total: 0.64
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -261,14 +261,14 @@ builds:
       pick: 0.0
       fit: 0.47
     Tyrfing:
-      total: 0.6
+      total: 0.59
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
     Riptalon:
-      total: 0.62
-      efficiency: 0.45
+      total: 0.61
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -290,8 +290,8 @@ builds:
   - Hydra's Lament
   - Freya's Tears
   flex_slots:
-  - Hydra's Lament
   - Gladiator's Shield
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -310,13 +310,13 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.55
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.4
     Jotunn's Revenge:
-      total: 0.55
-      efficiency: 0.65
+      total: 0.56
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -327,14 +327,14 @@ builds:
       pick: 0.0
       fit: 0.78
     Gladiator's Shield:
-      total: 0.53
-      efficiency: 0.43
+      total: 0.54
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.63
     Hydra's Lament:
       total: 0.53
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -356,7 +356,7 @@ builds:
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Kinetic Cuirass
   - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
@@ -376,7 +376,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.63
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -387,13 +387,13 @@ builds:
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield Splitter:
-      total: 0.57
+      total: 0.56
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -422,7 +422,7 @@ builds:
   - Shifter's Shield
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Kinetic Cuirass
   - Shifter's Shield
   situational_swaps:
   - vs_tag: heavy_cc
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.63
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.75
@@ -453,20 +453,20 @@ builds:
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield Splitter:
-      total: 0.57
+      total: 0.56
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Shifter's Shield:
       total: 0.46
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.42
