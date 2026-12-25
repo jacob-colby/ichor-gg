@@ -52,6 +52,9 @@ export interface SideBySideData {
   /** Which kit the comparison is on. Absent in files written before
    *  2026-11-02's aspect matching; read as the base kit. */
   kit?: Kit;
+  /** Which community record the six came from (`side_by_side.noaspect_record`).
+   *  Absent before 2026-12-25: the pooled record. */
+  community_source?: CommunitySource | null;
   /** Share of each build's gold the combat clock models fully, and whether
    *  the verdict cleared the coverage rule. Absent before 2026-11-02's
    *  fairness pass. */
@@ -94,6 +97,10 @@ interface Reference {
   verdict_vs_community: string; verdict_vs_community_unwithheld?: string;
 }
 
+interface CommunitySource { kind: "pooled" | "no aspect"; aspect: string | null;
+  aspect_pick_rate: number | null; window?: string | null; role?: string | null;
+  matches?: number; reason: string | null }
+
 interface Kit { kit: string; aspect: string | null; pick_rate: number | null;
   win_rate: number | null; simulated: boolean }
 
@@ -128,6 +135,19 @@ function KitLine({ kit }: { kit?: Kit }) {
     ? `Base kit${played ? ` — the community plays ${played}` : ""}`
     : `${kit.aspect} — the community plays it in ${Math.round((kit.pick_rate ?? 0) * 100)}% of games`;
   return <p className="mt-1 font-mono text-label text-faint" data-testid="kit">Kit: {text}</p>;
+}
+
+/** Shown only when the community six is rebuilt from no-aspect games: the
+ *  pooled record is the default and needs no line. */
+function SourceLine({ src }: { src?: CommunitySource | null }) {
+  if (!src || src.kind !== "no aspect") return null;
+  return (
+    <p className="mt-1 font-mono text-label text-faint" data-testid="community-source">
+      Community: no-aspect {src.role} players, {String(src.window ?? "").toUpperCase()},{" "}
+      {(src.matches ?? 0).toLocaleString("en-US")} games (the pooled record mixes in{" "}
+      {src.aspect} builds)
+    </p>
+  );
 }
 
 interface Meta { data: string; level: number; window: number; band: number;
@@ -367,6 +387,7 @@ export function SideBySideView({ d, meta, flush = false }: { d: SideBySideData; 
         </p>
       )}
       <KitLine kit={d.kit} />
+      <SourceLine src={d.community_source} />
       <CoverageLine c={d.coverage} />
       {d.verdict === ASPECT_NOT_SIMULATED ? (
         <p className="mt-2 max-w-[70ch] rounded-md border border-dashed border-line-strong bg-bg1 p-3 text-small leading-relaxed text-ink-soft"

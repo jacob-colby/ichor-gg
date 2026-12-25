@@ -2983,6 +2983,26 @@ Item (5) is stated for the 9 on OB50 (`6849ef68`) in
 template, 3; a different damage style, 5; Pendulum Blade in the Jungle six,
 3) and are v2 model fixes by Jacob's rule.
 
+**The base-kit community is the no-aspect players (2026-12-25, main
+`b44a31a2`, OB50).** SmiteBrain's build page pools aspect and no-aspect games,
+so a base-kit god whose aspect is common got a six nobody plays: Nox's pooled
+record mixed her Silent Night Support tank build into her no-aspect Mid mage
+build (a reviewer caught it on the 10-god check). Where the aspect is played
+in at least `NOASPECT_ASPECT_SHARE` (20%) of games and the kit is still base,
+the community six is now rebuilt from the match store's newest window,
+no-aspect games only, in the role those games play most, with at least
+`NOASPECT_MIN_MATCHES` (100) of them; otherwise the pooled record stays
+(`side_by_side.noaspect_record`, module docstring WHICH COMMUNITY). 30 gods
+pass the share gate and 29 clear 100 games (Chaac, 91, stays pooled). 14
+Conquest verdicts move: Ichor better 25 -> 19, community better 10 -> 11
+(Loki), trade-off 19 -> 24, level 25 -> 27, not enough simulated 12 -> 10.
+Nox goes Ichor better -> trade-off (Ichor 27% less damage, 90% more
+survival). Ichor's own build is unchanged: its two-role weight blend (the
+other half of the Nox defect) failed the held-out gate in a scratch run
+(Spearman -0.10) and is v2. The reasons for the two gods outside the nine
+above, Loki (this change) and Thanatos (the 2026-12-24 refresh), are in
+[`audits/2026-12-community-better-reasons-addendum.md`](audits/2026-12-community-better-reasons-addendum.md).
+
 ### Two thirds of the shipped builds rest on nothing measurable
 The builds are no longer *identical* to Conquest's, at least:
 `modes.<mode>.economy` discounts an item by the share of the scoring window it
@@ -4004,8 +4024,8 @@ default-ON one (`price_crit_multipliers`, `price_conversions`,
 **Use `npm run build`, not `tsc --noEmit`** — the latter misses errors that the
 project reference build catches.
 
-Tests: `cd pipeline && python -m pytest smite/tests -q` (1784) ·
-`cd viewer && npm test -- --run` (1142).
+Tests: `cd pipeline && python -m pytest smite/tests -q` (1788) ·
+`cd viewer && npm test -- --run` (1143).
 
 **A new patch's community window lands by itself** (Jacob, 2026-11-08; done
 2026-11-09). No test pins a value the live window moves, daily (2026-11-07) or
@@ -4143,7 +4163,7 @@ signal, and `stats_refresh` logs a `[patch sources]` cross-check against
 | Gods at 0% coverage | **Live in [CURRENT.md](CURRENT.md).** Dated readings, newest first. 3 — Cernunnos, Cupid, Mercury. (2026-11-08, the #124 refresh alone, which touched only `data/` and `viewer/public/`; recorded, not investigated.) Cernunnos is on it for the third reading running, 6 pairs and none matching. Cupid and Mercury are back, at 5 pairs each, after reading 20% on 2026-11-06 — the same two that were on it on 2026-11-03. Ah Puch, Athena, Atlas, Gilgamesh and Mordred now read 60%, 20%, 40%, 33% and 33%. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 6 — Ah Puch, Athena, Atlas, Cernunnos, Gilgamesh, Mordred (2026-11-06, the #117 refresh to the OB47 window alone, which changed no code, weights or tags; recorded, not investigated.) Each of the six has 5 or 6 community pairs and matches none, so one item either way moves a god on or off this row. Cernunnos is the only one carried over: Cupid, Guan Yu and Mercury now read 20%, 60% and 20%, on 5 pairs each. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 4 — Cernunnos, Cupid, Guan Yu, Mercury (2026-11-03, OB47; not investigated in that pass). On the 25 Aug – 7 Sep window it was 1, Mercury: The community window rebuilding (see Community sample) took Khepri off it, to 20% coverage; Mercury is the one god that crossed into it fresh, at 0.0% coverage and 0.0% win-weighted (`n=5` pairs, none matching). That is the third consecutive refresh window in which the single occupant of this row has been a different god — Ares/Yemoja, then Khepri, now Mercury — which is the strongest available sign that this row tracks the DATA and not the model. CHECKED THAT THIS IS REAL: all 90 gods are still in `validate.compute`'s per-god denominator, so nobody left by dropping out of the measure, which is the failure mode this row would otherwise hide |
 | Expert claims | 4 recorded · 3 resolved · 1 open (1 open by decision) |
 | Item effect-tag coverage | 132 of 140 buildable tagged · 8 reviewed, no tag warranted · 0 unreviewed |
-| Tests | 1784 pipeline · 1142 viewer |
+| Tests | 1788 pipeline · 1143 viewer |
 
 A row that opens **Live in [CURRENT.md](CURRENT.md).** is DAILY: its live figure
 is generated into [`docs/CURRENT.md`](CURRENT.md) by `python -m smite.doc_figures

@@ -90,6 +90,29 @@ Gold is not an axis: both are finished builds, and the per-gold reading is
 `build_quality`'s. `verdict_counts` re-runs the rule at 2% and 10% so a reader
 can see how much of the split the band chose.
 
+WHICH COMMUNITY, ON THE BASE KIT (2026-12-25, `noaspect_record`). SmiteBrain's
+build page pools every player of the god: every role, aspect or not. Where the
+kit is the base kit but the aspect is still played in at least
+`NOASPECT_ASPECT_SHARE` of games, that pool is two builds averaged slot by
+slot, and the six it gives is one nobody plays. Nox was the case that showed
+it (a reviewer, 2026-12-24): her Silent Night players are 99% Support and build
+tank, her no-aspect players are 90% Mid and build mage, and the pooled six
+shared 4 of 6 items with the no-aspect top six. So for those gods the
+community side is rebuilt from the per-match store (`aspect_matches`): the
+newest window's no-aspect games in the role those games play most, the most
+bought finished item at each slot, cleaned by the same `community_target` rule.
+Under `NOASPECT_MIN_MATCHES` such games, or with no store passed, the pooled
+record stays and the page says which one it read (`community_source`).
+Measured on main `b44a31a2` (OB50, 2026-12-25): 30 base-kit gods pass the
+share gate and 29 clear 100 games (Chaac, 91 Solo games, stays pooled); 14
+Conquest verdicts move, Ichor better 25 -> 19 and community better 10 -> 11
+(Loki); Nox reads trade-off, 27% less damage for 90% more survival. Two things
+are deliberately NOT changed: the reference TARGETS still wear the pooled
+sixes (they are a role's median armour, not a comparison), and Ichor's own
+build is untouched (the two-role weight blend in `scoring._role_stat_map` is
+the other half of the Nox defect; routing the no-aspect role into it failed
+the held-out gate in a scratch run, Spearman -0.10, so it is v2).
+
 WHAT IS NOT IN IT, and the page prints it: crowd control, peel, mobility,
 health-regen sustain, allies, waves, objectives, and every passive
 `passive_sim` marks `not simulated` — listed per build, per item, with the
@@ -105,8 +128,8 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from smite import (ability_heals, build_quality as bq, combat, community_target, damage_value,
-                   efficiency, item_evidence, passive_sim, recommend, scoring)
+from smite import (ability_heals, aspect_matches, build_quality as bq, combat, community_target,
+                   damage_value, efficiency, item_evidence, passive_sim, recommend, scoring)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 REPORT_PATH = REPO_ROOT / "data" / "Analysis" / "_side_by_side.md"
@@ -126,6 +149,19 @@ ASPECT_MAJORITY = 0.5
 #: carries aspect TEXT, and turning it into arithmetic is per-aspect work.
 SIMULATED_ASPECTS = frozenset()
 ASPECT_NOT_SIMULATED = "aspect not simulated"
+#: A base-kit god whose aspect is still played in at least this share of games
+#: is compared against its no-aspect players (`noaspect_record`). One game in
+#: five: Nox's 46% is the case that showed the pooled six is a blend, and below
+#: a fifth the pool is mostly no-aspect games already.
+NOASPECT_ASPECT_SHARE = 0.20
+#: Fewer no-aspect games in the role than this keeps the pooled record. The
+#: same floor the god page's item evidence counts as a record
+#: (`tierlist.MIN_MATCHES`).
+NOASPECT_MIN_MATCHES = 100
+#: The per-match store `compare` reads the no-aspect six from. None (the
+#: default, and every test and audit) keeps the pooled record everywhere;
+#: `main` sets `aspect_matches.STORE_ROOT`.
+MATCH_STORE = None
 SQUISHY_ROLE, TANK_ROLE = "Mid", "Support"
 
 #: SIMULATION COVERAGE (2026-11-02). A passive the clock cannot run is worth
@@ -1500,6 +1536,63 @@ SURVIVAL_KEYS = ["ehp_physical", "ehp_magical"]
 
 # ── Which builds ──────────────────────────────────────────────────────────
 
+def noaspect_record(god, build_note, items_by_name, root):
+    """`(entry, source)`: a community entry rebuilt from the store's no-aspect
+    games (module docstring, WHICH COMMUNITY), or None, and `source`, which
+    says which record the comparison reads and why, for the page.
+
+    `entry` has the shape of a build note's community entry, so
+    `community_six`, `community_rates` and `item_evidence` read it unchanged:
+    each of six slots is the most bought shop item at that position, with its
+    pick rate (over every game read) and win rate, and the next three as
+    alternates; `god_win_rate` and `god_matches_played` are those games'."""
+    kit = kit_for(build_note)
+    share = kit.get("pick_rate") or 0.0
+    pooled = {"kind": "pooled", "aspect": kit.get("aspect"), "aspect_pick_rate": kit.get("pick_rate")}
+    if kit["kit"] != "base":
+        return None, dict(pooled, reason="the aspect is the kit")
+    if not kit.get("aspect"):
+        return None, dict(pooled, reason="no aspect in the record")
+    if share < NOASPECT_ASPECT_SHARE:
+        return None, dict(pooled, reason=f"aspect under {NOASPECT_ASPECT_SHARE:.0%} of games")
+    if root is None:
+        return None, dict(pooled, reason="no match store read")
+    slug_ = aspect_matches.god_slug(god["name"])
+    windows = aspect_matches.ordered_windows(aspect_matches.load_meta(root))
+    games = aspect_matches.load_god(root, slug_).get(windows[0], []) if windows else []
+    games = [g for g in games if g.get("aspect") is None]
+    roles = {}
+    for g in games:
+        roles[g.get("role")] = roles.get(g.get("role"), 0) + 1
+    role = max(roles, key=lambda r: (roles[r], str(r))) if roles else None
+    games = [g for g in games if g.get("role") == role]
+    where = {"window": windows[0] if windows else None, "role": role, "matches": len(games)}
+    if len(games) < NOASPECT_MIN_MATCHES:
+        return None, dict(pooled, **where, reason=f"{len(games)} no-aspect games, under "
+                          f"{NOASPECT_MIN_MATCHES}")
+    by_slug = {aspect_matches.god_slug(aspect_matches._fold(n)): n for n in items_by_name}
+    n = len(games)
+    slots = []
+    for i in range(6):
+        bought, won = {}, {}
+        for g in games:
+            items = g.get("items") or []
+            name = by_slug.get(items[i]) if i < len(items) and items[i] else None
+            if name:
+                bought[name] = bought.get(name, 0) + 1
+                won[name] = won.get(name, 0) + (g.get("placement") == 1)
+        ranked = sorted(bought, key=lambda k: (-bought[k], k))[:4]
+        if not ranked:
+            continue
+        rate = lambda k: {"name": k, "pick_rate": round(bought[k] / n, 3),
+                          "win_rate": round(won[k] / bought[k], 3)}
+        slots.append(dict(rate(ranked[0]), alternates=[rate(k) for k in ranked[1:]]))
+    wins = sum(g.get("placement") == 1 for g in games)
+    entry = {"source": "community", "slot_order": slots, "god_win_rate": round(wins / n, 3),
+             "god_matches_played": n}
+    return entry, dict(pooled, **where, kind="no aspect", reason=None)
+
+
 def community_six(god, build_note, items_by_name):
     """The community's six, CLEANED by the one rule `community_target` owns:
     its `scored` slots in bought order, then the community's next finished
@@ -1793,7 +1886,9 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
     an item the mode's shop lacks is not a build anyone can play there."""
     shop = ({n: it for n, it in items_by_name.items() if n not in excluded}
             if excluded else items_by_name)
-    community, subs = community_six(god, build_note, shop)
+    rebuilt, source = noaspect_record(god, build_note, shop, MATCH_STORE)
+    record = {"builds": [rebuilt]} if rebuilt else build_note
+    community, subs = community_six(god, record, shop)
     ours = bq.suggested_core(mode_note if mode_note is not None else build_note, ARCHETYPE)
     if len(community) < 6:
         return None, f"community record makes {len(community)} of 6"
@@ -1826,7 +1921,7 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
             pv = passive_sim.lookup(items_by_name[name])
             entry = {"item": name, "side": side,
                      "gold": float(items_by_name[name].get("cost") or 0.0),
-                     "community": community_rates(build_note, name),
+                     "community": community_rates(record, name),
                      "passive": {"status": pv.status, "summary": pv.summary,
                                  "assumptions": list(pv.assumptions)},
                      "model": model_reason(rows, name, ours)}
@@ -1839,7 +1934,7 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
                 # Conquest only: the god page draws the detail in Conquest, and
                 # a borrowed six would need the record labelled as borrowed.
                 entry["evidence"] = item_evidence.label(
-                    entry["community"], item_evidence.community_entry(build_note))
+                    entry["community"], item_evidence.community_entry(record))
             if side == "community" and ours_only:
                 entry["best_swap"] = best_swap(god, ours, name, ours_only, items_by_name, targets,
                                                p_ours)
@@ -1849,6 +1944,7 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
         "god": god["name"], "role": bq.primary_role(god), "damage_type": god.get("damage_type"),
         "melee": is_melee(god), "level": LEVEL, "window": WINDOW,
         "ichor": p_ours, "community": p_theirs, "community_substitutions": subs,
+        "community_source": source,
         "shared": [n for n in ours if n in community],
         "damage_axis": d, "survival_axis": s, "kit": kit,
         "breakpoint_axes": bp, "weighted_axes": weighted_axes(bp),
@@ -2083,6 +2179,17 @@ def readable(rows):
     return [r for r in rows if r["verdict"] not in (ASPECT_NOT_SIMULATED, NOT_ENOUGH_SIMULATED)]
 
 
+def source_line(src):
+    """Which community record the six came from, in words (`noaspect_record`)."""
+    if not src:
+        return "SmiteBrain's pooled build record"
+    if src["kind"] == "no aspect":
+        return (f"no-aspect {src['role']} players in {str(src['window']).upper()}, {src['matches']:,} "
+                f"games (the aspect is played in {src['aspect_pick_rate']:.0%} of games, so the "
+                "pooled record mixes two builds)")
+    return f"SmiteBrain's pooled build record ({src['reason']})"
+
+
 def god_lines(r):
     i, c = r["ichor"], r["community"]
     L = [f"## {r['god']} ({r['role']}, {r['damage_type']}, {'melee' if r['melee'] else 'ranged'})",
@@ -2099,6 +2206,8 @@ def god_lines(r):
          + (" (damage-only verdict)" if r.get("damage_only") else ""),
          "",
          f"Kit: {kit_line(r['kit'])}",
+         "",
+         f"Community record: {source_line(r.get('community_source'))}",
          "",
          f"- Ichor ({i['gold']:.0f}g): {' · '.join(i['items'])}",
          f"- Community ({c['gold']:.0f}g){' — borrowed from Conquest' if r.get('community_borrowed_from') else ''}: "
@@ -2438,6 +2547,7 @@ def viewer_god(r):
     return {"mode": r.get("mode", "Conquest"), "community_borrowed_from": r.get("community_borrowed_from"),
             "reference": r.get("reference"),
             "god": r["god"], "role": r["role"], "melee": r["melee"], "kit": r["kit"],
+            "community_source": r.get("community_source"),
             "damage_axis": r["damage_axis"], "survival_axis": r["survival_axis"],
             "verdict": r["verdict"], "verdict_unwithheld": r["verdict_unwithheld"],
             "verdict_six_only": r["verdict_six_only"], "coverage": r["coverage"],
@@ -2590,8 +2700,13 @@ def main(argv=None):
                 return rc
         return 0
     items, gods, weights, tags_map, builds = load_inputs()
-    with use_mode(args.mode, weights, builds, {it["name"]: it for it in items}, gods):
-        return _main_in_mode(args, items, gods, weights, tags_map, builds)
+    global MATCH_STORE
+    saved, MATCH_STORE = MATCH_STORE, aspect_matches.STORE_ROOT
+    try:
+        with use_mode(args.mode, weights, builds, {it["name"]: it for it in items}, gods):
+            return _main_in_mode(args, items, gods, weights, tags_map, builds)
+    finally:
+        MATCH_STORE = saved
 
 
 def report_path(mode):
