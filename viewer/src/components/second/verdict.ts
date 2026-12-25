@@ -23,6 +23,7 @@
  * Pure: no React, no fetch. Tested in verdict.test.ts.
  */
 import type { SideBySideData } from "../SideBySide";
+import { MEASURED_ARCHETYPE } from "./pageState";
 
 export type Mode = "conquest" | "joust" | "arena";
 
@@ -58,9 +59,14 @@ export interface VerdictInput {
    *  the six BEFORE them, and the sentence must say so. */
   draftSwaps?: number;
   /** Whose six is on screen. On the community's side the sentence is the one
-   *  Ichor's main six reads (the measurement has both sixes in it); only off
+   *  the measured (Experimental) six reads (the measurement has both sixes in it); only off
    *  Conquest does it change, to say whose record the borrowed six is. */
   side?: "ichor" | "community";
+  /** What the sentence calls Ichor's measured six. "Ichor's six" when that
+   *  six is the one on screen or the lead; the Community side passes
+   *  "Ichor's Experimental six" when the lead build is a different one, so
+   *  no reader takes the comparison as being about the lead. */
+  ichorName?: string;
 }
 
 export const MODE_NAME: Record<Mode, string> = { conquest: "Conquest", joust: "Joust", arena: "Arena" };
@@ -80,22 +86,23 @@ export function axisGap(r: number): { who: "ichor" | "community"; pct: number } 
     : { who: "community", pct: Math.round((1 / r - 1) * 100) };
 }
 
-const SIX: Record<"ichor" | "community", string> = { ichor: "Ichor's six", community: "The community's six" };
 const sameSet = (a: string[], b: string[]) =>
   a.length === b.length && a.every((x) => b.includes(x));
 
 export function verdictSentence(input: VerdictInput): Verdict {
   const { d, god, mode, archetype, shownSix, aspectBuild } = input;
   const band = input.band ?? 0.05;
+  const ours = input.ichorName ?? "Ichor's six";
+  const SIX: Record<"ichor" | "community", string> = { ichor: ours, community: "The community's six" };
 
   if (mode !== "conquest") {
     return { kind: "none", parts: [{ text: input.side === "community"
       ? `${MODE_NAME[mode]} has no community record of its own, so this is the six ${god}'s Conquest players buy.`
       : `${MODE_NAME[mode]} has no community build to measure against, so this is the model's six on its own.` }] };
   }
-  if (archetype !== "model") {
+  if (archetype !== MEASURED_ARCHETYPE) {
     return { kind: "none", parts: [{
-      text: "The head-to-head is measured for Ichor's main six, not this one." }] };
+      text: "The head-to-head is measured for the Experimental build, not this one." }] };
   }
   if (!d) {
     return { kind: "none", parts: [{ text: `There's no measured comparison for ${god} yet.` }] };
@@ -132,7 +139,7 @@ export function verdictSentence(input: VerdictInput): Verdict {
   let lead: Verdict["lead"];
   if (dmgEven && survEven) {
     lead = "even";
-    parts = [{ text: "Ichor's six and the community's are " }, { text: "about even", em: true },
+    parts = [{ text: `${ours} and the community's are ` }, { text: "about even", em: true },
       { text: " on damage and on survival." }];
   } else if (survEven) {
     lead = g.who;
@@ -150,9 +157,9 @@ export function verdictSentence(input: VerdictInput): Verdict {
     lead = "split";
     // Ichor's advantage first: Ichor's build is the one on screen.
     parts = g.who === "ichor"
-      ? [{ text: "Ichor's six deals " }, { text: `${g.pct}% more damage`, em: true }, { text: ". " },
+      ? [{ text: `${ours} deals ` }, { text: `${g.pct}% more damage`, em: true }, { text: ". " },
         { text: "The community's six survives " }, { text: `${s.pct}% more`, em: true }, { text: "." }]
-      : [{ text: "Ichor's six survives " }, { text: `${s.pct}% more`, em: true }, { text: ". " },
+      : [{ text: `${ours} survives ` }, { text: `${s.pct}% more`, em: true }, { text: ". " },
         { text: "The community's six deals " }, { text: `${g.pct}% more damage`, em: true }, { text: "." }];
   }
 

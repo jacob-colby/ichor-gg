@@ -5,10 +5,18 @@ import type { Mode } from "./verdict";
 import type { Whose } from "./WhoseSwitch";
 import { decodeMatchFilters, encodeMatchFilters, type MatchFilters } from "../../lib/recentMatches";
 
-/** The god page's build — the one `/side_by_side` measures and the draft
- *  board opens on. Passed explicitly to `useDraftResult` (the lib default is
- *  `core`, and stays that way). */
-export const MAIN_ARCHETYPE = "model";
+/** The god page's lead build, and the one the draft board opens on: `core`,
+ *  the blend of gold value and kit fit with players' win and pick rates.
+ *  Jacob, 2026-12-25: against 240 pro builds (SmiteSource Open, OB48) it
+ *  holds 35% of the pros' finished items where the model's own build holds
+ *  27%, and a random same-role god's build 25%. In Joust and Arena the two
+ *  are the same six (both modes zero `win` and `pick`). */
+export const MAIN_ARCHETYPE = "core";
+
+/** The build `/side_by_side` measures (`side_by_side.ARCHETYPE`): the model's
+ *  own answer, shown below the lead as Experimental. Every verdict speaks for
+ *  this build and no other. */
+export const MEASURED_ARCHETYPE = "model";
 
 export interface PageQuery {
   mode: Mode; aspect: boolean; build: string;

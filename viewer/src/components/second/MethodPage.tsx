@@ -133,9 +133,10 @@ export function MethodPage({ method, goldValues, items, godCount }: {
               <p>
                 <Em>This is the honest tension in the tool.</Em> Half of the blended score is the community&rsquo;s own
                 record, so a blended build cannot claim to know better than the community, and Ichor doesn&rsquo;t. What it
-                claims is the working: the model&rsquo;s half is shown on its own as Ichor&rsquo;s main six, the
-                community&rsquo;s six sits one tap away, and the comparison between them says which is ahead and what it
-                could not measure.
+                claims is the working: the blend leads every god page as Ichor&rsquo;s six, the model&rsquo;s half is
+                shown on its own as the Experimental build, the community&rsquo;s six sits one tap away, and the comparison
+                between the Experimental build and the community&rsquo;s says which is ahead and what it could not
+                measure.
               </p>
             </Section>
           )}
@@ -241,9 +242,10 @@ export function MethodPage({ method, goldValues, items, godCount }: {
             <Section id="builds-h" title="The model, the community, and the measured gap">
               <p>
                 Because the blend is half community, the model&rsquo;s half is also shown on its own. The{" "}
-                <Em>Model</Em> build &mdash; Ichor&rsquo;s main six on every god page &mdash; is the score with the
-                community switched off: efficiency and fit renormalised to weights <N>{qEff.toFixed(2)}</N> and{" "}
-                <N>{qFit.toFixed(2)}</N>. The <Em>Community</Em> build is what people run. The <Em>Hybrid</Em> keeps the
+                <Em>Experimental</Em> build is the score with the community switched off: efficiency and fit renormalised to weights <N>{qEff.toFixed(2)}</N> and{" "}
+                <N>{qFit.toFixed(2)}</N>. It is labelled experimental because it matches fewer of the items pros
+                finish than the blend does, and it is the build the head-to-head measures. The <Em>Community</Em> build
+                is what people run. The <Em>Hybrid</Em> keeps the
                 model&rsquo;s strongest picks and lets real evidence fill the slots where the model has no strong
                 preference, naming the reason for every swap.
               </p>

@@ -128,3 +128,18 @@ describe("hybridEvidence — the pipeline's reason, in words, or nothing", () =>
     expect(hybridEvidence(undefined, "Ares")).toBeNull();
   });
 });
+
+describe("focusOptions — the blend leads (main = core)", () => {
+  it("puts Balanced first as Ichor's six and offers the model as Experimental, first of the answers", () => {
+    const o = focusOptions(RA, "core");
+    expect(o[0]).toMatchObject({ archetype: "core", kind: "main", label: MAIN_LABEL, six: RA_CORE });
+    const answers = o.filter((x) => x.kind === "answer");
+    expect(answers[0]).toMatchObject({ archetype: "model", label: "Experimental", six: RA_MODEL });
+    expect(o.some((x) => x.archetype === "core" && x.kind !== "main")).toBe(false);
+  });
+  it("drops the Experimental chip where the model is the main six", () => {
+    const o = focusOptions(strip([e("core", RA_MODEL), e("model", RA_MODEL)]), "core");
+    expect(o.map((x) => x.archetype)).toEqual(["core"]);
+    expect(o[0].label).toBe(MAIN_LABEL);
+  });
+});
