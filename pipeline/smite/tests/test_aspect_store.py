@@ -49,7 +49,7 @@ def test_tsukuyomi_mangetsu_is_shown_from_the_committed_store():
     """The acceptance case, on the live store. While OB45 is stored it alone
     holds 30, so the walk never needs OB44 and the entry is shown.
 
-    RETENTION (Jacob, issue 180) keeps three windows, so the first run that
+    RETENTION (Jacob, issue 180) kept three windows then, so the first run that
     registers OB49 drops OB44-OB46 — the drop this test used to turn red on,
     on purpose. Measured on a local run of that drop (2026-12-10,
     `aspect_matches`' docstring, RETENTION): he stays shown, on 52 matches

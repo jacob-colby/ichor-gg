@@ -420,6 +420,67 @@ def test_the_frozen_medusa_note_is_on_the_base_kit():
     assert sbs.kit_for(note)["kit"] == "base"
 
 
+# ── Which community: the no-aspect record (noaspect_record) ─────────────
+
+def _store(tmp_path, games, slug="toy"):
+    """A one-window match store holding `games` for the toy god."""
+    (tmp_path / "ob50").mkdir()
+    (tmp_path / "_meta.json").write_text(json.dumps(
+        {"windows": {"ob50": {"start": "2026-12-01T00:00:00Z"}}}), encoding="utf-8")
+    (tmp_path / "ob50" / f"{slug}.jsonl").write_text(
+        "".join(json.dumps(g) + "\n" for g in games), encoding="utf-8")
+    return tmp_path
+
+
+def _game(items, role="Mid", aspect=None, won=True):
+    return {"aspect": aspect, "role": role, "placement": 1 if won else 2, "items": items}
+
+
+TOY_SHOP = {n: item(n) for n in ("Alpha", "Beta", "Gamma", "Delta", "Echo", "Foxtrot", "Golf")}
+MAGE = ["alpha", "beta", "gamma", "delta", "echo", "foxtrot"]
+
+
+def test_the_no_aspect_six_is_read_from_the_main_roles_no_aspect_games(tmp_path):
+    games = ([_game(MAGE) for _ in range(90)] + [_game(MAGE[:5] + ["golf"], won=False)] * 30
+             + [_game(["golf"] * 6, role="Support")] * 40             # the other role
+             + [_game(["golf"] * 6, aspect="aspect-of-x")] * 300)     # the aspect's games
+    entry, src = sbs.noaspect_record({"name": "Toy"}, _note("Aspect of X", 0.46), TOY_SHOP,
+                                     _store(tmp_path, games))
+    assert (src["kind"], src["role"], src["matches"], src["window"]) == ("no aspect", "Mid", 120, "ob50")
+    assert [s["name"] for s in entry["slot_order"]] == ["Alpha", "Beta", "Gamma", "Delta", "Echo", "Foxtrot"]
+    last = entry["slot_order"][5]
+    assert (last["pick_rate"], last["win_rate"]) == (0.75, 1.0)
+    assert last["alternates"] == [{"name": "Golf", "pick_rate": 0.25, "win_rate": 0.0}]
+    assert (entry["god_matches_played"], entry["god_win_rate"]) == (120, 0.75)
+    six, _ = sbs.community_six({"name": "Toy"}, {"builds": [entry]}, TOY_SHOP)
+    assert six == ["Alpha", "Beta", "Gamma", "Delta", "Echo", "Foxtrot"]
+
+
+def test_too_few_no_aspect_games_keep_the_pooled_record(tmp_path):
+    root = _store(tmp_path, [_game(MAGE)] * (sbs.NOASPECT_MIN_MATCHES - 1))
+    entry, src = sbs.noaspect_record({"name": "Toy"}, _note("Aspect of X", 0.46), TOY_SHOP, root)
+    assert entry is None and src["kind"] == "pooled" and src["matches"] == 99
+
+
+def test_the_pooled_record_stays_without_a_store_a_rare_aspect_or_an_aspect_kit(tmp_path):
+    root = _store(tmp_path, [_game(MAGE)] * 500)
+    cases = {"no store": (_note("Aspect of X", 0.46), None),
+             "rare": (_note("Aspect of X", sbs.NOASPECT_ASPECT_SHARE - 0.01), root),
+             "none": (_note(None, None), root),
+             "aspect kit": (_note("Aspect of X", 0.79), root)}
+    for case, (note, store) in cases.items():
+        entry, src = sbs.noaspect_record({"name": "Toy"}, note, TOY_SHOP, store)
+        assert entry is None and src["kind"] == "pooled" and src["reason"], case
+    assert sbs.noaspect_record({"name": "Toy"}, _note("Aspect of X", sbs.NOASPECT_ASPECT_SHARE),
+                               TOY_SHOP, root)[1]["kind"] == "no aspect"
+
+
+def test_only_main_reads_the_store():
+    """Every test, audit and sensitivity run reads the pooled record unless it
+    passes a store: the frozen reference builds never see the match store."""
+    assert sbs.MATCH_STORE is None
+
+
 # ── Fairness: coverage, the 2/4/6 rule, phase labels ─────────────────────
 
 def test_simulated_share_counts_only_fully_simulated_or_passiveless_gold():

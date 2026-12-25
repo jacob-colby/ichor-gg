@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.62
-    win_rate: 0.5258
-    matches: 1042
+    pick_rate: 0.63
+    win_rate: 0.5306
+    matches: 1174
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.5
-    win_rate: 0.53
-    matches: 840
+    win_rate: 0.54
+    matches: 932
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Pendulum Blade
-    reason: Conquest community 56% win over 504 matches (vs 51% on this god), taking
+    reason: Conquest community 56% win over 559 matches (vs 52% on this god), taking
       the model's weakest slot from Pendulum Blade
   borrowed_from: Conquest
   starter: *id001

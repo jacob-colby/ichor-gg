@@ -3,6 +3,7 @@
  *  first of the recent gods (`command/recents.ts`), which the app records. */
 import type { Mode } from "./verdict";
 import type { Whose } from "./WhoseSwitch";
+import { decodeMatchFilters, encodeMatchFilters, type MatchFilters } from "../../lib/recentMatches";
 
 /** The god page's build — the one `/side_by_side` measures and the draft
  *  board opens on. Passed explicitly to `useDraftResult` (the lib default is
@@ -19,6 +20,8 @@ export interface PageQuery {
   /** Enemies named by the link (`vs=Hecate,Ymir`), or null when the link
    *  names none — then the page shows whatever the shared draft holds. */
   vs: string[] | null;
+  /** The recent-matches filters, in the link so a filtered list can be shared. */
+  matches: MatchFilters;
 }
 
 /** `#/god/Ra?mode=joust&aspect=1&build=burst&whose=community&vs=Hecate,Ymir` — defaults leave a clean URL. */
@@ -30,6 +33,7 @@ export const decodePageQuery = (p: URLSearchParams): PageQuery => {
     build: p.get("build") || MAIN_ARCHETYPE,
     whose: p.get("whose") === "community" ? "community" : "ichor",
     vs: p.get("vs") ? p.get("vs")!.split(",").map((s) => s.trim()).filter(Boolean) : null,
+    matches: decodeMatchFilters(p),
   };
 };
 export const encodePageQuery = (q: PageQuery) => ({
@@ -38,6 +42,7 @@ export const encodePageQuery = (q: PageQuery) => ({
   build: q.build === MAIN_ARCHETYPE ? undefined : q.build,
   whose: q.whose === "community" ? "community" : undefined,
   vs: q.vs?.length ? q.vs.join(",") : undefined,
+  ...encodeMatchFilters(q.matches),
 });
 
 /** The one line under the header when the aspect is on. */

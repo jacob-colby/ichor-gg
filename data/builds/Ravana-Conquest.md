@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of the Rakshasa King
   aspect_pick_rate: 0.11
-  aspect_win_rate: 0.44
+  aspect_win_rate: 0.45
   slot_order:
   - name: Devourer's Gauntlet
     pick_rate: 0.46
@@ -17,14 +17,14 @@ builds:
       win_rate: 0.51
     - name: Shifter's Shield
       pick_rate: 0.07
-      win_rate: 0.47
+      win_rate: 0.45
   - name: Shifter's Shield
     pick_rate: 0.25
     win_rate: 0.55
     alternates:
     - name: Brawler’s Beat Stick
       pick_rate: 0.11
-      win_rate: 0.48
+      win_rate: 0.46
     - name: Hydra's Lament
       pick_rate: 0.08
       win_rate: 0.48
@@ -33,7 +33,7 @@ builds:
     win_rate: 0.51
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.13
+      pick_rate: 0.12
       win_rate: 0.51
     - name: Shifter's Shield
       pick_rate: 0.1
@@ -50,17 +50,17 @@ builds:
       win_rate: 0.61
   - name: Sundering Echo
     pick_rate: 0.07
-    win_rate: 0.59
+    win_rate: 0.58
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.1
-      win_rate: 0.58
+      pick_rate: 0.09
+      win_rate: 0.56
     - name: Brawler’s Beat Stick
-      pick_rate: 0.05
-      win_rate: 0.51
+      pick_rate: 0.04
+      win_rate: 0.54
   - name: Hide of the Nemean Lion
     pick_rate: 0.03
-    win_rate: 0.6
+    win_rate: 0.58
     alternates:
     - name: Medal of Defense
       pick_rate: 0.03
@@ -70,8 +70,8 @@ builds:
       win_rate: 0.62
   community_starters:
   - name: Bumba's Hammer
-    pick_rate: 0.38
-    win_rate: 0.58
+    pick_rate: 0.39
+    win_rate: 0.59
   - name: Bumba's Cudgel
     pick_rate: 0.21
     win_rate: 0.39
@@ -81,17 +81,17 @@ builds:
   community_relics:
   - name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Blink Rune
     pick_rate: 0.29
-    win_rate: 0.49
-  - name: Purification Beads
-    pick_rate: 0.16
     win_rate: 0.5
+  - name: Purification Beads
+    pick_rate: 0.15
+    win_rate: 0.49
   starter_sightings:
   - name: Bumba's Hammer
-    pick_rate: 0.38
-    win_rate: 0.58
+    pick_rate: 0.39
+    win_rate: 0.59
   - name: Bumba's Cudgel
     pick_rate: 0.21
     win_rate: 0.39
@@ -100,42 +100,42 @@ builds:
     win_rate: 0.54
   - name: Hunter's Cowl
     pick_rate: 0.08
-    win_rate: 0.61
+    win_rate: 0.59
   - name: Bluestone Pendant
-    pick_rate: 0.07
+    pick_rate: 0.06
     win_rate: 0.34
   - name: Leather Cowl
     pick_rate: 0.06
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Death's Embrace
     pick_rate: 0.02
-    win_rate: 0.58
+    win_rate: 0.56
   - name: Sundering Axe
     pick_rate: 0.02
-    win_rate: 0.26
+    win_rate: 0.25
   - name: Warrior's Axe
     pick_rate: 0.02
-    win_rate: 0.44
+    win_rate: 0.4
   - name: Archmage's Gem
     pick_rate: 0.01
-    win_rate: 0.53
+    win_rate: 0.47
   - name: Death's Toll
     pick_rate: 0.01
-    win_rate: 0.31
+    win_rate: 0.25
   - name: Conduit Gem
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.25
   - name: Pendulum of the Ages
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.38
   - name: Vampiric Shroud
     pick_rate: 0.005
     win_rate: 0.17
   - name: Blood-soaked Shroud
-    pick_rate: 0.003
+    pick_rate: 0.002
     win_rate: 0.67
   - name: Bumba's Golden Dagger
-    pick_rate: 0.003
+    pick_rate: 0.002
     win_rate: 0.33
   - name: Sands Of Time
     pick_rate: 0.002
@@ -152,16 +152,16 @@ builds:
   relic_sightings:
   - name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Blink Rune
     pick_rate: 0.29
-    win_rate: 0.49
-  - name: Purification Beads
-    pick_rate: 0.16
     win_rate: 0.5
+  - name: Purification Beads
+    pick_rate: 0.15
+    win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.14
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Phantom Shell
     pick_rate: 0.09
     win_rate: 0.51
@@ -169,26 +169,26 @@ builds:
     pick_rate: 0.02
     win_rate: 0.42
   source_url: https://smitebrain.com/gods/ravana/
-  last_verified: '2026-12-23'
-  god_win_rate: 0.4955116696588869
-  god_matches_won: 552
-  god_matches_played: 1114
+  last_verified: '2026-12-24'
+  god_win_rate: 0.4939759036144578
+  god_matches_won: 615
+  god_matches_played: 1245
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-23'
-  god_matches_analyzed: 15515
+  god_window_end: '2026-12-24'
+  god_matches_analyzed: 17050
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.59
-    win_rate: 0.5124
-    matches: 657
+    pick_rate: 0.6
+    win_rate: 0.52
+    matches: 747
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.47
-    matches: 345
+    win_rate: 0.46
+    matches: 386
     basis: community
 - source: suggested
   archetype: core
@@ -264,15 +264,15 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.59
-    win_rate: 0.5124
-    matches: 657
+    pick_rate: 0.6
+    win_rate: 0.52
+    matches: 747
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.47
-    matches: 345
+    win_rate: 0.46
+    matches: 386
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -790,6 +790,85 @@ builds:
   - Heartseeker
   starter: *id001
   relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Jotunn's Revenge
+  - Kinetic Cuirass
+  - Shield Splitter
+  - Shifter's Shield
+  - Runeforged Hammer
+  - Amanita Charm
+  flex_slots:
+  - Amanita Charm
+  - Shifter's Shield
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Wyrmskin Hide — magical protection
+    swap_item: Wyrmskin Hide
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: 'The model''s core, corrected where the community is clearly right (efficiency
+    + fit + win/pick). Underrated for this god: Shield Splitter, Kinetic Cuirass,
+    Runeforged Hammer, Amanita Charm, The Crusher, Hydra''s Lament, Avenging Blade,
+    Titan''s Bane, Wyrmskin Hide, Pendulum Blade, Shield of the Phoenix, Eye of the
+    Storm, Berserker''s Shield, Gladiator''s Shield, Golden Blade, The Reaper, Draconic
+    Scale, Genji''s Guard, Erosion, Tyrfing, Arondight, Avatar''s Parashu, Ragnarok''s
+    Wake, Oni Hunter''s Garb, Void Stone, Screeching Gargoyle.'
+  slot_scores:
+    Jotunn's Revenge:
+      total: 0.56
+      efficiency: 0.65
+      win: 0.51
+      pick: 0.22
+      fit: 0.58
+    Kinetic Cuirass:
+      total: 0.53
+      efficiency: 0.61
+      win: 0.52
+      pick: 0.0
+      fit: 0.52
+    Shield Splitter:
+      total: 0.54
+      efficiency: 0.65
+      win: 0.52
+      pick: 0.0
+      fit: 0.5
+    Shifter's Shield:
+      total: 0.5
+      efficiency: 0.5
+      win: 0.55
+      pick: 0.34
+      fit: 0.42
+    Runeforged Hammer:
+      total: 0.51
+      efficiency: 0.57
+      win: 0.52
+      pick: 0.0
+      fit: 0.55
+    Amanita Charm:
+      total: 0.54
+      efficiency: 0.69
+      win: 0.52
+      pick: 0.0
+      fit: 0.42
+  community_ordered:
+  - Jotunn's Revenge
+  - Shifter's Shield
+  swaps:
+  - added: Shifter's Shield
+    removed: Heartseeker
+    reason: community 55% win over 311 matches (vs 49% on this god), taking the model's
+      weakest slot from Heartseeker
+  starter: *id001
+  relic: *id002
 community_aspects:
   source: SmiteBrain per-match feed, obsidian+ (data/Analysis/aspect_matches)
   complete_from: '2026-11-17'
@@ -808,59 +887,59 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-23'
-    matches: 106
-    wins: 48
-    win_share: 0.45
+    window_end: '2026-12-24'
+    matches: 118
+    wins: 54
+    win_share: 0.46
     aggregate:
-      aspect_matches: 124
-      aspect_win_rate: 0.435
-      no_aspect_matches: 990
-      no_aspect_win_rate: 0.503
+      aspect_matches: 139
+      aspect_win_rate: 0.446
+      no_aspect_matches: 1106
+      no_aspect_win_rate: 0.5
     roles:
     - role: Solo
-      matches: 76
-      share: 0.72
+      matches: 87
+      share: 0.74
     - role: Jungle
-      matches: 30
-      share: 0.28
+      matches: 31
+      share: 0.26
     base_role: Jungle
-    base_role_share: 0.28
+    base_role_share: 0.26
     role_shift:
       role: Solo
-      share: 0.72
-      says: 'most Aspect of the Rakshasa King players do not play Jungle: Solo 72%,
-        Jungle 28%'
+      share: 0.74
+      says: 'most Aspect of the Rakshasa King players do not play Jungle: Solo 74%,
+        Jungle 26%'
     items:
     - name: Shifter's Shield
-      share: 0.49
+      share: 0.48
     - name: Freya's Tears
-      share: 0.45
+      share: 0.47
     - name: Brawler’s Beat Stick
-      share: 0.43
+      share: 0.46
     - name: Devourer's Gauntlet
-      share: 0.43
+      share: 0.45
     - name: Jotunn's Revenge
-      share: 0.27
-    - name: Genji's Guard
       share: 0.25
+    - name: Genji's Guard
+      share: 0.23
     - name: Sundering Echo
-      share: 0.18
-    - name: Barbed Carver
-      share: 0.16
+      share: 0.21
+    - name: Heartseeker
+      share: 0.15
     starters:
     - name: Bumba's Hammer
-      share: 0.38
+      share: 0.37
     - name: Bluestone Brooch
       share: 0.13
     - name: Hunter's Cowl
-      share: 0.1
+      share: 0.12
     - name: Bluestone Pendant
-      share: 0.08
+      share: 0.09
     - name: Bumba's Cudgel
       share: 0.08
     - name: Pendulum of the Ages
-      share: 0.04
+      share: 0.03
     - name: Archmage's Gem
       share: 0.03
     - name: Leather Cowl
@@ -871,6 +950,8 @@ community_aspects:
       share: 0.02
     - name: Death's Embrace
       share: 0.02
+    - name: Sundering Axe
+      share: 0.02
     - name: Warrior's Axe
       share: 0.02
     - name: Conduit Gem
@@ -879,17 +960,15 @@ community_aspects:
       share: 0.01
     - name: Sharpshooter's Arrow
       share: 0.01
-    - name: Sundering Axe
-      share: 0.01
     relics:
     - name: Blink Rune
-      share: 0.37
+      share: 0.38
     - name: Sundering Arc
-      share: 0.33
+      share: 0.32
     - name: Purification Beads
-      share: 0.16
+      share: 0.15
     matches_by_window:
-      ob50: 106
+      ob50: 118
       ob49: 260
       ob48: 53
 ---

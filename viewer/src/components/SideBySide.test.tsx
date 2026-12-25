@@ -75,6 +75,18 @@ describe("SideBySide aspect matching", () => {
     expect(screen.getByTestId("kit")).toHaveTextContent("Base kit — the community plays Aspect of X in 20% of games");
   });
 
+  it("says when the community six is rebuilt from no-aspect games, and says nothing for the pooled record", () => {
+    const { unmount } = render(<SideBySideView d={{ ...data, community_source: { kind: "no aspect",
+      aspect: "Aspect of X", aspect_pick_rate: 0.46, window: "ob50", role: "Mid", matches: 1287,
+      reason: null } }} meta={null} />);
+    expect(screen.getByTestId("community-source")).toHaveTextContent(
+      "Community: no-aspect Mid players, OB50, 1,287 games (the pooled record mixes in Aspect of X builds)");
+    unmount();
+    render(<SideBySideView d={{ ...data, community_source: { kind: "pooled", aspect: null,
+      aspect_pick_rate: null, reason: "no aspect in the record" } }} meta={null} />);
+    expect(screen.queryByTestId("community-source")).toBeNull();
+  });
+
   it("shows coverage beside the verdict and withholds it when too little is simulated", () => {
     render(<SideBySideView d={{ ...data, verdict: "not enough simulated",
       verdict_unwithheld: "community better", weighted_axes: [0.9, 1],

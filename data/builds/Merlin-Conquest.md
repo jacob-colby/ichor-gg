@@ -6,34 +6,34 @@ builds:
 - source: community
   aspect: Aspect of Pandemonium
   aspect_pick_rate: 0.07
-  aspect_win_rate: 0.58
+  aspect_win_rate: 0.57
   slot_order:
   - name: Spear of Desolation
-    pick_rate: 0.35
+    pick_rate: 0.34
     win_rate: 0.49
     alternates:
     - name: Book of Thoth
-      pick_rate: 0.19
+      pick_rate: 0.18
       win_rate: 0.48
-    - name: Chronos' Pendant
-      pick_rate: 0.1
-      win_rate: 0.44
+    - name: Doom Orb
+      pick_rate: 0.11
+      win_rate: 0.48
   - name: Soul Gem
     pick_rate: 0.16
-    win_rate: 0.51
+    win_rate: 0.53
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.24
-      win_rate: 0.48
+      pick_rate: 0.26
+      win_rate: 0.5
     - name: Soul Reaver
       pick_rate: 0.09
-      win_rate: 0.47
+      win_rate: 0.46
   - name: Rod of Tahuti
     pick_rate: 0.21
-    win_rate: 0.5
+    win_rate: 0.49
     alternates:
     - name: Soul Gem
-      pick_rate: 0.18
+      pick_rate: 0.19
       win_rate: 0.49
     - name: Soul Reaver
       pick_rate: 0.09
@@ -43,29 +43,29 @@ builds:
     win_rate: 0.46
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.31
-      win_rate: 0.52
+      pick_rate: 0.32
+      win_rate: 0.53
     - name: Soul Reaver
       pick_rate: 0.09
-      win_rate: 0.55
+      win_rate: 0.53
   - name: Soul Reaver
     pick_rate: 0.1
-    win_rate: 0.52
+    win_rate: 0.55
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.15
-      win_rate: 0.5
+      win_rate: 0.51
     - name: Rod of Tahuti
       pick_rate: 0.11
       win_rate: 0.54
   - name: Evil Eye
     pick_rate: 0.06
-    win_rate: 0.57
+    win_rate: 0.53
     alternates:
-    - name: Rod of Tahuti
-      pick_rate: 0.04
-      win_rate: 0.53
     - name: Obsidian Shard
+      pick_rate: 0.05
+      win_rate: 0.54
+    - name: Rod of Tahuti
       pick_rate: 0.04
       win_rate: 0.56
   community_starters:
@@ -80,11 +80,11 @@ builds:
     win_rate: 0.58
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.58
+    pick_rate: 0.59
     win_rate: 0.47
   - name: Aegis of Acceleration
     pick_rate: 0.41
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Blink Rune
     pick_rate: 0.002
     win_rate: 0.33
@@ -100,29 +100,29 @@ builds:
     win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.09
-    win_rate: 0.38
+    win_rate: 0.4
   - name: Archmage's Gem
     pick_rate: 0.08
     win_rate: 0.55
   - name: Conduit Gem
     pick_rate: 0.06
-    win_rate: 0.4
+    win_rate: 0.43
   - name: Blood-soaked Shroud
-    pick_rate: 0.002
-    win_rate: 0.67
+    pick_rate: 0.003
+    win_rate: 0.5
   - name: Bumba's Cudgel
-    pick_rate: 0.002
+    pick_rate: 0.001
     win_rate: 0.0
   - name: Bumba's Hammer
     pick_rate: 0.001
     win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.58
+    pick_rate: 0.59
     win_rate: 0.47
   - name: Aegis of Acceleration
     pick_rate: 0.41
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Blink Rune
     pick_rate: 0.002
     win_rate: 0.33
@@ -133,26 +133,26 @@ builds:
     pick_rate: 0.001
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/merlin/
-  last_verified: '2026-12-23'
-  god_win_rate: 0.4820473644003056
-  god_matches_won: 631
-  god_matches_played: 1309
+  last_verified: '2026-12-24'
+  god_win_rate: 0.4880546075085324
+  god_matches_won: 715
+  god_matches_played: 1465
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-23'
-  god_matches_analyzed: 15515
+  god_window_end: '2026-12-24'
+  god_matches_analyzed: 17050
   starter:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.59
     win_rate: 0.4717
-    matches: 772
+    matches: 864
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.58
+    pick_rate: 0.59
     win_rate: 0.47
-    matches: 759
+    matches: 864
     basis: community
 - source: suggested
   archetype: core
@@ -181,7 +181,7 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: The Cosmic Horror, Spear of the Magus, Dreamer''s Idol, Gluttonous Grimoire,
-    Doom Orb, Heartwood Charm, The World Stone, Ancient Signet, Chronos'' Pendant,
+    Doom Orb, Heartwood Charm, Chronos'' Pendant, The World Stone, Ancient Signet,
     Gem of Focus, Polynomicon, Blood-Bound Book, Death Metal, Jade Scepter, Bancroft''s
     Talon, Divine Ruin, Ethereal Staff, Helm of Radiance, Bracer of The Abyss, Staff
     of Myrddin, Alchemist Coat, Typhon’s Heart, Bragi''s Harp.'
@@ -190,7 +190,7 @@ builds:
       total: 0.59
       efficiency: 0.59
       win: 0.49
-      pick: 0.35
+      pick: 0.34
       fit: 1.0
     The Cosmic Horror:
       total: 0.55
@@ -199,7 +199,7 @@ builds:
       pick: 0.0
       fit: 1.0
     Spear of the Magus:
-      total: 0.54
+      total: 0.53
       efficiency: 0.56
       win: 0.49
       pick: 0.0
@@ -207,13 +207,13 @@ builds:
     Rod of Tahuti:
       total: 0.64
       efficiency: 0.81
-      win: 0.5
+      win: 0.49
       pick: 0.33
       fit: 0.79
     Soul Gem:
-      total: 0.57
+      total: 0.58
       efficiency: 0.52
-      win: 0.51
+      win: 0.53
       pick: 0.22
       fit: 1.0
     Obsidian Shard:
@@ -232,25 +232,25 @@ builds:
     upgrade: Pendulum of the Ages
     pick_rate: 0.59
     win_rate: 0.4717
-    matches: 772
+    matches: 864
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.58
+    pick_rate: 0.59
     win_rate: 0.47
-    matches: 759
+    matches: 864
     basis: community
 - source: suggested
   archetype: mana-stack
   slot_order:
   - Book of Thoth
-  - Death Metal
   - Spear of Desolation
-  - Heartwood Charm
+  - Death Metal
+  - Soul Reaver
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Heartwood Charm
+  - Soul Reaver
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -266,9 +266,9 @@ builds:
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Death
-    Metal, Heartwood Charm, The Cosmic Horror, Ancient Signet, Polynomicon, Doom Orb,
-    Spear of the Magus, Dreamer''s Idol, Bragi''s Harp, Gluttonous Grimoire, The World
-    Stone, Chronos'' Pendant, Gem of Focus, Blood-Bound Book, Triton''s Conch, Bancroft''s
+    Metal, Heartwood Charm, The Cosmic Horror, Ancient Signet, Doom Orb, Polynomicon,
+    Spear of the Magus, Chronos'' Pendant, Dreamer''s Idol, Bragi''s Harp, Gluttonous
+    Grimoire, The World Stone, Gem of Focus, Blood-Bound Book, Triton''s Conch, Bancroft''s
     Talon, Genji''s Guard, Jade Scepter, Divine Ruin, Ethereal Staff, Necronomicon,
     Wish-Granting Pearl, Staff of Myrddin.'
   slot_scores:
@@ -276,41 +276,42 @@ builds:
       total: 0.46
       efficiency: 0.49
       win: 0.48
-      pick: 0.19
+      pick: 0.18
       fit: 0.39
+    Spear of Desolation:
+      total: 0.53
+      efficiency: 0.59
+      win: 0.49
+      pick: 0.34
+      fit: 0.61
     Death Metal:
       total: 0.53
       efficiency: 0.64
       win: 0.49
       pick: 0.0
       fit: 0.57
-    Spear of Desolation:
-      total: 0.54
-      efficiency: 0.59
-      win: 0.49
-      pick: 0.35
-      fit: 0.61
-    Heartwood Charm:
+    Soul Reaver:
       total: 0.5
-      efficiency: 0.58
-      win: 0.49
-      pick: 0.0
-      fit: 0.53
+      efficiency: 0.45
+      win: 0.55
+      pick: 0.22
+      fit: 0.59
     Rod of Tahuti:
-      total: 0.61
+      total: 0.6
       efficiency: 0.81
-      win: 0.5
+      win: 0.49
       pick: 0.33
       fit: 0.57
     Soul Gem:
-      total: 0.53
+      total: 0.54
       efficiency: 0.52
-      win: 0.51
+      win: 0.53
       pick: 0.22
       fit: 0.71
   community_ordered:
   - Book of Thoth
   - Spear of Desolation
+  - Soul Reaver
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -342,7 +343,7 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: The Cosmic Horror, Death Metal, Spear of the Magus, Dreamer''s Idol, Heartwood
-    Charm, Gluttonous Grimoire, Doom Orb, The World Stone, Chronos'' Pendant, Gem
+    Charm, Gluttonous Grimoire, Chronos'' Pendant, Doom Orb, The World Stone, Gem
     of Focus, Ancient Signet, Polynomicon, Bragi''s Harp, Blood-Bound Book, Damaru,
     Genji''s Guard, Triton''s Conch, Jade Scepter, Bancroft''s Talon, Divine Ruin,
     Ethereal Staff, Totem of Death, Staff of Myrddin.'
@@ -357,7 +358,7 @@ builds:
       total: 0.56
       efficiency: 0.59
       win: 0.49
-      pick: 0.35
+      pick: 0.34
       fit: 0.78
     The Cosmic Horror:
       total: 0.52
@@ -366,15 +367,15 @@ builds:
       pick: 0.0
       fit: 0.78
     Rod of Tahuti:
-      total: 0.61
+      total: 0.6
       efficiency: 0.81
-      win: 0.5
+      win: 0.49
       pick: 0.33
       fit: 0.56
     Soul Gem:
       total: 0.56
       efficiency: 0.52
-      win: 0.51
+      win: 0.53
       pick: 0.22
       fit: 0.88
     Obsidian Shard:
@@ -433,7 +434,7 @@ builds:
       total: 0.52
       efficiency: 0.59
       win: 0.49
-      pick: 0.35
+      pick: 0.34
       fit: 0.49
     Kinetic Cuirass:
       total: 0.53
@@ -444,13 +445,13 @@ builds:
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.81
-      win: 0.5
+      win: 0.49
       pick: 0.33
       fit: 0.39
     Soul Gem:
-      total: 0.56
+      total: 0.57
       efficiency: 0.52
-      win: 0.51
+      win: 0.53
       pick: 0.22
       fit: 0.89
     Amanita Charm:
@@ -492,8 +493,8 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: The Cosmic Horror, Spear of the Magus, Dreamer''s Idol, Gluttonous
-    Grimoire, Doom Orb, The World Stone, Heartwood Charm, Ancient Signet, Polynomicon,
-    Chronos'' Pendant, Gem of Focus, Blood-Bound Book, Death Metal, Jade Scepter,
+    Grimoire, Doom Orb, The World Stone, Heartwood Charm, Chronos'' Pendant, Ancient
+    Signet, Polynomicon, Gem of Focus, Blood-Bound Book, Death Metal, Jade Scepter,
     Bancroft''s Talon, Divine Ruin, Ethereal Staff, Screeching Gargoyle, Helm of Radiance,
     Bracer of The Abyss, Alchemist Coat, Staff of Myrddin, Bragi''s Harp.'
   slot_scores:
@@ -501,7 +502,7 @@ builds:
       total: 0.59
       efficiency: 0.59
       win: 0.49
-      pick: 0.35
+      pick: 0.34
       fit: 1.0
     The Cosmic Horror:
       total: 0.55
@@ -510,7 +511,7 @@ builds:
       pick: 0.0
       fit: 1.0
     Spear of the Magus:
-      total: 0.55
+      total: 0.54
       efficiency: 0.56
       win: 0.49
       pick: 0.0
@@ -518,13 +519,13 @@ builds:
     Rod of Tahuti:
       total: 0.65
       efficiency: 0.81
-      win: 0.5
+      win: 0.49
       pick: 0.33
       fit: 0.85
     Soul Gem:
-      total: 0.57
+      total: 0.58
       efficiency: 0.52
-      win: 0.51
+      win: 0.53
       pick: 0.22
       fit: 1.0
     Obsidian Shard:
@@ -568,9 +569,9 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Nimble Ring, Death Metal, Gluttonous Grimoire, Bragi''s Harp, Blood-Bound
     Book, Bracer of The Abyss, Spear of the Magus, The Cosmic Horror, Heartwood Charm,
-    Ancient Signet, Dreamer''s Idol, Polynomicon, Doom Orb, Bancroft''s Talon, Chronos''
-    Pendant, Gem of Focus, The World Stone, Typhon’s Heart, Damaru, Jade Scepter,
-    Divine Ruin, Ethereal Staff, Triton''s Conch.'
+    Ancient Signet, Chronos'' Pendant, Dreamer''s Idol, Polynomicon, Doom Orb, Bancroft''s
+    Talon, Gem of Focus, The World Stone, Typhon’s Heart, Damaru, Jade Scepter, Divine
+    Ruin, Ethereal Staff, Triton''s Conch.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.47
@@ -579,7 +580,7 @@ builds:
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.5
+      total: 0.49
       efficiency: 0.57
       win: 0.49
       pick: 0.0
@@ -588,7 +589,7 @@ builds:
       total: 0.5
       efficiency: 0.59
       win: 0.49
-      pick: 0.35
+      pick: 0.34
       fit: 0.4
     Bragi's Harp:
       total: 0.48
@@ -599,13 +600,13 @@ builds:
     Rod of Tahuti:
       total: 0.57
       efficiency: 0.81
-      win: 0.5
+      win: 0.49
       pick: 0.33
       fit: 0.32
     Soul Gem:
-      total: 0.53
+      total: 0.54
       efficiency: 0.58
-      win: 0.51
+      win: 0.53
       pick: 0.22
       fit: 0.58
   community_ordered:
@@ -648,16 +649,16 @@ builds:
     of the Phoenix, Gladiator''s Shield.'
   slot_scores:
     Chronos' Pendant:
-      total: 0.5
+      total: 0.51
       efficiency: 0.57
-      win: 0.44
-      pick: 0.1
+      win: 0.49
+      pick: 0.0
       fit: 0.63
     Spear of Desolation:
       total: 0.57
       efficiency: 0.59
       win: 0.49
-      pick: 0.35
+      pick: 0.34
       fit: 0.86
     Heartwood Charm:
       total: 0.52
@@ -672,19 +673,18 @@ builds:
       pick: 0.0
       fit: 0.86
     Rod of Tahuti:
-      total: 0.58
+      total: 0.57
       efficiency: 0.81
-      win: 0.5
+      win: 0.49
       pick: 0.33
       fit: 0.37
     Soul Gem:
-      total: 0.57
+      total: 0.58
       efficiency: 0.52
-      win: 0.51
+      win: 0.53
       pick: 0.22
       fit: 0.96
   community_ordered:
-  - Chronos' Pendant
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
@@ -727,7 +727,7 @@ builds:
       total: 0.59
       efficiency: 0.59
       win: 0.49
-      pick: 0.35
+      pick: 0.34
       fit: 1.0
     The Cosmic Horror:
       total: 0.55
@@ -736,7 +736,7 @@ builds:
       pick: 0.0
       fit: 1.0
     Spear of the Magus:
-      total: 0.54
+      total: 0.53
       efficiency: 0.56
       win: 0.49
       pick: 0.0
@@ -744,13 +744,13 @@ builds:
     Rod of Tahuti:
       total: 0.64
       efficiency: 0.81
-      win: 0.5
+      win: 0.49
       pick: 0.33
       fit: 0.79
     Soul Gem:
-      total: 0.57
+      total: 0.58
       efficiency: 0.52
-      win: 0.51
+      win: 0.53
       pick: 0.22
       fit: 1.0
     Obsidian Shard:
@@ -784,18 +784,18 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-23'
-    matches: 70
-    wins: 41
-    win_share: 0.59
+    window_end: '2026-12-24'
+    matches: 84
+    wins: 48
+    win_share: 0.57
     aggregate:
-      aspect_matches: 98
-      aspect_win_rate: 0.582
-      no_aspect_matches: 1211
-      no_aspect_win_rate: 0.474
+      aspect_matches: 108
+      aspect_win_rate: 0.574
+      no_aspect_matches: 1357
+      no_aspect_win_rate: 0.481
     roles:
     - role: Mid
-      matches: 67
+      matches: 81
       share: 0.96
     - role: Solo
       matches: 3
@@ -807,39 +807,39 @@ community_aspects:
     - name: Rod of Tahuti
       share: 0.67
     - name: Spear of Desolation
-      share: 0.63
+      share: 0.65
+    - name: Soul Gem
+      share: 0.46
     - name: Soul Reaver
       share: 0.46
-    - name: Soul Gem
-      share: 0.44
     - name: The Cosmic Horror
-      share: 0.37
+      share: 0.36
     - name: Obsidian Shard
       share: 0.31
     - name: Book of Thoth
-      share: 0.29
+      share: 0.27
     - name: Totem of Death
-      share: 0.26
+      share: 0.25
     starters:
     - name: Pendulum of the Ages
-      share: 0.44
+      share: 0.42
     - name: Bluestone Brooch
-      share: 0.24
+      share: 0.27
     - name: Archmage's Gem
       share: 0.11
-    - name: Bluestone Pendant
-      share: 0.07
     - name: Sands Of Time
-      share: 0.07
+      share: 0.08
+    - name: Bluestone Pendant
+      share: 0.06
     - name: Conduit Gem
       share: 0.06
     relics:
-    - name: Purification Beads
-      share: 0.51
     - name: Aegis of Acceleration
+      share: 0.51
+    - name: Purification Beads
       share: 0.49
     matches_by_window:
-      ob50: 70
+      ob50: 84
       ob49: 113
       ob48: 115
 ---

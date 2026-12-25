@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.31
-    win_rate: 0.6013
-    matches: 371
+    win_rate: 0.5984
+    matches: 406
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.31
     win_rate: 0.58
-    matches: 371
+    matches: 406
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.9
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Gauntlet of Thebes
+  - Kinetic Cuirass
+  - Freya's Tears
+  - Spear of Desolation
+  - Rod of Tahuti
+  - Soul Gem
+  flex_slots:
+  - Spear of Desolation
+  - Gauntlet of Thebes
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Gauntlet of Thebes:
+      total: 0.23
+      efficiency: 0.31
+      win: 0.5
+      pick: 0.0
+      fit: 0.15
+    Kinetic Cuirass:
+      total: 0.6
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
+    Freya's Tears:
+      total: 0.52
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.43
+    Spear of Desolation:
+      total: 0.51
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 0.44
+    Rod of Tahuti:
+      total: 0.57
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.34
+    Soul Gem:
+      total: 0.74
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 0.9
+  swaps:
+  - added: Gauntlet of Thebes
+    removed: Erosion
+    reason: Conquest community 60% win over 210 matches (vs 53% on this god), taking
+      the model's weakest slot from Erosion
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.29
-    win_rate: 0.4914
-    matches: 313
+    pick_rate: 0.28
+    win_rate: 0.4871
+    matches: 332
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.41
-    win_rate: 0.47
-    matches: 442
+    win_rate: 0.46
+    matches: 487
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -550,11 +550,11 @@ builds:
   - Jotunn's Revenge
   - The Reaper
   - Pendulum Blade
+  - Titan's Bane
   - Deathbringer
-  - Heartseeker
   - Avatar's Parashu
   flex_slots:
-  - Heartseeker
+  - Titan's Bane
   - Deathbringer
   situational_swaps:
   - vs_tag: heavy_cc
@@ -590,18 +590,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+    Titan's Bane:
+      total: 0.68
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.88
     Deathbringer:
       total: 0.38
       efficiency: 0.33
       win: 0.5
       pick: 0.0
       fit: 0.44
-    Heartseeker:
-      total: 0.72
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.98
     Avatar's Parashu:
       total: 0.72
       efficiency: 0.47
@@ -611,8 +611,12 @@ builds:
   swaps:
   - added: Deathbringer
     removed: The Crusher
-    reason: Conquest community 57% win over 302 matches (vs 48% on this god), taking
+    reason: Conquest community 55% win over 332 matches (vs 48% on this god), taking
       the model's weakest slot from The Crusher
+  - added: Titan's Bane
+    removed: Heartseeker
+    reason: Conquest community 58% win over 107 matches (vs 48% on this god), taking
+      the model's weakest slot from Heartseeker
   borrowed_from: Conquest
   starter: *id001
   relic: *id002
