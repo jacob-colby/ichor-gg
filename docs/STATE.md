@@ -3027,6 +3027,40 @@ Result: 13 of 98 Conquest `model` cores change, 5 Conquest verdicts move
 reasons for the two new community-better gods are in
 [`audits/2026-12-community-better-reasons-addendum-2.md`](audits/2026-12-community-better-reasons-addendum-2.md).
 
+### The v2 list
+Model fixes put off past v1, by Jacob's rule (2026-12-14), each with its
+evidence where it was found. Each one is a model change, so it is judged
+with `python -m smite.calibrate` and the held-out table, never by the
+side-by-side verdicts alone.
+
+- **Causes A, B and C of the community-better gods** (the Mid mage template,
+  a different damage style, Pendulum Blade in the Jungle six): in
+  [`audits/2026-12-community-better-reasons.md`](audits/2026-12-community-better-reasons.md),
+  "For v2", with the gods added since in its two addenda.
+- **Nox's two-role weight blend, Ichor's side**: above, under "The base-kit
+  community is the no-aspect players". The scratch run failed the held-out
+  gate (Spearman -0.10).
+- **Rank whole builds in simulated fights before picking one** (Jacob,
+  2026-12-25). The `model` build scores each item on its own (`quality`, half
+  efficiency and half fit) and takes the top six by rank; it never runs a six
+  through `combat.py`. A fix would put a few whole sixes, the community's
+  included, through the Sim and keep the best. Chiron on main `adcb6716` is
+  the worked case: the community six wins on opening burst (3,646 to 1,504
+  against the squishy target; 10s sustained is level, 9,575 to 9,591), and
+  swapping Avatar's Parashu, Heartseeker, The Crusher and Titan's Bane into
+  Ichor's six closes the whole gap. Ichor misses them because Chiron's fit
+  follows the Carry table (Attack Speed and Critical Chance 1.3, Strength
+  0.92), with his own kit at `kit_blend` 0.3; Heartseeker, The Crusher and
+  Titan's Bane rank 0.008 to 0.032 below the cut. With every passive off the
+  two sixes are level, so the gap is the passives. **The hazard, and the
+  reason this is v2:** `side_by_side` is also the instrument that judges
+  Ichor against the community, and it feeds nothing by design (§3, the
+  `build_quality` row; §4.4). A build picked by the Sim is graded by the same
+  Sim, so a change of this kind needs a check outside it: the held-out table
+  and the pro-builds match. It also inherits the Sim's assumptions as the
+  objective, such as Avatar's Parashu's active being used at the start of
+  every fight (worth 7 of the 20 points on Chiron).
+
 ### Two thirds of the shipped builds rest on nothing measurable
 The builds are no longer *identical* to Conquest's, at least:
 `modes.<mode>.economy` discounts an item by the share of the scoring window it
