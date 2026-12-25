@@ -6,6 +6,8 @@ the 2026-11-14 packet it replaces is in git history). Reads only; writes picked.
 the input dir.
 """
 import glob, json, os, sys
+# FIXED: when set (comma-separated god names), keep these gods in this order
+# instead of drawing by the rule; the rule's own draw is still printed.
 from pathlib import Path
 import yaml
 from smite import tierlist
@@ -66,6 +68,12 @@ for role in ["Carry", "Jungle", "Mid", "Solo", "Support"]:
         print("  STOP: no slot B god")
         continue
     pick += [(A, why), (B, whyb)]
+FIXED = [g for g in os.environ.get("FIXED", "").split(",") if g]
+if FIXED:
+    print("rule's draw:", [d["god"] for d, _ in pick])
+    rule = {d["god"]: why for d, why in pick}
+    byname = {d["god"]: d for d in rows}
+    pick = [(byname[g], rule.get(g, "kept from the 2026-12-23 draw; the rule now draws another god")) for g in FIXED]
 picked = [d for d, _ in pick]
 n_cb = sum(d["verdict"] == "community better" for d in picked)
 n_do = sum(bool(d.get("damage_only")) for d in picked)
@@ -79,8 +87,18 @@ out = []
 for d, why in pick:
     i, c = d["ichor"], d["community"]
     out.append(f"\n## {d['god']} ({d['role']})\n")
-    out.append(f"Picked by: {why}. God record: {d['_won']}/{d['_played']} won "
-               f"({d['_wr']:.1%}). Kit: {d['kit']['kit']}.\n")
+    src = d.get("community_source") or {}
+    if src.get("kind") == "no aspect":
+        # The community six is the store's no-aspect games (#213): pick and win
+        # rates are over those games, so the estimate and the comparison are too.
+        ev = next((x["evidence"] for x in d["diffs"] if x.get("evidence")), {})
+        d["_played"], d["_wr"] = src["matches"], ev.get("god_win_rate", d["_wr"])
+        d["_won"] = round(d["_wr"] * d["_played"])
+        record = (f"Community record: no-aspect {src['role']} games in {src['window'].upper()}, "
+                  f"{d['_won']}/{d['_played']} won ({d['_wr']:.1%})")
+    else:
+        record = f"God record: {d['_won']}/{d['_played']} won ({d['_wr']:.1%})"
+    out.append(f"Picked by: {why}. {record}. Kit: {d['kit']['kit']}.\n")
     cov = d["coverage"]
     out.append(f"**Verdict: {d['verdict']}.** Damage axis {d['damage_axis']:.3f}, survival axis "
                f"{d['survival_axis']:.3f} (Ichor ÷ community, 6 items; weighted over 2/4/6: "
