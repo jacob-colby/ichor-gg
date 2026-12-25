@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.7
-    win_rate: 0.49
-    matches: 281
+    pick_rate: 0.71
+    win_rate: 0.4714
+    matches: 317
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Sundering Arc
-    pick_rate: 0.28
-    win_rate: 0.45
-    matches: 112
+    name: Blink Rune
+    pick_rate: 0.27
+    win_rate: 0.5
+    matches: 120
     basis: community
     borrowed_from: Conquest
 - source: suggested

@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.77
-    win_rate: 0.5253
-    matches: 865
+    win_rate: 0.5288
+    matches: 941
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
-    win_rate: 0.53
-    matches: 708
+    win_rate: 0.54
+    matches: 770
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,6 +608,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.87
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Lernaean Bow
+  - Toxic Blade
+  - Tyrfing
+  - Dominance
+  - The Reaper
+  - Riptalon
+  flex_slots:
+  - Lernaean Bow
+  - Dominance
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Lernaean Bow:
+      total: 0.56
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.64
+    Toxic Blade:
+      total: 0.58
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.73
+    Tyrfing:
+      total: 0.59
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
+    Dominance:
+      total: 0.51
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.54
+    The Reaper:
+      total: 0.62
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    Riptalon:
+      total: 0.65
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.87
+  swaps:
+  - added: Dominance
+    removed: Golden Blade
+    reason: Conquest community 59% win over 464 matches (vs 54% on this god), taking
+      the model's weakest slot from Golden Blade
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

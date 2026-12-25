@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.6
-    win_rate: 0.52
-    matches: 747
+    win_rate: 0.5135
+    matches: 811
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.46
-    matches: 386
+    win_rate: 0.47
+    matches: 419
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,78 +542,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.7
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Jotunn's Revenge
-  - Kinetic Cuirass
-  - Shield Splitter
-  - Runeforged Hammer
-  - Shifter's Shield
-  - Amanita Charm
-  flex_slots:
-  - Runeforged Hammer
-  - Shifter's Shield
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Jotunn's Revenge:
-      total: 0.62
-      efficiency: 0.66
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
-    Kinetic Cuirass:
-      total: 0.56
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
-    Shield Splitter:
-      total: 0.57
-      efficiency: 0.65
-      win: 0.5
-      pick: 0.0
-      fit: 0.5
-    Runeforged Hammer:
-      total: 0.56
-      efficiency: 0.56
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
-    Shifter's Shield:
-      total: 0.47
-      efficiency: 0.51
-      win: 0.5
-      pick: 0.0
-      fit: 0.42
-    Amanita Charm:
-      total: 0.7
-      efficiency: 0.69
-      win: 0.5
-      pick: 0.0
-      fit: 0.7
-  swaps:
-  - added: Shifter's Shield
-    removed: Heartseeker
-    reason: Conquest community 55% win over 311 matches (vs 49% on this god), taking
-      the model's weakest slot from Heartseeker
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.52
-    win_rate: 0.5646
-    matches: 641
+    pick_rate: 0.51
+    win_rate: 0.5618
+    matches: 677
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.52
-    win_rate: 0.5
-    matches: 641
+    win_rate: 0.51
+    matches: 691
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -479,7 +479,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Erosion
-    reason: Conquest community 64% win over 160 matches (vs 55% on this god), taking
+    reason: Conquest community 65% win over 173 matches (vs 55% on this god), taking
       the model's weakest slot from Erosion
   borrowed_from: Conquest
   starter: *id001

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.53
-    win_rate: 0.5487
-    matches: 436
+    pick_rate: 0.54
+    win_rate: 0.5422
+    matches: 480
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.51
-    win_rate: 0.55
-    matches: 419
+    win_rate: 0.54
+    matches: 453
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -476,6 +476,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.74
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Toxic Blade
+  - Jotunn's Revenge
+  - Tyrfing
+  - Riptalon
+  - Demon Blade
+  - Heartseeker
+  flex_slots:
+  - Demon Blade
+  - Heartseeker
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Toxic Blade:
+      total: 0.64
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.84
+    Jotunn's Revenge:
+      total: 0.59
+      efficiency: 0.66
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
+    Tyrfing:
+      total: 0.65
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.77
+    Riptalon:
+      total: 0.62
+      efficiency: 0.37
+      win: 0.5
+      pick: 0.0
+      fit: 0.87
+    Demon Blade:
+      total: 0.57
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.0
+      fit: 0.74
+    Heartseeker:
+      total: 0.55
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.67
+  swaps:
+  - added: Heartseeker
+    removed: Golden Blade
+    reason: Conquest community 61% win over 160 matches (vs 53% on this god), taking
+      the model's weakest slot from Golden Blade
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

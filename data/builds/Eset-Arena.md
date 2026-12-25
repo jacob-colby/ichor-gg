@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.48
-    win_rate: 0.59
-    matches: 336
+    pick_rate: 0.47
+    win_rate: 0.5798
+    matches: 352
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.45
-    win_rate: 0.57
-    matches: 315
+    pick_rate: 0.44
+    win_rate: 0.55
+    matches: 329
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,6 +674,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Freya's Tears
+  - Spear of Desolation
+  - The Cosmic Horror
+  - Rod of Tahuti
+  - Dreamer's Idol
+  - Soul Gem
+  flex_slots:
+  - Dreamer's Idol
+  - Freya's Tears
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Talisman of Purification — CC-immunity / cleanse
+    swap_item: Talisman of Purification
+  - vs_tag: magic_heavy
+    swap: Sphere of Negation — magical protection
+    swap_item: Sphere of Negation
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Freya's Tears:
+      total: 0.3
+      efficiency: 0.38
+      win: 0.5
+      pick: 0.0
+      fit: 0.23
+    Spear of Desolation:
+      total: 0.79
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    The Cosmic Horror:
+      total: 0.76
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Rod of Tahuti:
+      total: 0.79
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.77
+    Dreamer's Idol:
+      total: 0.75
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.97
+    Soul Gem:
+      total: 0.77
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+  swaps:
+  - added: Freya's Tears
+    removed: Obsidian Shard
+    reason: Conquest community 68% win over 60 matches (vs 55% on this god), taking
+      the model's weakest slot from Obsidian Shard
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
