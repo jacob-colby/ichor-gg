@@ -10,16 +10,13 @@
  * changes in place, the slots that moved are marked, and one line names the
  * swaps.
  *
- * WHICH SIX IS THE MAIN ONE. `model` — the build the head-to-head measures
- * (`/side_by_side/*.json` reads `model` and nothing else; `side_by_side.py`,
- * `ARCHETYPE = "model"`), the one the verdict sentence speaks for on both
- * sides of the whose-build switch, and the one the enemy strip adapts. In Joust
- * and Arena it IS `core` (95 of 95 gods each: both modes zero `win` and
- * `pick`, so the blend and the model rank identically). In Conquest it is not
- * (12 of 95 identical), and moving the default to `core` there would leave
- * the page's one comparison sentence describing a build that is not on
- * screen. That is a product decision, not a layout one, so it is not made
- * here.
+ * WHICH SIX IS THE MAIN ONE. `core`, since 2026-12-25 (Jacob's decision;
+ * the evidence is on `MAIN_ARCHETYPE` in `pageState.ts`). Until then it was
+ * `model`, the build the head-to-head measures (`side_by_side.ARCHETYPE`).
+ * `model` is now an answer like the others, labelled Experimental, and the
+ * verdict sentence names it when it is not the six on screen. In Joust and
+ * Arena the two are the same six (both modes zero `win` and `pick`), so the
+ * Experimental chip is dropped there as a duplicate of the main six.
  *
  * WHAT IS A FOCUS AND WHAT IS NOT. A focus is a lean the pipeline applies to
  * the blended score (`flavors:` in `_weights.yaml`): cooldown, attack speed,
@@ -51,7 +48,7 @@ export const FOCUS_ORDER = [
 ] as const;
 
 /** Archetypes that are not focuses, in the order they follow the focuses. */
-export const ANSWER_ORDER = ["core", "hybrid"] as const;
+export const ANSWER_ORDER = ["model", "core", "hybrid"] as const;
 
 /** One slot that differs between two sixes. Paired by buy order: the first
  *  item leaving goes with the first item arriving. Either end is absent only
@@ -78,6 +75,9 @@ export interface FocusOption {
 
 export const MAIN_LABEL = "Ichor's six";
 
+/** The chip for the model's own build when it is not the main six. */
+export const MEASURED_LABEL = "Experimental";
+
 /** The slots that differ between `from` and `to`, paired in buy order. */
 export function diffSix(from: string[], to: string[]): SlotSwap[] {
   const removed = from.filter((n) => !to.includes(n));
@@ -103,7 +103,8 @@ export function focusOptions(archetypes: CuratedBuildEntry[], main = "model"): F
   const mainEntry = byName.get(mainName)!;
   const mainSix = mainEntry.slot_order as string[];
 
-  const labelOf = (name: string) => tabLabel({ source: "suggested", archetype: name, slot_order: [] });
+  const labelOf = (name: string) => name === "model" ? MEASURED_LABEL
+    : tabLabel({ source: "suggested", archetype: name, slot_order: [] });
   const known = new Set<string>([mainName, ...FOCUS_ORDER, ...ANSWER_ORDER]);
   // A flavor the pipeline adds later still gets a chip, after the known ones.
   const extra = [...byName.keys()].filter((n) => !known.has(n));

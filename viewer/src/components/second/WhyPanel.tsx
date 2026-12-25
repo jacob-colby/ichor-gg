@@ -19,10 +19,12 @@ const THREAT_WORDS: { key: ThreatKey; label: string }[] = [
   { key: "walls", label: "Walls" },
 ];
 
-export function WhyPanel({ god, mode, isModel, buildLabel, changes, culprits, enemiesKnown, comparison, meta, kitLine }: {
+export function WhyPanel({ god, mode, isModel, measuredIsMain = true, buildLabel, changes, culprits, enemiesKnown, comparison, meta, kitLine }: {
   god: string;
   mode: Mode;
   isModel: boolean;
+  /** The main six is also the build the comparison measures. */
+  measuredIsMain?: boolean;
   buildLabel: string;
   changes: CoreChange[];
   culprits: Record<ThreatKey, string[]>;
@@ -61,8 +63,12 @@ export function WhyPanel({ god, mode, isModel, buildLabel, changes, culprits, en
         <h3 className="font-cond text-[20px] font-extrabold text-ink">How the six is chosen</h3>
         <p className="mt-1">
           {isModel
-            ? `Ichor's main six is the model's own answer: each item's stats priced in gold against what it costs, weighed by how well they fit ${god}'s kit — not copied from what's popular.`
-            : `The ${buildLabel} build leans the same pricing toward one job. Ichor's main six is the one the comparison measures.`}
+            ? mode === "conquest" && !measuredIsMain
+              ? `Ichor's main six prices each item's stats in gold against what it costs, weighs how well they fit ${god}'s kit, and blends in ${god} players' win and pick rates. The Experimental build is the same pricing with no win or pick rate in it, and it's the one the comparison measures.`
+              : `Ichor's main six is the model's own answer: each item's stats priced in gold against what it costs, weighed by how well they fit ${god}'s kit.`
+            : buildLabel === "Experimental"
+              ? `The Experimental build is the model's own answer: each item's stats priced in gold against what it costs, weighed by how well they fit ${god}'s kit, with no win or pick rate in it. It's the one the comparison measures.`
+              : `The ${buildLabel} build leans Ichor's main six toward one job. The Experimental build is the one the comparison measures.`}
           {mode !== "conquest" && ` ${MODE_NAME[mode]} has no win data, so nothing here is ranked on results.`}
         </p>
       </section>
@@ -73,7 +79,7 @@ export function WhyPanel({ god, mode, isModel, buildLabel, changes, culprits, en
           <p className="mt-1">
             Both sixes play the same fights in a combat model{meta ? ` at level ${meta.level}` : ""}, with item
             passives simulated where the model can. Within ±{Math.round((meta?.band ?? 0.05) * 100)}% is about even.
-            {comparison.coverage && ` It simulates ${Math.round(comparison.coverage.ichor * 100)}% of the gold in Ichor's six and ${Math.round(comparison.coverage.community * 100)}% of theirs.`}
+            {comparison.coverage && ` It simulates ${Math.round(comparison.coverage.ichor * 100)}% of the gold in Ichor's ${measuredIsMain ? "" : "Experimental "}six and ${Math.round(comparison.coverage.community * 100)}% of theirs.`}
           </p>
           {kitLine && <p className="mt-1 text-note text-quiet">{kitLine}</p>}
         </section>

@@ -37,7 +37,7 @@ import { useDraft, MODE_TEAM_SIZE } from "../../lib/draft";
 import { archetypeEntries, useDraftResult } from "../../lib/useDraftResult";
 import { useUrlState } from "../../lib/urlState";
 import { toHash } from "../../lib/useHashRoute";
-import { diffSix, focusOptions, hybridEvidence, swapLead, MAIN_LABEL, type SlotSwap } from "../../lib/focus";
+import { diffSix, focusOptions, hybridEvidence, swapLead, MAIN_LABEL, MEASURED_LABEL, type SlotSwap } from "../../lib/focus";
 import { mostPicked, transferFlags } from "../../lib/mostPicked";
 import { starterShare } from "../../lib/starters";
 import { godLane, laneTextClass } from "../../lib/roleAccent";
@@ -53,7 +53,7 @@ import { KitTile, type KitAlternative } from "./KitTile";
 import { MostPicked, TransferNotes } from "./MostPicked";
 import { anyAspectLine, communityLines, communitySix } from "./communityBuild";
 import { AspectCommunity, aspectCount, aspectEntry } from "./AspectCommunity";
-import { MAIN_ARCHETYPE, decodePageQuery, encodePageQuery, aspectNote } from "./pageState";
+import { MAIN_ARCHETYPE, MEASURED_ARCHETYPE, decodePageQuery, encodePageQuery, aspectNote } from "./pageState";
 import { VerdictLine } from "./VerdictLine";
 import { ItemRow } from "./ItemRow";
 import { EnemyStrip } from "./EnemyStrip";
@@ -128,6 +128,10 @@ export function GodPage({ god, data, onView }: {
   // base), so a focus the dedupe folded away comes back as its own chip here.
   const options = useMemo(() => focusOptions(r.archetypes, MAIN_ARCHETYPE), [r.archetypes]);
   const mainOpt = options[0];
+  // The six the head-to-head measures: its own chip, or the main six itself
+  // when the two are the same build (Joust, Arena, and some Conquest gods).
+  const measuredOpt = options.find((o) => o.archetype === MEASURED_ARCHETYPE) ?? mainOpt;
+  const measuredIsMain = measuredOpt === mainOpt;
   const selected = options.find((o) => o.archetype === q.build) ?? mainOpt;
   // The entry `useDraftResult` is adapting — the survivor when `build=` names
   // a collapsed alias, so this can read `core` while the chip reads Burst.
@@ -142,11 +146,11 @@ export function GodPage({ god, data, onView }: {
   const aspectOfArch = suggested.find((b) => b.archetype === chipArch && !!b.aspect);
   const aspectChangesBuild = !!aspectOfArch && !sameOrder(aspectOfArch.slot_order, baseOfArch?.slot_order);
   const aspectOnBuild = q.aspect && r.aspectScored && aspectChangesBuild;
-  // The same question of the main six, which is what the Community side's
-  // verdict speaks for whatever focus Ichor's side was left on.
-  const baseOfMain = suggested.find((b) => b.archetype === MAIN_ARCHETYPE && !b.aspect);
-  const aspectOfMain = suggested.find((b) => b.archetype === MAIN_ARCHETYPE && !!b.aspect);
-  const aspectOnMain = q.aspect && r.aspectScored && !!aspectOfMain && !sameOrder(aspectOfMain.slot_order, baseOfMain?.slot_order);
+  // The same question of the measured six, which is what the Community
+  // side's verdict speaks for whatever focus Ichor's side was left on.
+  const baseOfMeasured = suggested.find((b) => b.archetype === MEASURED_ARCHETYPE && !b.aspect);
+  const aspectOfMeasured = suggested.find((b) => b.archetype === MEASURED_ARCHETYPE && !!b.aspect);
+  const aspectOnMeasured = q.aspect && r.aspectScored && !!aspectOfMeasured && !sameOrder(aspectOfMeasured.slot_order, baseOfMeasured?.slot_order);
   // The base kit's main six: what the aspect is measured against.
   const baseMainSix = useMemo(
     () => focusOptions(archetypeEntries(data.builds, god.name, mode, false), MAIN_ARCHETYPE)[0]?.six ?? [],
@@ -169,11 +173,13 @@ export function GodPage({ god, data, onView }: {
 
   const verdict = cmp.loading && mode === "conquest" ? null : verdictSentence({
     d: cmp.data, god: god.name, mode,
-    // The Community side reads the sentence Ichor's main six reads: the
-    // measurement holds both sixes, and the community has no focuses.
-    archetype: onCommunity ? MAIN_ARCHETYPE : archetype,
-    shownSix: onCommunity ? mainOpt?.six ?? [] : shipped,
-    aspectBuild: (onCommunity ? aspectOnMain : aspectOnBuild) ? aspectName : null,
+    // The Community side reads the sentence Ichor's measured six reads: the
+    // measurement holds both sixes, and the community has no focuses. It
+    // names that six as Experimental when the lead is a different build.
+    archetype: onCommunity ? MEASURED_ARCHETYPE : archetype,
+    shownSix: onCommunity ? measuredOpt?.six ?? [] : shipped,
+    aspectBuild: (onCommunity ? aspectOnMeasured : aspectOnBuild) ? aspectName : null,
+    ichorName: onCommunity && !measuredIsMain ? `Ichor's ${MEASURED_LABEL} six` : undefined,
     band: cmp.meta?.band, draftSwaps: onCommunity ? 0 : r.changeCount,
     side: onCommunity ? "community" : "ichor",
   });
@@ -279,6 +285,10 @@ export function GodPage({ god, data, onView }: {
   const clearEnemies = () => { enemies.forEach((_, i) => setEnemy(i, "")); writeVs([]); };
 
   const buildLabel = isMain ? "Ichor's main six" : selected.label;
+  // In Conquest the lead six is the blend with players' records, and the page
+  // says so under the strip; in Joust and Arena it is the model alone.
+  const blendLine = isMain && mode === "conquest" && !measuredIsMain
+    ? `${MAIN_LABEL} blends gold value and kit fit with ${god.name} players' win and pick rates.` : null;
   const listLabel = onCommunity ? (mode === "conquest" ? "The community's six" : "Conquest's community six")
     : isMain ? MAIN_LABEL : `${selected.label} build`;
 
@@ -288,13 +298,11 @@ export function GodPage({ god, data, onView }: {
   const evidenceFor = (s: SlotSwap) => hybridEvidence(
     hybridSwaps.find((h) => h.added === s.added && h.removed === s.removed), god.name, selected?.entry.borrowed_from);
   const adjustNote = isMain || !selected ? null
-    : selected.archetype === "core"
-      ? `Balanced weighs ${god.name} players' win and pick rates beside gold value and kit fit; ${MAIN_LABEL} leaves them out.`
+    : selected.archetype === MEASURED_ARCHETYPE
+      ? `${MEASURED_LABEL} is the model's own answer, gold value and kit fit with no win or pick rate in it. It's the build the head-to-head measures.`
       : selected.archetype === "hybrid"
-        ? `Hybrid keeps the model's strongest picks and lets a strong ${selected.entry.borrowed_from ? `${selected.entry.borrowed_from} ` : ""}player record take a weaker slot.`
-        : mode === "conquest"
-          ? `In Conquest every focus is a lean on Balanced, which weighs players' win and pick rates; ${MAIN_LABEL} leaves them out.`
-          : null;
+        ? `Hybrid keeps the ${MEASURED_LABEL} build's strongest picks and lets a strong ${selected.entry.borrowed_from ? `${selected.entry.borrowed_from} ` : ""}player record take a weaker slot.`
+        : null;
   const swapList = (list: SlotSwap[], evidence?: (s: SlotSwap) => string | null) => (
     <ul className="mt-1 space-y-0.5" data-testid="swap-list">
       {list.map((s, i) => {
@@ -351,7 +359,7 @@ export function GodPage({ god, data, onView }: {
   );
 
   const why = (
-    <WhyPanel god={god.name} mode={mode} isModel={isMain} buildLabel={buildLabel}
+    <WhyPanel god={god.name} mode={mode} isModel={isMain} measuredIsMain={measuredIsMain} buildLabel={buildLabel}
       changes={r.result?.diff.changes ?? []} culprits={r.threatCulprits} enemiesKnown={r.enemiesKnown}
       comparison={cmp.data} meta={cmp.meta} kitLine={kitLine} />
   );
@@ -427,12 +435,13 @@ export function GodPage({ god, data, onView }: {
             <div className="mt-2 lg:mt-3">
               <FocusStrip options={options} selected={selected?.archetype ?? MAIN_ARCHETYPE} onSelect={choose}
                 aspect={aspectSwitch(aspectChangesBuild)} />
-              {(aspectLine || !isMain) && (
+              {(aspectLine || !isMain || blendLine) && (
                 <div className="mt-1 space-y-2 lg:mt-2" data-testid="adjust-line" aria-live="polite">
                   {/* The aspect's swaps fold away on a phone the way a focus's
                       do (#138's swapDetail): one summary line, the list one
                       tap away, so the six starts on the first screen. With no
                       swap there is nothing to fold, and it stays one line. */}
+                  {blendLine && <p data-testid="blend-line" className="text-note text-muted">{blendLine}</p>}
                   {aspectLine && (
                     <div data-testid="aspect-line">
                       {swapDetail(
