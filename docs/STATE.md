@@ -3060,6 +3060,27 @@ side-by-side verdicts alone.
   and the pro-builds match. It also inherits the Sim's assumptions as the
   objective, such as Avatar's Parashu's active being used at the start of
   every fight (worth 7 of the 20 points on Chiron).
+- **Weigh damage against survival by role in the verdict** (Jacob,
+  2026-12-25). `side_by_side` counts the two axes equally for every role,
+  with one 5% band, so a Mid mage and a Solo tank are judged on the same
+  trade. `build_quality.ROLE_OBJECTIVES` already names a per-role objective
+  and the verdict does not read it; on 2026-12-24 data (before the no-aspect
+  community and the passive re-measure) reading it would have moved about 29
+  verdicts. 22,435 matches in the match store showed no measurable effect of
+  extra defense on winning, which is confounded rather than a null, so the
+  per-role weights are a judgment and have to be stated as one.
+- **Kinetic Cuirass and Amanita Charm are priced too cheaply for their
+  stats** (Jacob, 2026-12-25). After the passive re-measure (#214) Kinetic
+  Cuirass is in 42 Conquest `model` cores and Amanita Charm in 33. Stats
+  drive it, not the passives: with Kinetic Cuirass's passive credited at zero
+  it was still in 38 cores, and zeroing both passives left Kinetic Cuirass
+  in 41 and Amanita Charm in 30 (both measured on 2026-12-24 data, before
+  #214). Against 240 pro
+  builds from SmiteSource Open 2026 (Nov 28-29, OB48, read in a separate
+  session), Ichor's cores would hold them 103 and 100 times where the pros
+  finished them 6 and 4 times. The same trace found both items cheap for
+  their stats in `efficiency`. No fix has been tested; §4.35 already halved
+  efficiency's share in `quality` for the same template.
 
 ### Two thirds of the shipped builds rest on nothing measurable
 The builds are no longer *identical* to Conquest's, at least:
