@@ -188,13 +188,13 @@ builds:
   archetype: core
   slot_order:
   - Tyrfing
-  - Dominance
   - The Reaper
   - Tekko-Kagi
   - Silverbranch Bow
+  - Demon Blade
   - Deathbringer
   flex_slots:
-  - Dominance
+  - Demon Blade
   - Tekko-Kagi
   situational_swaps:
   - vs_tag: heavy_cc
@@ -210,11 +210,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Tyrfing, The Reaper, Tekko-Kagi, Riptalon, Lernaean Bow, Golden Blade,
-    Eye of the Storm, Titan''s Bane, Rage, Toxic Blade, The Crusher, Qin''s Blade,
-    Bloodforge, Avatar''s Parashu, Hydra''s Lament, Barbed Carver, Runeforged Hammer,
-    Berserker''s Shield, Pendulum Blade, Avenging Blade, Sun Beam Bow, Musashi''s
-    Dual Swords, Odysseus'' Bow.'
+    this god: Tyrfing, The Reaper, Tekko-Kagi, Lernaean Bow, Riptalon, Eye of the
+    Storm, Golden Blade, Titan''s Bane, Rage, Toxic Blade, Qin''s Blade, Bloodforge,
+    Avatar''s Parashu, The Crusher, Hydra''s Lament, Barbed Carver, Runeforged Hammer,
+    Berserker''s Shield, Pendulum Blade, Musashi''s Dual Swords, Avenging Blade, Sun
+    Beam Bow, Odysseus'' Bow.'
   slot_scores:
     Tyrfing:
       total: 0.5
@@ -222,15 +222,9 @@ builds:
       win: 0.46
       pick: 0.04
       fit: 0.69
-    Dominance:
-      total: 0.49
-      efficiency: 0.47
-      win: 0.49
-      pick: 0.44
-      fit: 0.56
     The Reaper:
-      total: 0.5
-      efficiency: 0.56
+      total: 0.49
+      efficiency: 0.55
       win: 0.51
       pick: 0.0
       fit: 0.49
@@ -246,16 +240,22 @@ builds:
       win: 0.54
       pick: 0.15
       fit: 0.56
-    Deathbringer:
+    Demon Blade:
       total: 0.49
-      efficiency: 0.41
+      efficiency: 0.39
+      win: 0.53
+      pick: 0.17
+      fit: 0.71
+    Deathbringer:
+      total: 0.51
+      efficiency: 0.45
       win: 0.6
       pick: 0.24
       fit: 0.45
   community_ordered:
   - Tyrfing
-  - Dominance
   - Silverbranch Bow
+  - Demon Blade
   - Deathbringer
   starter: &id001
     base: Gilded Arrow
@@ -277,10 +277,10 @@ builds:
   - Transcendence
   - Hydra's Lament
   - Dominance
-  - The Reaper
-  - Heartseeker
+  - Silverbranch Bow
+  - Deathbringer
   flex_slots:
-  - The Reaper
+  - Silverbranch Bow
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -296,26 +296,26 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Hydra''s
-    Lament, The Reaper, Tyrfing, Tekko-Kagi, Lernaean Bow, Eye of the Storm, Titan''s
-    Bane, Arondight, Golden Blade, Riptalon, Pendulum Blade, The Crusher, Rage, Bloodforge,
-    Transcendence, Avatar''s Parashu, Qin''s Blade, Runeforged Hammer, Shield Splitter,
-    Toxic Blade, Barbed Carver, Avenging Blade, Musashi''s Dual Swords.'
+    Lament, The Reaper, Tyrfing, Tekko-Kagi, Eye of the Storm, Lernaean Bow, Titan''s
+    Bane, Arondight, Bloodforge, Pendulum Blade, Rage, Golden Blade, Avatar''s Parashu,
+    The Crusher, Riptalon, Qin''s Blade, Transcendence, Runeforged Hammer, Toxic Blade,
+    Barbed Carver, Shield Splitter, Avenging Blade, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.55
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.53
       pick: 0.24
       fit: 0.45
     Transcendence:
-      total: 0.44
-      efficiency: 0.5
+      total: 0.43
+      efficiency: 0.49
       win: 0.51
       pick: 0.0
       fit: 0.25
     Hydra's Lament:
-      total: 0.49
-      efficiency: 0.55
+      total: 0.48
+      efficiency: 0.54
       win: 0.51
       pick: 0.0
       fit: 0.44
@@ -325,22 +325,23 @@ builds:
       win: 0.49
       pick: 0.44
       fit: 0.5
-    The Reaper:
+    Silverbranch Bow:
       total: 0.48
-      efficiency: 0.56
-      win: 0.51
-      pick: 0.0
-      fit: 0.36
-    Heartseeker:
-      total: 0.48
+      efficiency: 0.5
+      win: 0.54
+      pick: 0.15
+      fit: 0.34
+    Deathbringer:
+      total: 0.49
       efficiency: 0.45
-      win: 0.5
-      pick: 0.25
-      fit: 0.56
+      win: 0.6
+      pick: 0.24
+      fit: 0.33
   community_ordered:
   - Jotunn's Revenge
   - Dominance
-  - Heartseeker
+  - Silverbranch Bow
+  - Deathbringer
   starter: *id001
   relic: *id002
 - source: suggested
@@ -369,15 +370,15 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Crit / auto-attack skew (efficiency + fit + win/pick). Underrated for
-    this god: Tyrfing, The Reaper, Tekko-Kagi, Riptalon, Lernaean Bow, Golden Blade,
-    Rage, Eye of the Storm, Titan''s Bane, Toxic Blade, Qin''s Blade, The Crusher,
-    Bloodforge, Avatar''s Parashu, Hydra''s Lament, Runeforged Hammer, Barbed Carver,
-    Berserker''s Shield, Musashi''s Dual Swords, Pendulum Blade, Avenging Blade, Sun
-    Beam Bow, Odysseus'' Bow.'
+    this god: Tyrfing, The Reaper, Tekko-Kagi, Lernaean Bow, Riptalon, Rage, Eye of
+    the Storm, Golden Blade, Titan''s Bane, Qin''s Blade, Toxic Blade, Bloodforge,
+    Avatar''s Parashu, The Crusher, Hydra''s Lament, Barbed Carver, Berserker''s Shield,
+    Runeforged Hammer, Musashi''s Dual Swords, Pendulum Blade, Odysseus'' Bow, Sun
+    Beam Bow, Avenging Blade.'
   slot_scores:
     Rage:
       total: 0.47
-      efficiency: 0.48
+      efficiency: 0.49
       win: 0.51
       pick: 0.0
       fit: 0.48
@@ -389,12 +390,12 @@ builds:
       fit: 0.64
     The Reaper:
       total: 0.49
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.51
       pick: 0.0
       fit: 0.44
     Silverbranch Bow:
-      total: 0.5
+      total: 0.51
       efficiency: 0.5
       win: 0.54
       pick: 0.15
@@ -406,8 +407,8 @@ builds:
       pick: 0.17
       fit: 0.73
     Deathbringer:
-      total: 0.5
-      efficiency: 0.41
+      total: 0.51
+      efficiency: 0.45
       win: 0.6
       pick: 0.24
       fit: 0.48
@@ -426,7 +427,7 @@ builds:
   - Hydra's Lament
   - The Reaper
   - Silverbranch Bow
-  - Heartseeker
+  - Deathbringer
   flex_slots:
   - Hydra's Lament
   - Transcendence
@@ -435,41 +436,41 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
-  - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
+    swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
-    god: The Reaper, Hydra''s Lament, Tyrfing, Tekko-Kagi, Eye of the Storm, Titan''s
-    Bane, Riptalon, Pendulum Blade, Arondight, Lernaean Bow, The Crusher, Golden Blade,
-    Toxic Blade, Avatar''s Parashu, Rage, Bloodforge, Qin''s Blade, Damaru, Runeforged
-    Hammer, Barbed Carver, Avenging Blade, Totem of Death, Odysseus'' Bow.'
+    god: The Reaper, Hydra''s Lament, Tekko-Kagi, Tyrfing, Eye of the Storm, Titan''s
+    Bane, Pendulum Blade, Lernaean Bow, Riptalon, Arondight, Avatar''s Parashu, The
+    Crusher, Bloodforge, Toxic Blade, Rage, Golden Blade, Qin''s Blade, Damaru, Runeforged
+    Hammer, Barbed Carver, Avenging Blade, Odysseus'' Bow, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.55
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.53
       pick: 0.24
       fit: 0.48
     Transcendence:
       total: 0.42
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.51
       pick: 0.0
       fit: 0.14
     Hydra's Lament:
-      total: 0.48
-      efficiency: 0.55
+      total: 0.47
+      efficiency: 0.54
       win: 0.51
       pick: 0.0
       fit: 0.37
     The Reaper:
-      total: 0.49
-      efficiency: 0.56
+      total: 0.48
+      efficiency: 0.55
       win: 0.51
       pick: 0.0
       fit: 0.41
@@ -479,30 +480,30 @@ builds:
       win: 0.54
       pick: 0.15
       fit: 0.44
-    Heartseeker:
+    Deathbringer:
       total: 0.48
       efficiency: 0.45
-      win: 0.5
-      pick: 0.25
-      fit: 0.54
+      win: 0.6
+      pick: 0.24
+      fit: 0.29
   community_ordered:
   - Jotunn's Revenge
   - Silverbranch Bow
-  - Heartseeker
+  - Deathbringer
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Golden Blade
   - Berserker's Shield
   - Kinetic Cuirass
   - Shield Splitter
   - The Reaper
+  - Deathbringer
   - Amanita Charm
   flex_slots:
   - Shield Splitter
-  - Golden Blade
+  - Deathbringer
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -518,17 +519,11 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, The Reaper, Kinetic Cuirass, Shield
-    Splitter, Phoenix Feather, Riptalon, Shield of the Phoenix, Yogi''s Necklace,
-    Golden Blade, Runeforged Hammer, Bloodforge, Tyrfing, Draconic Scale, Pharaoh''s
-    Curse, Shogun''s Ofuda, Erosion, Toxic Blade, Shifter''s Shield, Tekko-Kagi, Lernaean
-    Bow, Avenging Blade, Ragnarok''s Wake, Umbral Link, Qin''s Blade, Spirit Robe.'
+    Splitter, Phoenix Feather, Shield of the Phoenix, Bloodforge, Yogi''s Necklace,
+    Riptalon, Golden Blade, Runeforged Hammer, Tyrfing, Draconic Scale, Pharaoh''s
+    Curse, Shogun''s Ofuda, Toxic Blade, Erosion, Shifter''s Shield, Tekko-Kagi, Lernaean
+    Bow, Avenging Blade, Umbral Link, Qin''s Blade, Spirit Robe.'
   slot_scores:
-    Golden Blade:
-      total: 0.49
-      efficiency: 0.52
-      win: 0.51
-      pick: 0.0
-      fit: 0.51
     Berserker's Shield:
       total: 0.54
       efficiency: 0.72
@@ -548,31 +543,39 @@ builds:
       pick: 0.0
       fit: 0.35
     The Reaper:
-      total: 0.52
-      efficiency: 0.56
+      total: 0.51
+      efficiency: 0.55
       win: 0.51
       pick: 0.0
       fit: 0.61
+    Deathbringer:
+      total: 0.48
+      efficiency: 0.45
+      win: 0.6
+      pick: 0.24
+      fit: 0.29
     Amanita Charm:
       total: 0.57
       efficiency: 0.69
       win: 0.51
       pick: 0.0
       fit: 0.66
+  community_ordered:
+  - Deathbringer
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: anti-tank
   slot_order:
   - Jotunn's Revenge
-  - Eye of the Storm
   - The Reaper
   - Tekko-Kagi
   - Silverbranch Bow
+  - Deathbringer
   - Heartseeker
   flex_slots:
-  - Tekko-Kagi
-  - Eye of the Storm
+  - Heartseeker
+  - Deathbringer
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -587,27 +590,21 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: The Reaper, Tekko-Kagi, Riptalon, Eye of the Storm, Titan''s Bane,
-    Tyrfing, The Crusher, Toxic Blade, Avatar''s Parashu, Lernaean Bow, Avenging Blade,
-    Golden Blade, Rage, Pendulum Blade, Qin''s Blade, Bloodforge, Hydra''s Lament,
-    Oath-Sworn Spear, Runeforged Hammer, Barbed Carver, Odysseus'' Bow, Musashi''s
-    Dual Swords.'
+    for this god: The Reaper, Tekko-Kagi, Eye of the Storm, Titan''s Bane, Riptalon,
+    Tyrfing, Toxic Blade, Avatar''s Parashu, The Crusher, Lernaean Bow, Avenging Blade,
+    Golden Blade, Rage, Bloodforge, Qin''s Blade, Pendulum Blade, Hydra''s Lament,
+    Barbed Carver, Oath-Sworn Spear, Runeforged Hammer, Musashi''s Dual Swords, Odysseus''
+    Bow.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.51
-      efficiency: 0.51
+      efficiency: 0.52
       win: 0.53
       pick: 0.24
       fit: 0.51
-    Eye of the Storm:
-      total: 0.49
-      efficiency: 0.54
-      win: 0.51
-      pick: 0.0
-      fit: 0.51
     The Reaper:
       total: 0.51
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.51
       pick: 0.0
       fit: 0.6
@@ -623,15 +620,22 @@ builds:
       win: 0.54
       pick: 0.15
       fit: 0.65
+    Deathbringer:
+      total: 0.49
+      efficiency: 0.45
+      win: 0.6
+      pick: 0.24
+      fit: 0.36
     Heartseeker:
       total: 0.5
-      efficiency: 0.45
+      efficiency: 0.43
       win: 0.5
       pick: 0.25
       fit: 0.71
   community_ordered:
   - Jotunn's Revenge
   - Silverbranch Bow
+  - Deathbringer
   - Heartseeker
   starter: *id001
   relic: *id002
@@ -640,13 +644,13 @@ builds:
   slot_order:
   - Tyrfing
   - Dominance
-  - The Reaper
+  - Tekko-Kagi
   - Riptalon
   - Silverbranch Bow
   - Deathbringer
   flex_slots:
-  - The Reaper
-  - Deathbringer
+  - Riptalon
+  - Tekko-Kagi
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -661,11 +665,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Tyrfing, Riptalon, The Reaper, Tekko-Kagi, Golden Blade, Lernaean Bow,
-    Qin''s Blade, Toxic Blade, Eye of the Storm, Titan''s Bane, Rage, The Crusher,
-    Bloodforge, Hydra''s Lament, Avatar''s Parashu, Berserker''s Shield, Sun Beam
-    Bow, Runeforged Hammer, Barbed Carver, Odysseus'' Bow, Musashi''s Dual Swords,
-    Hastened Fatalis.'
+    this god: Tyrfing, Riptalon, Tekko-Kagi, The Reaper, Lernaean Bow, Golden Blade,
+    Qin''s Blade, Toxic Blade, Eye of the Storm, Titan''s Bane, Rage, Bloodforge,
+    Avatar''s Parashu, The Crusher, Hydra''s Lament, Berserker''s Shield, Barbed Carver,
+    Sun Beam Bow, Runeforged Hammer, Odysseus'' Bow, Pendulum Blade, Musashi''s Dual
+    Swords, Hastened Fatalis.'
   slot_scores:
     Tyrfing:
       total: 0.5
@@ -679,15 +683,15 @@ builds:
       win: 0.49
       pick: 0.44
       fit: 0.5
-    The Reaper:
+    Tekko-Kagi:
       total: 0.48
-      efficiency: 0.56
+      efficiency: 0.48
       win: 0.51
       pick: 0.0
-      fit: 0.37
+      fit: 0.54
     Riptalon:
-      total: 0.49
-      efficiency: 0.45
+      total: 0.48
+      efficiency: 0.43
       win: 0.51
       pick: 0.0
       fit: 0.66
@@ -698,8 +702,8 @@ builds:
       pick: 0.15
       fit: 0.57
     Deathbringer:
-      total: 0.48
-      efficiency: 0.41
+      total: 0.49
+      efficiency: 0.45
       win: 0.6
       pick: 0.24
       fit: 0.34
@@ -714,14 +718,14 @@ builds:
   archetype: cooldown
   slot_order:
   - Jotunn's Revenge
-  - Tyrfing
   - Hydra's Lament
   - Arondight
-  - The Reaper
   - Silverbranch Bow
+  - Pendulum Blade
+  - Deathbringer
   flex_slots:
-  - Tyrfing
-  - The Reaper
+  - Arondight
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -736,66 +740,67 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
-    + fit + win/pick). Underrated for this god: Hydra''s Lament, Arondight, Tyrfing,
-    The Reaper, Pendulum Blade, Damaru, Riptalon, Tekko-Kagi, Lernaean Bow, Eye of
-    the Storm, Genji''s Guard, Titan''s Bane, Golden Blade, Qin''s Blade, Rage, Toxic
-    Blade, The Crusher, Totem of Death, Breastplate of Valor, Chandra''s Grace, Avatar''s
-    Parashu, Barbed Carver, Screeching Gargoyle, Freya''s Tears.'
+    + fit + win/pick). Underrated for this god: Hydra''s Lament, Arondight, Pendulum
+    Blade, Tyrfing, The Reaper, Damaru, Tekko-Kagi, Lernaean Bow, Eye of the Storm,
+    Riptalon, Genji''s Guard, Titan''s Bane, Qin''s Blade, Bloodforge, Rage, Golden
+    Blade, Toxic Blade, Breastplate of Valor, Avatar''s Parashu, Totem of Death, The
+    Crusher, Chandra''s Grace, Barbed Carver, Screeching Gargoyle.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.55
-      efficiency: 0.65
+      total: 0.56
+      efficiency: 0.66
       win: 0.53
       pick: 0.24
       fit: 0.5
-    Tyrfing:
-      total: 0.47
-      efficiency: 0.54
-      win: 0.46
-      pick: 0.04
-      fit: 0.44
     Hydra's Lament:
       total: 0.49
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.51
       pick: 0.0
       fit: 0.48
     Arondight:
       total: 0.47
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.51
       pick: 0.0
       fit: 0.38
-    The Reaper:
-      total: 0.47
-      efficiency: 0.56
-      win: 0.51
-      pick: 0.0
-      fit: 0.28
     Silverbranch Bow:
       total: 0.48
       efficiency: 0.5
       win: 0.54
       pick: 0.15
       fit: 0.37
+    Pendulum Blade:
+      total: 0.47
+      efficiency: 0.45
+      win: 0.51
+      pick: 0.11
+      fit: 0.5
+    Deathbringer:
+      total: 0.48
+      efficiency: 0.45
+      win: 0.6
+      pick: 0.24
+      fit: 0.26
   community_ordered:
   - Jotunn's Revenge
-  - Tyrfing
   - Silverbranch Bow
+  - Pendulum Blade
+  - Deathbringer
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: model
   slot_order:
+  - Lernaean Bow
   - Tyrfing
-  - The Reaper
   - Tekko-Kagi
   - Riptalon
   - Silverbranch Bow
   - Demon Blade
   flex_slots:
   - Silverbranch Bow
-  - The Reaper
+  - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -810,24 +815,24 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Tyrfing, Riptalon, Tekko-Kagi, The Reaper, Golden Blade,
-    Lernaean Bow, Toxic Blade, Qin''s Blade, The Crusher, Titan''s Bane, Rage, Eye
-    of the Storm, Avatar''s Parashu, Barbed Carver, Bloodforge, Musashi''s Dual Swords,
-    Hydra''s Lament, Runeforged Hammer, Sun Beam Bow, Pendulum Blade, Odysseus'' Bow,
-    Avenging Blade, Berserker''s Shield.'
+    Underrated for this god: Tyrfing, Tekko-Kagi, Riptalon, Lernaean Bow, The Reaper,
+    Golden Blade, Qin''s Blade, Toxic Blade, The Crusher, Titan''s Bane, Rage, Eye
+    of the Storm, Avatar''s Parashu, Bloodforge, Barbed Carver, Musashi''s Dual Swords,
+    Hydra''s Lament, Pendulum Blade, Sun Beam Bow, Runeforged Hammer, Odysseus'' Bow,
+    Berserker''s Shield, Avenging Blade.'
   slot_scores:
+    Lernaean Bow:
+      total: 0.48
+      efficiency: 0.48
+      win: 0.51
+      pick: 0.0
+      fit: 0.56
     Tyrfing:
       total: 0.5
       efficiency: 0.54
       win: 0.46
       pick: 0.04
       fit: 0.69
-    The Reaper:
-      total: 0.5
-      efficiency: 0.56
-      win: 0.51
-      pick: 0.0
-      fit: 0.49
     Tekko-Kagi:
       total: 0.49
       efficiency: 0.48
@@ -835,8 +840,8 @@ builds:
       pick: 0.0
       fit: 0.64
     Riptalon:
-      total: 0.49
-      efficiency: 0.45
+      total: 0.48
+      efficiency: 0.43
       win: 0.51
       pick: 0.0
       fit: 0.67
@@ -884,11 +889,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s core, corrected where the community is clearly right (efficiency
-    + fit + win/pick). Underrated for this god: Tyrfing, Riptalon, Tekko-Kagi, The
-    Reaper, Golden Blade, Lernaean Bow, Toxic Blade, Qin''s Blade, The Crusher, Titan''s
-    Bane, Rage, Eye of the Storm, Avatar''s Parashu, Barbed Carver, Bloodforge, Musashi''s
-    Dual Swords, Hydra''s Lament, Runeforged Hammer, Sun Beam Bow, Pendulum Blade,
-    Odysseus'' Bow, Avenging Blade, Berserker''s Shield.'
+    + fit + win/pick). Underrated for this god: Tyrfing, Tekko-Kagi, Riptalon, Lernaean
+    Bow, The Reaper, Golden Blade, Qin''s Blade, Toxic Blade, The Crusher, Titan''s
+    Bane, Rage, Eye of the Storm, Avatar''s Parashu, Bloodforge, Barbed Carver, Musashi''s
+    Dual Swords, Hydra''s Lament, Pendulum Blade, Sun Beam Bow, Runeforged Hammer,
+    Odysseus'' Bow, Berserker''s Shield, Avenging Blade.'
   slot_scores:
     Tyrfing:
       total: 0.5
@@ -903,8 +908,8 @@ builds:
       pick: 0.0
       fit: 0.64
     Riptalon:
-      total: 0.49
-      efficiency: 0.45
+      total: 0.48
+      efficiency: 0.43
       win: 0.51
       pick: 0.0
       fit: 0.67
@@ -921,8 +926,8 @@ builds:
       pick: 0.17
       fit: 0.71
     Deathbringer:
-      total: 0.49
-      efficiency: 0.41
+      total: 0.51
+      efficiency: 0.45
       win: 0.6
       pick: 0.24
       fit: 0.45
@@ -933,9 +938,9 @@ builds:
   - Deathbringer
   swaps:
   - added: Deathbringer
-    removed: The Reaper
+    removed: Lernaean Bow
     reason: community 60% win over 274 matches (vs 51% on this god), taking the model's
-      weakest slot from The Reaper
+      weakest slot from Lernaean Bow
   starter: *id001
   relic: *id002
 community_aspects:

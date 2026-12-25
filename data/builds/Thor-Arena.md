@@ -33,13 +33,13 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.53
-      efficiency: 0.46
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.61
     Jotunn's Revenge:
       total: 0.57
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -57,13 +57,13 @@ builds:
       fit: 0.49
     Runeforged Hammer:
       total: 0.54
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.52
     The Reaper:
-      total: 0.69
-      efficiency: 0.56
+      total: 0.68
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -89,8 +89,8 @@ builds:
   - Shield Splitter
   - Transcendence
   - Hydra's Lament
-  - The Reaper
   - Heartseeker
+  - Amanita Charm
   flex_slots:
   - Shield Splitter
   - Transcendence
@@ -99,8 +99,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -111,8 +111,8 @@ builds:
     data).
   slot_scores:
     Jotunn's Revenge:
-      total: 0.57
-      efficiency: 0.65
+      total: 0.58
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -124,28 +124,28 @@ builds:
       fit: 0.34
     Transcendence:
       total: 0.38
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.27
     Hydra's Lament:
-      total: 0.51
-      efficiency: 0.55
+      total: 0.5
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
-    The Reaper:
-      total: 0.6
-      efficiency: 0.56
-      win: 0.5
-      pick: 0.0
-      fit: 0.65
     Heartseeker:
-      total: 0.52
-      efficiency: 0.45
+      total: 0.51
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.59
+    Amanita Charm:
+      total: 0.59
+      efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
   starter: *id001
   relic: *id002
 - source: suggested
@@ -153,17 +153,17 @@ builds:
   slot_order:
   - Toxic Blade
   - Jotunn's Revenge
-  - Kinetic Cuirass
   - Transcendence
   - The Reaper
   - Heartseeker
+  - Avatar's Parashu
   flex_slots:
-  - Kinetic Cuirass
+  - Toxic Blade
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -177,38 +177,38 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.49
-      efficiency: 0.39
+      total: 0.5
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.59
     Jotunn's Revenge:
       total: 0.59
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.52
-    Kinetic Cuirass:
-      total: 0.48
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.35
     Transcendence:
       total: 0.32
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.15
     The Reaper:
       total: 0.63
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.7
     Heartseeker:
-      total: 0.51
-      efficiency: 0.45
+      total: 0.5
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
+    Avatar's Parashu:
+      total: 0.53
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -244,12 +244,12 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -261,19 +261,19 @@ builds:
       pick: 0.0
       fit: 0.52
     Runeforged Hammer:
-      total: 0.54
-      efficiency: 0.57
+      total: 0.53
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.51
     The Reaper:
-      total: 0.67
-      efficiency: 0.56
+      total: 0.66
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.77
     Amanita Charm:
-      total: 0.74
+      total: 0.75
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -287,15 +287,15 @@ builds:
   - Toxic Blade
   - Jotunn's Revenge
   - The Reaper
-  - The Crusher
   - Heartseeker
+  - Avatar's Parashu
   flex_slots:
-  - The Crusher
+  - Heartseeker
   - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -310,37 +310,37 @@ builds:
   slot_scores:
     Avenging Blade:
       total: 0.61
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.73
     Toxic Blade:
       total: 0.58
-      efficiency: 0.39
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.77
     Jotunn's Revenge:
       total: 0.63
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.6
     The Reaper:
-      total: 0.74
-      efficiency: 0.56
+      total: 0.73
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.91
-    The Crusher:
-      total: 0.58
-      efficiency: 0.5
+    Heartseeker:
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.67
-    Heartseeker:
-      total: 0.61
-      efficiency: 0.45
+      fit: 0.77
+    Avatar's Parashu:
+      total: 0.63
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -375,8 +375,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.62
-      efficiency: 0.52
+      total: 0.61
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -399,8 +399,8 @@ builds:
       pick: 0.0
       fit: 0.61
     Riptalon:
-      total: 0.65
-      efficiency: 0.45
+      total: 0.63
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.84
@@ -442,13 +442,13 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.55
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.4
     Jotunn's Revenge:
       total: 0.6
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -459,14 +459,14 @@ builds:
       pick: 0.0
       fit: 0.76
     Gladiator's Shield:
-      total: 0.52
-      efficiency: 0.43
+      total: 0.53
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.61
     Hydra's Lament:
       total: 0.53
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -508,13 +508,13 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.53
-      efficiency: 0.46
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.61
     Jotunn's Revenge:
       total: 0.57
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -532,13 +532,13 @@ builds:
       fit: 0.49
     Runeforged Hammer:
       total: 0.54
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.52
     The Reaper:
-      total: 0.69
-      efficiency: 0.56
+      total: 0.68
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -574,7 +574,7 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.57
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -592,19 +592,19 @@ builds:
       fit: 0.49
     Runeforged Hammer:
       total: 0.54
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.52
     The Reaper:
-      total: 0.69
-      efficiency: 0.56
+      total: 0.68
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.82
     Titan's Bane:
       total: 0.52
-      efficiency: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.55

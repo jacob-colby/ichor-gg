@@ -210,15 +210,15 @@ builds:
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Heartseeker, Amanita Charm, Shield Splitter, Kinetic Cuirass, Berserker''s
-    Shield, Jotunn''s Revenge, Shield of the Phoenix, Runeforged Hammer, Draconic
-    Scale, Erosion, Eye of Providence, Oni Hunter''s Garb, Xibalban Effigy, The Reaper,
-    Screeching Gargoyle, Stone of Binding, Wyrmskin Hide, Avenging Blade, Mantle Of
-    Discord, Ragnarok''s Wake, Gladiator''s Shield, Sanguine Lash, Void Stone, Prophetic
-    Cloak, Hussar''s Wings.'
+    this god: Amanita Charm, Shield Splitter, Kinetic Cuirass, Berserker''s Shield,
+    Jotunn''s Revenge, Shield of the Phoenix, Runeforged Hammer, Draconic Scale, Erosion,
+    Eye of Providence, Oni Hunter''s Garb, Xibalban Effigy, The Reaper, Screeching
+    Gargoyle, Stone of Binding, Wyrmskin Hide, Mantle Of Discord, Ragnarok''s Wake,
+    Avenging Blade, Gladiator''s Shield, Sanguine Lash, Void Stone, Prophetic Cloak,
+    Void Shield, Hussar''s Wings.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -231,7 +231,7 @@ builds:
       fit: 0.6
     Hydra's Lament:
       total: 0.53
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.6
       pick: 0.16
       fit: 0.42
@@ -242,8 +242,8 @@ builds:
       pick: 0.06
       fit: 0.38
     Heartseeker:
-      total: 0.58
-      efficiency: 0.45
+      total: 0.57
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.46
@@ -280,7 +280,7 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Hydra's Lament
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -297,11 +297,11 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield of the Phoenix, Shield Splitter, Kinetic Cuirass,
-    The Reaper, Phoenix Feather, Berserker''s Shield, Runeforged Hammer, Jotunn''s
-    Revenge, Yogi''s Necklace, Bloodforge, Draconic Scale, Chandra''s Grace, Erosion,
-    Oni Hunter''s Garb, Avenging Blade, Wyrmskin Hide, Regrowth Striders, Glorious
-    Pridwen, Ragnarok''s Wake, Gladiator''s Shield, Devourer''s Gauntlet, Golden Blade,
-    Umbral Link, Sanguine Lash, Spirit Robe.'
+    The Reaper, Phoenix Feather, Berserker''s Shield, Bloodforge, Jotunn''s Revenge,
+    Runeforged Hammer, Yogi''s Necklace, Draconic Scale, Chandra''s Grace, Oni Hunter''s
+    Garb, Erosion, Avenging Blade, Wyrmskin Hide, Regrowth Striders, Glorious Pridwen,
+    Ragnarok''s Wake, Gladiator''s Shield, Devourer''s Gauntlet, Umbral Link, Sanguine
+    Lash, Golden Blade, Spirit Robe.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.53
@@ -322,14 +322,14 @@ builds:
       pick: 0.0
       fit: 0.76
     Hydra's Lament:
-      total: 0.54
-      efficiency: 0.55
+      total: 0.53
+      efficiency: 0.54
       win: 0.6
       pick: 0.16
       fit: 0.43
     Heartseeker:
-      total: 0.58
-      efficiency: 0.45
+      total: 0.57
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.47
@@ -354,8 +354,8 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
   - Shield Splitter
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -371,15 +371,15 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Heartseeker, Pendulum Blade, Amanita Charm, Jotunn''s Revenge, Shield
-    Splitter, Kinetic Cuirass, Screeching Gargoyle, The Reaper, Stone of Binding,
-    Avenging Blade, Berserker''s Shield, Void Stone, Void Shield, The Crusher, Eye
-    of the Storm, Runeforged Hammer, Titan''s Bane, Shield of the Phoenix, Draconic
-    Scale, Erosion, Avatar''s Parashu, Wyrmskin Hide, Gladiator''s Shield, Tekko-Kagi,
-    Sanguine Lash, Oath-Sworn Spear.'
+    Splitter, Kinetic Cuirass, Screeching Gargoyle, Stone of Binding, The Reaper,
+    Berserker''s Shield, Avenging Blade, Void Stone, Void Shield, Eye of the Storm,
+    The Crusher, Runeforged Hammer, Shield of the Phoenix, Titan''s Bane, Draconic
+    Scale, Erosion, Avatar''s Parashu, Wyrmskin Hide, Gladiator''s Shield, Sanguine
+    Lash, Tekko-Kagi, Oath-Sworn Spear.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.52
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.46
       pick: 0.12
       fit: 0.52
@@ -391,19 +391,19 @@ builds:
       fit: 0.45
     Hydra's Lament:
       total: 0.52
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.6
       pick: 0.16
       fit: 0.34
     Pendulum Blade:
       total: 0.53
-      efficiency: 0.44
+      efficiency: 0.45
       win: 0.65
       pick: 0.08
       fit: 0.52
     Heartseeker:
       total: 0.6
-      efficiency: 0.45
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.65
@@ -447,15 +447,15 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Berserker''s Shield, Amanita Charm, Kinetic Cuirass, Shield Splitter,
-    Tyrfing, Golden Blade, Shield of the Phoenix, Jotunn''s Revenge, Runeforged Hammer,
-    Draconic Scale, Pharaoh''s Curse, Oni Hunter''s Garb, Shogun''s Ofuda, Erosion,
+    Tyrfing, Golden Blade, Jotunn''s Revenge, Shield of the Phoenix, Runeforged Hammer,
+    Oni Hunter''s Garb, Draconic Scale, Pharaoh''s Curse, Shogun''s Ofuda, Erosion,
     Xibalban Effigy, Toxic Blade, Screeching Gargoyle, Lernaean Bow, Silverbranch
-    Bow, Dominance, Stone of Binding, Riptalon, Ragnarok''s Wake, Qin''s Blade, Gladiator''s
-    Shield.'
+    Bow, Qin''s Blade, Stone of Binding, Dominance, Ragnarok''s Wake, Gladiator''s
+    Shield, Riptalon.'
   slot_scores:
     Golden Blade:
       total: 0.49
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -473,13 +473,13 @@ builds:
       fit: 0.55
     Hydra's Lament:
       total: 0.51
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.6
       pick: 0.16
       fit: 0.28
     Heartseeker:
-      total: 0.56
-      efficiency: 0.45
+      total: 0.55
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.34
@@ -504,15 +504,15 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
   - Pendulum Blade
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Shell of Rebuke — magical protection
+    swap_item: Shell of Rebuke
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -520,12 +520,12 @@ builds:
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
-    + fit + win/pick). Underrated for this god: Amanita Charm, Kinetic Cuirass, Pendulum
-    Blade, Shield of the Phoenix, Shield Splitter, Jotunn''s Revenge, Berserker''s
-    Shield, Screeching Gargoyle, Gladiator''s Shield, Draconic Scale, Arondight, Prophetic
-    Cloak, Runeforged Hammer, Oni Hunter''s Garb, Erosion, Xibalban Effigy, Midgardian
-    Mail, Chandra''s Grace, Stone of Binding, Damaru, Ragnarok''s Wake, Regrowth Striders,
-    Glorious Pridwen, Void Stone, Void Shield.'
+    + fit + win/pick). Underrated for this god: Amanita Charm, Pendulum Blade, Kinetic
+    Cuirass, Shield of the Phoenix, Shield Splitter, Jotunn''s Revenge, Berserker''s
+    Shield, Screeching Gargoyle, Gladiator''s Shield, Draconic Scale, Oni Hunter''s
+    Garb, Prophetic Cloak, Arondight, Erosion, Runeforged Hammer, Xibalban Effigy,
+    Midgardian Mail, Chandra''s Grace, Stone of Binding, Ragnarok''s Wake, Mantle
+    Of Discord, Regrowth Striders, Glorious Pridwen, Void Stone, Void Shield.'
   slot_scores:
     Breastplate of Valor:
       total: 0.52
@@ -534,26 +534,26 @@ builds:
       pick: 0.19
       fit: 0.44
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.51
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.51
     Hydra's Lament:
       total: 0.54
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.6
       pick: 0.16
       fit: 0.48
     Pendulum Blade:
-      total: 0.51
-      efficiency: 0.44
+      total: 0.52
+      efficiency: 0.45
       win: 0.65
       pick: 0.08
       fit: 0.42
     Heartseeker:
       total: 0.55
-      efficiency: 0.45
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.32
@@ -597,14 +597,14 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Shield Splitter, Kinetic Cuirass, Amanita Charm, Draconic
-    Scale, Erosion, Runeforged Hammer, Shield of the Phoenix, Jotunn''s Revenge, Wyrmskin
+    Scale, Erosion, Runeforged Hammer, Jotunn''s Revenge, Shield of the Phoenix, Wyrmskin
     Hide, Sanguine Lash, Berserker''s Shield, Gladiator''s Shield, Stone of Binding,
-    Avenging Blade, Xibalban Effigy, Hussar''s Wings, Ragnarok''s Wake, Prophetic
-    Cloak, Oni Hunter''s Garb, The Reaper, Screeching Gargoyle, Heartseeker, Void
-    Stone, Mantle Of Discord, Eye of Providence.'
+    Avenging Blade, Xibalban Effigy, Hussar''s Wings, Ragnarok''s Wake, Oni Hunter''s
+    Garb, Prophetic Cloak, Screeching Gargoyle, Void Stone, The Reaper, Mantle Of
+    Discord, Eye of Providence, Void Shield.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -623,7 +623,7 @@ builds:
       fit: 0.48
     Draconic Scale:
       total: 0.49
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -648,13 +648,13 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Shield Splitter
-  - Hydra's Lament
+  - Shield of the Phoenix
   - Heartseeker
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Erosion
-  - Hydra's Lament
+  - Shield Splitter
+  - Shield of the Phoenix
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -663,18 +663,18 @@ builds:
     swap: Shell of Rebuke — magical protection
     swap_item: Shell of Rebuke
   - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Kinetic Cuirass, Shield Splitter, Erosion, Shield of
-    the Phoenix, Berserker''s Shield, Stampede, Void Stone, Spectral Armor, Phoenix
-    Feather, The Reaper, Void Shield, Runeforged Hammer, Doublet of Binding, Sanguine
-    Lash, Draconic Scale, Jotunn''s Revenge, Umbral Link, Shogun''s Ofuda, Yogi''s
-    Necklace, Mystical Mail, Pharaoh''s Curse, Bloodforge, Avenging Blade, Chandra''s
-    Grace, Wyrmskin Hide, Gladiator''s Shield, Glorious Pridwen.'
+    this god: Amanita Charm, Kinetic Cuirass, Erosion, Shield Splitter, Shield of
+    the Phoenix, Berserker''s Shield, Stampede, Spectral Armor, Void Stone, Phoenix
+    Feather, Void Shield, Doublet of Binding, Runeforged Hammer, The Reaper, Jotunn''s
+    Revenge, Sanguine Lash, Draconic Scale, Umbral Link, Bloodforge, Shogun''s Ofuda,
+    Pharaoh''s Curse, Mystical Mail, Avenging Blade, Wyrmskin Hide, Chandra''s Grace,
+    Ragnarok''s Wake, Gladiator''s Shield, Glorious Pridwen.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.54
@@ -688,15 +688,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.54
-    Hydra's Lament:
+    Shield of the Phoenix:
       total: 0.53
-      efficiency: 0.55
-      win: 0.6
-      pick: 0.16
-      fit: 0.41
+      efficiency: 0.58
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
     Heartseeker:
       total: 0.57
-      efficiency: 0.45
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.45
@@ -713,7 +713,6 @@ builds:
       pick: 0.0
       fit: 0.85
   community_ordered:
-  - Hydra's Lament
   - Heartseeker
   starter: *id001
   relic: *id002
@@ -728,7 +727,7 @@ builds:
   - Heartseeker
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Hydra's Lament
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -745,11 +744,11 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield of the Phoenix, Shield Splitter, Kinetic Cuirass,
-    Erosion, The Reaper, Phoenix Feather, Berserker''s Shield, Stampede, Void Stone,
-    Spectral Armor, Runeforged Hammer, Umbral Link, Void Shield, Sanguine Lash, Jotunn''s
-    Revenge, Doublet of Binding, Yogi''s Necklace, Bloodforge, Draconic Scale, Chandra''s
-    Grace, Shogun''s Ofuda, Mystical Mail, Pharaoh''s Curse, Wyrmskin Hide, Regrowth
-    Striders, Glorious Pridwen, Devourer''s Gauntlet.'
+    Erosion, The Reaper, Phoenix Feather, Berserker''s Shield, Bloodforge, Stampede,
+    Spectral Armor, Umbral Link, Void Stone, Jotunn''s Revenge, Runeforged Hammer,
+    Void Shield, Sanguine Lash, Doublet of Binding, Yogi''s Necklace, Draconic Scale,
+    Chandra''s Grace, Shogun''s Ofuda, Pharaoh''s Curse, Mystical Mail, Wyrmskin Hide,
+    Regrowth Striders, Glorious Pridwen, Devourer''s Gauntlet.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.53
@@ -770,14 +769,14 @@ builds:
       pick: 0.0
       fit: 0.76
     Hydra's Lament:
-      total: 0.54
-      efficiency: 0.55
+      total: 0.53
+      efficiency: 0.54
       win: 0.6
       pick: 0.16
       fit: 0.43
     Heartseeker:
-      total: 0.58
-      efficiency: 0.45
+      total: 0.57
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.47
@@ -796,7 +795,7 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
-  - Hydra's Lament
+  - Jotunn's Revenge
   - Void Shield
   - Void Stone
   - Pendulum Blade
@@ -804,7 +803,7 @@ builds:
   - Amanita Charm
   flex_slots:
   - Pendulum Blade
-  - Hydra's Lament
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -813,26 +812,25 @@ builds:
     swap: Kinetic Cuirass — magical protection
     swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Erosion — physical protection
+    swap_item: Erosion
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: Amanita Charm, Heartseeker, Void Stone, Void Shield, The Reaper,
-    Pendulum Blade, Jotunn''s Revenge, Kinetic Cuirass, Shield Splitter, Erosion,
-    Shield of the Phoenix, Avenging Blade, Berserker''s Shield, Screeching Gargoyle,
-    Stampede, Stone of Binding, Spectral Armor, Phoenix Feather, Doublet of Binding,
-    Runeforged Hammer, The Crusher, Eye of the Storm, Sanguine Lash, Umbral Link,
-    Draconic Scale, Titan''s Bane, Shogun''s Ofuda, Mystical Mail, Pharaoh''s Curse,
-    Riptalon.'
+    for this god: Amanita Charm, Heartseeker, Void Stone, Void Shield, Pendulum Blade,
+    The Reaper, Jotunn''s Revenge, Kinetic Cuirass, Erosion, Shield Splitter, Shield
+    of the Phoenix, Avenging Blade, Berserker''s Shield, Screeching Gargoyle, Stampede,
+    Spectral Armor, Stone of Binding, Phoenix Feather, Doublet of Binding, Runeforged
+    Hammer, Eye of the Storm, Umbral Link, Sanguine Lash, Bloodforge, The Crusher,
+    Titan''s Bane, Shogun''s Ofuda, Pharaoh''s Curse, Mystical Mail, Riptalon.'
   slot_scores:
-    Hydra's Lament:
+    Jotunn's Revenge:
       total: 0.52
-      efficiency: 0.55
-      win: 0.6
-      pick: 0.16
-      fit: 0.33
+      efficiency: 0.66
+      win: 0.46
+      pick: 0.12
+      fit: 0.51
     Void Shield:
       total: 0.53
       efficiency: 0.46
@@ -847,24 +845,24 @@ builds:
       fit: 0.99
     Pendulum Blade:
       total: 0.53
-      efficiency: 0.44
+      efficiency: 0.45
       win: 0.65
       pick: 0.08
       fit: 0.51
     Heartseeker:
-      total: 0.6
-      efficiency: 0.45
+      total: 0.59
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.64
     Amanita Charm:
-      total: 0.6
+      total: 0.61
       efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.92
   community_ordered:
-  - Hydra's Lament
+  - Jotunn's Revenge
   - Pendulum Blade
   - Heartseeker
   starter: *id001
@@ -880,8 +878,8 @@ builds:
   - Pharaoh's Curse
   - Shogun's Ofuda
   flex_slots:
-  - Kinetic Cuirass
   - Shogun's Ofuda
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -896,12 +894,12 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Berserker''s Shield, Pharaoh''s Curse, Kinetic Cuirass,
-    Shogun''s Ofuda, Erosion, Shield of the Phoenix, Shield Splitter, Golden Blade,
-    Tyrfing, Stampede, Void Stone, Spectral Armor, Phoenix Feather, Void Shield, Doublet
-    of Binding, The Reaper, Riptalon, Runeforged Hammer, Yogi''s Necklace, Umbral
-    Link, Draconic Scale, Sanguine Lash, Mystical Mail, Toxic Blade, Chandra''s Grace,
-    Qin''s Blade.'
+    this god: Amanita Charm, Berserker''s Shield, Pharaoh''s Curse, Shogun''s Ofuda,
+    Kinetic Cuirass, Erosion, Shield of the Phoenix, Shield Splitter, Tyrfing, Stampede,
+    Spectral Armor, Void Stone, Golden Blade, Phoenix Feather, Void Shield, Doublet
+    of Binding, The Reaper, Umbral Link, Runeforged Hammer, Yogi''s Necklace, Sanguine
+    Lash, Riptalon, Draconic Scale, Bloodforge, Toxic Blade, Mystical Mail, Chandra''s
+    Grace, Qin''s Blade.'
   slot_scores:
     Berserker's Shield:
       total: 0.55
@@ -916,8 +914,8 @@ builds:
       pick: 0.0
       fit: 0.5
     Heartseeker:
-      total: 0.56
-      efficiency: 0.45
+      total: 0.55
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.34
@@ -928,14 +926,14 @@ builds:
       pick: 0.0
       fit: 0.9
     Pharaoh's Curse:
-      total: 0.51
+      total: 0.52
       efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.78
     Shogun's Ofuda:
       total: 0.51
-      efficiency: 0.49
+      efficiency: 0.5
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -964,18 +962,18 @@ builds:
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Shell of Rebuke — physical protection
+    swap_item: Shell of Rebuke
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Amanita Charm, Shield of the Phoenix,
-    Kinetic Cuirass, Erosion, Shield Splitter, Jotunn''s Revenge, Berserker''s Shield,
-    Stampede, Void Stone, Spectral Armor, Chandra''s Grace, Phoenix Feather, Void
-    Shield, Doublet of Binding, Screeching Gargoyle, The Reaper, Gladiator''s Shield,
-    Draconic Scale, Regrowth Striders, Umbral Link, Shogun''s Ofuda, Glorious Pridwen,
-    Mystical Mail, Sanguine Lash, Pharaoh''s Curse, Prophetic Cloak.'
+    Kinetic Cuirass, Erosion, Jotunn''s Revenge, Shield Splitter, Berserker''s Shield,
+    Stampede, Spectral Armor, Void Stone, Phoenix Feather, Chandra''s Grace, Void
+    Shield, Doublet of Binding, Screeching Gargoyle, Gladiator''s Shield, Umbral Link,
+    The Reaper, Regrowth Striders, Draconic Scale, Shogun''s Ofuda, Glorious Pridwen,
+    Sanguine Lash, Pharaoh''s Curse, Mystical Mail, Prophetic Cloak.'
   slot_scores:
     Breastplate of Valor:
       total: 0.52
@@ -990,20 +988,20 @@ builds:
       pick: 0.0
       fit: 0.53
     Shield of the Phoenix:
-      total: 0.54
+      total: 0.55
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.79
     Hydra's Lament:
       total: 0.54
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.6
       pick: 0.16
       fit: 0.47
     Heartseeker:
       total: 0.55
-      efficiency: 0.45
+      efficiency: 0.43
       win: 0.76
       pick: 0.1
       fit: 0.32
@@ -1046,12 +1044,12 @@ builds:
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Amanita Charm, Erosion, Sanguine Lash, Kinetic Cuirass,
-    Shield of the Phoenix, Void Stone, Void Shield, Stampede, Spectral Armor, Shield
-    Splitter, Doublet of Binding, Umbral Link, Phoenix Feather, Shogun''s Ofuda, Mystical
-    Mail, Pharaoh''s Curse, The Reaper, Runeforged Hammer, Draconic Scale, Wyrmskin
-    Hide, Berserker''s Shield, Gladiator''s Shield, Avenging Blade, Glorious Pridwen,
-    Bloodforge, Chandra''s Grace, Jotunn''s Revenge, Yogi''s Necklace.'
+    Underrated for this god: Amanita Charm, Erosion, Sanguine Lash, Shield of the
+    Phoenix, Kinetic Cuirass, Void Stone, Void Shield, Stampede, Spectral Armor, Umbral
+    Link, Shield Splitter, Doublet of Binding, Phoenix Feather, Shogun''s Ofuda, Pharaoh''s
+    Curse, Mystical Mail, The Reaper, Runeforged Hammer, Draconic Scale, Berserker''s
+    Shield, Wyrmskin Hide, Bloodforge, Gladiator''s Shield, Jotunn''s Revenge, Glorious
+    Pridwen, Avenging Blade, Chandra''s Grace, Ragnarok''s Wake.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.54

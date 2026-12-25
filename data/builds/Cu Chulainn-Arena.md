@@ -20,8 +20,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -32,8 +32,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.52
+      total: 0.57
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -111,8 +111,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
-      efficiency: 0.52
+      total: 0.56
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -123,7 +123,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.55
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -151,15 +151,15 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
-  - Golden Blade
   - Avenging Blade
   - Toxic Blade
+  - Berserker's Shield
   - Jotunn's Revenge
+  - Void Stone
   - The Reaper
-  - Heartseeker
   flex_slots:
-  - Heartseeker
-  - Golden Blade
+  - Void Stone
+  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -176,15 +176,9 @@ builds:
   rationale: Full-penetration anti-tank skew (efficiency + fit). Arena — math + mode
     profile (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.52
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.51
     Avenging Blade:
       total: 0.57
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -194,24 +188,30 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.74
+    Berserker's Shield:
+      total: 0.51
+      efficiency: 0.72
+      win: 0.5
+      pick: 0.0
+      fit: 0.3
     Jotunn's Revenge:
-      total: 0.55
-      efficiency: 0.65
+      total: 0.56
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.45
+    Void Stone:
+      total: 0.52
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.56
     The Reaper:
-      total: 0.66
-      efficiency: 0.56
+      total: 0.65
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.75
-    Heartseeker:
-      total: 0.54
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.63
   starter: *id001
   relic: *id002
 - source: suggested
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.61
-      efficiency: 0.52
+      total: 0.6
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -267,8 +267,8 @@ builds:
       pick: 0.0
       fit: 0.59
     Riptalon:
-      total: 0.59
-      efficiency: 0.45
+      total: 0.58
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -309,8 +309,8 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.52
-      efficiency: 0.7
+      total: 0.51
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.34
@@ -322,7 +322,7 @@ builds:
       fit: 0.29
     Jotunn's Revenge:
       total: 0.52
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.38
@@ -334,7 +334,7 @@ builds:
       fit: 0.68
     Hydra's Lament:
       total: 0.5
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -363,8 +363,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -375,8 +375,8 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.52
+      total: 0.57
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.64

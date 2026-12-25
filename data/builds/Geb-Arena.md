@@ -56,7 +56,7 @@ builds:
       pick: 0.0
       fit: 0.59
     Amanita Charm:
-      total: 0.74
+      total: 0.75
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -112,7 +112,7 @@ builds:
   slot_scores:
     Bancroft's Talon:
       total: 0.51
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.5
@@ -142,7 +142,7 @@ builds:
       fit: 0.29
     Lotus Sickle:
       total: 0.47
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.37
@@ -158,8 +158,8 @@ builds:
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Magi's Cloak
   - Erosion
+  - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -376,12 +376,12 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.54
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.38
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -393,8 +393,8 @@ builds:
       pick: 0.0
       fit: 0.74
     Gladiator's Shield:
-      total: 0.51
-      efficiency: 0.43
+      total: 0.52
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -406,7 +406,7 @@ builds:
       fit: 0.51
     Lotus Sickle:
       total: 0.5
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -441,8 +441,8 @@ builds:
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.6
-      efficiency: 0.52
+      total: 0.59
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -507,8 +507,8 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.57
-      efficiency: 0.52
+      total: 0.56
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -537,8 +537,8 @@ builds:
       pick: 0.0
       fit: 0.52
     Soul Gem:
-      total: 0.65
-      efficiency: 0.58
+      total: 0.66
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.73
@@ -597,7 +597,7 @@ builds:
       pick: 0.0
       fit: 0.59
     Amanita Charm:
-      total: 0.74
+      total: 0.75
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -639,8 +639,8 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.5
-      efficiency: 0.7
+      total: 0.49
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.29
@@ -669,7 +669,7 @@ builds:
       pick: 0.0
       fit: 0.59
     Amanita Charm:
-      total: 0.74
+      total: 0.75
       efficiency: 0.69
       win: 0.5
       pick: 0.0

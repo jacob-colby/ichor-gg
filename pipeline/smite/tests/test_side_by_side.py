@@ -345,13 +345,19 @@ def test_frozen_medusa_reproduces_the_worked_example():
     # cast in the 10s window, raw 30 + 8% x 145 Strength = 41.6, through
     # 70 x (1 - 0.20) - 5 = 51 protection -> x 100/151 = 27.55. The ability
     # channel moves by exactly that; attack and proc are unchanged to the digit.
-    assert round(s.total()) == 8882
+    # 8882 until 2026-12-25, when Riptalon's "+10% damage above 50% health"
+    # clause, which the item no longer has, left the simulator
+    # (`test_ob50_passives`). The attack channel moves by exactly 1/1.10
+    # (6858.1 -> 6234.6); ability and proc are unchanged to the digit.
+    assert round(s.total()) == 8258
     # The active on (2026-11-02): pressed at t=0, +90 Attack Damage and +40%
     # attack speed for 6 attacks, 15s cooldown, refreshed by the one kill.
     on = sbs.Sim(god, six, items, t)
     on.run_window()
     assert on.kills == 1 and on.assists == 1
-    assert round(on.total()) == 10473          # 10445 + the same 27.55
+    # 10473 until 2026-12-25 (10445 + the same 27.55); Riptalon's removed
+    # clause takes the attack channel to 1/1.10 again (8143.4 -> 7403.1).
+    assert round(on.total()) == 9732
 
 
 # ── Invariants over the live data ─────────────────────────────────────────

@@ -13,8 +13,8 @@ builds:
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Draconic Scale
   - Shield Splitter
+  - Draconic Scale
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -51,7 +51,7 @@ builds:
       fit: 0.55
     Draconic Scale:
       total: 0.57
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -87,13 +87,13 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Shield of the Phoenix
-  - Freya's Tears
   - Draconic Scale
+  - Shifter's Shield
   - Amanita Charm
   - Erosion
   flex_slots:
   - Draconic Scale
-  - Freya's Tears
+  - Shifter's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -117,20 +117,20 @@ builds:
       pick: 0.0
       fit: 0.69
     Shield of the Phoenix:
-      total: 0.7
+      total: 0.71
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.83
-    Freya's Tears:
-      total: 0.55
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
     Draconic Scale:
       total: 0.56
-      efficiency: 0.54
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.59
+    Shifter's Shield:
+      total: 0.55
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -190,7 +190,7 @@ builds:
       fit: 0.72
     Toxic Blade:
       total: 0.59
-      efficiency: 0.39
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -208,7 +208,7 @@ builds:
       fit: 0.71
     Soul Gem:
       total: 0.74
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.9
@@ -267,8 +267,8 @@ builds:
       pick: 0.0
       fit: 0.53
     Riptalon:
-      total: 0.56
-      efficiency: 0.45
+      total: 0.55
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -309,20 +309,20 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.7
+      total: 0.57
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Gladiator's Shield:
-      total: 0.55
-      efficiency: 0.43
+      total: 0.56
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -334,13 +334,13 @@ builds:
       fit: 0.6
     Lotus Sickle:
       total: 0.54
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.52
     Soul Gem:
       total: 0.73
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -388,7 +388,7 @@ builds:
       fit: 0.33
     Jotunn's Revenge:
       total: 0.54
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: str-int
   slot_order:
+  - Toxic Blade
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
-  - Death Metal
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
   - Jotunn's Revenge
-  - Death Metal
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -435,14 +435,20 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
+    Toxic Blade:
+      total: 0.48
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.57
     Jotunn's Revenge:
       total: 0.52
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.38
@@ -458,12 +464,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.44
-    Death Metal:
-      total: 0.49
-      efficiency: 0.64
-      win: 0.5
-      pick: 0.0
-      fit: 0.33
     Rod of Tahuti:
       total: 0.56
       efficiency: 0.81
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.31
     Soul Gem:
-      total: 0.7
-      efficiency: 0.58
+      total: 0.71
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.82
@@ -488,8 +488,8 @@ builds:
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Draconic Scale
   - Shield Splitter
+  - Draconic Scale
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -526,7 +526,7 @@ builds:
       fit: 0.55
     Draconic Scale:
       total: 0.57
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.61

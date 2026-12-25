@@ -38,8 +38,8 @@ builds:
       pick: 0.0
       fit: 0.69
     Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
+      total: 0.54
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -50,14 +50,14 @@ builds:
       pick: 0.0
       fit: 0.57
     The Reaper:
-      total: 0.61
-      efficiency: 0.56
+      total: 0.6
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.66
     Riptalon:
-      total: 0.63
-      efficiency: 0.45
+      total: 0.62
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.81
@@ -112,13 +112,13 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.55
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.44
     Transcendence:
-      total: 0.37
-      efficiency: 0.5
+      total: 0.36
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.24
@@ -129,20 +129,20 @@ builds:
       pick: 0.0
       fit: 0.48
     Hydra's Lament:
-      total: 0.49
-      efficiency: 0.55
+      total: 0.48
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.42
     The Reaper:
       total: 0.58
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.6
     Heartseeker:
-      total: 0.5
-      efficiency: 0.45
+      total: 0.49
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -181,10 +181,10 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.67
+      fit: 0.66
     Rage:
       total: 0.46
-      efficiency: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -195,8 +195,8 @@ builds:
       pick: 0.0
       fit: 0.54
     Riptalon:
-      total: 0.62
-      efficiency: 0.45
+      total: 0.61
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.66
     Deathbringer:
-      total: 0.42
-      efficiency: 0.41
+      total: 0.44
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -243,38 +243,38 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.54
+      total: 0.53
       efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.64
     Jotunn's Revenge:
       total: 0.56
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.46
     Tyrfing:
-      total: 0.5
+      total: 0.49
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.45
     The Reaper:
       total: 0.6
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.64
     The Crusher:
       total: 0.46
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.43
     Heartseeker:
-      total: 0.49
-      efficiency: 0.45
+      total: 0.48
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.53
@@ -283,15 +283,15 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Golden Blade
   - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
+  - Shield Splitter
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
   - Kinetic Cuirass
-  - Golden Blade
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -300,26 +300,20 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Glorious Pridwen — physical protection
+    swap_item: Glorious Pridwen
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: Lifesteal bruiser skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.48
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.44
     Toxic Blade:
       total: 0.56
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.67
+      fit: 0.66
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
@@ -332,6 +326,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.43
+    Shield Splitter:
+      total: 0.48
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.31
     Shield of the Phoenix:
       total: 0.59
       efficiency: 0.58
@@ -339,7 +339,7 @@ builds:
       pick: 0.0
       fit: 0.6
     Amanita Charm:
-      total: 0.67
+      total: 0.68
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -352,7 +352,7 @@ builds:
   - Toxic Blade
   - Jotunn's Revenge
   - Tyrfing
-  - Riptalon
+  - The Reaper
   - Silverbranch Bow
   - Heartseeker
   flex_slots:
@@ -382,7 +382,7 @@ builds:
       fit: 0.79
     Jotunn's Revenge:
       total: 0.59
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -392,12 +392,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.48
-    Riptalon:
-      total: 0.67
-      efficiency: 0.45
+    The Reaper:
+      total: 0.66
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
-      fit: 0.89
+      fit: 0.77
     Silverbranch Bow:
       total: 0.53
       efficiency: 0.5
@@ -405,8 +405,8 @@ builds:
       pick: 0.0
       fit: 0.56
     Heartseeker:
-      total: 0.55
-      efficiency: 0.45
+      total: 0.54
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -441,7 +441,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.59
+      total: 0.58
       efficiency: 0.43
       win: 0.5
       pick: 0.0
@@ -454,24 +454,24 @@ builds:
       fit: 0.61
     Qin's Blade:
       total: 0.5
-      efficiency: 0.4
+      efficiency: 0.42
       win: 0.5
       pick: 0.0
       fit: 0.59
     The Reaper:
-      total: 0.57
-      efficiency: 0.56
+      total: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.58
     Riptalon:
-      total: 0.65
-      efficiency: 0.45
+      total: 0.63
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.84
     Silverbranch Bow:
-      total: 0.5
+      total: 0.51
       efficiency: 0.5
       win: 0.5
       pick: 0.0
@@ -520,7 +520,7 @@ builds:
       fit: 0.53
     Jotunn's Revenge:
       total: 0.57
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -531,14 +531,14 @@ builds:
       pick: 0.0
       fit: 0.42
     Hydra's Lament:
-      total: 0.51
-      efficiency: 0.55
+      total: 0.5
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.47
     Pendulum Blade:
       total: 0.46
-      efficiency: 0.44
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -579,8 +579,8 @@ builds:
       pick: 0.0
       fit: 0.69
     Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
+      total: 0.54
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -591,14 +591,14 @@ builds:
       pick: 0.0
       fit: 0.57
     The Reaper:
-      total: 0.61
-      efficiency: 0.56
+      total: 0.6
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.66
     Riptalon:
-      total: 0.63
-      efficiency: 0.45
+      total: 0.62
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.81

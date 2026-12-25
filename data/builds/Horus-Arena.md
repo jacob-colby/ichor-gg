@@ -13,8 +13,8 @@ builds:
   - Freya's Tears
   - Amanita Charm
   flex_slots:
-  - Magi's Cloak
   - Jotunn's Revenge
+  - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -33,12 +33,12 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -50,7 +50,7 @@ builds:
       pick: 0.0
       fit: 0.54
     Shield Splitter:
-      total: 0.61
+      total: 0.6
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -112,12 +112,12 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -135,13 +135,13 @@ builds:
       pick: 0.0
       fit: 0.79
     Runeforged Hammer:
-      total: 0.54
-      efficiency: 0.57
+      total: 0.53
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.51
     Amanita Charm:
-      total: 0.74
+      total: 0.75
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -156,7 +156,7 @@ builds:
   - Avenging Blade
   - Jotunn's Revenge
   - Void Stone
-  - The Reaper
+  - Amanita Charm
   flex_slots:
   - Stone of Binding
   - Void Stone
@@ -165,8 +165,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -190,13 +190,13 @@ builds:
       fit: 0.66
     Avenging Blade:
       total: 0.58
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.68
     Jotunn's Revenge:
-      total: 0.6
-      efficiency: 0.65
+      total: 0.61
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -206,12 +206,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.64
-    The Reaper:
-      total: 0.67
-      efficiency: 0.56
+    Amanita Charm:
+      total: 0.66
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
-      fit: 0.77
+      fit: 0.62
   starter: *id001
   relic: *id002
 - source: suggested
@@ -243,13 +243,13 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.59
-      efficiency: 0.52
+      total: 0.58
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.66
     Toxic Blade:
-      total: 0.57
+      total: 0.58
       efficiency: 0.46
       win: 0.5
       pick: 0.0
@@ -267,7 +267,7 @@ builds:
       pick: 0.0
       fit: 0.58
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -290,12 +290,12 @@ builds:
   - Gladiator's Shield
   - Freya's Tears
   flex_slots:
-  - Gladiator's Shield
+  - Kinetic Cuirass
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -310,31 +310,31 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.57
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.44
     Jotunn's Revenge:
-      total: 0.54
-      efficiency: 0.65
+      total: 0.55
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.55
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.5
     Shield of the Phoenix:
-      total: 0.69
+      total: 0.7
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.81
     Gladiator's Shield:
       total: 0.55
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -356,8 +356,8 @@ builds:
   - Freya's Tears
   - Amanita Charm
   flex_slots:
-  - Magi's Cloak
   - Jotunn's Revenge
+  - Magi's Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -376,12 +376,12 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -393,7 +393,7 @@ builds:
       pick: 0.0
       fit: 0.54
     Shield Splitter:
-      total: 0.61
+      total: 0.6
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -415,14 +415,14 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
+  - Jotunn's Revenge
   - Kinetic Cuirass
-  - Magi's Cloak
   - Shield Splitter
   - Shell of Rebuke
   - Freya's Tears
   - Amanita Charm
   flex_slots:
-  - Magi's Cloak
+  - Jotunn's Revenge
   - Shell of Rebuke
   situational_swaps:
   - vs_tag: heavy_cc
@@ -440,20 +440,20 @@ builds:
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
+    Jotunn's Revenge:
+      total: 0.53
+      efficiency: 0.66
+      win: 0.5
+      pick: 0.0
+      fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
-    Magi's Cloak:
-      total: 0.53
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.54
     Shield Splitter:
-      total: 0.61
+      total: 0.6
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -478,9 +478,9 @@ builds:
       fit: 0.75
   swaps:
   - added: Shell of Rebuke
-    removed: Jotunn's Revenge
+    removed: Magi's Cloak
     reason: Conquest community 64% win over 160 matches (vs 55% on this god), taking
-      the model's weakest slot from Jotunn's Revenge
+      the model's weakest slot from Magi's Cloak
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

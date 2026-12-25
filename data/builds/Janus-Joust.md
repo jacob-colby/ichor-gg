@@ -45,7 +45,7 @@ builds:
       fit: 1.0
     Obsidian Shard:
       total: 0.71
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.88
@@ -57,13 +57,13 @@ builds:
       fit: 0.78
     Lotus Sickle:
       total: 0.68
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.8
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -92,7 +92,7 @@ builds:
   - Lotus Sickle
   - Soul Gem
   flex_slots:
-  - Spear of Desolation
+  - Death Metal
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -117,8 +117,8 @@ builds:
       pick: 0.0
       fit: 0.39
     Death Metal:
-      total: 0.61
-      efficiency: 0.64
+      total: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -136,13 +136,13 @@ builds:
       fit: 0.57
     Lotus Sickle:
       total: 0.61
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.66
     Soul Gem:
       total: 0.76
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.99
@@ -189,8 +189,8 @@ builds:
       pick: 0.0
       fit: 0.78
     Obsidian Shard:
-      total: 0.59
-      efficiency: 0.53
+      total: 0.6
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -202,13 +202,13 @@ builds:
       fit: 0.56
     Lotus Sickle:
       total: 0.57
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.57
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.62
+      total: 0.61
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -274,7 +274,7 @@ builds:
       fit: 0.55
     Soul Gem:
       total: 0.72
-      efficiency: 0.52
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.91
@@ -321,14 +321,14 @@ builds:
       pick: 0.0
       fit: 1.0
     Spear of the Magus:
-      total: 0.7
+      total: 0.71
       efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.85
     Obsidian Shard:
       total: 0.74
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.95
@@ -339,8 +339,8 @@ builds:
       pick: 0.0
       fit: 0.85
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -381,8 +381,8 @@ builds:
       pick: 0.0
       fit: 0.41
     Nimble Ring:
-      total: 0.53
-      efficiency: 0.57
+      total: 0.54
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -399,14 +399,14 @@ builds:
       pick: 0.0
       fit: 0.39
     Rod of Tahuti:
-      total: 0.55
+      total: 0.56
       efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.3
     Soul Gem:
-      total: 0.71
-      efficiency: 0.58
+      total: 0.72
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Heartwood Charm:
       total: 0.61
-      efficiency: 0.58
+      efficiency: 0.57
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -453,7 +453,7 @@ builds:
       pick: 0.0
       fit: 0.85
     The Cosmic Horror:
-      total: 0.68
+      total: 0.69
       efficiency: 0.52
       win: 0.5
       pick: 0.0
@@ -466,13 +466,13 @@ builds:
       fit: 0.35
     Lotus Sickle:
       total: 0.67
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.78
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -520,7 +520,7 @@ builds:
       fit: 1.0
     Obsidian Shard:
       total: 0.71
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.88
@@ -532,13 +532,13 @@ builds:
       fit: 0.78
     Lotus Sickle:
       total: 0.68
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.8
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -586,7 +586,7 @@ builds:
       fit: 1.0
     Obsidian Shard:
       total: 0.71
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.88
@@ -598,13 +598,13 @@ builds:
       fit: 0.78
     Dreamer's Idol:
       total: 0.66
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.78
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0

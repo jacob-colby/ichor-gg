@@ -188,8 +188,8 @@ builds:
   - Freya's Tears
   - Amanita Charm
   flex_slots:
-  - Tyrfing
   - Jotunn's Revenge
+  - Tyrfing
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -204,16 +204,16 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Shield Splitter, Kinetic Cuirass, Tyrfing, Jotunn''s
-    Revenge, Genji''s Guard, Runeforged Hammer, Shifter''s Shield, The Reaper, Hydra''s
-    Lament, Shield of the Phoenix, Lernaean Bow, Dominance, Avenging Blade, Draconic
-    Scale, Pharaoh''s Curse, Tekko-Kagi, Erosion, The Crusher, Heartseeker, Toxic
-    Blade, Wyrmskin Hide, Titan''s Bane, Riptalon, Demon Blade, Sanguine Lash, Shogun''s
-    Ofuda, Qin''s Blade, Golden Blade.'
+    this god: Amanita Charm, Shield Splitter, Kinetic Cuirass, Jotunn''s Revenge,
+    Tyrfing, Runeforged Hammer, Shifter''s Shield, The Reaper, Shield of the Phoenix,
+    Lernaean Bow, Hydra''s Lament, Dominance, Pharaoh''s Curse, Avenging Blade, Draconic
+    Scale, Bloodforge, Tekko-Kagi, Erosion, Toxic Blade, Rage, The Crusher, Wyrmskin
+    Hide, Titan''s Bane, Heartseeker, Demon Blade, Qin''s Blade, Sanguine Lash, Shogun''s
+    Ofuda, Golden Blade.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.48
-      efficiency: 0.65
+      total: 0.49
+      efficiency: 0.66
       win: 0.47
       pick: 0.0
       fit: 0.27
@@ -230,7 +230,7 @@ builds:
       pick: 0.0
       fit: 0.38
     Tyrfing:
-      total: 0.49
+      total: 0.48
       efficiency: 0.54
       win: 0.47
       pick: 0.0
@@ -289,11 +289,11 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield of the Phoenix, Shield Splitter, Kinetic Cuirass,
-    The Reaper, Phoenix Feather, Jotunn''s Revenge, Yogi''s Necklace, Tyrfing, Shifter''s
-    Shield, Runeforged Hammer, Bloodforge, Riptalon, Draconic Scale, Chandra''s Grace,
-    Erosion, Pharaoh''s Curse, Avenging Blade, Lernaean Bow, Dominance, Regrowth Striders,
-    Wyrmskin Hide, Devourer''s Gauntlet, Umbral Link, Glorious Pridwen, Shogun''s
-    Ofuda, Spirit Robe, Golden Blade.'
+    The Reaper, Phoenix Feather, Bloodforge, Jotunn''s Revenge, Shifter''s Shield,
+    Yogi''s Necklace, Tyrfing, Runeforged Hammer, Riptalon, Draconic Scale, Chandra''s
+    Grace, Erosion, Pharaoh''s Curse, Lernaean Bow, Avenging Blade, Dominance, Regrowth
+    Striders, Wyrmskin Hide, Umbral Link, Devourer''s Gauntlet, Glorious Pridwen,
+    Shogun''s Ofuda, Spirit Robe, Golden Blade.'
   slot_scores:
     Kinetic Cuirass:
       total: 0.5
@@ -315,7 +315,7 @@ builds:
       fit: 0.61
     Hide of the Nemean Lion:
       total: 0.49
-      efficiency: 0.54
+      efficiency: 0.55
       win: 0.56
       pick: 0.12
       fit: 0.28
@@ -353,8 +353,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Screeching Gargoyle — magical protection
+    swap_item: Screeching Gargoyle
   - vs_tag: physical_heavy
     swap: Hide of the Nemean Lion — physical protection
     swap_item: Hide of the Nemean Lion
@@ -362,22 +362,22 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: Jotunn''s Revenge, Amanita Charm, Shield Splitter, The Reaper, Avenging
-    Blade, Kinetic Cuirass, Screeching Gargoyle, Tyrfing, The Crusher, Eye of the
-    Storm, Heartseeker, Runeforged Hammer, Tekko-Kagi, Void Stone, Stone of Binding,
-    Titan''s Bane, Void Shield, Toxic Blade, Silverbranch Bow, Riptalon, Hydra''s
-    Lament, Avatar''s Parashu, Lernaean Bow, Dominance, Pharaoh''s Curse, Pendulum
-    Blade, Oath-Sworn Spear, The Executioner, Golden Blade.'
+    for this god: Jotunn''s Revenge, Amanita Charm, Shield Splitter, Avenging Blade,
+    The Reaper, Kinetic Cuirass, Screeching Gargoyle, Tyrfing, Eye of the Storm, Void
+    Stone, Stone of Binding, Tekko-Kagi, Runeforged Hammer, The Crusher, Titan''s
+    Bane, Void Shield, Toxic Blade, Heartseeker, Silverbranch Bow, Avatar''s Parashu,
+    Hydra''s Lament, Riptalon, Lernaean Bow, Pendulum Blade, Dominance, Pharaoh''s
+    Curse, Oath-Sworn Spear, The Executioner, Golden Blade.'
   slot_scores:
     Avenging Blade:
       total: 0.48
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.47
       pick: 0.0
       fit: 0.66
     Jotunn's Revenge:
       total: 0.51
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.47
       pick: 0.0
       fit: 0.45
@@ -435,12 +435,12 @@ builds:
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Tyrfing, Kinetic Cuirass, Shield Splitter, Genji''s Guard,
-    Jotunn''s Revenge, Runeforged Hammer, Toxic Blade, Pharaoh''s Curse, Lernaean
-    Bow, Shield of the Phoenix, Silverbranch Bow, Dominance, The Reaper, Riptalon,
-    Hydra''s Lament, Draconic Scale, Qin''s Blade, Tekko-Kagi, Avenging Blade, Erosion,
-    Ragnarok''s Wake, Heartseeker, Shogun''s Ofuda, Vital Amplifier, Dagger of Frenzy,
-    Demon Blade, Golden Blade.'
+    this god: Amanita Charm, Tyrfing, Kinetic Cuirass, Shield Splitter, Jotunn''s
+    Revenge, Genji''s Guard, Runeforged Hammer, Toxic Blade, Shield of the Phoenix,
+    Pharaoh''s Curse, Silverbranch Bow, Lernaean Bow, Qin''s Blade, Dominance, The
+    Reaper, Hydra''s Lament, Draconic Scale, Tekko-Kagi, Riptalon, Erosion, Avenging
+    Blade, Ragnarok''s Wake, Shogun''s Ofuda, Vital Amplifier, Dagger of Frenzy, Demon
+    Blade, Heartseeker, Golden Blade.'
   slot_scores:
     Toxic Blade:
       total: 0.45
@@ -473,7 +473,7 @@ builds:
       pick: 0.19
       fit: 0.17
     Amanita Charm:
-      total: 0.49
+      total: 0.5
       efficiency: 0.69
       win: 0.47
       pick: 0.0
@@ -512,13 +512,13 @@ builds:
     + fit + win/pick). Underrated for this god: Genji''s Guard, Jotunn''s Revenge,
     Amanita Charm, Breastplate of Valor, Shield of the Phoenix, Kinetic Cuirass, Shield
     Splitter, Hydra''s Lament, Screeching Gargoyle, Tyrfing, Runeforged Hammer, Arondight,
-    Gladiator''s Shield, Chandra''s Grace, Damaru, Draconic Scale, Pharaoh''s Curse,
-    Lernaean Bow, Dominance, Regrowth Striders, Pendulum Blade, Toxic Blade, Totem
-    of Death, Qin''s Blade, Shogun''s Ofuda, Glorious Pridwen, Golden Blade.'
+    Gladiator''s Shield, Eye of Erebus, Chandra''s Grace, Damaru, Pharaoh''s Curse,
+    Lernaean Bow, Pendulum Blade, Dominance, Toxic Blade, Regrowth Striders, Qin''s
+    Blade, Totem of Death, Shogun''s Ofuda, Glorious Pridwen, Golden Blade.'
   slot_scores:
     Genji's Guard:
       total: 0.51
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.47
       pick: 0.0
       fit: 0.33
@@ -530,7 +530,7 @@ builds:
       fit: 0.33
     Jotunn's Revenge:
       total: 0.5
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.47
       pick: 0.0
       fit: 0.38
@@ -567,7 +567,7 @@ builds:
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
+  - Kinetic Cuirass
   - Amanita Charm
   situational_swaps:
   - vs_tag: heavy_cc
@@ -583,16 +583,16 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
-    Underrated for this god: Golden Blade, Tyrfing, Kinetic Cuirass, Shield Splitter,
+    Underrated for this god: Golden Blade, Tyrfing, Shield Splitter, Kinetic Cuirass,
     Amanita Charm, Runeforged Hammer, Lernaean Bow, Dominance, Jotunn''s Revenge,
-    Avenging Blade, Demon Blade, Pharaoh''s Curse, Shogun''s Ofuda, Tekko-Kagi, Heartseeker,
-    The Reaper, Toxic Blade, Hydra''s Lament, Wyrmskin Hide, Sanguine Lash, Draconic
-    Scale, Qin''s Blade, The Crusher, Shield of the Phoenix, Erosion, Riptalon, Titan''s
-    Bane, Genji''s Guard, Shifter''s Shield.'
+    Avenging Blade, Demon Blade, Pharaoh''s Curse, Shogun''s Ofuda, Tekko-Kagi, Toxic
+    Blade, The Reaper, Sanguine Lash, Wyrmskin Hide, Heartseeker, Hydra''s Lament,
+    Qin''s Blade, Draconic Scale, Shield of the Phoenix, Erosion, Rage, The Crusher,
+    Titan''s Bane, Bloodforge, Shifter''s Shield.'
   slot_scores:
     Golden Blade:
       total: 0.37
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.21
       pick: 0.13
       fit: 0.58
@@ -615,7 +615,7 @@ builds:
       pick: 0.0
       fit: 0.38
     Tyrfing:
-      total: 0.49
+      total: 0.48
       efficiency: 0.54
       win: 0.47
       pick: 0.0

@@ -129,7 +129,7 @@ builds:
       pick: 0.0
       fit: 0.79
     Hussar's Wings:
-      total: 0.57
+      total: 0.58
       efficiency: 0.4
       win: 0.5
       pick: 0.0
@@ -158,8 +158,8 @@ builds:
   - Void Stone
   - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
   - Void Shield
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -189,7 +189,7 @@ builds:
       pick: 0.0
       fit: 0.7
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -208,7 +208,7 @@ builds:
       fit: 0.67
     Soul Gem:
       total: 0.72
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.86
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -255,14 +255,14 @@ builds:
       pick: 0.0
       fit: 0.46
     Bracer of The Abyss:
-      total: 0.38
+      total: 0.39
       efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.24
     Nimble Ring:
       total: 0.44
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.31
@@ -315,8 +315,8 @@ builds:
       pick: 0.0
       fit: 0.51
     Genji's Guard:
-      total: 0.56
-      efficiency: 0.7
+      total: 0.55
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.41
@@ -328,7 +328,7 @@ builds:
       fit: 0.49
     Gladiator's Shield:
       total: 0.53
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -340,7 +340,7 @@ builds:
       fit: 0.55
     Soul Gem:
       total: 0.7
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.81
@@ -356,7 +356,7 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
+  - Golden Blade
   - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
@@ -376,7 +376,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.54
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -387,13 +387,13 @@ builds:
       pick: 0.0
       fit: 0.33
     Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
+      total: 0.54
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.41
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: str-int
   slot_order:
-  - Golden Blade
   - Toxic Blade
   - Berserker's Shield
+  - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
   - Soul Gem
   flex_slots:
   - Berserker's Shield
-  - Golden Blade
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -440,12 +440,6 @@ builds:
   rationale: Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.51
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
     Toxic Blade:
       total: 0.52
       efficiency: 0.46
@@ -458,8 +452,14 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.3
+    Jotunn's Revenge:
+      total: 0.51
+      efficiency: 0.66
+      win: 0.5
+      pick: 0.0
+      fit: 0.35
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -471,8 +471,8 @@ builds:
       pick: 0.0
       fit: 0.41
     Soul Gem:
-      total: 0.67
-      efficiency: 0.58
+      total: 0.68
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.77

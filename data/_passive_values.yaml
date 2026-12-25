@@ -31,21 +31,21 @@ items:
       Providence`'s reason)
   Amanita Charm:
     n: 30
-    passive_damage: 0.056
-    passive_damage_max: 0.164
-    passive_damage_min: -99.599
-    passive_ehp_magical: 1095.424
-    passive_ehp_magical_max: 2049.786
-    passive_ehp_magical_min: 661.179
-    passive_ehp_physical: 950.899
-    passive_ehp_physical_max: 2432.915
-    passive_ehp_physical_min: 405.471
+    passive_damage: 0.274
+    passive_damage_max: 0.413
+    passive_damage_min: -0.131
+    passive_ehp_magical: 1088.039
+    passive_ehp_magical_max: 1485.784
+    passive_ehp_magical_min: 750.5
+    passive_ehp_physical: 898.282
+    passive_ehp_physical_max: 1613.281
+    passive_ehp_physical_min: 563.479
     status: simulated
   Ancient Signet:
-    n: 2
-    passive_damage: 157.742
-    passive_damage_max: 166.154
-    passive_damage_min: 149.33
+    n: 7
+    passive_damage: 159.236
+    passive_damage_max: 166.157
+    passive_damage_min: 140.85
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -68,9 +68,9 @@ items:
     status: no-context
   Arondight:
     n: 30
-    passive_damage: 91.563
-    passive_damage_max: 161.154
-    passive_damage_min: 6.746
+    passive_damage: 75.108
+    passive_damage_max: 157.071
+    passive_damage_min: -9.207
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -88,9 +88,9 @@ items:
       an item changing an ability's shape
   Avatar's Parashu:
     n: 30
-    passive_damage: 623.267
-    passive_damage_max: 862.88
-    passive_damage_min: 170.56
+    passive_damage: 720.846
+    passive_damage_max: 848.928
+    passive_damage_min: 371.73
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -100,33 +100,33 @@ items:
     status: simulated
   Avenging Blade:
     n: 30
-    passive_damage: 55.212
-    passive_damage_max: 161.422
-    passive_damage_min: 26.809
+    passive_damage: 55.919
+    passive_damage_max: 160.425
+    passive_damage_min: 34.75
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 1994.885
+    passive_ehp_magical_max: 1403.555
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 18.179
+    passive_ehp_physical_max: 768.163
     passive_ehp_physical_min: 0.0
     status: simulated
   Bancroft's Talon:
-    n: 28
-    passive_damage: 56.18
-    passive_damage_max: 89.121
-    passive_damage_min: 8.263
-    passive_ehp_magical: 387.753
-    passive_ehp_magical_max: 3894.594
-    passive_ehp_magical_min: 251.071
-    passive_ehp_physical: 479.739
-    passive_ehp_physical_max: 3618.253
-    passive_ehp_physical_min: 309.841
+    n: 27
+    passive_damage: 48.318
+    passive_damage_max: 83.793
+    passive_damage_min: 20.005
+    passive_ehp_magical: 409.583
+    passive_ehp_magical_max: 2368.642
+    passive_ehp_magical_min: 210.708
+    passive_ehp_physical: 370.833
+    passive_ehp_physical_max: 1158.921
+    passive_ehp_physical_min: 263.653
     status: simulated
   Barbed Carver:
-    n: 5
-    passive_damage: 247.463
-    passive_damage_max: 369.022
-    passive_damage_min: 192.472
+    n: 7
+    passive_damage: 278.03
+    passive_damage_max: 311.118
+    passive_damage_min: 186.976
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -143,27 +143,21 @@ items:
   Berserker's Shield:
     n: 30
     passive_damage: 0.0
-    passive_damage_max: 173.374
+    passive_damage_max: 64.933
     passive_damage_min: 0.0
-    passive_ehp_magical: 149.624
-    passive_ehp_magical_max: 444.215
-    passive_ehp_magical_min: 51.601
-    passive_ehp_physical: 152.883
-    passive_ehp_physical_max: 231.767
-    passive_ehp_physical_min: 74.645
+    passive_ehp_magical: 131.1
+    passive_ehp_magical_max: 451.929
+    passive_ehp_magical_min: 88.207
+    passive_ehp_physical: 135.074
+    passive_ehp_physical_max: 281.623
+    passive_ehp_physical_min: 71.477
     status: simulated
   Blood-Bound Book:
-    n: 1
-    passive_damage: 38.975
-    passive_damage_max: 38.975
-    passive_damage_min: 38.975
-    passive_ehp_magical: 1048.838
-    passive_ehp_magical_max: 1048.838
-    passive_ehp_magical_min: 1048.838
-    passive_ehp_physical: 891.224
-    passive_ehp_physical_max: 891.224
-    passive_ehp_physical_min: 891.224
-    status: simulated
+    n: 0
+    passive_damage: 0.0
+    passive_ehp_magical: 0.0
+    passive_ehp_physical: 0.0
+    status: no-context
   Blood-soaked Shroud:
     n: 0
     passive_damage: 0.0
@@ -171,11 +165,17 @@ items:
     passive_ehp_physical: 0.0
     status: no-context
   Bloodforge:
-    n: 0
-    passive_damage: 0.0
-    passive_ehp_magical: 0.0
-    passive_ehp_physical: 0.0
-    status: no-context
+    n: 27
+    passive_damage: -1.679
+    passive_damage_max: 0.0
+    passive_damage_min: -2.855
+    passive_ehp_magical: 946.416
+    passive_ehp_magical_max: 2332.012
+    passive_ehp_magical_min: 811.581
+    passive_ehp_physical: 1018.946
+    passive_ehp_physical_max: 2890.537
+    passive_ehp_physical_min: 758.31
+    status: simulated
   Bluestone Brooch:
     n: 0
     passive_damage: 0.0
@@ -184,14 +184,14 @@ items:
     status: no-context
   Book of Thoth:
     n: 30
-    passive_damage: 459.692
-    passive_damage_max: 903.701
-    passive_damage_min: 230.225
+    passive_damage: 413.728
+    passive_damage_max: 815.117
+    passive_damage_min: 216.62
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 265.829
+    passive_ehp_magical_max: 380.93
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 110.583
+    passive_ehp_physical_max: 255.554
     passive_ehp_physical_min: 0.0
     status: simulated
   Bowl Drum:
@@ -199,12 +199,12 @@ items:
     passive_damage: 0.0
     passive_ehp_magical: 0.0
     passive_ehp_physical: 0.0
-    status: none
+    status: no-context
   Bracer of The Abyss:
     n: 30
-    passive_damage: 373.163
-    passive_damage_max: 472.159
-    passive_damage_min: 159.099
+    passive_damage: 358.363
+    passive_damage_max: 518.482
+    passive_damage_min: 221.948
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -214,9 +214,9 @@ items:
     status: simulated
   Bragi's Harp:
     n: 30
-    passive_damage: 437.839
-    passive_damage_max: 549.16
-    passive_damage_min: 310.346
+    passive_damage: 418.422
+    passive_damage_max: 553.552
+    passive_damage_min: 300.775
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -225,28 +225,28 @@ items:
     passive_ehp_physical_min: 0.0
     status: simulated
   "Brawler\u2019s Beat Stick":
-    n: 30
-    passive_damage: 185.822
-    passive_damage_max: 279.849
-    passive_damage_min: 130.502
-    passive_ehp_magical: 568.718
-    passive_ehp_magical_max: 798.039
+    n: 28
+    passive_damage: 193.712
+    passive_damage_max: 243.822
+    passive_damage_min: 53.597
+    passive_ehp_magical: 501.503
+    passive_ehp_magical_max: 699.212
     passive_ehp_magical_min: 0.0
-    passive_ehp_physical: 666.163
-    passive_ehp_physical_max: 1231.858
-    passive_ehp_physical_min: 3.429
+    passive_ehp_physical: 540.336
+    passive_ehp_physical_max: 1100.953
+    passive_ehp_physical_min: 3.062
     status: simulated
   Breastplate of Valor:
     n: 30
     passive_damage: 0.0
-    passive_damage_max: 269.258
-    passive_damage_min: -0.035
+    passive_damage_max: 74.096
+    passive_damage_min: -0.051
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 1851.186
-    passive_ehp_magical_min: -7.68
+    passive_ehp_magical_max: 1672.36
+    passive_ehp_magical_min: -16.821
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 2113.478
-    passive_ehp_physical_min: -40.148
+    passive_ehp_physical_max: 880.258
+    passive_ehp_physical_min: -35.083
     status: simulated
   Briskberry Acorn:
     n: 0
@@ -290,15 +290,15 @@ items:
     why: the comparison contains no ally
   Chronos' Pendant:
     n: 30
-    passive_damage: 27.42
-    passive_damage_max: 617.64
-    passive_damage_min: 0.0
+    passive_damage: 0.003
+    passive_damage_max: 248.665
+    passive_damage_min: -0.001
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 823.015
+    passive_ehp_magical_max: 246.235
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 234.588
-    passive_ehp_physical_min: 0.0
+    passive_ehp_physical_max: 224.954
+    passive_ehp_physical_min: -0.0
     status: simulated
   Circe's Hexstone:
     n: 0
@@ -338,13 +338,13 @@ items:
     passive_ehp_physical: 0.0
     status: none
   Dagger of Frenzy:
-    n: 17
-    passive_damage: 705.077
-    passive_damage_max: 825.623
-    passive_damage_min: 423.605
+    n: 20
+    passive_damage: 624.002
+    passive_damage_max: 793.597
+    passive_damage_min: 449.461
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
-    passive_ehp_magical_min: 0.0
+    passive_ehp_magical_min: -0.0
     passive_ehp_physical: 0.0
     passive_ehp_physical_max: 0.0
     passive_ehp_physical_min: -0.0
@@ -364,15 +364,15 @@ items:
     status: no-context
   Death Metal:
     n: 30
-    passive_damage: 460.951
-    passive_damage_max: 756.612
+    passive_damage: 0.0
+    passive_damage_max: 708.47
     passive_damage_min: 0.0
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
-    passive_ehp_magical_min: -25.316
+    passive_ehp_magical_min: -23.952
     passive_ehp_physical: 0.0
     passive_ehp_physical_max: 0.0
-    passive_ehp_physical_min: -28.605
+    passive_ehp_physical_min: -27.063
     status: simulated
   Death's Embrace:
     n: 0
@@ -382,11 +382,11 @@ items:
     status: no-context
   Deathbringer:
     n: 30
-    passive_damage: 518.709
-    passive_damage_max: 721.55
-    passive_damage_min: 121.684
+    passive_damage: 604.188
+    passive_damage_max: 860.384
+    passive_damage_min: 123.16
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_max: 833.02
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
     passive_ehp_physical_max: 0.0
@@ -394,27 +394,27 @@ items:
     status: simulated
   Demon Blade:
     n: 30
-    passive_damage: 487.275
-    passive_damage_max: 830.58
-    passive_damage_min: 244.801
+    passive_damage: 430.989
+    passive_damage_max: 909.257
+    passive_damage_min: 284.459
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_max: 833.02
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 0.0
+    passive_ehp_physical_max: 512.118
     passive_ehp_physical_min: 0.0
     status: simulated
   Devourer's Gauntlet:
-    n: 25
-    passive_damage: 532.128
-    passive_damage_max: 682.97
-    passive_damage_min: 223.122
-    passive_ehp_magical: 206.531
-    passive_ehp_magical_max: 2611.715
-    passive_ehp_magical_min: 206.531
-    passive_ehp_physical: 373.593
-    passive_ehp_physical_max: 2917.322
-    passive_ehp_physical_min: 284.539
+    n: 19
+    passive_damage: 493.985
+    passive_damage_max: 645.335
+    passive_damage_min: 233.426
+    passive_ehp_magical: 177.365
+    passive_ehp_magical_max: 1560.709
+    passive_ehp_magical_min: 164.641
+    passive_ehp_physical: 252.012
+    passive_ehp_physical_max: 2051.627
+    passive_ehp_physical_min: 242.627
     status: simulated
   Divine Ruin:
     n: 0
@@ -424,9 +424,9 @@ items:
     status: no-context
   Dominance:
     n: 30
-    passive_damage: 323.57
-    passive_damage_max: 437.346
-    passive_damage_min: 129.929
+    passive_damage: 304.103
+    passive_damage_max: 415.996
+    passive_damage_min: 87.769
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -435,15 +435,15 @@ items:
     passive_ehp_physical_min: 0.0
     status: simulated
   Doom Orb:
-    n: 30
-    passive_damage: 53.008
-    passive_damage_max: 99.59
-    passive_damage_min: 29.282
+    n: 6
+    passive_damage: 56.942
+    passive_damage_max: 82.557
+    passive_damage_min: 40.814
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 8.645
+    passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 9.563
+    passive_ehp_physical_max: 0.0
     passive_ehp_physical_min: 0.0
     status: simulated
   Doublet of Binding:
@@ -455,26 +455,26 @@ items:
     why: the comparison contains no ally
   Draconic Scale:
     n: 30
-    passive_damage: 0.496
-    passive_damage_max: 0.984
-    passive_damage_min: 0.0
+    passive_damage: 0.408
+    passive_damage_max: 0.68
+    passive_damage_min: 0.231
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 6.076
+    passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
-    passive_ehp_physical: 1222.501
-    passive_ehp_physical_max: 2394.79
-    passive_ehp_physical_min: 297.829
+    passive_ehp_physical: 1140.814
+    passive_ehp_physical_max: 2094.814
+    passive_ehp_physical_min: 336.86
     status: simulated
   Dreamer's Idol:
     n: 30
-    passive_damage: 517.574
-    passive_damage_max: 795.206
-    passive_damage_min: 342.373
+    passive_damage: 475.683
+    passive_damage_max: 786.172
+    passive_damage_min: 315.416
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 25.934
+    passive_ehp_magical_max: 20.881
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 40.108
+    passive_ehp_physical_max: 31.085
     passive_ehp_physical_min: 0.0
     status: simulated
   Dwarven Plate:
@@ -510,7 +510,7 @@ items:
     status: refused
     why: no enemy shield in the comparison
   Ethereal Staff:
-    n: 2
+    n: 1
     passive_damage: 0.0
     passive_damage_max: 0.0
     passive_damage_min: 0.0
@@ -528,10 +528,10 @@ items:
     passive_ehp_physical: 0.0
     status: none
   Eye of Erebus:
-    n: 1
-    passive_damage: 271.589
-    passive_damage_max: 271.589
-    passive_damage_min: 271.589
+    n: 2
+    passive_damage: 383.079
+    passive_damage_max: 486.921
+    passive_damage_min: 279.238
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -547,13 +547,17 @@ items:
     status: refused
     why: no wards
   Eye of the Storm:
-    n: 0
-    passive_damage: 0.0
+    n: 30
+    passive_damage: 29.212
+    passive_damage_max: 43.441
+    passive_damage_min: 17.704
     passive_ehp_magical: 0.0
+    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    status: refused
-    why: '`combat.echo_multiplier` carries Echo as an expected multiplier, so "each
-      time you Echo" has no instance to count'
+    passive_ehp_physical_max: 0.0
+    passive_ehp_physical_min: 0.0
+    status: simulated
   Flaming Pearl:
     n: 0
     passive_damage: 0.0
@@ -562,27 +566,27 @@ items:
     status: none
   Freya's Tears:
     n: 30
-    passive_damage: 0.278
-    passive_damage_max: 1.421
+    passive_damage: 0.074
+    passive_damage_max: 1.07
     passive_damage_min: 0.0
-    passive_ehp_magical: 800.568
-    passive_ehp_magical_max: 2307.036
-    passive_ehp_magical_min: 270.22
-    passive_ehp_physical: 835.839
-    passive_ehp_physical_max: 2260.503
-    passive_ehp_physical_min: 262.532
+    passive_ehp_magical: 750.128
+    passive_ehp_magical_max: 1989.71
+    passive_ehp_magical_min: 172.274
+    passive_ehp_physical: 755.923
+    passive_ehp_physical_max: 1619.839
+    passive_ehp_physical_min: 172.274
     status: simulated
   Gauntlet of Thebes:
-    n: 17
-    passive_damage: 0.523
-    passive_damage_max: 46.158
-    passive_damage_min: -4.261
-    passive_ehp_magical: 2493.073
-    passive_ehp_magical_max: 3249.578
-    passive_ehp_magical_min: 2034.917
-    passive_ehp_physical: 2824.71
-    passive_ehp_physical_max: 3492.149
-    passive_ehp_physical_min: 2396.807
+    n: 16
+    passive_damage: 0.493
+    passive_damage_max: 38.462
+    passive_damage_min: -2.83
+    passive_ehp_magical: 2389.417
+    passive_ehp_magical_max: 2825.537
+    passive_ehp_magical_min: 1727.852
+    passive_ehp_physical: 2608.493
+    passive_ehp_physical_max: 3174.371
+    passive_ehp_physical_min: 1851.192
     status: simulated
   Gem of Focus:
     n: 0
@@ -600,26 +604,26 @@ items:
     why: the comparison contains no movement
   Genji's Guard:
     n: 30
-    passive_damage: 94.049
-    passive_damage_max: 308.968
-    passive_damage_min: -0.055
-    passive_ehp_magical: 237.761
-    passive_ehp_magical_max: 6451.46
-    passive_ehp_magical_min: 0.0
-    passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 134.655
-    passive_ehp_physical_min: 0.0
-    status: simulated
-  Gladiator's Shield:
-    n: 3
-    passive_damage: 197.347
-    passive_damage_max: 241.536
-    passive_damage_min: 184.207
-    passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 647.788
+    passive_damage: 61.46
+    passive_damage_max: 282.648
+    passive_damage_min: -0.0
+    passive_ehp_magical: 3.392
+    passive_ehp_magical_max: 2204.962
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
     passive_ehp_physical_max: 0.0
+    passive_ehp_physical_min: 0.0
+    status: simulated
+  Gladiator's Shield:
+    n: 30
+    passive_damage: 241.098
+    passive_damage_max: 376.338
+    passive_damage_min: 41.592
+    passive_ehp_magical: 0.0
+    passive_ehp_magical_max: 2110.514
+    passive_ehp_magical_min: 0.0
+    passive_ehp_physical: 0.0
+    passive_ehp_physical_max: 284.452
     passive_ehp_physical_min: 0.0
     status: simulated
   Glorious Pridwen:
@@ -629,24 +633,24 @@ items:
     passive_ehp_physical: 0.0
     status: no-context
   Gluttonous Grimoire:
-    n: 30
-    passive_damage: 45.577
-    passive_damage_max: 109.799
-    passive_damage_min: 26.243
+    n: 23
+    passive_damage: 45.92
+    passive_damage_max: 242.417
+    passive_damage_min: 24.09
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_max: 41.536
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 0.0
+    passive_ehp_physical_max: 21.037
     passive_ehp_physical_min: 0.0
     status: simulated
   Golden Blade:
     n: 30
-    passive_damage: 202.973
-    passive_damage_max: 289.607
-    passive_damage_min: 52.508
+    passive_damage: 94.636
+    passive_damage_max: 294.223
+    passive_damage_min: 62.915
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 752.834
+    passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
     passive_ehp_physical_max: 0.0
@@ -661,15 +665,15 @@ items:
     why: no movement
   Heartseeker:
     n: 30
-    passive_damage: 509.555
-    passive_damage_max: 826.788
-    passive_damage_min: 246.925
+    passive_damage: 359.024
+    passive_damage_max: 792.365
+    passive_damage_min: 119.359
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 817.999
+    passive_ehp_magical_max: 423.965
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 881.01
-    passive_ehp_physical_min: -0.0
+    passive_ehp_physical_max: 0.0
+    passive_ehp_physical_min: 0.0
     status: simulated
   Heartwood Charm:
     n: 0
@@ -699,15 +703,15 @@ items:
     status: refused
     why: the comparison contains no ally
   Hide of the Nemean Lion:
-    n: 26
-    passive_damage: 129.269
-    passive_damage_max: 137.945
-    passive_damage_min: 126.788
+    n: 14
+    passive_damage: 122.856
+    passive_damage_max: 126.014
+    passive_damage_min: 122.856
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 647.788
+    passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 46.904
+    passive_ehp_physical_max: 0.0
     passive_ehp_physical_min: 0.0
     status: simulated
   Hooked Sword:
@@ -737,14 +741,14 @@ items:
     why: no movement
   Hydra's Lament:
     n: 30
-    passive_damage: 90.183
-    passive_damage_max: 245.442
-    passive_damage_min: 30.345
+    passive_damage: 87.408
+    passive_damage_max: 205.766
+    passive_damage_min: 25.186
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_max: 102.141
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 0.0
+    passive_ehp_physical_max: 284.452
     passive_ehp_physical_min: 0.0
     status: simulated
   Infused Axe:
@@ -763,15 +767,15 @@ items:
     why: no crowd control
   Jotunn's Revenge:
     n: 30
-    passive_damage: 48.91
-    passive_damage_max: 510.641
-    passive_damage_min: -14.094
+    passive_damage: 101.16
+    passive_damage_max: 407.365
+    passive_damage_min: -10.265
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 760.49
-    passive_ehp_magical_min: -144.176
+    passive_ehp_magical_max: 401.39
+    passive_ehp_magical_min: -423.965
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 939.121
-    passive_ehp_physical_min: -63.69
+    passive_ehp_physical_max: 363.524
+    passive_ehp_physical_min: -0.0
     status: simulated
   Killing Stone:
     n: 0
@@ -781,14 +785,14 @@ items:
     status: none
   Kinetic Cuirass:
     n: 30
-    passive_damage: 287.113
-    passive_damage_max: 374.942
-    passive_damage_min: 106.156
+    passive_damage: 210.412
+    passive_damage_max: 245.751
+    passive_damage_min: 87.054
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 597.213
+    passive_ehp_magical_max: 791.553
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 353.587
+    passive_ehp_physical_max: 768.163
     passive_ehp_physical_min: 0.0
     status: simulated
   Kopesh:
@@ -806,15 +810,15 @@ items:
     status: none
   Lernaean Bow:
     n: 30
-    passive_damage: 194.163
-    passive_damage_max: 304.709
-    passive_damage_min: 167.863
+    passive_damage: 200.068
+    passive_damage_max: 344.669
+    passive_damage_min: 109.242
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
     passive_ehp_physical_max: 0.0
-    passive_ehp_physical_min: 0.0
+    passive_ehp_physical_min: -0.0
     status: simulated
   Leviathan's Hide:
     n: 0
@@ -823,11 +827,17 @@ items:
     passive_ehp_physical: 0.0
     status: no-context
   Lifebinder:
-    n: 0
-    passive_damage: 0.0
+    n: 3
+    passive_damage: 115.854
+    passive_damage_max: 115.854
+    passive_damage_min: 113.049
     passive_ehp_magical: 0.0
+    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    status: no-context
+    passive_ehp_physical_max: 0.0
+    passive_ehp_physical_min: 0.0
+    status: partial
   Lotus Sickle:
     n: 0
     passive_damage: 0.0
@@ -855,10 +865,10 @@ items:
     passive_ehp_physical: 0.0
     status: none
   Manchu Bow:
-    n: 5
-    passive_damage: 74.542
-    passive_damage_max: 80.258
-    passive_damage_min: 59.062
+    n: 10
+    passive_damage: 69.0
+    passive_damage_max: 79.419
+    passive_damage_min: 56.079
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -908,17 +918,11 @@ items:
     status: refused
     why: no movement
   Mystical Mail:
-    n: 1
-    passive_damage: 89.925
-    passive_damage_max: 89.925
-    passive_damage_min: 89.925
+    n: 0
+    passive_damage: 0.0
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 0.0
-    passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 0.0
-    passive_ehp_physical_min: 0.0
-    status: simulated
+    status: no-context
   Necronomicon:
     n: 0
     passive_damage: 0.0
@@ -927,9 +931,9 @@ items:
     status: no-context
   Nimble Ring:
     n: 30
-    passive_damage: 489.051
-    passive_damage_max: 867.472
-    passive_damage_min: 15.752
+    passive_damage: 508.791
+    passive_damage_max: 986.992
+    passive_damage_min: 93.739
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -945,9 +949,9 @@ items:
     status: no-context
   Obsidian Shard:
     n: 30
-    passive_damage: 43.908
-    passive_damage_max: 120.1
-    passive_damage_min: 0.0
+    passive_damage: 41.802
+    passive_damage_max: 111.044
+    passive_damage_min: 6.311
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -963,9 +967,9 @@ items:
     status: no-context
   Odysseus' Bow:
     n: 2
-    passive_damage: 712.075
-    passive_damage_max: 825.493
-    passive_damage_min: 598.656
+    passive_damage: 682.655
+    passive_damage_max: 838.226
+    passive_damage_min: 527.084
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -988,11 +992,17 @@ items:
     why: '`combat.echo_multiplier` carries Echo as an expected multiplier, so "each
       time you Echo" has no instance to count'
   Oni Hunter's Garb:
-    n: 0
-    passive_damage: 0.0
-    passive_ehp_magical: 0.0
-    passive_ehp_physical: 0.0
-    status: no-context
+    n: 1
+    passive_damage: 0.653
+    passive_damage_max: 0.653
+    passive_damage_min: 0.653
+    passive_ehp_magical: 459.862
+    passive_ehp_magical_max: 459.862
+    passive_ehp_magical_min: 459.862
+    passive_ehp_physical: 464.028
+    passive_ehp_physical_max: 464.028
+    passive_ehp_physical_min: 464.028
+    status: simulated
   Oracle Staff:
     n: 0
     passive_damage: 0.0
@@ -1002,15 +1012,15 @@ items:
     why: "mana is not modelled here, and carries no fit weight (\xA74.16)"
   Pendulum Blade:
     n: 30
-    passive_damage: 96.503
-    passive_damage_max: 493.357
-    passive_damage_min: -11.424
+    passive_damage: 165.046
+    passive_damage_max: 511.639
+    passive_damage_min: 0.0
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 807.236
-    passive_ehp_magical_min: -485.654
+    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 881.01
-    passive_ehp_physical_min: -856.983
+    passive_ehp_physical_max: 795.178
+    passive_ehp_physical_min: -795.178
     status: simulated
   Pendulum of the Ages:
     n: 0
@@ -1026,10 +1036,10 @@ items:
     status: refused
     why: no enemy shield in the comparison
   Phoenix Feather:
-    n: 6
-    passive_damage: 121.5
-    passive_damage_max: 139.5
-    passive_damage_min: 117.0
+    n: 9
+    passive_damage: 117.0
+    passive_damage_max: 117.0
+    passive_damage_min: 99.0
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -1044,10 +1054,10 @@ items:
     passive_ehp_physical: 0.0
     status: none
   Polynomicon:
-    n: 4
-    passive_damage: 499.899
-    passive_damage_max: 743.32
-    passive_damage_min: 362.919
+    n: 8
+    passive_damage: 490.075
+    passive_damage_max: 874.853
+    passive_damage_min: 271.669
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -1056,24 +1066,24 @@ items:
     passive_ehp_physical_min: 0.0
     status: simulated
   Prophetic Cloak:
-    n: 3
-    passive_damage: 0.086
-    passive_damage_max: 0.104
-    passive_damage_min: 0.057
-    passive_ehp_magical: 199.879
-    passive_ehp_magical_max: 236.293
-    passive_ehp_magical_min: 89.894
-    passive_ehp_physical: 169.405
-    passive_ehp_physical_max: 190.712
-    passive_ehp_physical_min: 111.78
+    n: 9
+    passive_damage: 0.076
+    passive_damage_max: 44.909
+    passive_damage_min: 0.009
+    passive_ehp_magical: 135.663
+    passive_ehp_magical_max: 158.323
+    passive_ehp_magical_min: 76.951
+    passive_ehp_physical: 136.088
+    passive_ehp_physical_max: 162.866
+    passive_ehp_physical_min: 82.668
     status: simulated
   Qin's Blade:
-    n: 10
-    passive_damage: 494.534
-    passive_damage_max: 519.451
-    passive_damage_min: 333.444
+    n: 30
+    passive_damage: 550.866
+    passive_damage_max: 651.648
+    passive_damage_min: 357.93
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_max: 833.02
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
     passive_ehp_physical_max: 0.0
@@ -1087,12 +1097,12 @@ items:
     status: refused
     why: the comparison contains no ally
   Rage:
-    n: 23
-    passive_damage: 590.417
-    passive_damage_max: 677.028
-    passive_damage_min: 526.857
+    n: 30
+    passive_damage: 548.376
+    passive_damage_max: 733.921
+    passive_damage_min: 306.465
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_max: 423.965
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
     passive_ehp_physical_max: 0.0
@@ -1127,15 +1137,15 @@ items:
     why: no crowd control
   Riptalon:
     n: 30
-    passive_damage: 237.955
-    passive_damage_max: 368.073
-    passive_damage_min: 64.201
-    passive_ehp_magical: 193.494
-    passive_ehp_magical_max: 635.793
-    passive_ehp_magical_min: 152.986
-    passive_ehp_physical: 230.085
-    passive_ehp_physical_max: 1162.912
-    passive_ehp_physical_min: 172.564
+    passive_damage: 0.0
+    passive_damage_max: 0.0
+    passive_damage_min: -0.09
+    passive_ehp_magical: 197.072
+    passive_ehp_magical_max: 1060.548
+    passive_ehp_magical_min: 131.381
+    passive_ehp_physical: 307.689
+    passive_ehp_physical_max: 771.694
+    passive_ehp_physical_min: 153.844
     status: simulated
   Rod of Asclepius:
     n: 0
@@ -1146,14 +1156,14 @@ items:
     why: the comparison contains no ally
   Rod of Tahuti:
     n: 30
-    passive_damage: 236.747
-    passive_damage_max: 744.179
-    passive_damage_min: 54.479
+    passive_damage: 268.686
+    passive_damage_max: 569.719
+    passive_damage_min: 49.026
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 100.619
+    passive_ehp_magical_max: 195.294
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 140.59
+    passive_ehp_physical_max: 225.056
     passive_ehp_physical_min: 0.0
     status: simulated
   Runeforged Hammer:
@@ -1176,15 +1186,15 @@ items:
     passive_ehp_physical: 0.0
     status: none
   Sanguine Lash:
-    n: 11
-    passive_damage: 71.154
-    passive_damage_max: 238.769
-    passive_damage_min: 61.388
+    n: 3
+    passive_damage: 62.772
+    passive_damage_max: 62.772
+    passive_damage_min: 62.772
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 62.601
+    passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 66.034
+    passive_ehp_physical_max: 0.0
     passive_ehp_physical_min: 0.0
     status: simulated
   Scepter of Dominion:
@@ -1196,14 +1206,14 @@ items:
     why: no crowd control
   Screeching Gargoyle:
     n: 30
-    passive_damage: 42.688
-    passive_damage_max: 162.347
-    passive_damage_min: 21.607
+    passive_damage: 44.401
+    passive_damage_max: 68.054
+    passive_damage_min: 9.49
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 30.856
+    passive_ehp_magical_max: 41.256
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 19.217
+    passive_ehp_physical_max: 35.483
     passive_ehp_physical_min: 0.0
     status: simulated
   Sharpshooter's Arrow:
@@ -1215,22 +1225,22 @@ items:
     why: the comparison fixes no distance between the gods, and the clause has no
       value at zero distance to fall back on
   Shell of Rebuke:
-    n: 28
-    passive_damage: 7.624
-    passive_damage_max: 89.967
-    passive_damage_min: -86.873
-    passive_ehp_magical: 4436.688
-    passive_ehp_magical_max: 6601.224
-    passive_ehp_magical_min: 2094.732
-    passive_ehp_physical: 4929.847
-    passive_ehp_physical_max: 7842.126
-    passive_ehp_physical_min: 2564.142
+    n: 29
+    passive_damage: 18.265
+    passive_damage_max: 131.413
+    passive_damage_min: 1.354
+    passive_ehp_magical: 4252.639
+    passive_ehp_magical_max: 5244.251
+    passive_ehp_magical_min: 2504.976
+    passive_ehp_physical: 4674.365
+    passive_ehp_physical_max: 5705.747
+    passive_ehp_physical_min: 2095.008
     status: simulated
   Shield Splitter:
     n: 30
     passive_damage: 140.0
-    passive_damage_max: 142.878
-    passive_damage_min: 140.0
+    passive_damage_max: 140.004
+    passive_damage_min: 79.365
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -1242,31 +1252,31 @@ items:
     n: 30
     passive_damage: 0.0
     passive_damage_max: 0.0
-    passive_damage_min: -0.139
-    passive_ehp_magical: 878.247
-    passive_ehp_magical_max: 2357.725
-    passive_ehp_magical_min: 106.371
-    passive_ehp_physical: 1491.266
-    passive_ehp_physical_max: 3123.556
-    passive_ehp_physical_min: 126.315
+    passive_damage_min: -39.932
+    passive_ehp_magical: 954.912
+    passive_ehp_magical_max: 4991.593
+    passive_ehp_magical_min: 48.798
+    passive_ehp_physical: 1644.444
+    passive_ehp_physical_max: 6579.543
+    passive_ehp_physical_min: 190.014
     status: simulated
   Shifter's Shield:
-    n: 24
-    passive_damage: 108.383
-    passive_damage_max: 146.45
-    passive_damage_min: 55.953
-    passive_ehp_magical: 597.625
-    passive_ehp_magical_max: 1454.594
-    passive_ehp_magical_min: 224.925
-    passive_ehp_physical: 597.625
-    passive_ehp_physical_max: 3961.749
-    passive_ehp_physical_min: 215.124
+    n: 30
+    passive_damage: 110.069
+    passive_damage_max: 266.253
+    passive_damage_min: 77.083
+    passive_ehp_magical: 592.11
+    passive_ehp_magical_max: 825.797
+    passive_ehp_magical_min: 222.323
+    passive_ehp_physical: 597.623
+    passive_ehp_physical_max: 1405.915
+    passive_ehp_physical_min: 216.295
     status: simulated
   Shogun's Ofuda:
-    n: 5
-    passive_damage: 93.373
-    passive_damage_max: 136.7
-    passive_damage_min: 68.347
+    n: 12
+    passive_damage: 97.133
+    passive_damage_max: 212.454
+    passive_damage_min: 64.966
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -1283,14 +1293,14 @@ items:
     why: no crowd control
   Silverbranch Bow:
     n: 30
-    passive_damage: 343.847
-    passive_damage_max: 457.736
-    passive_damage_min: 105.508
+    passive_damage: 315.252
+    passive_damage_max: 557.261
+    passive_damage_min: 121.527
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 807.236
+    passive_ehp_magical_max: 833.02
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 857.183
+    passive_ehp_physical_max: 0.0
     passive_ehp_physical_min: 0.0
     status: simulated
   Skeggox:
@@ -1301,14 +1311,14 @@ items:
     status: none
   Soul Gem:
     n: 30
-    passive_damage: 38.57
-    passive_damage_max: 290.131
-    passive_damage_min: -1.043
-    passive_ehp_magical: 201.71
-    passive_ehp_magical_max: 2541.259
+    passive_damage: 53.747
+    passive_damage_max: 462.127
+    passive_damage_min: 0.0
+    passive_ehp_magical: 211.912
+    passive_ehp_magical_max: 1316.23
     passive_ehp_magical_min: 0.0
-    passive_ehp_physical: 245.978
-    passive_ehp_physical_max: 1682.941
+    passive_ehp_physical: 225.512
+    passive_ehp_physical_max: 1100.46
     passive_ehp_physical_min: 0.0
     status: simulated
   Soul Locket:
@@ -1319,10 +1329,10 @@ items:
     status: refused
     why: the comparison contains no ally
   Soul Reaver:
-    n: 23
-    passive_damage: 364.631
-    passive_damage_max: 512.619
-    passive_damage_min: 225.171
+    n: 10
+    passive_damage: 451.889
+    passive_damage_max: 798.913
+    passive_damage_min: 324.103
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -1338,21 +1348,21 @@ items:
     status: none
   Spear of Desolation:
     n: 30
-    passive_damage: 199.626
-    passive_damage_max: 1174.123
-    passive_damage_min: -34.942
+    passive_damage: 144.129
+    passive_damage_max: 553.252
+    passive_damage_min: -33.51
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 389.973
-    passive_ehp_magical_min: 0.0
-    passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 480.538
-    passive_ehp_physical_min: -84.92
+    passive_ehp_magical_max: 3720.49
+    passive_ehp_magical_min: -124.763
+    passive_ehp_physical: 160.309
+    passive_ehp_physical_max: 1471.594
+    passive_ehp_physical_min: 0.0
     status: simulated
   Spear of the Magus:
     n: 30
-    passive_damage: 128.963
-    passive_damage_max: 342.809
-    passive_damage_min: 95.125
+    passive_damage: 118.902
+    passive_damage_max: 218.579
+    passive_damage_min: 73.051
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
@@ -1407,29 +1417,23 @@ items:
     status: refused
     why: no crowd control
   Stygian Anchor:
-    n: 4
-    passive_damage: 6.492
-    passive_damage_max: 6.505
-    passive_damage_min: 6.479
-    passive_ehp_magical: 18.774
-    passive_ehp_magical_max: 18.805
-    passive_ehp_magical_min: 18.742
-    passive_ehp_physical: 22.153
-    passive_ehp_physical_max: 22.256
-    passive_ehp_physical_min: 22.05
+    n: 8
+    passive_damage: 5.561
+    passive_damage_max: 5.561
+    passive_damage_min: 5.54
+    passive_ehp_magical: 14.991
+    passive_ehp_magical_max: 1480.388
+    passive_ehp_magical_min: 14.833
+    passive_ehp_physical: 17.819
+    passive_ehp_physical_max: 17.976
+    passive_ehp_physical_min: 17.551
     status: partial
   Sun Beam Bow:
-    n: 1
-    passive_damage: 174.093
-    passive_damage_max: 174.093
-    passive_damage_min: 174.093
+    n: 0
+    passive_damage: 0.0
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 0.0
-    passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 0.0
-    passive_ehp_physical_min: 0.0
-    status: partial
+    status: no-context
   Sundering Axe:
     n: 0
     passive_damage: 0.0
@@ -1450,56 +1454,60 @@ items:
     status: refused
     why: no movement
   The Cosmic Horror:
-    n: 0
-    passive_damage: 0.0
-    passive_ehp_magical: 0.0
-    passive_ehp_physical: 0.0
-    status: refused
-    why: '`combat.echo_multiplier` carries Echo as an expected multiplier, so "each
-      time you Echo" has no instance to count'
-  The Crusher:
     n: 30
-    passive_damage: 411.961
-    passive_damage_max: 628.24
-    passive_damage_min: 102.112
+    passive_damage: 34.364
+    passive_damage_max: 54.178
+    passive_damage_min: 16.966
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 881.01
+    passive_ehp_physical_max: 0.0
+    passive_ehp_physical_min: 0.0
+    status: simulated
+  The Crusher:
+    n: 30
+    passive_damage: 338.204
+    passive_damage_max: 664.796
+    passive_damage_min: 100.734
+    passive_ehp_magical: 0.0
+    passive_ehp_magical_max: 0.0
+    passive_ehp_magical_min: 0.0
+    passive_ehp_physical: 0.0
+    passive_ehp_physical_max: 511.998
     passive_ehp_physical_min: 0.0
     status: simulated
   The Executioner:
-    n: 10
-    passive_damage: 681.836
-    passive_damage_max: 863.172
-    passive_damage_min: 553.009
+    n: 4
+    passive_damage: 662.933
+    passive_damage_max: 698.386
+    passive_damage_min: 623.332
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 5.863
+    passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 39.812
+    passive_ehp_physical_max: 0.0
     passive_ehp_physical_min: 0.0
     status: simulated
   The Reaper:
     n: 30
-    passive_damage: -0.932
+    passive_damage: -0.253
     passive_damage_max: 0.0
-    passive_damage_min: -49.319
-    passive_ehp_magical: 807.236
-    passive_ehp_magical_max: 4655.06
-    passive_ehp_magical_min: 707.561
-    passive_ehp_physical: 1773.847
-    passive_ehp_physical_max: 7424.31
-    passive_ehp_physical_min: 856.983
+    passive_damage_min: -3.09
+    passive_ehp_magical: 722.384
+    passive_ehp_magical_max: 4631.193
+    passive_ehp_magical_min: 635.948
+    passive_ehp_physical: 1280.146
+    passive_ehp_physical_max: 4929.441
+    passive_ehp_physical_min: 762.503
     status: simulated
   The World Stone:
-    n: 30
+    n: 9
     passive_damage: 0.0
-    passive_damage_max: 85.434
-    passive_damage_min: -0.517
+    passive_damage_max: 75.633
+    passive_damage_min: 0.0
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 280.503
+    passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
     passive_ehp_physical_max: 0.0
@@ -1521,14 +1529,14 @@ items:
     status: no-context
   Titan's Bane:
     n: 30
-    passive_damage: 39.301
-    passive_damage_max: 77.911
-    passive_damage_min: 9.558
+    passive_damage: 49.637
+    passive_damage_max: 90.251
+    passive_damage_min: 17.693
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 0.0
+    passive_ehp_physical_max: 783.881
     passive_ehp_physical_min: 0.0
     status: simulated
   Totem of Death:
@@ -1541,38 +1549,38 @@ items:
       time you Echo" has no instance to count'
   Toxic Blade:
     n: 30
-    passive_damage: 275.807
-    passive_damage_max: 411.651
-    passive_damage_min: 38.795
+    passive_damage: 248.15
+    passive_damage_max: 603.454
+    passive_damage_min: 99.399
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 937.04
+    passive_ehp_magical_max: 833.02
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 106.695
+    passive_ehp_physical_max: 0.0
     passive_ehp_physical_min: 0.0
     status: partial
   Transcendence:
     n: 30
-    passive_damage: 547.855
-    passive_damage_max: 849.259
-    passive_damage_min: 331.51
+    passive_damage: 596.193
+    passive_damage_max: 825.904
+    passive_damage_min: 135.216
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 807.236
+    passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 881.01
+    passive_ehp_physical_max: 795.178
     passive_ehp_physical_min: 0.0
     status: simulated
   Triton's Conch:
-    n: 20
-    passive_damage: 171.312
-    passive_damage_max: 264.175
-    passive_damage_min: 135.793
+    n: 15
+    passive_damage: 157.126
+    passive_damage_max: 198.349
+    passive_damage_min: 131.55
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 7.373
+    passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 8.293
+    passive_ehp_physical_max: 0.0
     passive_ehp_physical_min: 0.0
     status: simulated
   "Typhon\u2019s Heart":
@@ -1585,14 +1593,14 @@ items:
       kills the duel does not have
   Tyrfing:
     n: 30
-    passive_damage: 615.281
-    passive_damage_max: 837.759
-    passive_damage_min: 354.428
+    passive_damage: 553.442
+    passive_damage_max: 790.664
+    passive_damage_min: 325.342
     passive_ehp_magical: 0.0
     passive_ehp_magical_max: 0.0
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 567.487
+    passive_ehp_physical_max: 795.178
     passive_ehp_physical_min: 0.0
     status: simulated
   Umbral Link:
@@ -1622,26 +1630,26 @@ items:
     status: none
   Void Shield:
     n: 30
-    passive_damage: 15.897
-    passive_damage_max: 158.774
+    passive_damage: 11.593
+    passive_damage_max: 160.256
     passive_damage_min: 0.0
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 40.925
+    passive_ehp_magical_max: 1000.224
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 43.17
+    passive_ehp_physical_max: 14.099
     passive_ehp_physical_min: 0.0
     status: simulated
   Void Stone:
     n: 30
-    passive_damage: 47.996
-    passive_damage_max: 253.01
-    passive_damage_min: -8.981
+    passive_damage: 50.907
+    passive_damage_max: 166.082
+    passive_damage_min: 0.0
     passive_ehp_magical: 0.0
-    passive_ehp_magical_max: 41.38
+    passive_ehp_magical_max: 47.535
     passive_ehp_magical_min: 0.0
     passive_ehp_physical: 0.0
-    passive_ehp_physical_max: 610.108
+    passive_ehp_physical_max: 40.968
     passive_ehp_physical_min: 0.0
     status: simulated
   War Banner:

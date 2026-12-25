@@ -45,7 +45,7 @@ builds:
       fit: 1.0
     Obsidian Shard:
       total: 0.7
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -57,13 +57,13 @@ builds:
       fit: 0.77
     Dreamer's Idol:
       total: 0.75
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.97
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -92,7 +92,7 @@ builds:
   - Lotus Sickle
   - Soul Gem
   flex_slots:
-  - Lotus Sickle
+  - Death Metal
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -117,8 +117,8 @@ builds:
       pick: 0.0
       fit: 0.39
     Death Metal:
-      total: 0.61
-      efficiency: 0.64
+      total: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.57
@@ -136,13 +136,13 @@ builds:
       fit: 0.57
     Lotus Sickle:
       total: 0.6
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.63
     Soul Gem:
-      total: 0.74
-      efficiency: 0.52
+      total: 0.75
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.96
@@ -189,8 +189,8 @@ builds:
       pick: 0.0
       fit: 0.78
     Obsidian Shard:
-      total: 0.59
-      efficiency: 0.53
+      total: 0.6
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -201,14 +201,14 @@ builds:
       pick: 0.0
       fit: 0.56
     Dreamer's Idol:
-      total: 0.64
-      efficiency: 0.53
+      total: 0.65
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.76
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -267,14 +267,14 @@ builds:
       pick: 0.0
       fit: 0.38
     Amanita Charm:
-      total: 0.74
+      total: 0.75
       efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.8
     Soul Gem:
-      total: 0.71
-      efficiency: 0.52
+      total: 0.72
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.9
@@ -321,8 +321,8 @@ builds:
       pick: 0.0
       fit: 1.0
     Obsidian Shard:
-      total: 0.73
-      efficiency: 0.53
+      total: 0.74
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.94
@@ -334,13 +334,13 @@ builds:
       fit: 0.84
     Dreamer's Idol:
       total: 0.77
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 1.0
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -382,7 +382,7 @@ builds:
       fit: 0.4
     Nimble Ring:
       total: 0.53
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -406,7 +406,7 @@ builds:
       fit: 0.31
     Soul Gem:
       total: 0.71
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -466,13 +466,13 @@ builds:
       fit: 0.37
     Lotus Sickle:
       total: 0.65
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.73
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -520,7 +520,7 @@ builds:
       fit: 1.0
     Obsidian Shard:
       total: 0.7
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -532,13 +532,13 @@ builds:
       fit: 0.77
     Dreamer's Idol:
       total: 0.75
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.97
     Soul Gem:
-      total: 0.76
-      efficiency: 0.52
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 1.0
