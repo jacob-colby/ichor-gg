@@ -32,13 +32,13 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.66
+      total: 0.65
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.7
     Magi's Cloak:
-      total: 0.58
+      total: 0.57
       efficiency: 0.52
       win: 0.5
       pick: 0.0
@@ -87,12 +87,12 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Shield of the Phoenix
-  - Draconic Scale
+  - Freya's Tears
   - Hussar's Wings
   - Amanita Charm
   - Erosion
   flex_slots:
-  - Draconic Scale
+  - Freya's Tears
   - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
@@ -122,12 +122,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.84
-    Draconic Scale:
-      total: 0.56
-      efficiency: 0.54
+    Freya's Tears:
+      total: 0.55
+      efficiency: 0.61
       win: 0.5
       pick: 0.0
-      fit: 0.58
+      fit: 0.49
     Hussar's Wings:
       total: 0.59
       efficiency: 0.4
@@ -189,7 +189,7 @@ builds:
       pick: 0.0
       fit: 0.71
     Kinetic Cuirass:
-      total: 0.58
+      total: 0.57
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.68
     Soul Gem:
-      total: 0.72
-      efficiency: 0.58
+      total: 0.73
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.52
+      total: 0.57
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -261,7 +261,7 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -309,26 +309,26 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.7
+      total: 0.57
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.45
     Jotunn's Revenge:
       total: 0.54
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Gladiator's Shield:
-      total: 0.55
-      efficiency: 0.43
+      total: 0.56
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -339,8 +339,8 @@ builds:
       pick: 0.0
       fit: 0.6
     Soul Gem:
-      total: 0.71
-      efficiency: 0.58
+      total: 0.72
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.84
@@ -375,20 +375,20 @@ builds:
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
-      efficiency: 0.52
+      total: 0.55
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.59
     Toxic Blade:
-      total: 0.54
+      total: 0.55
       efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.63
     Jotunn's Revenge:
-      total: 0.54
-      efficiency: 0.65
+      total: 0.55
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -405,7 +405,7 @@ builds:
       pick: 0.0
       fit: 0.48
     Amanita Charm:
-      total: 0.66
+      total: 0.67
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -441,13 +441,13 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.66
+      total: 0.65
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.7
     Magi's Cloak:
-      total: 0.58
+      total: 0.57
       efficiency: 0.52
       win: 0.5
       pick: 0.0
@@ -507,13 +507,13 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.66
+      total: 0.65
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.7
     Magi's Cloak:
-      total: 0.58
+      total: 0.57
       efficiency: 0.52
       win: 0.5
       pick: 0.0

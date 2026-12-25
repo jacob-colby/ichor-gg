@@ -10,15 +10,15 @@ builds:
   - Magi's Cloak
   - Freya's Tears
   - Mantle Of Discord
+  - Hussar's Wings
   - Amanita Charm
-  - Erosion
   flex_slots:
+  - Freya's Tears
   - Magi's Cloak
-  - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -32,7 +32,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.68
+      total: 0.67
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -55,18 +55,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.66
+    Hussar's Wings:
+      total: 0.62
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.84
     Amanita Charm:
       total: 0.79
       efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.89
-    Erosion:
-      total: 0.58
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.64
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
@@ -117,14 +117,14 @@ builds:
       pick: 0.0
       fit: 0.73
     Shield of the Phoenix:
-      total: 0.71
+      total: 0.72
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.85
     Draconic Scale:
       total: 0.58
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -158,7 +158,7 @@ builds:
   - Void Stone
   - Soul Gem
   flex_slots:
-  - Void Stone
+  - Kinetic Cuirass
   - Void Shield
   situational_swaps:
   - vs_tag: heavy_cc
@@ -189,7 +189,7 @@ builds:
       pick: 0.0
       fit: 0.71
     Kinetic Cuirass:
-      total: 0.58
+      total: 0.57
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.68
     Soul Gem:
-      total: 0.72
-      efficiency: 0.58
+      total: 0.73
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -243,7 +243,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -261,8 +261,8 @@ builds:
       pick: 0.0
       fit: 0.25
     Nimble Ring:
-      total: 0.44
-      efficiency: 0.57
+      total: 0.45
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.31
@@ -315,13 +315,13 @@ builds:
       pick: 0.0
       fit: 0.55
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.7
+      total: 0.57
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -334,7 +334,7 @@ builds:
       fit: 0.82
     Gladiator's Shield:
       total: 0.55
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -356,7 +356,7 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Toxic Blade
+  - Kinetic Cuirass
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
@@ -375,8 +375,8 @@ builds:
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
-      efficiency: 0.52
+      total: 0.55
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -387,8 +387,8 @@ builds:
       pick: 0.0
       fit: 0.64
     Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
+      total: 0.54
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -405,7 +405,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Amanita Charm:
-      total: 0.66
+      total: 0.67
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: str-int
   slot_order:
-  - Golden Blade
   - Toxic Blade
+  - Berserker's Shield
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
   - Soul Gem
   flex_slots:
-  - Golden Blade
   - Jotunn's Revenge
+  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -440,26 +440,26 @@ builds:
   rationale: Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
-    Golden Blade:
-      total: 0.51
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.5
     Toxic Blade:
       total: 0.52
       efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.58
+    Berserker's Shield:
+      total: 0.5
+      efficiency: 0.72
+      win: 0.5
+      pick: 0.0
+      fit: 0.28
     Jotunn's Revenge:
       total: 0.51
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.36
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -472,7 +472,7 @@ builds:
       fit: 0.43
     Soul Gem:
       total: 0.68
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -485,15 +485,15 @@ builds:
   - Magi's Cloak
   - Freya's Tears
   - Mantle Of Discord
+  - Hussar's Wings
   - Amanita Charm
-  - Erosion
   flex_slots:
+  - Freya's Tears
   - Magi's Cloak
-  - Erosion
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
@@ -507,7 +507,7 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.68
+      total: 0.67
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -530,18 +530,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.66
+    Hussar's Wings:
+      total: 0.62
+      efficiency: 0.4
+      win: 0.5
+      pick: 0.0
+      fit: 0.84
     Amanita Charm:
       total: 0.79
       efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.89
-    Erosion:
-      total: 0.58
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.64
   starter: *id001
   relic: *id002
 ---

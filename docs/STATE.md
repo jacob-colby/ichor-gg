@@ -2284,7 +2284,9 @@ shipped **off**. Numbers are in the named module.
     5x (Chronos' Pendant 22.5x). Deathbringer is 1.6x over 87 builds, not the
     3.0x it read over 5 shipped cores. Nine measured negative in some build and
     are clamped at zero. 54 items are `refused` (explicit zero, reason kept),
-    31 have no passive, 32 are `no-context`.
+    31 have no passive, 32 are `no-context`. (Re-measured in full 2026-12-25
+    after eight rules were re-read against the Open Beta 50 text; 77 of 193
+    entries moved. §5, criterion 2.)
 
     **WHAT IT CORRECTS.** Tekko-Kagi -25.3 -> **+205.3**, fair -> premium, and
     it falls from 27 Conquest `model` builds to 11. Devourer's Gauntlet +629.9
@@ -3002,6 +3004,28 @@ other half of the Nox defect) failed the held-out gate in a scratch run
 (Spearman -0.10) and is v2. The reasons for the two gods outside the nine
 above, Loki (this change) and Thanatos (the 2026-12-24 refresh), are in
 [`audits/2026-12-community-better-reasons-addendum.md`](audits/2026-12-community-better-reasons-addendum.md).
+
+**Eight passive rules re-read, and the passive values re-measured
+(2026-12-25, main `70e7b7e2`).** `data/_passive_values.yaml` was measured on
+2026-11-08, and the item text had moved under eight hand-written rules since:
+Kinetic Cuirass charges on 4 attacks taken (the rule said 3), Riptalon lost its
+"+10% damage above 50% health" clause (the rule still added it), Demon Blade's
+buff is 35% (30), Qin's Blade and Soul Reaver gained item-stat scaling, Doom
+Orb's stacks last 15s (10), Contagion is 0.7% per stack with 8 at most (1%,
+no cap), and Oath-Sworn Spear is 6 and +2 (5 and +1; it had been refusing
+itself through `TEXT_PINS`). Each rule now runs the current text, tested
+against text frozen that day (`tests/test_ob50_passives.py`). The full
+re-measure moves 77 of 193 entries, most of them because the simulator and
+the shipped builds changed since November, not because of the eight: Death
+Metal 461 -> 0 (its holders are now magical gods, and its rule presses it for a
+physical god only), Golden Blade 203 -> 95, Heartseeker 510 -> 359, The
+Reaper's physical effective health 1774 -> 1280, and Eye of the Storm and The
+Cosmic Horror, whose simulators landed after November, 0 -> 29 and 34.
+Result: 13 of 98 Conquest `model` cores change, 5 Conquest verdicts move
+(Ichor better 19 -> 20, community better 11 -> 13: Chiron and Nu Wa), held-out
+-0.0022 win-weighted / +0.0213 Spearman, and 66 reference lines move. The
+reasons for the two new community-better gods are in
+[`audits/2026-12-community-better-reasons-addendum-2.md`](audits/2026-12-community-better-reasons-addendum-2.md).
 
 ### Two thirds of the shipped builds rest on nothing measurable
 The builds are no longer *identical* to Conquest's, at least:
@@ -4024,7 +4048,7 @@ default-ON one (`price_crit_multipliers`, `price_conversions`,
 **Use `npm run build`, not `tsc --noEmit`** — the latter misses errors that the
 project reference build catches.
 
-Tests: `cd pipeline && python -m pytest smite/tests -q` (1788) ·
+Tests: `cd pipeline && python -m pytest smite/tests -q` (1790) ·
 `cd viewer && npm test -- --run` (1143).
 
 **A new patch's community window lands by itself** (Jacob, 2026-11-08; done
@@ -4163,7 +4187,7 @@ signal, and `stats_refresh` logs a `[patch sources]` cross-check against
 | Gods at 0% coverage | **Live in [CURRENT.md](CURRENT.md).** Dated readings, newest first. 3 — Cernunnos, Cupid, Mercury. (2026-11-08, the #124 refresh alone, which touched only `data/` and `viewer/public/`; recorded, not investigated.) Cernunnos is on it for the third reading running, 6 pairs and none matching. Cupid and Mercury are back, at 5 pairs each, after reading 20% on 2026-11-06 — the same two that were on it on 2026-11-03. Ah Puch, Athena, Atlas, Gilgamesh and Mordred now read 60%, 20%, 40%, 33% and 33%. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 6 — Ah Puch, Athena, Atlas, Cernunnos, Gilgamesh, Mordred (2026-11-06, the #117 refresh to the OB47 window alone, which changed no code, weights or tags; recorded, not investigated.) Each of the six has 5 or 6 community pairs and matches none, so one item either way moves a god on or off this row. Cernunnos is the only one carried over: Cupid, Guan Yu and Mercury now read 20%, 60% and 20%, on 5 pairs each. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 4 — Cernunnos, Cupid, Guan Yu, Mercury (2026-11-03, OB47; not investigated in that pass). On the 25 Aug – 7 Sep window it was 1, Mercury: The community window rebuilding (see Community sample) took Khepri off it, to 20% coverage; Mercury is the one god that crossed into it fresh, at 0.0% coverage and 0.0% win-weighted (`n=5` pairs, none matching). That is the third consecutive refresh window in which the single occupant of this row has been a different god — Ares/Yemoja, then Khepri, now Mercury — which is the strongest available sign that this row tracks the DATA and not the model. CHECKED THAT THIS IS REAL: all 90 gods are still in `validate.compute`'s per-god denominator, so nobody left by dropping out of the measure, which is the failure mode this row would otherwise hide |
 | Expert claims | 4 recorded · 3 resolved · 1 open (1 open by decision) |
 | Item effect-tag coverage | 132 of 140 buildable tagged · 8 reviewed, no tag warranted · 0 unreviewed |
-| Tests | 1788 pipeline · 1143 viewer |
+| Tests | 1790 pipeline · 1143 viewer |
 
 A row that opens **Live in [CURRENT.md](CURRENT.md).** is DAILY: its live figure
 is generated into [`docs/CURRENT.md`](CURRENT.md) by `python -m smite.doc_figures

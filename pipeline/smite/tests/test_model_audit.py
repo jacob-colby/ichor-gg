@@ -255,7 +255,16 @@ def test_adding_an_item_never_lowers_a_stat_it_grants(frozen, ibn, snapshot):
 #: the same one kill and one assist. Amanita added to any four or five of the
 #: others does not reproduce it, so it is the clock's cast timing on this
 #: exact six rather than the item; worth a look in `side_by_side`'s schedule.
-KNOWN_POWER_DROPS = {("Chaac", "model", "sustained_squishy")}
+#: Back 2026-12-25 with the full passive-value re-measure: Bellona's `core`
+#: six is again a Berserker's Shield / Hussar's Wings pairing (Berserker's
+#: Shield, Shield Splitter, Kinetic Cuirass, Freya's Tears, Hussar's Wings,
+#: Amanita Charm). sustained_squishy 3053 -> 2977 and sustained_tank 1864 ->
+#: 1814 from 4 to 6 items, the mechanism in the first bullet above.
+#: Gone 2026-12-25 the same day: Chaac's `model` six is unchanged, but with
+#: Kinetic Cuirass charging on 4 attacks the cast timing no longer loses the
+#: ability (1591 at 4, 5 and 6 items); sustained_squishy reads 3408 -> 3455 ->
+#: 3495.
+KNOWN_POWER_DROPS = {("Bellona", "core", "sustained_squishy"), ("Bellona", "core", "sustained_tank")}
 
 
 @pytest.fixture(scope="module")

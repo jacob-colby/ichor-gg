@@ -23,8 +23,8 @@ builds:
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
@@ -32,8 +32,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.59
-      efficiency: 0.46
+      total: 0.58
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -62,8 +62,8 @@ builds:
       pick: 0.0
       fit: 0.73
     Soul Gem:
-      total: 0.75
-      efficiency: 0.58
+      total: 0.76
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.92
@@ -85,15 +85,15 @@ builds:
 - source: suggested
   archetype: mana-stack
   slot_order:
+  - Book of Thoth
   - Jotunn's Revenge
-  - Transcendence
   - Tyrfing
   - Bragi's Harp
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Jotunn's Revenge
-  - Transcendence
+  - Tyrfing
+  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -110,18 +110,18 @@ builds:
   rationale: mana-stack (efficiency + fit). Arena — math + mode profile (no meta win/pick
     data).
   slot_scores:
-    Jotunn's Revenge:
-      total: 0.59
-      efficiency: 0.65
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
-    Transcendence:
+    Book of Thoth:
       total: 0.39
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.28
+    Jotunn's Revenge:
+      total: 0.59
+      efficiency: 0.66
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
     Tyrfing:
       total: 0.59
       efficiency: 0.54
@@ -141,8 +141,8 @@ builds:
       pick: 0.0
       fit: 0.42
     Soul Gem:
-      total: 0.72
-      efficiency: 0.58
+      total: 0.73
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -177,14 +177,14 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.61
+      total: 0.62
       efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.8
     Jotunn's Revenge:
-      total: 0.6
-      efficiency: 0.65
+      total: 0.61
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.4
     Soul Gem:
-      total: 0.78
-      efficiency: 0.58
+      total: 0.79
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.98
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.52
+      total: 0.57
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -274,7 +274,7 @@ builds:
       fit: 0.65
     Soul Gem:
       total: 0.68
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -309,14 +309,14 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.66
+      total: 0.67
       efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.9
     Jotunn's Revenge:
       total: 0.6
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -340,7 +340,7 @@ builds:
       fit: 0.49
     Soul Gem:
       total: 0.79
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -375,8 +375,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.55
-      efficiency: 0.46
+      total: 0.54
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.64
@@ -399,14 +399,14 @@ builds:
       pick: 0.0
       fit: 0.64
     Riptalon:
-      total: 0.66
-      efficiency: 0.45
+      total: 0.65
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.87
     Soul Gem:
-      total: 0.69
-      efficiency: 0.58
+      total: 0.7
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.81
@@ -448,12 +448,12 @@ builds:
       fit: 0.73
     Jotunn's Revenge:
       total: 0.62
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.59
     Tyrfing:
-      total: 0.57
+      total: 0.56
       efficiency: 0.54
       win: 0.5
       pick: 0.0
@@ -466,13 +466,13 @@ builds:
       fit: 0.59
     Lotus Sickle:
       total: 0.56
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.55
     Soul Gem:
       total: 0.79
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -482,14 +482,14 @@ builds:
   archetype: strength
   slot_order:
   - Golden Blade
+  - Toxic Blade
   - Jotunn's Revenge
   - Tyrfing
-  - Death Metal
   - Bragi's Harp
   - Soul Gem
   flex_slots:
   - Golden Blade
-  - Death Metal
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -501,20 +501,26 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Divine Ruin — anti-heal
+    swap_item: Divine Ruin
   rationale: Off-type Strength build — this kit scales on it (efficiency + fit). Arena
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.46
+      total: 0.57
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.69
+    Toxic Blade:
+      total: 0.57
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.7
     Jotunn's Revenge:
-      total: 0.62
-      efficiency: 0.65
+      total: 0.63
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -524,12 +530,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.69
-    Death Metal:
-      total: 0.56
-      efficiency: 0.64
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
     Bragi's Harp:
       total: 0.59
       efficiency: 0.48
@@ -538,7 +538,7 @@ builds:
       fit: 0.7
     Soul Gem:
       total: 0.76
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.94
@@ -573,8 +573,8 @@ builds:
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.58
-      efficiency: 0.46
+      total: 0.57
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.7
@@ -585,8 +585,8 @@ builds:
       pick: 0.0
       fit: 0.77
     Jotunn's Revenge:
-      total: 0.56
-      efficiency: 0.65
+      total: 0.57
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.48
@@ -604,7 +604,7 @@ builds:
       fit: 0.75
     Soul Gem:
       total: 0.75
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.91
@@ -630,8 +630,8 @@ builds:
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
@@ -639,8 +639,8 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.59
-      efficiency: 0.46
+      total: 0.58
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.72
@@ -669,8 +669,8 @@ builds:
       pick: 0.0
       fit: 0.73
     Soul Gem:
-      total: 0.75
-      efficiency: 0.58
+      total: 0.76
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.92

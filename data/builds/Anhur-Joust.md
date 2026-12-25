@@ -42,7 +42,7 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.67
+      fit: 0.66
     Tyrfing:
       total: 0.62
       efficiency: 0.54
@@ -51,13 +51,13 @@ builds:
       fit: 0.69
     The Reaper:
       total: 0.59
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.62
     Riptalon:
-      total: 0.63
-      efficiency: 0.45
+      total: 0.62
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.8
@@ -115,16 +115,16 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.56
+      fit: 0.55
     Jotunn's Revenge:
       total: 0.55
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.44
     Transcendence:
-      total: 0.37
-      efficiency: 0.5
+      total: 0.36
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.24
@@ -136,13 +136,13 @@ builds:
       fit: 0.49
     The Reaper:
       total: 0.58
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.6
     Heartseeker:
-      total: 0.5
-      efficiency: 0.45
+      total: 0.49
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -181,22 +181,22 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.65
+      fit: 0.64
     Rage:
-      total: 0.5
-      efficiency: 0.48
+      total: 0.51
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.52
     Tyrfing:
-      total: 0.6
+      total: 0.59
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
     Riptalon:
-      total: 0.62
-      efficiency: 0.45
+      total: 0.61
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.78
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.79
     Deathbringer:
-      total: 0.47
-      efficiency: 0.41
+      total: 0.49
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.52
-      efficiency: 0.52
+      total: 0.51
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -253,7 +253,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.65
+      fit: 0.64
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -273,7 +273,7 @@ builds:
       pick: 0.0
       fit: 0.58
     Amanita Charm:
-      total: 0.69
+      total: 0.7
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -313,22 +313,22 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.83
+      fit: 0.82
     Jotunn's Revenge:
       total: 0.58
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.5
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
     Riptalon:
-      total: 0.69
-      efficiency: 0.45
+      total: 0.68
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.93
@@ -339,8 +339,8 @@ builds:
       pick: 0.0
       fit: 0.6
     Heartseeker:
-      total: 0.56
-      efficiency: 0.45
+      total: 0.55
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -356,8 +356,8 @@ builds:
   - The Reaper
   - Riptalon
   flex_slots:
-  - Golden Blade
   - Qin's Blade
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -375,8 +375,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.53
-      efficiency: 0.46
+      total: 0.52
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -385,7 +385,7 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.73
+      fit: 0.72
     Tyrfing:
       total: 0.62
       efficiency: 0.54
@@ -393,20 +393,20 @@ builds:
       pick: 0.0
       fit: 0.7
     Qin's Blade:
-      total: 0.53
-      efficiency: 0.4
+      total: 0.54
+      efficiency: 0.42
       win: 0.5
       pick: 0.0
       fit: 0.65
     The Reaper:
-      total: 0.55
-      efficiency: 0.56
+      total: 0.54
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.53
     Riptalon:
-      total: 0.65
-      efficiency: 0.45
+      total: 0.63
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.84
@@ -415,15 +415,15 @@ builds:
 - source: suggested
   archetype: cooldown
   slot_order:
-  - Lernaean Bow
   - Toxic Blade
   - Chandra's Grace
   - Jotunn's Revenge
   - Tyrfing
   - Hydra's Lament
+  - Qin's Blade
   flex_slots:
   - Toxic Blade
-  - Lernaean Bow
+  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -440,18 +440,12 @@ builds:
   rationale: Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    Lernaean Bow:
-      total: 0.44
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.39
     Toxic Blade:
       total: 0.48
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.53
+      fit: 0.52
     Chandra's Grace:
       total: 0.5
       efficiency: 0.44
@@ -459,8 +453,8 @@ builds:
       pick: 0.0
       fit: 0.56
     Jotunn's Revenge:
-      total: 0.54
-      efficiency: 0.65
+      total: 0.55
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -472,10 +466,16 @@ builds:
       fit: 0.45
     Hydra's Lament:
       total: 0.52
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.5
+    Qin's Blade:
+      total: 0.44
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.0
+      fit: 0.46
   starter: *id001
   relic: *id002
 - source: suggested
@@ -517,7 +517,7 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.67
+      fit: 0.66
     Tyrfing:
       total: 0.62
       efficiency: 0.54
@@ -526,13 +526,13 @@ builds:
       fit: 0.69
     The Reaper:
       total: 0.59
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.62
     Riptalon:
-      total: 0.63
-      efficiency: 0.45
+      total: 0.62
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.8

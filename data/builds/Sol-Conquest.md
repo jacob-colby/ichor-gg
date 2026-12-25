@@ -205,10 +205,11 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Obsidian Shard, Nimble Ring, Gluttonous Grimoire, The Cosmic Horror,
-    Blood-Bound Book, Bracer of The Abyss, Spear of the Magus, Heartwood Charm, Dreamer''s
-    Idol, Chronos'' Pendant, Soul Reaver, Doom Orb, Ancient Signet, Polynomicon, Bancroft''s
-    Talon, The World Stone, Gem of Focus, Bragi''s Harp, Typhon’s Heart, Death Metal,
-    Jade Scepter, Ethereal Staff, Divine Ruin, Helm of Radiance, Staff of Myrddin.'
+    Bracer of The Abyss, Spear of the Magus, Blood-Bound Book, Dreamer''s Idol, Soul
+    Reaver, Heartwood Charm, Chronos'' Pendant, Doom Orb, Ancient Signet, Polynomicon,
+    Bancroft''s Talon, The World Stone, Gem of Focus, Typhon’s Heart, Bragi''s Harp,
+    Jade Scepter, Ethereal Staff, Divine Ruin, Death Metal, Helm of Radiance, Staff
+    of Myrddin.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.5
@@ -217,8 +218,8 @@ builds:
       pick: 0.0
       fit: 0.54
     Nimble Ring:
-      total: 0.53
-      efficiency: 0.57
+      total: 0.54
+      efficiency: 0.58
       win: 0.52
       pick: 0.0
       fit: 0.66
@@ -242,7 +243,7 @@ builds:
       fit: 0.46
     Obsidian Shard:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.65
       pick: 0.13
       fit: 0.56
@@ -267,13 +268,13 @@ builds:
   archetype: mana-stack
   slot_order:
   - Book of Thoth
-  - Heartwood Charm
   - Spear of Desolation
-  - Rod of Tahuti
   - Obsidian Shard
+  - Soul Reaver
+  - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Heartwood Charm
+  - Soul Reaver
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -283,17 +284,17 @@ builds:
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Helm of Radiance — physical protection
+    swap_item: Helm of Radiance
   - vs_tag: sustain
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Obsidian
-    Shard, Death Metal, Bragi''s Harp, Nimble Ring, Gluttonous Grimoire, Heartwood
-    Charm, Blood-Bound Book, Soul Reaver, Ancient Signet, Polynomicon, The Cosmic
-    Horror, Spear of the Magus, Chronos'' Pendant, Bracer of The Abyss, Doom Orb,
-    Dreamer''s Idol, Bancroft''s Talon, The World Stone, Gem of Focus, Typhon’s Heart,
-    Genji''s Guard, Triton''s Conch, Jade Scepter, Ethereal Staff, Divine Ruin.'
+    Shard, Nimble Ring, Bragi''s Harp, Gluttonous Grimoire, Death Metal, Soul Reaver,
+    Heartwood Charm, Ancient Signet, Polynomicon, The Cosmic Horror, Blood-Bound Book,
+    Spear of the Magus, Bracer of The Abyss, Chronos'' Pendant, Doom Orb, Dreamer''s
+    Idol, Bancroft''s Talon, The World Stone, Gem of Focus, Typhon’s Heart, Genji''s
+    Guard, Triton''s Conch, Jade Scepter, Ethereal Staff, Divine Ruin.'
   slot_scores:
     Book of Thoth:
       total: 0.43
@@ -301,56 +302,57 @@ builds:
       win: 0.47
       pick: 0.16
       fit: 0.28
-    Heartwood Charm:
-      total: 0.49
-      efficiency: 0.58
-      win: 0.52
-      pick: 0.0
-      fit: 0.39
     Spear of Desolation:
       total: 0.53
       efficiency: 0.59
       win: 0.53
       pick: 0.31
       fit: 0.45
+    Obsidian Shard:
+      total: 0.55
+      efficiency: 0.54
+      win: 0.65
+      pick: 0.13
+      fit: 0.44
+    Soul Reaver:
+      total: 0.5
+      efficiency: 0.46
+      win: 0.57
+      pick: 0.11
+      fit: 0.48
     Rod of Tahuti:
       total: 0.6
       efficiency: 0.81
       win: 0.53
       pick: 0.25
       fit: 0.42
-    Obsidian Shard:
-      total: 0.55
-      efficiency: 0.53
-      win: 0.65
-      pick: 0.13
-      fit: 0.44
     Soul Gem:
       total: 0.54
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.52
       pick: 0.17
       fit: 0.62
   community_ordered:
   - Book of Thoth
   - Spear of Desolation
-  - Rod of Tahuti
   - Obsidian Shard
+  - Soul Reaver
+  - Rod of Tahuti
   - Soul Gem
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: burst
   slot_order:
-  - Death Metal
+  - Bragi's Harp
   - Spear of Desolation
   - The Cosmic Horror
   - Rod of Tahuti
   - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - Death Metal
   - The Cosmic Horror
+  - Bragi's Harp
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -365,19 +367,19 @@ builds:
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
-    god: Obsidian Shard, Gluttonous Grimoire, Death Metal, Nimble Ring, The Cosmic
-    Horror, Bragi''s Harp, Spear of the Magus, Blood-Bound Book, Heartwood Charm,
-    Dreamer''s Idol, Chronos'' Pendant, Doom Orb, Bracer of The Abyss, Soul Reaver,
-    Ancient Signet, Polynomicon, Gem of Focus, The World Stone, Bancroft''s Talon,
-    Damaru, Genji''s Guard, Typhon’s Heart, Triton''s Conch, Ethereal Staff, Totem
-    of Death, Divine Ruin.'
+    god: Obsidian Shard, Gluttonous Grimoire, Nimble Ring, The Cosmic Horror, Bragi''s
+    Harp, Spear of the Magus, Death Metal, Heartwood Charm, Dreamer''s Idol, Chronos''
+    Pendant, Soul Reaver, Blood-Bound Book, Doom Orb, Bracer of The Abyss, Ancient
+    Signet, Polynomicon, Gem of Focus, The World Stone, Bancroft''s Talon, Damaru,
+    Typhon’s Heart, Triton''s Conch, Ethereal Staff, Divine Ruin, Totem of Death,
+    Staff of Myrddin.'
   slot_scores:
-    Death Metal:
-      total: 0.51
-      efficiency: 0.64
+    Bragi's Harp:
+      total: 0.49
+      efficiency: 0.48
       win: 0.52
       pick: 0.0
-      fit: 0.32
+      fit: 0.62
     Spear of Desolation:
       total: 0.54
       efficiency: 0.59
@@ -398,13 +400,13 @@ builds:
       fit: 0.4
     Obsidian Shard:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.65
       pick: 0.13
       fit: 0.5
     Soul Gem:
-      total: 0.55
-      efficiency: 0.58
+      total: 0.56
+      efficiency: 0.59
       win: 0.52
       pick: 0.17
       fit: 0.73
@@ -442,10 +444,10 @@ builds:
     swap_item: Stygian Anchor
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Obsidian Shard, Shield of the Phoenix, Gluttonous Grimoire,
-    Blood-Bound Book, Kinetic Cuirass, Phoenix Feather, Genji''s Guard, Ethereal Staff,
-    Yogi''s Necklace, Nimble Ring, Bancroft''s Talon, Freya''s Tears, Lifebinder,
-    Chandra''s Grace, Draconic Scale, Sphere of Negation, Erosion, The Cosmic Horror,
-    Regrowth Striders, Shifter''s Shield, Helm of Darkness, Glorious Pridwen, Umbral
+    Blood-Bound Book, Kinetic Cuirass, Phoenix Feather, Ethereal Staff, Genji''s Guard,
+    Nimble Ring, Bancroft''s Talon, Yogi''s Necklace, Freya''s Tears, Lifebinder,
+    Chandra''s Grace, Draconic Scale, Sphere of Negation, The Cosmic Horror, Erosion,
+    Shifter''s Shield, Regrowth Striders, Helm of Darkness, Glorious Pridwen, Umbral
     Link, Gladiator''s Shield, Spirit Robe.'
   slot_scores:
     Kinetic Cuirass:
@@ -462,7 +464,7 @@ builds:
       fit: 0.36
     Obsidian Shard:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.65
       pick: 0.13
       fit: 0.38
@@ -480,7 +482,7 @@ builds:
       fit: 0.68
     Soul Gem:
       total: 0.57
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.52
       pick: 0.17
       fit: 0.83
@@ -518,10 +520,10 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Obsidian Shard, Gluttonous Grimoire, The Cosmic Horror, Nimble Ring,
-    Spear of the Magus, Dreamer''s Idol, Doom Orb, Blood-Bound Book, The World Stone,
-    Bracer of The Abyss, Heartwood Charm, Soul Reaver, Chronos'' Pendant, Ancient
-    Signet, Polynomicon, Bancroft''s Talon, Gem of Focus, Death Metal, Typhon’s Heart,
-    Bragi''s Harp, Screeching Gargoyle, Jade Scepter, Ethereal Staff, Divine Ruin,
+    Spear of the Magus, Dreamer''s Idol, Doom Orb, Bracer of The Abyss, The World
+    Stone, Blood-Bound Book, Soul Reaver, Heartwood Charm, Chronos'' Pendant, Ancient
+    Signet, Polynomicon, Bancroft''s Talon, Gem of Focus, Typhon’s Heart, Bragi''s
+    Harp, Screeching Gargoyle, Jade Scepter, Ethereal Staff, Divine Ruin, Death Metal,
     Helm of Radiance.'
   slot_scores:
     Spear of Desolation:
@@ -531,7 +533,7 @@ builds:
       pick: 0.31
       fit: 0.66
     The Cosmic Horror:
-      total: 0.51
+      total: 0.52
       efficiency: 0.52
       win: 0.52
       pick: 0.0
@@ -550,13 +552,13 @@ builds:
       fit: 0.56
     Obsidian Shard:
       total: 0.59
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.65
       pick: 0.13
       fit: 0.66
     Soul Gem:
-      total: 0.57
-      efficiency: 0.58
+      total: 0.58
+      efficiency: 0.59
       win: 0.52
       pick: 0.17
       fit: 0.86
@@ -593,9 +595,9 @@ builds:
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Obsidian Shard, Nimble Ring, Death Metal, Gluttonous Grimoire, Bragi''s
-    Harp, Blood-Bound Book, Bracer of The Abyss, Spear of the Magus, The Cosmic Horror,
-    Heartwood Charm, Soul Reaver, Ancient Signet, Chronos'' Pendant, Dreamer''s Idol,
+    this god: Obsidian Shard, Nimble Ring, Gluttonous Grimoire, Bragi''s Harp, Bracer
+    of The Abyss, Death Metal, Soul Reaver, Blood-Bound Book, The Cosmic Horror, Spear
+    of the Magus, Heartwood Charm, Ancient Signet, Dreamer''s Idol, Chronos'' Pendant,
     Polynomicon, Doom Orb, Bancroft''s Talon, Gem of Focus, The World Stone, Typhon’s
     Heart, Damaru, Jade Scepter, Ethereal Staff, Divine Ruin, Triton''s Conch.'
   slot_scores:
@@ -607,12 +609,12 @@ builds:
       fit: 0.4
     Nimble Ring:
       total: 0.51
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.52
       pick: 0.0
       fit: 0.48
     Bragi's Harp:
-      total: 0.5
+      total: 0.49
       efficiency: 0.48
       win: 0.52
       pick: 0.0
@@ -625,13 +627,13 @@ builds:
       fit: 0.31
     Obsidian Shard:
       total: 0.55
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.65
       pick: 0.13
       fit: 0.41
     Soul Gem:
-      total: 0.53
-      efficiency: 0.58
+      total: 0.54
+      efficiency: 0.59
       win: 0.52
       pick: 0.17
       fit: 0.57
@@ -668,15 +670,15 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Obsidian Shard, The Cosmic Horror,
-    Heartwood Charm, Chronos'' Pendant, Nimble Ring, Gluttonous Grimoire, Death Metal,
-    Bragi''s Harp, Gem of Focus, Blood-Bound Book, Damaru, Spear of the Magus, Bracer
-    of The Abyss, Soul Reaver, Ancient Signet, Genji''s Guard, Dreamer''s Idol, Polynomicon,
-    Doom Orb, Totem of Death, Breastplate of Valor, Chandra''s Grace, The World Stone,
-    Screeching Gargoyle, Staff of Myrddin, Freya''s Tears.'
+    Heartwood Charm, Nimble Ring, Chronos'' Pendant, Gluttonous Grimoire, Bragi''s
+    Harp, Gem of Focus, Soul Reaver, Blood-Bound Book, Spear of the Magus, Bracer
+    of The Abyss, Death Metal, Damaru, Dreamer''s Idol, Ancient Signet, Polynomicon,
+    Genji''s Guard, Doom Orb, Breastplate of Valor, Totem of Death, The World Stone,
+    Chandra''s Grace, Screeching Gargoyle, Staff of Myrddin, Gladiator''s Shield.'
   slot_scores:
     Heartwood Charm:
       total: 0.5
-      efficiency: 0.58
+      efficiency: 0.57
       win: 0.52
       pick: 0.0
       fit: 0.44
@@ -687,7 +689,7 @@ builds:
       pick: 0.31
       fit: 0.6
     The Cosmic Horror:
-      total: 0.5
+      total: 0.51
       efficiency: 0.52
       win: 0.52
       pick: 0.0
@@ -700,13 +702,13 @@ builds:
       fit: 0.26
     Obsidian Shard:
       total: 0.54
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.65
       pick: 0.13
       fit: 0.36
     Soul Gem:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.59
       win: 0.52
       pick: 0.17
       fit: 0.78
@@ -744,17 +746,17 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Off-type Strength build — this kit scales on it (efficiency + fit +
     win/pick). Underrated for this god: Obsidian Shard, Jotunn''s Revenge, Tyrfing,
-    Death Metal, The Reaper, Gluttonous Grimoire, Bragi''s Harp, Hydra''s Lament,
-    The Crusher, Eye of the Storm, Nimble Ring, Heartseeker, Tekko-Kagi, Blood-Bound
-    Book, Titan''s Bane, The Cosmic Horror, Spear of the Magus, Silverbranch Bow,
-    Golden Blade, Arondight, Heartwood Charm, Lernaean Bow, Dreamer''s Idol, Riptalon,
-    Chronos'' Pendant, Dominance, Pendulum Blade, Ancient Signet, Doom Orb, Avatar''s
-    Parashu, Polynomicon, Bloodforge, The World Stone, Toxic Blade, Runeforged Hammer,
-    Barbed Carver, Qin''s Blade, Triton''s Conch.'
+    The Reaper, Gluttonous Grimoire, Death Metal, Bragi''s Harp, Nimble Ring, Hydra''s
+    Lament, Eye of the Storm, The Crusher, Tekko-Kagi, Titan''s Bane, The Cosmic Horror,
+    Heartseeker, Spear of the Magus, Silverbranch Bow, Blood-Bound Book, Soul Reaver,
+    Dreamer''s Idol, Heartwood Charm, Bloodforge, Lernaean Bow, Arondight, Pendulum
+    Blade, Avatar''s Parashu, Golden Blade, Chronos'' Pendant, Ancient Signet, Dominance,
+    Doom Orb, Riptalon, The World Stone, Barbed Carver, Toxic Blade, Qin''s Blade,
+    Runeforged Hammer, Triton''s Conch.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.55
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.52
       pick: 0.0
       fit: 0.59
@@ -778,13 +780,13 @@ builds:
       fit: 0.39
     Obsidian Shard:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.65
       pick: 0.13
       fit: 0.49
     Soul Gem:
       total: 0.55
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.52
       pick: 0.17
       fit: 0.69
@@ -823,22 +825,22 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Hybrid Strength + Intelligence — this kit scales on both (efficiency
     + fit + win/pick). Underrated for this god: Obsidian Shard, Tyrfing, Jotunn''s
-    Revenge, Death Metal, Nimble Ring, Bragi''s Harp, Gluttonous Grimoire, The Reaper,
-    Silverbranch Bow, Tekko-Kagi, Blood-Bound Book, Riptalon, Hydra''s Lament, Spear
-    of the Magus, The Cosmic Horror, Golden Blade, Lernaean Bow, Bracer of The Abyss,
-    Heartwood Charm, The Crusher, Eye of the Storm, Heartseeker, Dominance, Soul Reaver,
-    Dreamer''s Idol, Chronos'' Pendant, Ancient Signet, Titan''s Bane, Polynomicon,
-    Doom Orb, Arondight, Toxic Blade, Qin''s Blade, Bancroft''s Talon, Pendulum Blade,
-    Avatar''s Parashu, The World Stone, Barbed Carver.'
+    Revenge, Nimble Ring, Bragi''s Harp, Gluttonous Grimoire, Death Metal, The Reaper,
+    Silverbranch Bow, Tekko-Kagi, The Cosmic Horror, Spear of the Magus, Blood-Bound
+    Book, Soul Reaver, Bracer of The Abyss, Hydra''s Lament, Lernaean Bow, Eye of
+    the Storm, Heartwood Charm, Dreamer''s Idol, Riptalon, Golden Blade, Dominance,
+    The Crusher, Ancient Signet, Chronos'' Pendant, Titan''s Bane, Polynomicon, Heartseeker,
+    Doom Orb, Toxic Blade, Qin''s Blade, Bloodforge, Arondight, Avatar''s Parashu,
+    Pendulum Blade, The World Stone, Barbed Carver.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
+      total: 0.54
+      efficiency: 0.66
       win: 0.52
       pick: 0.0
       fit: 0.48
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
       win: 0.55
       pick: 0.1
@@ -857,13 +859,13 @@ builds:
       fit: 0.38
     Obsidian Shard:
       total: 0.56
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.65
       pick: 0.13
       fit: 0.48
     Soul Gem:
-      total: 0.54
-      efficiency: 0.58
+      total: 0.55
+      efficiency: 0.59
       win: 0.52
       pick: 0.17
       fit: 0.66
@@ -903,10 +905,10 @@ builds:
   rationale: 'The model''s own answer — no meta signal (efficiency + fit + win/pick).
     Underrated for this god: Nimble Ring, Gluttonous Grimoire, The Cosmic Horror,
     Obsidian Shard, Bracer of The Abyss, Spear of the Magus, Dreamer''s Idol, Bragi''s
-    Harp, Doom Orb, Blood-Bound Book, Heartwood Charm, Chronos'' Pendant, The World
-    Stone, Ancient Signet, Polynomicon, Soul Reaver, Bancroft''s Talon, Gem of Focus,
-    Typhon’s Heart, Divine Ruin, Ethereal Staff, Death Metal, Jade Scepter, Staff
-    of Myrddin, Helm of Radiance.'
+    Harp, Doom Orb, Blood-Bound Book, Heartwood Charm, The World Stone, Chronos''
+    Pendant, Soul Reaver, Ancient Signet, Polynomicon, Bancroft''s Talon, Gem of Focus,
+    Typhon’s Heart, Divine Ruin, Ethereal Staff, Jade Scepter, Staff of Myrddin, Death
+    Metal, Helm of Radiance.'
   slot_scores:
     Bracer of The Abyss:
       total: 0.5
@@ -934,13 +936,13 @@ builds:
       fit: 0.46
     Obsidian Shard:
       total: 0.57
-      efficiency: 0.53
+      efficiency: 0.54
       win: 0.65
       pick: 0.13
       fit: 0.56
     Soul Gem:
-      total: 0.56
-      efficiency: 0.58
+      total: 0.57
+      efficiency: 0.59
       win: 0.52
       pick: 0.17
       fit: 0.8

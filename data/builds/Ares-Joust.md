@@ -32,7 +32,7 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.66
+      total: 0.65
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -50,8 +50,8 @@ builds:
       pick: 0.0
       fit: 0.56
     Draconic Scale:
-      total: 0.57
-      efficiency: 0.54
+      total: 0.56
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -130,7 +130,7 @@ builds:
       fit: 0.49
     Draconic Scale:
       total: 0.56
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.58
@@ -141,7 +141,7 @@ builds:
       pick: 0.0
       fit: 0.91
     Erosion:
-      total: 0.56
+      total: 0.57
       efficiency: 0.52
       win: 0.5
       pick: 0.0
@@ -190,10 +190,10 @@ builds:
       fit: 0.71
     Toxic Blade:
       total: 0.58
-      efficiency: 0.39
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
-      fit: 0.77
+      fit: 0.76
     Void Shield:
       total: 0.58
       efficiency: 0.46
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.71
     Soul Gem:
-      total: 0.74
-      efficiency: 0.58
+      total: 0.75
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.9
@@ -247,7 +247,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.69
+      fit: 0.68
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -255,20 +255,20 @@ builds:
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.46
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.53
     Riptalon:
-      total: 0.56
-      efficiency: 0.45
+      total: 0.55
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -309,20 +309,20 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.7
+      total: 0.57
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Gladiator's Shield:
-      total: 0.55
-      efficiency: 0.43
+      total: 0.56
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -334,13 +334,13 @@ builds:
       fit: 0.6
     Lotus Sickle:
       total: 0.54
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.52
     Soul Gem:
       total: 0.73
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -379,7 +379,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.65
+      fit: 0.64
     Berserker's Shield:
       total: 0.53
       efficiency: 0.72
@@ -387,8 +387,8 @@ builds:
       pick: 0.0
       fit: 0.33
     Jotunn's Revenge:
-      total: 0.54
-      efficiency: 0.65
+      total: 0.55
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.43
@@ -441,7 +441,7 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Kinetic Cuirass:
-      total: 0.66
+      total: 0.65
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -459,8 +459,8 @@ builds:
       pick: 0.0
       fit: 0.56
     Draconic Scale:
-      total: 0.57
-      efficiency: 0.54
+      total: 0.56
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -513,7 +513,7 @@ builds:
       pick: 0.0
       fit: 0.17
     Kinetic Cuirass:
-      total: 0.66
+      total: 0.65
       efficiency: 0.61
       win: 0.5
       pick: 0.0

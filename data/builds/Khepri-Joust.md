@@ -45,13 +45,13 @@ builds:
       fit: 0.58
     Draconic Scale:
       total: 0.58
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.63
     Shifter's Shield:
-      total: 0.56
-      efficiency: 0.5
+      total: 0.57
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -130,12 +130,12 @@ builds:
       fit: 0.52
     Draconic Scale:
       total: 0.57
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.61
     Amanita Charm:
-      total: 0.81
+      total: 0.82
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -201,14 +201,14 @@ builds:
       pick: 0.0
       fit: 0.72
     Void Stone:
-      total: 0.59
+      total: 0.6
       efficiency: 0.47
       win: 0.5
       pick: 0.0
       fit: 0.72
     Soul Gem:
-      total: 0.75
-      efficiency: 0.58
+      total: 0.76
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.93
@@ -217,15 +217,15 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Brawler’s Beat Stick
   - Kinetic Cuirass
   - Nimble Ring
   - Bragi's Harp
+  - Freya's Tears
   - Eros' Bow
   - Amanita Charm
   flex_slots:
-  - Eros' Bow
   - Nimble Ring
+  - Eros' Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -237,26 +237,20 @@ builds:
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
   - vs_tag: sustain
-    swap: Stygian Anchor — anti-heal
-    swap_item: Stygian Anchor
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Basic-attack DPS skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Brawler’s Beat Stick:
-      total: 0.47
-      efficiency: 0.46
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.46
     Nimble Ring:
       total: 0.44
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.3
@@ -266,6 +260,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.44
+    Freya's Tears:
+      total: 0.47
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.33
     Eros' Bow:
       total: 0.44
       efficiency: 0.51
@@ -273,7 +273,7 @@ builds:
       pick: 0.0
       fit: 0.37
     Amanita Charm:
-      total: 0.66
+      total: 0.67
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -309,20 +309,20 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.58
-      efficiency: 0.7
+      total: 0.57
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Gladiator's Shield:
-      total: 0.55
-      efficiency: 0.43
+      total: 0.56
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -334,13 +334,13 @@ builds:
       fit: 0.6
     Lotus Sickle:
       total: 0.54
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.52
     Soul Gem:
       total: 0.73
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.87
@@ -382,12 +382,12 @@ builds:
       fit: 0.69
     Jotunn's Revenge:
       total: 0.54
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -442,13 +442,13 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.5
-      efficiency: 0.39
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.61
     Jotunn's Revenge:
       total: 0.52
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.39
@@ -459,20 +459,20 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.55
+      total: 0.54
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.44
     Rod of Tahuti:
-      total: 0.55
+      total: 0.56
       efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.3
     Soul Gem:
-      total: 0.7
-      efficiency: 0.58
+      total: 0.71
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -520,13 +520,13 @@ builds:
       fit: 0.58
     Draconic Scale:
       total: 0.58
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.63
     Shifter's Shield:
-      total: 0.56
-      efficiency: 0.5
+      total: 0.57
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.63

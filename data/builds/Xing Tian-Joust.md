@@ -45,13 +45,13 @@ builds:
       fit: 0.57
     Draconic Scale:
       total: 0.58
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.63
     Shifter's Shield:
       total: 0.57
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.63
@@ -124,13 +124,13 @@ builds:
       fit: 0.85
     Draconic Scale:
       total: 0.57
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.61
     Shifter's Shield:
       total: 0.56
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.61
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.72
     Soul Gem:
-      total: 0.75
-      efficiency: 0.58
+      total: 0.76
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.93
@@ -244,25 +244,25 @@ builds:
   slot_scores:
     Brawler’s Beat Stick:
       total: 0.47
-      efficiency: 0.46
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.49
+      fit: 0.48
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.46
     Bracer of The Abyss:
-      total: 0.38
+      total: 0.39
       efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.24
     Nimble Ring:
       total: 0.44
-      efficiency: 0.57
+      efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.31
@@ -316,7 +316,7 @@ builds:
       fit: 0.54
     Genji's Guard:
       total: 0.57
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.44
@@ -328,7 +328,7 @@ builds:
       fit: 0.51
     Gladiator's Shield:
       total: 0.55
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -340,7 +340,7 @@ builds:
       fit: 0.59
     Soul Gem:
       total: 0.73
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.88
@@ -379,7 +379,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.64
+      fit: 0.63
     Berserker's Shield:
       total: 0.53
       efficiency: 0.72
@@ -387,13 +387,13 @@ builds:
       pick: 0.0
       fit: 0.33
     Jotunn's Revenge:
-      total: 0.53
-      efficiency: 0.65
+      total: 0.54
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.41
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -418,12 +418,12 @@ builds:
   - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
-  - Death Metal
+  - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
   - Jotunn's Revenge
-  - Death Metal
+  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.52
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.38
@@ -453,26 +453,26 @@ builds:
       pick: 0.0
       fit: 0.49
     Shield Splitter:
-      total: 0.55
+      total: 0.54
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.44
-    Death Metal:
-      total: 0.49
-      efficiency: 0.64
+    Spear of Desolation:
+      total: 0.48
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
-      fit: 0.33
+      fit: 0.38
     Rod of Tahuti:
-      total: 0.55
+      total: 0.56
       efficiency: 0.81
       win: 0.5
       pick: 0.0
       fit: 0.3
     Soul Gem:
-      total: 0.7
-      efficiency: 0.58
+      total: 0.71
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.83
@@ -520,13 +520,13 @@ builds:
       fit: 0.57
     Draconic Scale:
       total: 0.58
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.63
     Shifter's Shield:
       total: 0.57
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.63

@@ -9,12 +9,12 @@ builds:
   - Jotunn's Revenge
   - Eye of the Storm
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Titan's Bane
-  - Heartseeker
   flex_slots:
-  - Heartseeker
   - Eye of the Storm
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.83
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -45,25 +45,25 @@ builds:
       fit: 0.91
     The Reaper:
       total: 0.75
-      efficiency: 0.51
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Pendulum Blade:
+      total: 0.72
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.75
-      efficiency: 0.5
+      total: 0.74
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 1.0
     Titan's Bane:
       total: 0.74
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 1.0
-    Heartseeker:
-      total: 0.73
-      efficiency: 0.45
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -111,38 +111,38 @@ builds:
     data).
   slot_scores:
     Jotunn's Revenge:
-      total: 0.68
-      efficiency: 0.65
+      total: 0.69
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.71
     Transcendence:
       total: 0.44
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.39
     Hydra's Lament:
       total: 0.59
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.63
     The Reaper:
       total: 0.61
-      efficiency: 0.51
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.72
     The Crusher:
       total: 0.53
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.57
     Heartseeker:
-      total: 0.61
-      efficiency: 0.45
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -165,8 +165,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -178,37 +178,37 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.72
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.78
     The Reaper:
-      total: 0.66
-      efficiency: 0.51
+      total: 0.65
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.81
     Pendulum Blade:
       total: 0.61
-      efficiency: 0.44
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.78
     The Crusher:
-      total: 0.58
-      efficiency: 0.5
+      total: 0.57
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.66
     Titan's Bane:
       total: 0.57
-      efficiency: 0.48
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.66
     Heartseeker:
-      total: 0.61
-      efficiency: 0.45
+      total: 0.59
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.76
@@ -243,19 +243,19 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Ashwhorl Acorn:
-      total: 0.62
-      efficiency: 0.79
+      total: 0.61
+      efficiency: 0.78
       win: 0.5
       pick: 0.0
       fit: 0.44
     Briskberry Acorn:
       total: 0.64
-      efficiency: 0.84
+      efficiency: 0.83
       win: 0.5
       pick: 0.0
       fit: 0.44
     Kinetic Cuirass:
-      total: 0.64
+      total: 0.63
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -286,12 +286,12 @@ builds:
   - Jotunn's Revenge
   - Eye of the Storm
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Titan's Bane
-  - Heartseeker
   flex_slots:
-  - Eye of the Storm
-  - Heartseeker
+  - Titan's Bane
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -310,7 +310,7 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.83
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -322,25 +322,25 @@ builds:
       fit: 0.94
     The Reaper:
       total: 0.75
-      efficiency: 0.51
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Pendulum Blade:
+      total: 0.72
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.75
-      efficiency: 0.5
+      total: 0.74
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 1.0
     Titan's Bane:
       total: 0.74
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 1.0
-    Heartseeker:
-      total: 0.73
-      efficiency: 0.45
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -363,8 +363,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Sanguine Lash — magical protection
-    swap_item: Sanguine Lash
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -379,9 +379,9 @@ builds:
       efficiency: 0.43
       win: 0.5
       pick: 0.0
-      fit: 0.92
+      fit: 0.91
     Ashwhorl Acorn:
-      total: 0.61
+      total: 0.6
       efficiency: 0.73
       win: 0.5
       pick: 0.0
@@ -393,14 +393,14 @@ builds:
       pick: 0.0
       fit: 0.79
     The Reaper:
-      total: 0.63
-      efficiency: 0.56
+      total: 0.62
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.69
     Riptalon:
-      total: 0.73
-      efficiency: 0.45
+      total: 0.71
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -442,37 +442,37 @@ builds:
   slot_scores:
     Thistlethorn Acorn:
       total: 0.68
-      efficiency: 0.71
+      efficiency: 0.7
       win: 0.5
       pick: 0.0
       fit: 0.65
     Jotunn's Revenge:
-      total: 0.75
-      efficiency: 0.65
+      total: 0.76
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.85
     Hydra's Lament:
       total: 0.65
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.75
     Damaru:
       total: 0.51
-      efficiency: 0.53
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.5
     Arondight:
       total: 0.54
-      efficiency: 0.54
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
       fit: 0.55
     Pendulum Blade:
-      total: 0.64
-      efficiency: 0.44
+      total: 0.65
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 0.85
@@ -484,12 +484,12 @@ builds:
   - Jotunn's Revenge
   - Eye of the Storm
   - The Reaper
+  - Pendulum Blade
   - The Crusher
   - Titan's Bane
-  - Heartseeker
   flex_slots:
-  - Heartseeker
   - Eye of the Storm
+  - Pendulum Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -508,7 +508,7 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.83
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 1.0
@@ -520,25 +520,25 @@ builds:
       fit: 0.91
     The Reaper:
       total: 0.75
-      efficiency: 0.51
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Pendulum Blade:
+      total: 0.72
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.75
-      efficiency: 0.5
+      total: 0.74
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 1.0
     Titan's Bane:
       total: 0.74
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 1.0
-    Heartseeker:
-      total: 0.73
-      efficiency: 0.45
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 1.0

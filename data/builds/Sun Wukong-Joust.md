@@ -13,8 +13,8 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
   - Shield Splitter
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -33,7 +33,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.58
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -50,19 +50,19 @@ builds:
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield Splitter:
-      total: 0.57
+      total: 0.56
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Amanita Charm:
-      total: 0.69
+      total: 0.7
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -85,7 +85,7 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Golden Blade
+  - Toxic Blade
   - Berserker's Shield
   - Kinetic Cuirass
   - Shield Splitter
@@ -93,7 +93,7 @@ builds:
   - Amanita Charm
   flex_slots:
   - Shield Splitter
-  - Golden Blade
+  - Toxic Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -105,17 +105,17 @@ builds:
     swap: Erosion — physical protection
     swap_item: Erosion
   - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
   rationale: Lifesteal bruiser skew (efficiency + fit). Joust — math + mode profile
     (no meta win/pick data).
   slot_scores:
-    Golden Blade:
+    Toxic Blade:
       total: 0.55
-      efficiency: 0.52
+      efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.58
+      fit: 0.64
     Berserker's Shield:
       total: 0.59
       efficiency: 0.72
@@ -141,7 +141,7 @@ builds:
       pick: 0.0
       fit: 0.69
     Amanita Charm:
-      total: 0.76
+      total: 0.77
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -177,8 +177,8 @@ builds:
     profile (no meta win/pick data).
   slot_scores:
     Avenging Blade:
-      total: 0.6
-      efficiency: 0.49
+      total: 0.59
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -187,10 +187,10 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.84
+      fit: 0.83
     Jotunn's Revenge:
-      total: 0.59
-      efficiency: 0.65
+      total: 0.6
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -202,13 +202,13 @@ builds:
       fit: 0.64
     The Reaper:
       total: 0.7
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.84
     Heartseeker:
-      total: 0.58
-      efficiency: 0.45
+      total: 0.57
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.71
@@ -225,7 +225,7 @@ builds:
   - Amanita Charm
   flex_slots:
   - Tyrfing
-  - Berserker's Shield
+  - Golden Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.6
-      efficiency: 0.52
+      total: 0.59
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -253,7 +253,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.82
+      fit: 0.81
     Berserker's Shield:
       total: 0.59
       efficiency: 0.72
@@ -261,19 +261,19 @@ builds:
       pick: 0.0
       fit: 0.47
     Tyrfing:
-      total: 0.6
+      total: 0.59
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.65
     Riptalon:
-      total: 0.62
-      efficiency: 0.45
+      total: 0.61
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.79
     Amanita Charm:
-      total: 0.63
+      total: 0.64
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -290,8 +290,8 @@ builds:
   - Hydra's Lament
   - Freya's Tears
   flex_slots:
-  - Hydra's Lament
   - Gladiator's Shield
+  - Hydra's Lament
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -310,13 +310,13 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.55
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.4
     Jotunn's Revenge:
-      total: 0.55
-      efficiency: 0.65
+      total: 0.56
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -327,14 +327,14 @@ builds:
       pick: 0.0
       fit: 0.78
     Gladiator's Shield:
-      total: 0.53
-      efficiency: 0.43
+      total: 0.54
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.63
     Hydra's Lament:
       total: 0.53
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -356,8 +356,8 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
   - Shield Splitter
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -376,7 +376,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.58
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -393,19 +393,19 @@ builds:
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield Splitter:
-      total: 0.57
+      total: 0.56
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.48
     Amanita Charm:
-      total: 0.69
+      total: 0.7
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -418,19 +418,19 @@ builds:
   - Golden Blade
   - Toxic Blade
   - Berserker's Shield
-  - Kinetic Cuirass
+  - Shield Splitter
   - Shifter's Shield
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
+  - Shield Splitter
   - Shifter's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -442,7 +442,7 @@ builds:
   slot_scores:
     Golden Blade:
       total: 0.58
-      efficiency: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -458,29 +458,29 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.42
-    Kinetic Cuirass:
-      total: 0.57
-      efficiency: 0.61
+    Shield Splitter:
+      total: 0.56
+      efficiency: 0.65
       win: 0.5
       pick: 0.0
-      fit: 0.52
+      fit: 0.48
     Shifter's Shield:
       total: 0.46
-      efficiency: 0.5
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.42
     Amanita Charm:
-      total: 0.69
+      total: 0.7
       efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.7
   swaps:
   - added: Shifter's Shield
-    removed: Shield Splitter
+    removed: Kinetic Cuirass
     reason: Conquest community 58% win over 392 matches (vs 52% on this god), taking
-      the model's weakest slot from Shield Splitter
+      the model's weakest slot from Kinetic Cuirass
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

@@ -9,12 +9,12 @@ builds:
   - Golden Blade
   - Toxic Blade
   - Berserker's Shield
-  - Kinetic Cuirass
+  - Jotunn's Revenge
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Tyrfing
-  - Kinetic Cuirass
+  - Golden Blade
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -32,8 +32,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.53
-      efficiency: 0.52
+      total: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -42,19 +42,19 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.72
+      fit: 0.71
     Berserker's Shield:
       total: 0.55
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.37
-    Kinetic Cuirass:
+    Jotunn's Revenge:
       total: 0.5
-      efficiency: 0.61
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
-      fit: 0.39
+      fit: 0.34
     Tyrfing:
       total: 0.53
       efficiency: 0.54
@@ -86,21 +86,21 @@ builds:
   archetype: mana-stack
   slot_order:
   - Toxic Blade
+  - Chandra's Grace
   - Berserker's Shield
   - Jotunn's Revenge
   - Transcendence
-  - Heartseeker
-  - Amanita Charm
+  - Tyrfing
   flex_slots:
-  - Heartseeker
+  - Chandra's Grace
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -115,7 +115,13 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.58
+      fit: 0.57
+    Chandra's Grace:
+      total: 0.48
+      efficiency: 0.48
+      win: 0.5
+      pick: 0.0
+      fit: 0.47
     Berserker's Shield:
       total: 0.49
       efficiency: 0.72
@@ -124,28 +130,22 @@ builds:
       fit: 0.25
     Jotunn's Revenge:
       total: 0.52
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.39
     Transcendence:
       total: 0.35
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.21
-    Heartseeker:
+    Tyrfing:
       total: 0.48
-      efficiency: 0.45
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
-      fit: 0.51
-    Amanita Charm:
-      total: 0.58
-      efficiency: 0.69
-      win: 0.5
-      pick: 0.0
-      fit: 0.48
+      fit: 0.41
   starter: *id001
   relic: *id002
 - source: suggested
@@ -181,7 +181,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.69
+      fit: 0.68
     Berserker's Shield:
       total: 0.56
       efficiency: 0.72
@@ -201,13 +201,13 @@ builds:
       pick: 0.0
       fit: 0.39
     The Reaper:
-      total: 0.61
-      efficiency: 0.56
+      total: 0.6
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.65
     Amanita Charm:
-      total: 0.69
+      total: 0.7
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Avenging Blade:
       total: 0.57
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -253,10 +253,10 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.8
+      fit: 0.79
     Jotunn's Revenge:
       total: 0.55
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.45
@@ -274,7 +274,7 @@ builds:
       fit: 0.6
     The Reaper:
       total: 0.65
-      efficiency: 0.56
+      efficiency: 0.55
       win: 0.5
       pick: 0.0
       fit: 0.74
@@ -309,8 +309,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.54
-      efficiency: 0.52
+      total: 0.53
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -327,14 +327,14 @@ builds:
       pick: 0.0
       fit: 0.38
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Riptalon:
-      total: 0.61
-      efficiency: 0.45
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.76
@@ -356,12 +356,12 @@ builds:
   - Shield of the Phoenix
   - Freya's Tears
   flex_slots:
-  - Berserker's Shield
+  - Genji's Guard
   - Freya's Tears
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -381,8 +381,8 @@ builds:
       pick: 0.0
       fit: 0.6
     Genji's Guard:
-      total: 0.51
-      efficiency: 0.7
+      total: 0.5
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.31
@@ -394,7 +394,7 @@ builds:
       fit: 0.28
     Jotunn's Revenge:
       total: 0.54
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -418,12 +418,12 @@ builds:
   - Golden Blade
   - Toxic Blade
   - Berserker's Shield
-  - Kinetic Cuirass
+  - Jotunn's Revenge
   - Tyrfing
   - Amanita Charm
   flex_slots:
-  - Tyrfing
-  - Kinetic Cuirass
+  - Golden Blade
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -441,8 +441,8 @@ builds:
     + mode profile (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.53
-      efficiency: 0.52
+      total: 0.52
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.54
@@ -451,19 +451,19 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.72
+      fit: 0.71
     Berserker's Shield:
       total: 0.55
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.37
-    Kinetic Cuirass:
+    Jotunn's Revenge:
       total: 0.5
-      efficiency: 0.61
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
-      fit: 0.39
+      fit: 0.34
     Tyrfing:
       total: 0.53
       efficiency: 0.54

@@ -44,7 +44,7 @@ builds:
       pick: 0.0
       fit: 0.44
     Kinetic Cuirass:
-      total: 0.58
+      total: 0.57
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -62,7 +62,7 @@ builds:
       pick: 0.0
       fit: 0.46
     Amanita Charm:
-      total: 0.7
+      total: 0.71
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -115,7 +115,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.63
+      fit: 0.62
     Berserker's Shield:
       total: 0.59
       efficiency: 0.72
@@ -123,7 +123,7 @@ builds:
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -141,8 +141,8 @@ builds:
       pick: 0.0
       fit: 0.75
     Soul Gem:
-      total: 0.63
-      efficiency: 0.58
+      total: 0.64
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.68
@@ -153,13 +153,13 @@ builds:
   slot_order:
   - Screeching Gargoyle
   - Stone of Binding
-  - Avenging Blade
   - Toxic Blade
+  - Void Shield
   - Void Stone
   - Soul Gem
   flex_slots:
   - Screeching Gargoyle
-  - Avenging Blade
+  - Void Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -188,18 +188,18 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.65
-    Avenging Blade:
-      total: 0.56
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.63
     Toxic Blade:
       total: 0.59
       efficiency: 0.46
       win: 0.5
       pick: 0.0
       fit: 0.72
+    Void Shield:
+      total: 0.55
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
     Void Stone:
       total: 0.56
       efficiency: 0.47
@@ -207,8 +207,8 @@ builds:
       pick: 0.0
       fit: 0.65
     Soul Gem:
-      total: 0.68
-      efficiency: 0.58
+      total: 0.69
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.79
@@ -224,8 +224,8 @@ builds:
   - Riptalon
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
   - Tyrfing
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -267,8 +267,8 @@ builds:
       pick: 0.0
       fit: 0.53
     Riptalon:
-      total: 0.56
-      efficiency: 0.45
+      total: 0.55
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.67
@@ -309,8 +309,8 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.55
-      efficiency: 0.7
+      total: 0.54
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.39
@@ -321,14 +321,14 @@ builds:
       pick: 0.0
       fit: 0.36
     Kinetic Cuirass:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.46
     Gladiator's Shield:
-      total: 0.51
-      efficiency: 0.43
+      total: 0.52
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -340,7 +340,7 @@ builds:
       fit: 0.52
     Soul Gem:
       total: 0.7
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.81
@@ -375,7 +375,7 @@ builds:
     — math + mode profile (no meta win/pick data).
   slot_scores:
     Toxic Blade:
-      total: 0.53
+      total: 0.52
       efficiency: 0.46
       win: 0.5
       pick: 0.0
@@ -388,7 +388,7 @@ builds:
       fit: 0.33
     Jotunn's Revenge:
       total: 0.54
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.42
@@ -417,13 +417,13 @@ builds:
   slot_order:
   - Toxic Blade
   - Berserker's Shield
+  - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
-  - Bragi's Harp
   - Soul Gem
   flex_slots:
   - Shield Splitter
-  - Bragi's Harp
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -445,15 +445,21 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.6
+      fit: 0.59
     Berserker's Shield:
       total: 0.53
       efficiency: 0.72
       win: 0.5
       pick: 0.0
       fit: 0.34
+    Jotunn's Revenge:
+      total: 0.5
+      efficiency: 0.66
+      win: 0.5
+      pick: 0.0
+      fit: 0.33
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -464,15 +470,9 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.39
-    Bragi's Harp:
-      total: 0.49
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.51
     Soul Gem:
       total: 0.68
-      efficiency: 0.58
+      efficiency: 0.59
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -519,7 +519,7 @@ builds:
       pick: 0.0
       fit: 0.44
     Kinetic Cuirass:
-      total: 0.58
+      total: 0.57
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -537,7 +537,7 @@ builds:
       pick: 0.0
       fit: 0.46
     Amanita Charm:
-      total: 0.7
+      total: 0.71
       efficiency: 0.69
       win: 0.5
       pick: 0.0

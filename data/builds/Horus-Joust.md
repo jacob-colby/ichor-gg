@@ -33,18 +33,18 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Shield Splitter:
-      total: 0.61
+      total: 0.6
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -56,7 +56,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Amanita Charm:
-      total: 0.73
+      total: 0.74
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -112,12 +112,12 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
@@ -135,8 +135,8 @@ builds:
       pick: 0.0
       fit: 0.79
     Runeforged Hammer:
-      total: 0.54
-      efficiency: 0.57
+      total: 0.53
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.51
@@ -190,13 +190,13 @@ builds:
       fit: 0.66
     Avenging Blade:
       total: 0.58
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.68
     Jotunn's Revenge:
-      total: 0.6
-      efficiency: 0.65
+      total: 0.61
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -243,8 +243,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.54
-      efficiency: 0.52
+      total: 0.53
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -253,7 +253,7 @@ builds:
       efficiency: 0.46
       win: 0.5
       pick: 0.0
-      fit: 0.71
+      fit: 0.7
     Berserker's Shield:
       total: 0.58
       efficiency: 0.72
@@ -261,14 +261,14 @@ builds:
       pick: 0.0
       fit: 0.43
     Tyrfing:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
     Riptalon:
-      total: 0.57
-      efficiency: 0.45
+      total: 0.56
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.69
@@ -290,12 +290,12 @@ builds:
   - Gladiator's Shield
   - Freya's Tears
   flex_slots:
-  - Gladiator's Shield
+  - Kinetic Cuirass
   - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -310,31 +310,31 @@ builds:
   slot_scores:
     Genji's Guard:
       total: 0.57
-      efficiency: 0.7
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.44
     Jotunn's Revenge:
-      total: 0.54
-      efficiency: 0.65
+      total: 0.55
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.43
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.55
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.5
     Shield of the Phoenix:
-      total: 0.69
+      total: 0.7
       efficiency: 0.58
       win: 0.5
       pick: 0.0
       fit: 0.81
     Gladiator's Shield:
       total: 0.55
-      efficiency: 0.43
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.66
@@ -376,18 +376,18 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Shield Splitter:
-      total: 0.61
+      total: 0.6
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -399,7 +399,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Amanita Charm:
-      total: 0.73
+      total: 0.74
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -442,18 +442,18 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.53
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.4
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.6
     Shield Splitter:
-      total: 0.61
+      total: 0.6
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -471,7 +471,7 @@ builds:
       pick: 0.0
       fit: 0.49
     Amanita Charm:
-      total: 0.73
+      total: 0.74
       efficiency: 0.69
       win: 0.5
       pick: 0.0

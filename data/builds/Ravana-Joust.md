@@ -33,31 +33,31 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.62
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.58
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield Splitter:
-      total: 0.58
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.5
     Runeforged Hammer:
       total: 0.56
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.55
     Heartseeker:
-      total: 0.55
-      efficiency: 0.45
+      total: 0.54
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -112,7 +112,7 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.59
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -124,19 +124,19 @@ builds:
       fit: 0.36
     Transcendence:
       total: 0.39
-      efficiency: 0.5
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.28
     Hydra's Lament:
       total: 0.52
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.49
     Heartseeker:
-      total: 0.54
-      efficiency: 0.45
+      total: 0.53
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.62
@@ -154,12 +154,12 @@ builds:
   - Toxic Blade
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - The Crusher
+  - Pendulum Blade
   - Heartseeker
   - Amanita Charm
   flex_slots:
+  - Pendulum Blade
   - Kinetic Cuirass
-  - The Crusher
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -178,13 +178,13 @@ builds:
   slot_scores:
     Toxic Blade:
       total: 0.51
-      efficiency: 0.39
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
-      fit: 0.63
+      fit: 0.62
     Jotunn's Revenge:
-      total: 0.6
-      efficiency: 0.65
+      total: 0.61
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.56
@@ -194,15 +194,15 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.39
-    The Crusher:
+    Pendulum Blade:
       total: 0.5
-      efficiency: 0.5
+      efficiency: 0.45
       win: 0.5
       pick: 0.0
-      fit: 0.5
+      fit: 0.56
     Heartseeker:
-      total: 0.53
-      efficiency: 0.45
+      total: 0.51
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.6
@@ -244,7 +244,7 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.57
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.49
@@ -255,7 +255,7 @@ builds:
       pick: 0.0
       fit: 0.61
     Shield Splitter:
-      total: 0.6
+      total: 0.59
       efficiency: 0.65
       win: 0.5
       pick: 0.0
@@ -268,7 +268,7 @@ builds:
       fit: 0.76
     Runeforged Hammer:
       total: 0.54
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.52
@@ -310,37 +310,37 @@ builds:
   slot_scores:
     Avenging Blade:
       total: 0.62
-      efficiency: 0.49
+      efficiency: 0.48
       win: 0.5
       pick: 0.0
       fit: 0.75
     Toxic Blade:
       total: 0.59
-      efficiency: 0.39
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
       fit: 0.78
     Jotunn's Revenge:
-      total: 0.66
-      efficiency: 0.65
+      total: 0.67
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.67
     The Reaper:
-      total: 0.67
-      efficiency: 0.51
+      total: 0.66
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.82
     The Crusher:
-      total: 0.59
-      efficiency: 0.5
+      total: 0.58
+      efficiency: 0.49
       win: 0.5
       pick: 0.0
       fit: 0.67
     Heartseeker:
-      total: 0.61
-      efficiency: 0.45
+      total: 0.6
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.77
@@ -375,8 +375,8 @@ builds:
     (no meta win/pick data).
   slot_scores:
     Golden Blade:
-      total: 0.56
-      efficiency: 0.52
+      total: 0.55
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -399,13 +399,13 @@ builds:
       pick: 0.0
       fit: 0.58
     Riptalon:
-      total: 0.63
-      efficiency: 0.45
+      total: 0.61
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.8
     Amanita Charm:
-      total: 0.61
+      total: 0.62
       efficiency: 0.69
       win: 0.5
       pick: 0.0
@@ -441,14 +441,14 @@ builds:
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
     Genji's Guard:
-      total: 0.57
-      efficiency: 0.7
+      total: 0.56
+      efficiency: 0.69
       win: 0.5
       pick: 0.0
       fit: 0.43
     Jotunn's Revenge:
       total: 0.62
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.59
@@ -459,14 +459,14 @@ builds:
       pick: 0.0
       fit: 0.82
     Gladiator's Shield:
-      total: 0.55
-      efficiency: 0.43
+      total: 0.56
+      efficiency: 0.44
       win: 0.5
       pick: 0.0
       fit: 0.67
     Hydra's Lament:
       total: 0.55
-      efficiency: 0.55
+      efficiency: 0.54
       win: 0.5
       pick: 0.0
       fit: 0.55
@@ -508,31 +508,31 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.62
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.58
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield Splitter:
-      total: 0.58
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.5
     Runeforged Hammer:
       total: 0.56
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.55
     Heartseeker:
-      total: 0.55
-      efficiency: 0.45
+      total: 0.54
+      efficiency: 0.43
       win: 0.5
       pick: 0.0
       fit: 0.65
@@ -574,31 +574,31 @@ builds:
   slot_scores:
     Jotunn's Revenge:
       total: 0.62
-      efficiency: 0.65
+      efficiency: 0.66
       win: 0.5
       pick: 0.0
       fit: 0.58
     Kinetic Cuirass:
-      total: 0.57
+      total: 0.56
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.52
     Shield Splitter:
-      total: 0.58
+      total: 0.57
       efficiency: 0.65
       win: 0.5
       pick: 0.0
       fit: 0.5
     Runeforged Hammer:
       total: 0.56
-      efficiency: 0.57
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.55
     Shifter's Shield:
-      total: 0.46
-      efficiency: 0.5
+      total: 0.47
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
       fit: 0.42

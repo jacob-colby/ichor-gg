@@ -1,0 +1,89 @@
+[
+ {
+  "name": "Kinetic Cuirass",
+  "passive": "Damaged by 4 Attacks from gods: Gain Kinetic. Stacks up to 2 times. Kinetic makes your next Attack unleash a shockwave, even if it misses, dealing 40 (+4% of your Health) Physical Damage.",
+  "stats": {
+   "Physical Protection": "25",
+   "Magical Protection": "25",
+   "Plating": "5",
+   "Max Health": "300"
+  },
+  "cost": 2400,
+  "tier": 3
+ },
+ {
+  "name": "Demon Blade",
+  "passive": "Critically Strike: +35% Attack Speed for 3s.",
+  "stats": {
+   "Strength": "35",
+   "Attack Speed": "15%",
+   "Critical Chance": "15%"
+  },
+  "cost": 2750,
+  "tier": 3
+ },
+ {
+  "name": "Riptalon",
+  "passive": "While Below 50% Health: Attacks gain +25% Damage +7.5% Lifesteal",
+  "stats": {
+   "Attack Damage": "15",
+   "Attack Speed": "20%",
+   "Lifesteal": "7.5%",
+   "Penetration": "10%"
+  },
+  "cost": 2700,
+  "tier": 3
+ },
+ {
+  "name": "Qin's Blade",
+  "passive": "Attack Hit: +Bonus Physical Damage. Bonus Damage = +2% Target Base Health & +5% Target Item Health (+1% for every 60 Attack Damage and Strength from your items)",
+  "stats": {
+   "Attack Damage": "30",
+   "Attack Speed": "25%"
+  },
+  "cost": 2600,
+  "tier": 3
+ },
+ {
+  "name": "Soul Reaver",
+  "passive": "Ability Hit: +Bonus Magical Damage. Bonus Damage = +1.2% Target Base Health & +3% Target Item Health (+0.5% for every 80 Intelligence from your items), dealt 4 times over 2s. Triggers once per Ability, per god",
+  "stats": {
+   "Intelligence": "85",
+   "Max Mana": "250",
+   "Mana Regen": "5"
+  },
+  "cost": 2950,
+  "tier": 3
+ },
+ {
+  "name": "Doom Orb",
+  "passive": "Kill or Assist a Minion: +1 Stack. Kill or Assist a God: +5 Stacks. Per Stack: +8 Intelligence Max 5 Stacks. Stacks last 15s. Stacks fall off one at a time",
+  "stats": {
+   "Intelligence": "75",
+   "Max Mana": "200",
+   "Mana Regen": "2",
+   "Penetration": "10"
+  },
+  "cost": 2700,
+  "tier": 3
+ },
+ {
+  "name": "Contagion",
+  "passive": "Damaged by an Attack or Ability: Apply +1 Stack of Contagion (1 per hit) If an enemy Lifesteals 100 Health from you: Apply +4 Stacks Maximum 8 Stacks Attack or Hard Crowd Control an afflicted enemy: Deal Magical Damage = 0.7% Max Health per stack in a 4m radius Remove the Stacks",
+  "stats": {
+   "Max Health": "425",
+   "Health Regen": "6"
+  },
+  "cost": 2400,
+  "tier": 3
+ },
+ {
+  "name": "Oath-Sworn Spear",
+  "passive": "Ability Hit: Target's Physical Protection is reduced by 6 for 4s. On God Kill or Assist: This effect increases by 2 Physical Protection. This effect caps at 20 total Physical Protection reduction.",
+  "stats": {
+   "Strength": "50"
+  },
+  "cost": 2550,
+  "tier": 3
+ }
+]

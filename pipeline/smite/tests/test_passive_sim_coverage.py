@@ -163,39 +163,6 @@ def test_blood_soaked_shroud_heals_one_percent_of_max_health_per_ability():
     assert s.heal_by_item["Blood-soaked Shroud"] == pytest.approx(3 * 0.01 * 2000.0)
 
 
-def test_oath_sworn_spear_is_a_flat_protection_reduction_not_a_percentage():
-    assert "Physical Protection is reduced by 5 for 4s" in text("Oath-Sworn Spear")
-    assert "caps at 20 total Physical Protection reduction" in text("Oath-Sworn Spear")
-    s = one("Oath-Sworn Spear", {"Strength": "0"},
-            god=toy_god([toy_ability(damage=100, cooldown=20, scaling="0% Strength")]),
-            tgt=target(prot=100.0))
-    # One cast at t=0 shreds 5 flat; the shred lands AFTER that hit, so the
-    # swings from t=1 on meet 95 protection and the ability met 100.
-    assert s.flat_shred_at(1.0, "physical") == pytest.approx(5.0)
-    assert s.flat_shred_at(5.0, "physical") == pytest.approx(0.0)     # 4s duration
-    assert s.shred_at(1.0) == pytest.approx(0.0)                      # not a percentage
-
-
-def test_oath_sworn_growth_per_takedown_stops_at_twenty():
-    s = sim(["Oath-Sworn Spear"], {"Oath-Sworn Spear": item("Oath-Sworn Spear")})
-    for _ in range(40):
-        ps._oath_sworn_takedown(s, "assist")
-    assert s.state["Oath-Sworn Spear"]["points"] == pytest.approx(20.0)
-
-
-def test_oath_sworn_open_beta_49_text_is_refused_not_run_on_the_open_beta_46_numbers():
-    # Open Beta 49 (wiki, 2026-12-10) moved 5 -> 6 and +1 -> +2. `_oath_sworn`
-    # still carries 5 and +1, so the new text must read NOT_SIMULATED until the
-    # simulator is re-read against it; the frozen Open Beta 46 text still runs.
-    assert ps.lookup(item("Oath-Sworn Spear", passive=text("Oath-Sworn Spear"))).status == ps.SIMULATED
-    ob49 = ("Ability Hit: Target's Physical Protection is reduced by 6 for 4s. On God Kill or "
-            "Assist: This effect increases by 2 Physical Protection. This effect caps at 20 "
-            "total Physical Protection reduction.")
-    pv = ps.lookup(item("Oath-Sworn Spear", passive=ob49))
-    assert pv.status == ps.NOT_SIMULATED
-    assert "changed since the simulator was written" in pv.assumptions[0]
-
-
 def test_bowl_drum_gains_its_open_beta_50_adaptive_and_nothing_before_it():
     # Bowl Drum had no passive through Open Beta 49. Open Beta 50 (wiki,
     # 2026-12-15) gave it "Adaptive Stat: +5 Strength or +10 Intelligence".
@@ -232,29 +199,6 @@ def test_deaths_embrace_heals_and_refunds_a_third_of_a_second_per_swing():
     s.hp = s.max_health - 1000.0
     s.run_window()
     assert s.heal_by_item["Death's Embrace"] == pytest.approx(10 * 0.01 * 2000.0)
-
-
-def test_contagion_spends_its_stacks_on_an_attack_at_one_percent_of_our_max_health_each():
-    assert "Deal Magical Damage = 1% Max Health per stack" in text("Contagion")
-    items = {"Contagion": item("Contagion", {"Max Health": "0"})}
-    s = sim(["Contagion"], items)
-    for _ in range(3):
-        ps._contagion_taken(s, {"raw": 1.0, "dtype": "physical", "kind": "attack"})
-    assert s.state["Contagion"]["stacks"] == 3
-    ev = sbs.Event(0.0, "attack", "Basic Attack", 0.0)
-    ps._contagion_attack(s, ev)
-    assert ev.procs[0][0] == pytest.approx(3 * 0.01 * 2000.0)
-    assert s.state["Contagion"]["stacks"] == 0
-
-
-def test_contagion_reads_the_enemy_lifesteal_clause_in_whole_hundreds():
-    assert "If an enemy Lifesteals 100 Health from you: Apply +5 Stacks" in text("Contagion")
-    s = sim(["Contagion"], {"Contagion": item("Contagion")})
-    s.target_healed = 250.0
-    ps._contagion_taken(s, {"raw": 1.0, "dtype": "physical", "kind": "attack"})
-    assert s.state["Contagion"]["stacks"] == 1 + 5 * 2      # two whole hundreds
-    ps._contagion_taken(s, {"raw": 1.0, "dtype": "physical", "kind": "attack"})
-    assert s.state["Contagion"]["stacks"] == 12             # the same 250 is not re-counted
 
 
 # ── Standing grants ─────────────────────────────────────────────────────
