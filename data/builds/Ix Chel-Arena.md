@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.51
-    win_rate: 0.4267
-    matches: 328
+    pick_rate: 0.52
+    win_rate: 0.4285
+    matches: 352
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.34
-    win_rate: 0.48
-    matches: 219
+    win_rate: 0.47
+    matches: 230
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Magi's Cloak
-    reason: Conquest community 60% win over 77 matches (vs 46% on this god), taking
+    reason: Conquest community 59% win over 81 matches (vs 46% on this god), taking
       the model's weakest slot from Magi's Cloak
   borrowed_from: Conquest
   starter: *id001

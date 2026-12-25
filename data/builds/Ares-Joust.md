@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.49
-    win_rate: 0.5843
-    matches: 407
+    win_rate: 0.5857
+    matches: 437
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Blink Rune
-    pick_rate: 0.35
+    pick_rate: 0.36
     win_rate: 0.56
-    matches: 290
+    matches: 321
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -481,15 +481,15 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
-  - Gauntlet of Thebes
   - Kinetic Cuirass
+  - Shield Splitter
   - Shell of Rebuke
   - Freya's Tears
   - Amanita Charm
   - Erosion
   flex_slots:
+  - Shield Splitter
   - Shell of Rebuke
-  - Gauntlet of Thebes
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -506,18 +506,18 @@ builds:
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    Gauntlet of Thebes:
-      total: 0.24
-      efficiency: 0.31
-      win: 0.5
-      pick: 0.0
-      fit: 0.17
     Kinetic Cuirass:
       total: 0.65
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.7
+    Shield Splitter:
+      total: 0.57
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.49
     Shell of Rebuke:
       total: 0.42
       efficiency: 0.41
@@ -545,12 +545,8 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Draconic Scale
-    reason: Conquest community 67% win over 91 matches (vs 54% on this god), taking
+    reason: Conquest community 65% win over 98 matches (vs 54% on this god), taking
       the model's weakest slot from Draconic Scale
-  - added: Gauntlet of Thebes
-    removed: Shield Splitter
-    reason: Conquest community 61% win over 249 matches (vs 54% on this god), taking
-      the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

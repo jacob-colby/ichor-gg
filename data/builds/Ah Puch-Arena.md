@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.68
-    win_rate: 0.5441
-    matches: 316
+    pick_rate: 0.67
+    win_rate: 0.5496
+    matches: 337
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.47
-    win_rate: 0.55
-    matches: 218
+    pick_rate: 0.46
+    win_rate: 0.56
+    matches: 231
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -743,7 +743,7 @@ builds:
   swaps:
   - added: Gem of Isolation
     removed: Obsidian Shard
-    reason: Conquest community 67% win over 46 matches (vs 52% on this god), taking
+    reason: Conquest community 67% win over 50 matches (vs 53% on this god), taking
       the model's weakest slot from Obsidian Shard
   borrowed_from: Conquest
   starter: *id001

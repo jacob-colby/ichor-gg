@@ -9,65 +9,65 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Spear of Desolation
-    pick_rate: 0.34
+    pick_rate: 0.33
     win_rate: 0.53
     alternates:
     - name: Book of Thoth
       pick_rate: 0.22
-      win_rate: 0.46
+      win_rate: 0.47
     - name: Ancient Signet
-      pick_rate: 0.16
-      win_rate: 0.49
+      pick_rate: 0.17
+      win_rate: 0.5
   - name: Chronos' Pendant
     pick_rate: 0.11
     win_rate: 0.5
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.33
-      win_rate: 0.46
+      pick_rate: 0.34
+      win_rate: 0.47
     - name: Book of Thoth
       pick_rate: 0.09
-      win_rate: 0.47
+      win_rate: 0.46
   - name: Rod of Tahuti
     pick_rate: 0.27
-    win_rate: 0.52
+    win_rate: 0.51
     alternates:
     - name: Soul Gem
       pick_rate: 0.24
       win_rate: 0.5
     - name: Spear of Desolation
       pick_rate: 0.13
-      win_rate: 0.52
+      win_rate: 0.51
   - name: Obsidian Shard
     pick_rate: 0.2
     win_rate: 0.51
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.33
+      pick_rate: 0.34
       win_rate: 0.53
     - name: Soul Gem
       pick_rate: 0.13
       win_rate: 0.54
   - name: Evil Eye
-    pick_rate: 0.06
-    win_rate: 0.4
+    pick_rate: 0.07
+    win_rate: 0.39
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.21
-      win_rate: 0.56
+      win_rate: 0.55
     - name: Rod of Tahuti
       pick_rate: 0.1
-      win_rate: 0.54
+      win_rate: 0.56
   - name: Dreamer's Idol
     pick_rate: 0.07
-    win_rate: 0.64
+    win_rate: 0.65
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.06
-      win_rate: 0.54
+      win_rate: 0.53
     - name: Blinking Abyss
-      pick_rate: 0.05
-      win_rate: 0.64
+      pick_rate: 0.06
+      win_rate: 0.65
   community_starters:
   - name: Archmage's Gem
     pick_rate: 0.42
@@ -84,7 +84,7 @@ builds:
     win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.36
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Blink Rune
     pick_rate: 0.01
     win_rate: 0.32
@@ -122,7 +122,7 @@ builds:
     win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.36
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Blink Rune
     pick_rate: 0.01
     win_rate: 0.32
@@ -136,26 +136,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/janus/
-  last_verified: '2026-12-24'
-  god_win_rate: 0.4943019943019943
-  god_matches_won: 1388
-  god_matches_played: 2808
+  last_verified: '2026-12-25'
+  god_win_rate: 0.4954427083333333
+  god_matches_won: 1522
+  god_matches_played: 3072
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-24'
-  god_matches_analyzed: 17050
+  god_window_end: '2026-12-25'
+  god_matches_analyzed: 18541
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.67
     win_rate: 0.4803
-    matches: 1881
+    matches: 2058
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.49
-    matches: 1769
+    matches: 1935
     basis: community
 - source: suggested
   archetype: core
@@ -193,7 +193,7 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.53
-      pick: 0.34
+      pick: 0.33
       fit: 1.0
     The Cosmic Horror:
       total: 0.56
@@ -202,9 +202,9 @@ builds:
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
-      total: 0.66
+      total: 0.65
       efficiency: 0.81
-      win: 0.52
+      win: 0.51
       pick: 0.42
       fit: 0.78
     Soul Gem:
@@ -220,9 +220,9 @@ builds:
       pick: 0.33
       fit: 0.88
     Dreamer's Idol:
-      total: 0.6
+      total: 0.61
       efficiency: 0.54
-      win: 0.64
+      win: 0.65
       pick: 0.22
       fit: 0.78
   community_ordered:
@@ -236,13 +236,13 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.67
     win_rate: 0.4803
-    matches: 1881
+    matches: 2058
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.49
-    matches: 1769
+    matches: 1935
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -279,25 +279,25 @@ builds:
     Book of Thoth:
       total: 0.45
       efficiency: 0.49
-      win: 0.46
+      win: 0.47
       pick: 0.22
       fit: 0.39
     Spear of Desolation:
       total: 0.55
       efficiency: 0.59
       win: 0.53
-      pick: 0.34
+      pick: 0.33
       fit: 0.61
     Rod of Tahuti:
       total: 0.62
       efficiency: 0.81
-      win: 0.52
+      win: 0.51
       pick: 0.42
       fit: 0.57
     Dreamer's Idol:
       total: 0.56
       efficiency: 0.54
-      win: 0.64
+      win: 0.65
       pick: 0.22
       fit: 0.47
     Soul Gem:
@@ -356,7 +356,7 @@ builds:
       total: 0.58
       efficiency: 0.59
       win: 0.53
-      pick: 0.34
+      pick: 0.33
       fit: 0.78
     The Cosmic Horror:
       total: 0.53
@@ -367,7 +367,7 @@ builds:
     Rod of Tahuti:
       total: 0.62
       efficiency: 0.81
-      win: 0.52
+      win: 0.51
       pick: 0.42
       fit: 0.56
     Soul Gem:
@@ -383,9 +383,9 @@ builds:
       pick: 0.33
       fit: 0.66
     Dreamer's Idol:
-      total: 0.57
+      total: 0.58
       efficiency: 0.54
-      win: 0.64
+      win: 0.65
       pick: 0.22
       fit: 0.56
   community_ordered:
@@ -406,8 +406,8 @@ builds:
   - Soul Gem
   - Amanita Charm
   flex_slots:
-  - Spear of Desolation
   - Kinetic Cuirass
+  - Spear of Desolation
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -439,18 +439,18 @@ builds:
       total: 0.53
       efficiency: 0.59
       win: 0.53
-      pick: 0.34
+      pick: 0.33
       fit: 0.48
     Rod of Tahuti:
       total: 0.59
       efficiency: 0.81
-      win: 0.52
+      win: 0.51
       pick: 0.42
       fit: 0.37
     Dreamer's Idol:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
-      win: 0.64
+      win: 0.65
       pick: 0.22
       fit: 0.37
     Soul Gem:
@@ -508,7 +508,7 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.53
-      pick: 0.34
+      pick: 0.33
       fit: 1.0
     The Cosmic Horror:
       total: 0.56
@@ -517,9 +517,9 @@ builds:
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
-      total: 0.67
+      total: 0.66
       efficiency: 0.81
-      win: 0.52
+      win: 0.51
       pick: 0.42
       fit: 0.85
     Soul Gem:
@@ -537,7 +537,7 @@ builds:
     Dreamer's Idol:
       total: 0.62
       efficiency: 0.54
-      win: 0.64
+      win: 0.65
       pick: 0.22
       fit: 0.85
   community_ordered:
@@ -601,7 +601,7 @@ builds:
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.81
-      win: 0.52
+      win: 0.51
       pick: 0.42
       fit: 0.3
     Soul Gem:
@@ -611,9 +611,9 @@ builds:
       pick: 0.37
       fit: 0.57
     Dreamer's Idol:
-      total: 0.53
+      total: 0.54
       efficiency: 0.54
-      win: 0.64
+      win: 0.65
       pick: 0.22
       fit: 0.3
   community_ordered:
@@ -659,7 +659,7 @@ builds:
       total: 0.59
       efficiency: 0.59
       win: 0.53
-      pick: 0.34
+      pick: 0.33
       fit: 0.85
     The Cosmic Horror:
       total: 0.54
@@ -670,13 +670,13 @@ builds:
     Rod of Tahuti:
       total: 0.59
       efficiency: 0.81
-      win: 0.52
+      win: 0.51
       pick: 0.42
       fit: 0.35
     Dreamer's Idol:
       total: 0.54
       efficiency: 0.54
-      win: 0.64
+      win: 0.65
       pick: 0.22
       fit: 0.35
     Soul Gem:
@@ -734,7 +734,7 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.53
-      pick: 0.34
+      pick: 0.33
       fit: 1.0
     The Cosmic Horror:
       total: 0.56
@@ -749,9 +749,9 @@ builds:
       pick: 0.0
       fit: 0.78
     Rod of Tahuti:
-      total: 0.66
+      total: 0.65
       efficiency: 0.81
-      win: 0.52
+      win: 0.51
       pick: 0.42
       fit: 0.78
     Soul Gem:
@@ -809,7 +809,7 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.53
-      pick: 0.34
+      pick: 0.33
       fit: 1.0
     The Cosmic Horror:
       total: 0.56
@@ -818,9 +818,9 @@ builds:
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
-      total: 0.66
+      total: 0.65
       efficiency: 0.81
-      win: 0.52
+      win: 0.51
       pick: 0.42
       fit: 0.78
     Soul Gem:
@@ -836,9 +836,9 @@ builds:
       pick: 0.33
       fit: 0.88
     Dreamer's Idol:
-      total: 0.6
+      total: 0.61
       efficiency: 0.54
-      win: 0.64
+      win: 0.65
       pick: 0.22
       fit: 0.78
   community_ordered:
@@ -850,7 +850,7 @@ builds:
   swaps:
   - added: Dreamer's Idol
     removed: Spear of the Magus
-    reason: community 64% win over 197 matches (vs 49% on this god), taking the model's
+    reason: community 65% win over 215 matches (vs 50% on this god), taking the model's
       weakest slot from Spear of the Magus
   starter: *id001
   relic: *id002

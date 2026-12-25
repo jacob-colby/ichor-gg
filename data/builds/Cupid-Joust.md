@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.68
-    win_rate: 0.5159
-    matches: 984
+    win_rate: 0.5093
+    matches: 1064
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.68
-    win_rate: 0.52
-    matches: 984
+    win_rate: 0.53
+    matches: 1064
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -740,6 +740,82 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.61
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Toxic Blade
+  - Jotunn's Revenge
+  - The Reaper
+  - Riptalon
+  - Silverbranch Bow
+  - Deathbringer
+  flex_slots:
+  - Silverbranch Bow
+  - Deathbringer
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Toxic Blade:
+      total: 0.56
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.69
+    Jotunn's Revenge:
+      total: 0.56
+      efficiency: 0.66
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
+    The Reaper:
+      total: 0.6
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.0
+      fit: 0.66
+    Riptalon:
+      total: 0.62
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 0.8
+    Silverbranch Bow:
+      total: 0.48
+      efficiency: 0.5
+      win: 0.5
+      pick: 0.0
+      fit: 0.47
+    Deathbringer:
+      total: 0.42
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.38
+  swaps:
+  - added: Deathbringer
+    removed: Demon Blade
+    reason: Conquest community 68% win over 125 matches (vs 53% on this god), taking
+      the model's weakest slot from Demon Blade
+  - added: Silverbranch Bow
+    removed: Tyrfing
+    reason: Conquest community 59% win over 360 matches (vs 53% on this god), taking
+      the model's weakest slot from Tyrfing
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
