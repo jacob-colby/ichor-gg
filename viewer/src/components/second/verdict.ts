@@ -23,6 +23,7 @@
  * Pure: no React, no fetch. Tested in verdict.test.ts.
  */
 import type { SideBySideData } from "../SideBySide";
+import { MEASURED_ARCHETYPE } from "./pageState";
 
 export type Mode = "conquest" | "joust" | "arena";
 
@@ -58,7 +59,7 @@ export interface VerdictInput {
    *  the six BEFORE them, and the sentence must say so. */
   draftSwaps?: number;
   /** Whose six is on screen. On the community's side the sentence is the one
-   *  Ichor's main six reads (the measurement has both sixes in it); only off
+   *  the measured (Experimental) six reads (the measurement has both sixes in it); only off
    *  Conquest does it change, to say whose record the borrowed six is. */
   side?: "ichor" | "community";
   /** What the sentence calls Ichor's measured six. "Ichor's six" when that
@@ -99,7 +100,7 @@ export function verdictSentence(input: VerdictInput): Verdict {
       ? `${MODE_NAME[mode]} has no community record of its own, so this is the six ${god}'s Conquest players buy.`
       : `${MODE_NAME[mode]} has no community build to measure against, so this is the model's six on its own.` }] };
   }
-  if (archetype !== "model") {
+  if (archetype !== MEASURED_ARCHETYPE) {
     return { kind: "none", parts: [{
       text: "The head-to-head is measured for the Experimental build, not this one." }] };
   }

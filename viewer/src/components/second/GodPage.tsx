@@ -19,7 +19,7 @@
  * swaps. The starter and the relic are tiles at the head of the buy order,
  * and a most-picked list (the second column; a disclosure on a phone) ticks
  * which of the god's most-bought items the six on screen holds, on every
- * mode. Why `model` stays the main six and where Balanced and Hybrid sit:
+ * mode. Why `core` leads, and where Experimental and Hybrid sit:
  * `lib/focus.ts`.
  *
  * WHOSE BUILD (2026-11-09, Jacob). Above the focus strip, "Ichor's |
@@ -178,7 +178,7 @@ export function GodPage({ god, data, onView }: {
     // names that six as Experimental when the lead is a different build.
     archetype: onCommunity ? MEASURED_ARCHETYPE : archetype,
     shownSix: onCommunity ? measuredOpt?.six ?? [] : shipped,
-    aspectBuild: (onCommunity ? aspectOnMeasured : aspectOnBuild) ? aspectName : null,
+    aspectBuild: (onCommunity || archetype === MEASURED_ARCHETYPE ? aspectOnMeasured : aspectOnBuild) ? aspectName : null,
     ichorName: onCommunity && !measuredIsMain ? `Ichor's ${MEASURED_LABEL} six` : undefined,
     band: cmp.meta?.band, draftSwaps: onCommunity ? 0 : r.changeCount,
     side: onCommunity ? "community" : "ichor",
