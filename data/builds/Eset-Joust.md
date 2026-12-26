@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.47
-    win_rate: 0.5798
-    matches: 352
+    pick_rate: 0.48
+    win_rate: 0.575
+    matches: 374
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.44
-    win_rate: 0.55
-    matches: 329
+    win_rate: 0.56
+    matches: 343
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -743,7 +743,7 @@ builds:
   swaps:
   - added: Freya's Tears
     removed: Lotus Sickle
-    reason: Conquest community 68% win over 60 matches (vs 55% on this god), taking
+    reason: Conquest community 68% win over 62 matches (vs 55% on this god), taking
       the model's weakest slot from Lotus Sickle
   borrowed_from: Conquest
   starter: *id001

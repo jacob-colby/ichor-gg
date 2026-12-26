@@ -72,14 +72,14 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.43
     win_rate: 0.5616
-    matches: 708
+    matches: 740
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.48
-    win_rate: 0.5
-    matches: 791
+    win_rate: 0.51
+    matches: 826
     basis: community
     borrowed_from: Conquest
 - source: suggested

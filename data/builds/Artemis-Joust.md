@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.62
-    win_rate: 0.5606
-    matches: 817
+    win_rate: 0.5544
+    matches: 872
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.52
+    pick_rate: 0.53
     win_rate: 0.58
-    matches: 685
+    matches: 746
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -547,14 +547,14 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
-  - Toxic Blade
   - Tyrfing
   - The Reaper
   - Riptalon
   - Silverbranch Bow
   - Demon Blade
+  - Deathbringer
   flex_slots:
-  - Toxic Blade
+  - Deathbringer
   - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
@@ -567,17 +567,11 @@ builds:
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
   - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    Toxic Blade:
-      total: 0.55
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
     Tyrfing:
       total: 0.62
       efficiency: 0.54
@@ -608,11 +602,21 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.79
+    Deathbringer:
+      total: 0.48
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.5
   swaps:
   - added: Silverbranch Bow
     removed: Lernaean Bow
-    reason: Conquest community 65% win over 342 matches (vs 57% on this god), taking
+    reason: Conquest community 65% win over 366 matches (vs 57% on this god), taking
       the model's weakest slot from Lernaean Bow
+  - added: Deathbringer
+    removed: Toxic Blade
+    reason: Conquest community 66% win over 113 matches (vs 57% on this god), taking
+      the model's weakest slot from Toxic Blade
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

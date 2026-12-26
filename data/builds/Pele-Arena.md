@@ -71,15 +71,15 @@ builds:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.65
-    win_rate: 0.5648
-    matches: 748
+    win_rate: 0.5715
+    matches: 791
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.54
     win_rate: 0.58
-    matches: 622
+    matches: 657
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Titan's Bane
     removed: The Crusher
-    reason: Conquest community 68% win over 69 matches (vs 56% on this god), taking
+    reason: Conquest community 69% win over 73 matches (vs 56% on this god), taking
       the model's weakest slot from The Crusher
   borrowed_from: Conquest
   starter: *id001

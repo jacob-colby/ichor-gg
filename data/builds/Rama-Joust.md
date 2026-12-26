@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.77
-    win_rate: 0.5288
-    matches: 941
+    win_rate: 0.5221
+    matches: 997
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
-    win_rate: 0.54
-    matches: 770
+    win_rate: 0.53
+    matches: 816
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,7 +677,7 @@ builds:
   swaps:
   - added: Dominance
     removed: Jotunn's Revenge
-    reason: Conquest community 59% win over 464 matches (vs 54% on this god), taking
+    reason: Conquest community 59% win over 492 matches (vs 54% on this god), taking
       the model's weakest slot from Jotunn's Revenge
   borrowed_from: Conquest
   starter: *id001

@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Calamity
   aspect_pick_rate: 0.01
-  aspect_win_rate: 0.39
+  aspect_win_rate: 0.45
   slot_order:
   - name: Chandra's Grace
     pick_rate: 0.37
@@ -14,20 +14,20 @@ builds:
     alternates:
     - name: Gauntlet of Thebes
       pick_rate: 0.3
-      win_rate: 0.57
+      win_rate: 0.58
     - name: Stampede
       pick_rate: 0.09
-      win_rate: 0.55
+      win_rate: 0.56
   - name: Stampede
     pick_rate: 0.17
     win_rate: 0.61
     alternates:
+    - name: Freya's Tears
+      pick_rate: 0.16
+      win_rate: 0.57
     - name: Chandra's Grace
       pick_rate: 0.15
       win_rate: 0.59
-    - name: Freya's Tears
-      pick_rate: 0.15
-      win_rate: 0.56
   - name: Freya's Tears
     pick_rate: 0.25
     win_rate: 0.59
@@ -37,7 +37,7 @@ builds:
       win_rate: 0.57
     - name: Genji's Guard
       pick_rate: 0.12
-      win_rate: 0.5
+      win_rate: 0.51
   - name: Shell of Rebuke
     pick_rate: 0.14
     win_rate: 0.65
@@ -53,30 +53,30 @@ builds:
     win_rate: 0.76
     alternates:
     - name: Shell of Rebuke
-      pick_rate: 0.08
+      pick_rate: 0.07
       win_rate: 0.65
     - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.68
+      win_rate: 0.69
   - name: Sage's Ring
     pick_rate: 0.04
-    win_rate: 0.68
+    win_rate: 0.67
     alternates:
     - name: Medal of Defense
       pick_rate: 0.03
-      win_rate: 0.52
+      win_rate: 0.5
     - name: Olmec Blue
       pick_rate: 0.02
-      win_rate: 0.69
+      win_rate: 0.68
   community_starters:
   - name: Selflessness
     pick_rate: 0.54
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Heroism
     pick_rate: 0.31
-    win_rate: 0.65
+    win_rate: 0.64
   - name: War Flag
-    pick_rate: 0.04
+    pick_rate: 0.03
     win_rate: 0.56
   community_relics:
   - name: Phantom Shell
@@ -84,26 +84,26 @@ builds:
     win_rate: 0.54
   - name: Blink Rune
     pick_rate: 0.36
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Sundering Arc
     pick_rate: 0.06
-    win_rate: 0.59
+    win_rate: 0.6
   starter_sightings:
   - name: Selflessness
     pick_rate: 0.54
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Heroism
     pick_rate: 0.31
-    win_rate: 0.65
+    win_rate: 0.64
   - name: War Flag
-    pick_rate: 0.04
+    pick_rate: 0.03
     win_rate: 0.56
   - name: Sands Of Time
     pick_rate: 0.02
-    win_rate: 0.52
+    win_rate: 0.5
   - name: Archmage's Gem
     pick_rate: 0.01
-    win_rate: 0.6
+    win_rate: 0.56
   - name: Bluestone Brooch
     pick_rate: 0.01
     win_rate: 0.62
@@ -112,34 +112,37 @@ builds:
     win_rate: 0.64
   - name: Pendulum of the Ages
     pick_rate: 0.01
-    win_rate: 0.44
+    win_rate: 0.47
   - name: War Banner
     pick_rate: 0.01
     win_rate: 0.77
-  - name: Bluestone Pendant
+  - name: Bumba's Hammer
     pick_rate: 0.009
+    win_rate: 0.73
+  - name: Bluestone Pendant
+    pick_rate: 0.008
     win_rate: 0.43
+  - name: Bumba's Cudgel
+    pick_rate: 0.007
+    win_rate: 0.42
   - name: Sundering Axe
     pick_rate: 0.007
     win_rate: 0.73
   - name: Warrior's Axe
     pick_rate: 0.007
     win_rate: 0.55
-  - name: Bumba's Cudgel
-    pick_rate: 0.006
-    win_rate: 0.4
-  - name: Bumba's Hammer
-    pick_rate: 0.006
-    win_rate: 0.78
+  - name: Death's Embrace
+    pick_rate: 0.002
+    win_rate: 0.67
   - name: Gilded Arrow
-    pick_rate: 0.003
+    pick_rate: 0.002
     win_rate: 0.25
   - name: Sharpshooter's Arrow
-    pick_rate: 0.003
+    pick_rate: 0.002
     win_rate: 0.25
-  - name: Death's Embrace
+  - name: Death's Toll
     pick_rate: 0.001
-    win_rate: 0.5
+    win_rate: 1.0
   - name: Hunter's Cowl
     pick_rate: 0.001
     win_rate: 1.0
@@ -149,40 +152,40 @@ builds:
     win_rate: 0.54
   - name: Blink Rune
     pick_rate: 0.36
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Sundering Arc
     pick_rate: 0.06
-    win_rate: 0.59
-  - name: Aegis of Acceleration
-    pick_rate: 0.03
-    win_rate: 0.65
+    win_rate: 0.6
   - name: Purification Beads
     pick_rate: 0.03
-    win_rate: 0.56
+    win_rate: 0.58
+  - name: Aegis of Acceleration
+    pick_rate: 0.02
+    win_rate: 0.66
   - name: Agility Relic
     pick_rate: 0.01
-    win_rate: 0.74
+    win_rate: 0.75
   source_url: https://smitebrain.com/gods/geb/
-  last_verified: '2026-12-25'
-  god_win_rate: 0.5787125557680051
-  god_matches_won: 908
-  god_matches_played: 1569
+  last_verified: '2026-12-26'
+  god_win_rate: 0.5818181818181818
+  god_matches_won: 960
+  god_matches_played: 1650
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-25'
-  god_matches_analyzed: 18541
+  god_window_end: '2026-12-26'
+  god_matches_analyzed: 19669
   starter:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.85
-    win_rate: 0.5801
-    matches: 1334
+    win_rate: 0.5828
+    matches: 1403
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.52
     win_rate: 0.54
-    matches: 816
+    matches: 858
     basis: community
 - source: suggested
   archetype: core
@@ -260,14 +263,14 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.85
-    win_rate: 0.5801
-    matches: 1334
+    win_rate: 0.5828
+    matches: 1403
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.52
     win_rate: 0.54
-    matches: 816
+    matches: 858
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -943,11 +946,11 @@ builds:
   swaps:
   - added: Genji's Guard
     removed: Shifter's Shield
-    reason: community 76% win over 63 matches (vs 58% on this god), taking the model's
+    reason: community 76% win over 66 matches (vs 58% on this god), taking the model's
       weakest slot from Shifter's Shield
   - added: Shell of Rebuke
     removed: Erosion
-    reason: community 65% win over 220 matches (vs 58% on this god), taking the model's
+    reason: community 65% win over 231 matches (vs 58% on this god), taking the model's
       weakest slot from Erosion
   starter: *id001
   relic: *id002
@@ -971,25 +974,25 @@ community_aspects:
     patches: OB48–OB50
     window_rule: pooled back
     window_start: '2026-11-17'
-    window_end: '2026-12-25'
-    matches: 33
-    wins: 17
-    win_share: 0.52
+    window_end: '2026-12-26'
+    matches: 35
+    wins: 19
+    win_share: 0.54
     aggregate:
-      aspect_matches: 45
-      aspect_win_rate: 0.4
-      no_aspect_matches: 5454
-      no_aspect_win_rate: 0.563
+      aspect_matches: 47
+      aspect_win_rate: 0.426
+      no_aspect_matches: 5533
+      no_aspect_win_rate: 0.564
     roles:
     - role: Carry
-      matches: 15
-      share: 0.45
+      matches: 17
+      share: 0.49
     - role: Solo
       matches: 11
-      share: 0.33
+      share: 0.31
     - role: Support
       matches: 5
-      share: 0.15
+      share: 0.14
     - role: Jungle
       matches: 1
       share: 0.03
@@ -997,19 +1000,19 @@ community_aspects:
       matches: 1
       share: 0.03
     base_role: Support Carry
-    base_role_share: 0.61
+    base_role_share: 0.63
     role_shift: null
     items:
     - name: Devourer's Gauntlet
-      share: 0.52
+      share: 0.54
     - name: Dagger of Frenzy
-      share: 0.42
+      share: 0.43
     - name: Deathbringer
-      share: 0.33
+      share: 0.31
     - name: Dominance
-      share: 0.33
+      share: 0.31
     - name: Demon Blade
-      share: 0.3
+      share: 0.29
       changed:
         patch: OB48–OB49
         exact: false
@@ -1017,23 +1020,23 @@ community_aspects:
         matches: 10
         says: its stats moved between Ichor's OB47 and OB49 item data, at a patch
           not recorded; up to 1 of the 10 matches that bought it are older
-    - name: Berserker's Shield
-      share: 0.27
     - name: Qin's Blade
-      share: 0.27
-    - name: Shogun's Ofuda
-      share: 0.24
+      share: 0.29
+    - name: Berserker's Shield
+      share: 0.26
+    - name: Riptalon
+      share: 0.23
     starters:
     - name: Sharpshooter's Arrow
-      share: 0.39
+      share: 0.37
     - name: Death's Embrace
-      share: 0.15
+      share: 0.17
     - name: Hunter's Cowl
-      share: 0.12
+      share: 0.11
+    - name: Death's Toll
+      share: 0.09
     - name: Gilded Arrow
       share: 0.09
-    - name: Death's Toll
-      share: 0.06
     - name: Selflessness
       share: 0.06
     - name: Heroism
@@ -1046,13 +1049,13 @@ community_aspects:
       share: 0.03
     relics:
     - name: Agility Relic
-      share: 0.52
+      share: 0.51
     - name: Purification Beads
-      share: 0.21
+      share: 0.2
     - name: Aegis of Acceleration
-      share: 0.12
+      share: 0.14
     matches_by_window:
-      ob50: 13
+      ob50: 15
       ob49: 8
       ob48: 12
 ---

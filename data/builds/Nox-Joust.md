@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.3
-    win_rate: 0.592
-    matches: 425
+    pick_rate: 0.31
+    win_rate: 0.5913
+    matches: 465
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.31
     win_rate: 0.58
-    matches: 440
+    matches: 465
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Gauntlet of Thebes
     removed: Erosion
-    reason: Conquest community 60% win over 241 matches (vs 54% on this god), taking
+    reason: Conquest community 61% win over 255 matches (vs 54% on this god), taking
       the model's weakest slot from Erosion
   borrowed_from: Conquest
   starter: *id001

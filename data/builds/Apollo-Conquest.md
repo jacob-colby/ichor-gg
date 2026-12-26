@@ -6,25 +6,25 @@ builds:
 - source: community
   aspect: Aspect of Harmony
   aspect_pick_rate: 0.03
-  aspect_win_rate: 0.5
+  aspect_win_rate: 0.49
   slot_order:
   - name: Devourer's Gauntlet
-    pick_rate: 0.69
-    win_rate: 0.54
+    pick_rate: 0.68
+    win_rate: 0.53
     alternates:
     - name: Tyrfing
       pick_rate: 0.19
-      win_rate: 0.49
+      win_rate: 0.5
     - name: Bloodforge
       pick_rate: 0.02
-      win_rate: 0.42
+      win_rate: 0.44
   - name: Dagger of Frenzy
     pick_rate: 0.44
-    win_rate: 0.55
+    win_rate: 0.54
     alternates:
     - name: Odysseus' Bow
       pick_rate: 0.14
-      win_rate: 0.5
+      win_rate: 0.51
     - name: Tyrfing
       pick_rate: 0.14
       win_rate: 0.56
@@ -34,7 +34,7 @@ builds:
     alternates:
     - name: The Executioner
       pick_rate: 0.16
-      win_rate: 0.52
+      win_rate: 0.51
     - name: Odysseus' Bow
       pick_rate: 0.12
       win_rate: 0.52
@@ -44,75 +44,75 @@ builds:
     alternates:
     - name: The Executioner
       pick_rate: 0.16
-      win_rate: 0.57
+      win_rate: 0.56
     - name: Deathbringer
       pick_rate: 0.11
       win_rate: 0.51
   - name: Qin's Blade
     pick_rate: 0.09
-    win_rate: 0.56
+    win_rate: 0.58
     alternates:
     - name: Silverbranch Bow
       pick_rate: 0.13
-      win_rate: 0.55
+      win_rate: 0.54
     - name: Deathbringer
       pick_rate: 0.09
-      win_rate: 0.55
+      win_rate: 0.56
   - name: Manchu Bow
     pick_rate: 0.07
     win_rate: 0.54
     alternates:
     - name: Silverbranch Bow
       pick_rate: 0.06
-      win_rate: 0.65
+      win_rate: 0.64
     - name: Qin's Blade
       pick_rate: 0.06
       win_rate: 0.57
   community_starters:
   - name: Sharpshooter's Arrow
     pick_rate: 0.38
-    win_rate: 0.57
+    win_rate: 0.56
   - name: Gilded Arrow
     pick_rate: 0.21
-    win_rate: 0.42
+    win_rate: 0.41
   - name: Hunter's Cowl
     pick_rate: 0.16
     win_rate: 0.58
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.6
+    pick_rate: 0.61
     win_rate: 0.51
   - name: Aegis of Acceleration
-    pick_rate: 0.33
-    win_rate: 0.54
+    pick_rate: 0.32
+    win_rate: 0.55
   - name: Agility Relic
-    pick_rate: 0.04
-    win_rate: 0.48
+    pick_rate: 0.03
+    win_rate: 0.47
   starter_sightings:
   - name: Sharpshooter's Arrow
     pick_rate: 0.38
-    win_rate: 0.57
+    win_rate: 0.56
   - name: Gilded Arrow
     pick_rate: 0.21
-    win_rate: 0.42
+    win_rate: 0.41
   - name: Hunter's Cowl
     pick_rate: 0.16
     win_rate: 0.58
   - name: Leather Cowl
     pick_rate: 0.09
-    win_rate: 0.45
+    win_rate: 0.47
   - name: Death's Embrace
     pick_rate: 0.08
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Death's Toll
     pick_rate: 0.04
     win_rate: 0.47
   - name: Bumba's Spear
     pick_rate: 0.02
-    win_rate: 0.59
+    win_rate: 0.6
   - name: Bumba's Golden Dagger
     pick_rate: 0.008
-    win_rate: 0.2
+    win_rate: 0.25
   - name: Selflessness
     pick_rate: 0.004
     win_rate: 0.75
@@ -139,44 +139,44 @@ builds:
     win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.6
+    pick_rate: 0.61
     win_rate: 0.51
   - name: Aegis of Acceleration
-    pick_rate: 0.33
-    win_rate: 0.54
+    pick_rate: 0.32
+    win_rate: 0.55
   - name: Agility Relic
-    pick_rate: 0.04
-    win_rate: 0.48
+    pick_rate: 0.03
+    win_rate: 0.47
   - name: Phantom Shell
     pick_rate: 0.02
     win_rate: 0.56
   - name: Sundering Arc
-    pick_rate: 0.006
+    pick_rate: 0.005
     win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.004
     win_rate: 0.25
   source_url: https://smitebrain.com/gods/apollo/
-  last_verified: '2026-12-25'
-  god_win_rate: 0.5208449138410228
-  god_matches_won: 937
-  god_matches_played: 1799
+  last_verified: '2026-12-26'
+  god_win_rate: 0.5205047318611987
+  god_matches_won: 990
+  god_matches_played: 1902
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-25'
-  god_matches_analyzed: 18541
+  god_window_end: '2026-12-26'
+  god_matches_analyzed: 19669
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.59
-    win_rate: 0.5166
-    matches: 1061
+    win_rate: 0.5066
+    matches: 1122
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.6
+    pick_rate: 0.61
     win_rate: 0.51
-    matches: 1079
+    matches: 1160
     basis: community
 - source: suggested
   archetype: core
@@ -186,10 +186,10 @@ builds:
   - Tyrfing
   - Dominance
   - Silverbranch Bow
-  - Demon Blade
+  - Qin's Blade
   flex_slots:
+  - Lernaean Bow
   - Silverbranch Bow
-  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -240,28 +240,29 @@ builds:
       win: 0.54
       pick: 0.32
       fit: 0.45
-    Demon Blade:
-      total: 0.5
-      efficiency: 0.39
-      win: 0.54
-      pick: 0.0
-      fit: 0.79
+    Qin's Blade:
+      total: 0.51
+      efficiency: 0.42
+      win: 0.58
+      pick: 0.19
+      fit: 0.6
   community_ordered:
   - Tyrfing
   - Dominance
   - Silverbranch Bow
+  - Qin's Blade
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.59
-    win_rate: 0.5166
-    matches: 1061
+    win_rate: 0.5066
+    matches: 1122
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.6
+    pick_rate: 0.61
     win_rate: 0.51
-    matches: 1079
+    matches: 1160
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -399,9 +400,9 @@ builds:
       pick: 0.0
       fit: 0.79
     Deathbringer:
-      total: 0.49
+      total: 0.5
       efficiency: 0.45
-      win: 0.55
+      win: 0.56
       pick: 0.19
       fit: 0.52
   community_ordered:
@@ -440,7 +441,7 @@ builds:
     Shield Splitter, Phoenix Feather, The Reaper, Yogi''s Necklace, Golden Blade,
     Runeforged Hammer, Freya''s Tears, Riptalon, Pharaoh''s Curse, Draconic Scale,
     Shogun''s Ofuda, Chandra''s Grace, Erosion, Shifter''s Shield, Lernaean Bow, Toxic
-    Blade, Regrowth Striders, Umbral Link, Glorious Pridwen, Demon Blade, Bloodforge,
+    Blade, Regrowth Striders, Umbral Link, Bloodforge, Glorious Pridwen, Demon Blade,
     Spirit Robe.'
   slot_scores:
     Berserker's Shield:
@@ -601,9 +602,9 @@ builds:
       pick: 0.19
       fit: 0.7
     Dagger of Frenzy:
-      total: 0.5
+      total: 0.49
       efficiency: 0.43
-      win: 0.55
+      win: 0.54
       pick: 0.6
       fit: 0.45
     Dominance:
@@ -619,9 +620,9 @@ builds:
       pick: 0.32
       fit: 0.5
     Qin's Blade:
-      total: 0.51
+      total: 0.52
       efficiency: 0.42
-      win: 0.56
+      win: 0.58
       pick: 0.19
       fit: 0.65
   community_ordered:
@@ -640,10 +641,10 @@ builds:
   - Hydra's Lament
   - Arondight
   - Dominance
-  - Silverbranch Bow
+  - Qin's Blade
   flex_slots:
+  - Qin's Blade
   - Dominance
-  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -662,7 +663,7 @@ builds:
     Arondight, Lernaean Bow, Damaru, The Reaper, Pendulum Blade, Genji''s Guard, Tekko-Kagi,
     Rage, Demon Blade, Golden Blade, Riptalon, The Crusher, Titan''s Bane, Breastplate
     of Valor, Totem of Death, Heartseeker, Chandra''s Grace, Toxic Blade, Barbed Carver,
-    Screeching Gargoyle, Gladiator''s Shield, Bloodforge.'
+    Screeching Gargoyle, Bloodforge, Gladiator''s Shield.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.54
@@ -694,16 +695,16 @@ builds:
       win: 0.54
       pick: 0.4
       fit: 0.39
-    Silverbranch Bow:
-      total: 0.48
-      efficiency: 0.5
-      win: 0.54
-      pick: 0.32
-      fit: 0.31
+    Qin's Blade:
+      total: 0.49
+      efficiency: 0.42
+      win: 0.58
+      pick: 0.19
+      fit: 0.47
   community_ordered:
   - Tyrfing
   - Dominance
-  - Silverbranch Bow
+  - Qin's Blade
   starter: *id001
   relic: *id002
 - source: suggested
@@ -797,53 +798,52 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-25'
-    matches: 41
+    window_end: '2026-12-26'
+    matches: 42
     wins: 23
-    win_share: 0.56
+    win_share: 0.55
     aggregate:
-      aspect_matches: 52
-      aspect_win_rate: 0.5
-      no_aspect_matches: 1747
+      aspect_matches: 53
+      aspect_win_rate: 0.491
+      no_aspect_matches: 1849
       no_aspect_win_rate: 0.521
     roles:
+    - role: Solo
+      matches: 21
+      share: 0.5
     - role: Support
       matches: 21
-      share: 0.51
-    - role: Solo
-      matches: 20
-      share: 0.49
+      share: 0.5
     base_role: Carry
     base_role_share: 0.0
     role_shift:
-      role: Support
-      share: 0.51
-      says: 'most Aspect of Harmony players do not play Carry: Support 51%, Carry
-        0%'
+      role: Solo
+      share: 0.5
+      says: 'most Aspect of Harmony players do not play Carry: Solo 50%, Carry 0%'
     items:
-    - name: Golden Blade
-      share: 0.54
     - name: Shogun's Ofuda
-      share: 0.54
+      share: 0.55
+    - name: Golden Blade
+      share: 0.52
     - name: Berserker's Shield
-      share: 0.51
+      share: 0.5
     - name: Leviathan's Hide
-      share: 0.32
+      share: 0.33
     - name: Toxic Blade
-      share: 0.29
+      share: 0.31
     - name: Gauntlet of Thebes
-      share: 0.22
-    - name: Freya's Tears
-      share: 0.2
+      share: 0.21
     - name: Qin's Blade
-      share: 0.2
+      share: 0.21
+    - name: Freya's Tears
+      share: 0.19
     starters:
     - name: Death's Embrace
-      share: 0.24
+      share: 0.26
     - name: Selflessness
       share: 0.17
     - name: Death's Toll
-      share: 0.15
+      share: 0.14
     - name: Heroism
       share: 0.12
     - name: War Flag
@@ -860,13 +860,13 @@ community_aspects:
       share: 0.02
     relics:
     - name: Phantom Shell
-      share: 0.51
-    - name: Aegis of Acceleration
-      share: 0.15
+      share: 0.5
     - name: Purification Beads
-      share: 0.15
+      share: 0.17
+    - name: Aegis of Acceleration
+      share: 0.14
     matches_by_window:
-      ob50: 41
+      ob50: 42
       ob49: 105
       ob48: 31
 ---
