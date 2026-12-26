@@ -72,14 +72,14 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.78
     win_rate: 0.5282
-    matches: 1010
+    matches: 1072
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.58
     win_rate: 0.55
-    matches: 751
+    matches: 797
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 1.0
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Jotunn's Revenge
+  - Eye of the Storm
+  - The Reaper
+  - The Crusher
+  - Titan's Bane
+  - Heartseeker
+  flex_slots:
+  - Eye of the Storm
+  - Heartseeker
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Jotunn's Revenge:
+      total: 0.83
+      efficiency: 0.66
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Eye of the Storm:
+      total: 0.73
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.91
+    The Reaper:
+      total: 0.75
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    The Crusher:
+      total: 0.74
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Titan's Bane:
+      total: 0.74
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+    Heartseeker:
+      total: 0.72
+      efficiency: 0.43
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
+  swaps:
+  - added: Heartseeker
+    removed: Pendulum Blade
+    reason: Conquest community 59% win over 398 matches (vs 53% on this god), taking
+      the model's weakest slot from Pendulum Blade
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

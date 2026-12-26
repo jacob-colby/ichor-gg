@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.58
-    win_rate: 0.5067
-    matches: 1320
+    win_rate: 0.5103
+    matches: 1401
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.5
     win_rate: 0.51
-    matches: 1161
+    matches: 1208
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Titan's Bane
     removed: Golden Blade
-    reason: Conquest community 60% win over 182 matches (vs 51% on this god), taking
+    reason: Conquest community 60% win over 193 matches (vs 51% on this god), taking
       the model's weakest slot from Golden Blade
   borrowed_from: Conquest
   starter: *id001

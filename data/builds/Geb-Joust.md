@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.85
-    win_rate: 0.5801
-    matches: 1334
+    win_rate: 0.5828
+    matches: 1403
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.52
     win_rate: 0.54
-    matches: 816
+    matches: 858
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,11 +677,11 @@ builds:
   swaps:
   - added: Genji's Guard
     removed: Stygian Anchor
-    reason: Conquest community 76% win over 63 matches (vs 58% on this god), taking
+    reason: Conquest community 76% win over 66 matches (vs 58% on this god), taking
       the model's weakest slot from Stygian Anchor
   - added: Shell of Rebuke
     removed: Draconic Scale
-    reason: Conquest community 65% win over 220 matches (vs 58% on this god), taking
+    reason: Conquest community 65% win over 231 matches (vs 58% on this god), taking
       the model's weakest slot from Draconic Scale
   borrowed_from: Conquest
   starter: *id001

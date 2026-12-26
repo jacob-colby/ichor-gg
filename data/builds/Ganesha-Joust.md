@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.55
-    win_rate: 0.516
-    matches: 485
+    win_rate: 0.5193
+    matches: 506
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.47
-    win_rate: 0.5
-    matches: 414
+    win_rate: 0.51
+    matches: 432
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.66
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Kinetic Cuirass
+  - Freya's Tears
+  - Draconic Scale
+  - Rod of Tahuti
+  - Amanita Charm
+  - Erosion
+  flex_slots:
+  - Draconic Scale
+  - Rod of Tahuti
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Glorious Pridwen — magical protection
+    swap_item: Glorious Pridwen
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Kinetic Cuirass:
+      total: 0.67
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.73
+    Freya's Tears:
+      total: 0.59
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.58
+    Draconic Scale:
+      total: 0.58
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.63
+    Rod of Tahuti:
+      total: 0.47
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.13
+    Amanita Charm:
+      total: 0.8
+      efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.91
+    Erosion:
+      total: 0.59
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.66
+  swaps:
+  - added: Rod of Tahuti
+    removed: Shifter's Shield
+    reason: Conquest community 69% win over 37 matches (vs 53% on this god), taking
+      the model's weakest slot from Shifter's Shield
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

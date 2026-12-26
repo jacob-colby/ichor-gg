@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.81
-    win_rate: 0.5165
-    matches: 743
+    pick_rate: 0.8
+    win_rate: 0.516
+    matches: 770
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.49
-    matches: 578
+    matches: 606
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -681,12 +681,12 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Pendulum Blade
-  - The Crusher
   - Obsidian Shard
   - Heartseeker
+  - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - The Crusher
+  - Rod of Tahuti
   - Obsidian Shard
   situational_swaps:
   - vs_tag: heavy_cc
@@ -716,12 +716,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.9
-    The Crusher:
-      total: 0.64
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.79
     Obsidian Shard:
       total: 0.53
       efficiency: 0.54
@@ -734,6 +728,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.89
+    Rod of Tahuti:
+      total: 0.61
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
     Soul Gem:
       total: 0.77
       efficiency: 0.53
@@ -743,8 +743,12 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Titan's Bane
-    reason: Conquest community 59% win over 220 matches (vs 51% on this god), taking
+    reason: Conquest community 59% win over 231 matches (vs 51% on this god), taking
       the model's weakest slot from Titan's Bane
+  - added: Rod of Tahuti
+    removed: The Crusher
+    reason: Conquest community 56% win over 337 matches (vs 51% on this god), taking
+      the model's weakest slot from The Crusher
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

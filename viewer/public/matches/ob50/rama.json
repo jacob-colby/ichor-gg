@@ -1,7 +1,7 @@
 {"columns":["t","aspect","role","rank","won","items","starter","relic","enemies"],
 "aspects":["Aspect of Precision"],
 "roles":["Carry","Solo","Jungle","Mid","Support"],
-"items":["Devourer's Gauntlet","Tyrfing","Odysseus' Bow","Silverbranch Bow","Axe","Leather Cowl","Aegis of Acceleration","Dagger of Frenzy","Dominance","Deathbringer","The Executioner","Manchu Bow","Sharpshooter's Arrow","Riptalon","Bow","Gilded Arrow","Purification Beads","Qin's Blade","Kopesh","Lernaean Bow","Sun Beam Bow","Titan's Bane","Death's Toll","Demon Blade","Berserker's Shield","Toxic Blade","Infused Axe","Bloodforge","Hunter's Bow","Hunter's Cowl","Hastened Fatalis","Agility Relic","Rage","Survivor's Sash","Musashi's Dual Swords","Blinking Abyss","Tekko-Kagi","Cursed Sickle","Bragi's Harp","Death's Embrace","Sabre","Skeggox","Avenging Blade","Mote of Chaos","Leviathan's Hide","Agility Greaves","Void Shard","Shogun's Ofuda","Talisman of Purification","Transcendence","Engraved Guard","The Reaper","Time-lock Aegis","Avatar's Parashu","Xibalban Effigy","Killing Stone","Bumba's Spear","Lucerne Hammer","Death Metal","Scythe","Gluttonous Grimoire","Circlet","The Crusher","Heartseeker","Jotunn's Revenge","Typhon’s Heart","Soul Gem","Circle of Protection","Medallion","Phantom Shell","Bumba's Golden Dagger","Oath-Sworn Spear","Blink Rune","Barbed Carver","Hussar's Wings","Pharaoh's Curse","Sundering Arc","Magi's Cloak","Dwarven Plate"],
+"items":["Devourer's Gauntlet","Tyrfing","Odysseus' Bow","Silverbranch Bow","Axe","Leather Cowl","Aegis of Acceleration","Dagger of Frenzy","Dominance","Deathbringer","The Executioner","Manchu Bow","Sharpshooter's Arrow","Riptalon","Bow","Gilded Arrow","Purification Beads","Qin's Blade","Kopesh","Lernaean Bow","Sun Beam Bow","Titan's Bane","Death's Toll","Demon Blade","Berserker's Shield","Toxic Blade","Infused Axe","Bloodforge","Hunter's Bow","Hunter's Cowl","Hastened Fatalis","Agility Relic","Rage","Survivor's Sash","Musashi's Dual Swords","Blinking Abyss","Tekko-Kagi","Cursed Sickle","Bragi's Harp","Death's Embrace","Sabre","Skeggox","Avenging Blade","Mote of Chaos","Leviathan's Hide","Agility Greaves","Void Shard","Shogun's Ofuda","Talisman of Purification","Transcendence","Engraved Guard","The Reaper","Time-lock Aegis","Avatar's Parashu","Xibalban Effigy","Killing Stone","Bumba's Spear","Lucerne Hammer","Death Metal","Scythe","Gluttonous Grimoire","Circlet","The Crusher","Heartseeker","Jotunn's Revenge","Typhon’s Heart","Soul Gem","Circle of Protection","Medallion","Phantom Shell","Bumba's Golden Dagger","Oath-Sworn Spear","Blink Rune","Barbed Carver","Hussar's Wings","Pharaoh's Curse","Sundering Arc","Magi's Cloak","Dwarven Plate","Hydra's Lament","Bluestone Brooch"],
 "gods":["Cu Chulainn","Gilgamesh","Ishtar","Susano","Vulcan","Geb","Izanami","Pele","Ra","Thor","Artemis","Bastet","Kuzenbo","Sun Wukong","Ares","Cernunnos","Discordia","Loki","Amaterasu","Anhur","Bacchus","Janus","Ymir","Chiron","Heimdallr","Princess Bari","Ravana","Bellona","Cupid","Kumbhakarna","Zeus","Danzaburou","Horus","Xbalanque","Morgan Le Fay","Poseidon","Athena","Da Ji","Ix Chel","Nemesis","Ullr","Baron Samedi","Hachiman","The Morrigan","Agni","Hua Mulan","Sobek","Sol","Ganesha","Medusa","Merlin","Artio","Cabrakan","Hel","Aladdin","Khepri","Hun Batz","Yemoja","Kukulkan","Ne Zha","Nu Wa","Ratatoskr","Hercules","Sylvanus","Nike","Ah Puch","Nut","Aphrodite","Mercury","Nox","Thanatos","Xing Tian","Kali","Eset","Guan Yu","Tsukuyomi","Scylla","Charon","Apollo","Odin","Jormungandr","Hecate","Jing Wei","Achilles","Cerberus","Awilix","Fenrir","Mordred","Neith","Chronos","Atlas","Maman Brigitte","Anubis","Osiris","Hades","Chaac"],
 "games":[
 [1797343000,-1,0,3977,0,[0,1,2,3,4,-1],5,6,[0,1,2,3,4]],
@@ -1044,6 +1044,7 @@
 [1798136314,-1,0,5179,1,[0,25,10,3,17,-1],39,16,[24,53,68,9,22]],
 [1798138839,-1,0,5119,1,[0,8,13,24,3,78],39,16,[90,24,59,79,8]],
 [1798139109,-1,0,4896,0,[0,7,10,3,26,-1],15,16,[78,36,0,59,66]],
+[1798139132,0,0,3863,1,[0,7,8,13,32,9],12,16,[15,28,48,50,8]],
 [1798139816,-1,0,4940,0,[1,7,30,10,2,14],15,16,[10,51,86,24,47]],
 [1798140807,-1,0,5500,0,[0,7,10,9,23,-1],12,16,[19,59,64,69,4]],
 [1798141128,-1,0,4714,1,[0,2,10,3,11,-1],5,16,[8,46,13,9,40]],
@@ -1100,5 +1101,6 @@
 [1798196665,-1,3,5072,1,[0,7,8,10,9,35],12,6,[44,27,29,49,35]],
 [1798199498,-1,0,3955,0,[0,1,30,23,9,25],12,6,[19,67,87,66,43]],
 [1798200560,-1,0,5265,1,[0,7,8,9,23,43],12,16,[44,32,12,49,68]],
-[1798200876,-1,0,4196,0,[0,2,3,10,1,13],39,16,[54,78,77,74,4]]
+[1798200876,-1,0,4196,0,[0,2,3,10,1,13],39,16,[54,78,77,74,4]],
+[1798230747,0,0,3971,1,[27,64,79,62,53,-1],80,16,[89,29,49,93,40]]
 ]}

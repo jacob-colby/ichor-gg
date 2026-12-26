@@ -1,7 +1,7 @@
 {"columns":["t","aspect","role","rank","won","items","starter","relic","enemies"],
 "aspects":["Aspect of Pride"],
 "roles":["Carry","Solo","Jungle","Mid","Support"],
-"items":["Tyrfing","Toxic Blade","Silverbranch Bow","Odysseus' Bow","The Executioner","Dominance","Sharpshooter's Arrow","Aegis of Acceleration","Devourer's Gauntlet","Avenging Blade","Qin's Blade","Mote of Chaos","Hunter's Cowl","Purification Beads","Dagger of Frenzy","Riptalon","Talisman of Purification","Deathbringer","Manchu Bow","Bow","Bloodforge","Survivor's Sash","Hunter's Bow","Leather Cowl","Agility Relic","Gilded Arrow","Transcendence","Demon Blade","Hooked Sword","Kopesh","Berserker's Shield","Sundering Axe","Blinking Abyss","Shogun's Ofuda","Death's Toll","Rage","Blink Rune","Infused Axe","Skeggox","Hastened Fatalis","Axe","Lernaean Bow","Void Shard","Death's Embrace","Time-lock Aegis","Musashi's Dual Swords","Leviathan's Hide","Oni Hunter's Garb","Sun Beam Bow","Titan's Bane","Bragi's Harp","Scythe","Magi's Cloak","Avatar's Parashu","The Reaper","Sabre","Cursed Sickle","Jotunn's Revenge","Heartseeker","Stone of Binding","Shifter's Shield","Brawler’s Beat Stick","Oath-Sworn Spear","Olmec Blue","Warrior's Axe","Tekko-Kagi","Golden Blade","Prophetic Cloak","Phantom Shell","The Crusher","Freya's Tears","War Flag","Ragnarok's Wake","Shell of Rebuke","Spectral Armor","Glorious Pridwen","Sundering Arc","Xibalban Effigy","Bumba's Spear","Bumba's Golden Dagger","Caestus","Lucerne Hammer","Death Metal","Circlet","Rune","Engraved Guard","Hydra's Lament","Agility Greaves","Barbed Carver","Legionnaire Armor","Veve Charm","Pendulum Blade","Battle Axe","Mantle Of Discord","Wyrmskin Hide","War Banner","Kinetic Cuirass"],
+"items":["Tyrfing","Toxic Blade","Silverbranch Bow","Odysseus' Bow","The Executioner","Dominance","Sharpshooter's Arrow","Aegis of Acceleration","Devourer's Gauntlet","Avenging Blade","Qin's Blade","Mote of Chaos","Hunter's Cowl","Purification Beads","Dagger of Frenzy","Riptalon","Talisman of Purification","Deathbringer","Manchu Bow","Bow","Bloodforge","Survivor's Sash","Hunter's Bow","Leather Cowl","Agility Relic","Gilded Arrow","Transcendence","Demon Blade","Hooked Sword","Kopesh","Berserker's Shield","Sundering Axe","Blinking Abyss","Shogun's Ofuda","Death's Toll","Rage","Blink Rune","Infused Axe","Skeggox","Hastened Fatalis","Axe","Lernaean Bow","Void Shard","Death's Embrace","Time-lock Aegis","Musashi's Dual Swords","Leviathan's Hide","Oni Hunter's Garb","Sun Beam Bow","Titan's Bane","Bragi's Harp","Scythe","Magi's Cloak","Avatar's Parashu","The Reaper","Sabre","Cursed Sickle","Jotunn's Revenge","Heartseeker","Stone of Binding","Shifter's Shield","Brawler’s Beat Stick","Oath-Sworn Spear","Olmec Blue","Warrior's Axe","Tekko-Kagi","Golden Blade","Prophetic Cloak","Phantom Shell","The Crusher","Freya's Tears","War Flag","Ragnarok's Wake","Shell of Rebuke","Spectral Armor","Glorious Pridwen","Sundering Arc","Xibalban Effigy","Bumba's Spear","Bumba's Golden Dagger","Caestus","Lucerne Hammer","Death Metal","Circlet","Rune","Engraved Guard","Hydra's Lament","Agility Greaves","Barbed Carver","Legionnaire Armor","Veve Charm","Pendulum Blade","Battle Axe","Mantle Of Discord","Wyrmskin Hide","War Banner","Kinetic Cuirass","Resolute Mantle"],
 "gods":["Hachiman","Nike","Ratatoskr","Scylla","Xing Tian","Athena","Hecate","Kuzenbo","Ymir","Achilles","Agni","Jormungandr","Medusa","Thor","Ah Puch","Ganesha","Rama","Sol","Thanatos","Cupid","Kumbhakarna","Loki","Ravana","Bacchus","Bellona","Heimdallr","Janus","Nu Wa","Merlin","Tsukuyomi","Ishtar","Sylvanus","Xbalanque","Mercury","Morgan Le Fay","Ne Zha","Ullr","Chronos","Izanami","Susano","Hun Batz","Vulcan","Guan Yu","Jing Wei","Mordred","Poseidon","Fenrir","Kukulkan","Nox","Amaterasu","Charon","Ra","The Morrigan","Chaac","Eset","Artemis","Hades","Aladdin","Cerberus","Gilgamesh","Khepri","Horus","Princess Bari","Danzaburou","Neith","Anubis","Da Ji","Discordia","Hercules","Nut","Hua Mulan","Cu Chulainn","Ares","Kali","Atlas","Aphrodite","Artio","Bastet","Hel","Chiron","Sobek","Zeus","Cernunnos","Ix Chel","Apollo","Osiris","Baron Samedi","Pele","Sun Wukong","Awilix","Odin","Geb","Nemesis","Cabrakan","Maman Brigitte","Yemoja"],
 "games":[
 [1797341244,-1,0,4283,1,[0,1,2,3,4,5],6,7,[0,1,2,3,4]],
@@ -1028,7 +1028,22 @@
 [1798147044,0,0,4326,1,[8,14,5,4,2,17],25,7,[71,51,16,80,29]],
 [1798166275,0,0,4500,1,[3,14,2,5,39,22],6,13,[53,15,43,3,13]],
 [1798166778,0,0,4242,1,[8,14,4,10,19,-1],23,7,[30,92,87,41,4]],
+[1798186130,0,0,3912,1,[8,14,65,48,5,10],12,13,[75,23,71,46,16]],
+[1798189931,0,0,3800,0,[8,14,4,39,10,19],12,13,[72,63,38,26,13]],
 [1798197890,0,0,4487,1,[8,3,48,4,22,19],34,13,[46,0,38,7,45]],
 [1798199183,0,0,3913,0,[8,5,14,15,17,-1],6,13,[5,30,35,27,81]],
-[1798199498,0,1,4280,1,[66,33,10,30,96,15],12,68,[65,34,90,16,80]]
+[1798199498,0,1,4280,1,[66,33,10,30,96,15],12,68,[65,34,90,16,80]],
+[1798209384,0,0,3970,1,[8,3,2,4,5,10],12,13,[10,91,42,43,88]],
+[1798223075,0,0,4747,1,[8,3,1,4,10,42],12,7,[75,84,72,85,81]],
+[1798223613,0,0,4123,1,[8,14,5,16,17,-1],6,24,[89,0,20,80,32]],
+[1798223844,0,0,4271,0,[8,14,15,20,5,17],6,7,[55,93,45,13,29]],
+[1798226241,0,0,5863,0,[20,27,4,2,10,-1],6,7,[9,75,59,69,81]],
+[1798228731,0,1,5026,0,[8,46,30,33,18,97],43,7,[77,19,34,29,8]],
+[1798231076,0,0,4479,0,[8,30,88,3,33,22],43,13,[55,91,62,2,13]],
+[1798233569,0,0,4534,1,[8,30,3,88,33,-1],34,13,[5,86,0,26,12]],
+[1798234338,0,1,5639,1,[0,50,3,1,2,10],12,13,[89,82,91,61,26]],
+[1798236595,0,0,5266,1,[20,14,4,5,17,27],6,7,[86,20,45,16,39]],
+[1798236812,0,0,3936,0,[8,35,27,14,4,17],6,13,[37,91,0,28,13]],
+[1798240570,0,0,4028,0,[8,14,4,19,18,-1],25,13,[11,34,16,88,8]],
+[1798245962,0,0,4699,1,[8,14,2,10,4,38],12,13,[19,21,62,2,80]]
 ]}
