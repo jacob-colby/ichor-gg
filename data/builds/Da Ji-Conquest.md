@@ -220,9 +220,9 @@ builds:
       pick: 0.57
       fit: 1.0
     Transcendence:
-      total: 0.48
+      total: 0.46
       efficiency: 0.49
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.44
     Hydra's Lament:
@@ -307,9 +307,9 @@ builds:
       pick: 0.57
       fit: 0.71
     Transcendence:
-      total: 0.47
+      total: 0.45
       efficiency: 0.49
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.39
     Hydra's Lament:
@@ -383,9 +383,9 @@ builds:
       pick: 0.57
       fit: 0.78
     Transcendence:
-      total: 0.45
+      total: 0.43
       efficiency: 0.49
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.22
     Hydra's Lament:
@@ -430,8 +430,8 @@ builds:
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
   - Hydra's Lament
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -460,9 +460,9 @@ builds:
       pick: 0.57
       fit: 0.48
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.53
       efficiency: 0.61
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.62
     Hydra's Lament:
@@ -472,21 +472,21 @@ builds:
       pick: 0.61
       fit: 0.42
     Shield Splitter:
-      total: 0.55
+      total: 0.53
       efficiency: 0.65
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.53
     Shield of the Phoenix:
-      total: 0.56
+      total: 0.54
       efficiency: 0.58
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.77
     Amanita Charm:
-      total: 0.61
+      total: 0.59
       efficiency: 0.69
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.82
   community_ordered:
@@ -498,14 +498,14 @@ builds:
   archetype: anti-tank
   slot_order:
   - Jotunn's Revenge
+  - Hydra's Lament
   - Eye of the Storm
-  - Pendulum Blade
   - The Crusher
   - Heartseeker
   - Titan's Bane
   flex_slots:
-  - Heartseeker
-  - Pendulum Blade
+  - Hydra's Lament
+  - Eye of the Storm
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -532,18 +532,18 @@ builds:
       win: 0.53
       pick: 0.57
       fit: 1.0
-    Eye of the Storm:
-      total: 0.56
+    Hydra's Lament:
+      total: 0.55
       efficiency: 0.54
       win: 0.55
+      pick: 0.61
+      fit: 0.54
+    Eye of the Storm:
+      total: 0.54
+      efficiency: 0.54
+      win: 0.5
       pick: 0.0
       fit: 0.85
-    Pendulum Blade:
-      total: 0.55
-      efficiency: 0.45
-      win: 0.55
-      pick: 0.0
-      fit: 1.0
     The Crusher:
       total: 0.58
       efficiency: 0.49
@@ -564,6 +564,7 @@ builds:
       fit: 0.95
   community_ordered:
   - Jotunn's Revenge
+  - Hydra's Lament
   - The Crusher
   - Heartseeker
   - Titan's Bane
@@ -575,12 +576,12 @@ builds:
   - Jotunn's Revenge
   - Tyrfing
   - Hydra's Lament
-  - Tekko-Kagi
   - Riptalon
   - Silverbranch Bow
+  - Titan's Bane
   flex_slots:
+  - Silverbranch Bow
   - Riptalon
-  - Tekko-Kagi
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -608,9 +609,9 @@ builds:
       pick: 0.57
       fit: 0.42
     Tyrfing:
-      total: 0.55
+      total: 0.53
       efficiency: 0.54
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.74
     Hydra's Lament:
@@ -619,27 +620,28 @@ builds:
       win: 0.55
       pick: 0.61
       fit: 0.36
-    Tekko-Kagi:
-      total: 0.5
-      efficiency: 0.48
-      win: 0.55
-      pick: 0.0
-      fit: 0.6
     Riptalon:
-      total: 0.51
+      total: 0.49
       efficiency: 0.43
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.74
     Silverbranch Bow:
-      total: 0.52
+      total: 0.5
       efficiency: 0.5
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.64
+    Titan's Bane:
+      total: 0.5
+      efficiency: 0.49
+      win: 0.57
+      pick: 0.24
+      fit: 0.41
   community_ordered:
   - Jotunn's Revenge
   - Hydra's Lament
+  - Titan's Bane
   starter: *id001
   relic: *id002
 - source: suggested
@@ -688,15 +690,15 @@ builds:
       pick: 0.61
       fit: 0.75
     Arondight:
-      total: 0.53
+      total: 0.51
       efficiency: 0.53
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.65
     Pendulum Blade:
-      total: 0.53
+      total: 0.51
       efficiency: 0.45
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.85
     The Crusher:
@@ -757,15 +759,15 @@ builds:
       pick: 0.57
       fit: 1.0
     Eye of the Storm:
-      total: 0.55
+      total: 0.53
       efficiency: 0.54
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 0.78
     Pendulum Blade:
-      total: 0.55
+      total: 0.53
       efficiency: 0.45
-      win: 0.55
+      win: 0.5
       pick: 0.0
       fit: 1.0
     The Crusher:

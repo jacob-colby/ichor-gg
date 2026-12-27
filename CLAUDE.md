@@ -13,10 +13,14 @@ Five things that are easy to get wrong here, all expanded in that file:
    (leakage-free coverage against a random-core baseline). Headline coverage
    moving the *other* way is expected and is not by itself a reason to revert.
 
-2. **Check the negative-results register (§4) first.** Thirty-five
+2. **Check the negative-results register (§4) first.** Thirty-six
    correct-looking improvements have been implemented and measured, and all
-   but three shipped off. Re-running them against the old metric will just
-   reproduce the old answer. **§4.35 is the newest and SHIPS ON:** the
+   but four shipped off. Re-running them against the old metric will just
+   reproduce the old answer. **§4.36 is the newest and SHIPS ON:** the lead
+   build (`core`) reads its own kit's players, and an item with no community
+   record loses to one with a record (`unknown_win_shrink` 1.0, reversing
+   §4.26) on a 240-build pro match; it costs about 3% simulated damage on
+   purpose. **§4.35 before it, also ON:** the
    model build weighs efficiency and fit evenly in Conquest, and the
    Intelligence gate counts the basic attack, which shuts it for every
    physical god, Neith included. It lowers leakage-free coverage on

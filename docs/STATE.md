@@ -1758,7 +1758,9 @@ shipped **off**. Numbers are in the named module.
     the scale.
 
 26. **Discounting an item with no community record (2026-09-03)** —
-    `unknown_win_shrink`, shipped **OFF** at 0.0.
+    `unknown_win_shrink`, shipped **OFF** at 0.0. **Turned ON at 1.0 on
+    2026-12-26 (Jacob), on the pro-build match: §4.36.** Everything below is
+    kept as measured; its second finding was reproduced there, not refuted.
 
     **LEAD WITH THIS, BECAUSE IT STANDS WHATEVER SHIPS: the only non-circular
     gate this project has is structurally blind to a defect that decides 28% of
@@ -2088,8 +2090,9 @@ shipped **off**. Numbers are in the named module.
     measured as NOT sufficient to explain the clear — is in the dated 09-07
     note in `data/_expert_reviews.yaml`, next to the claim it is about.
 
-    **§4.26 IS NOT RE-OPENED.** `unknown_win_shrink` ships OFF at 0.0 and stays
-    there. One line of its ledger changes: `expert_review` going partial ->
+    **§4.26 IS NOT RE-OPENED** (as of 2026-09-07; it was on 2026-12-26, §4.36,
+    on evidence this entry did not have). `unknown_win_shrink` ships OFF at 0.0
+    and stays there. One line of its ledger changes: `expert_review` going partial ->
     clear was one of the two gates that moved for the flag, and that reason is
     now gone outright, because the claim is clear without it. The verdict is
     unaffected — it never rested on that gate — and the two passages in
@@ -2639,6 +2642,95 @@ shipped **off**. Numbers are in the named module.
     four or five alone does not reproduce it, so it is the clock's cast
     timing on this exact six. It is in `KNOWN_POWER_DROPS` with that reason.
 
+36. **The lead build reads its own kit's players, and an item with no
+    community record loses to one with a record (2026-12-26)** — SHIPS ON,
+    both halves, Jacob's decision ("Add both"), in the PR that made `core` the
+    god page's lead build. Not a null. Recorded because the half that matters
+    most reverses §4.26, and the instrument that reversed it is new here.
+
+    **Why the lead build is judged differently.** Until this PR the god page
+    led with `model`, which never reads `win` or `pick`, so neither defect
+    below reached what a reader saw first. With `core` leading they do.
+
+    **Half 1: `lead_noaspect_record`.** A base-kit Conquest build read its
+    win and pick rates off a record that pools the base kit with the aspect.
+    Nox's base `core` bought Genji's Guard, Kinetic Cuirass and Amanita Charm
+    because 47% of her players run the aspect's tank build. `recommend.kit_record`
+    now swaps in the no-aspect record `side_by_side` already reads (#213), via
+    `aspect_matches.with_noaspect_record` (moved there so `recommend` keeps
+    the import boundary `test_side_by_side` pins). Same thresholds: aspect
+    pick rate 20% or more, 100 no-aspect games or more in the store's newest
+    window. 29 gods qualify on main `f44567cf`. `NOASPECT_STORE` is None
+    except inside `recommend.main` and `build_quality.main`, the way
+    `side_by_side.MATCH_STORE` works, so the frozen reference builds and the
+    tests never read the live store. Every base-kit build of those gods reads
+    it, `model` included: its six cannot move (no `win`), but its buy order
+    reads the record's slot positions, so 10 of the shipped `side_by_side`
+    files changed order with the same six and the same verdict.
+
+    **Half 2: `unknown_win_shrink: 1.0`.** §4.26's repair, measured and
+    shipped OFF in September. Its two findings still stand: no setting is
+    neutral, and the combat model calls the discounted cores weaker. What is
+    new is an instrument that reads neither community rates nor the
+    simulation: 240 builds from SmiteSource Open 2026 (Nov 28-29, OB48), kept
+    in the project folder and not in this repo because the site has not
+    given permission to use it as a feed. The measure is the share of the
+    pros' finished items the god's Conquest build holds; chance is the same
+    share for a random same-role god's build.
+
+        pro items held (chance)        model         core          community
+        main a04b29e7 (Dec 25)        27.2 (25.4)   35.0 (25.7)   59.5 (34.7)
+        scratch: no-aspect only           -         35.6 (26.2)       -
+        scratch: shrink only              -         44.2 (30.9)       -
+        scratch: both                     -         46.0 (32.2)       -
+        main f44567cf (Dec 26)        27.2          32.8 (25.0)       -
+        this PR on f44567cf           27.2          46.0 (32.4)       -
+
+    The lead over chance goes 7.8 to 13.6 points on the Dec 26 data. About
+    half of the raw gain is the core looking more like any core in its role
+    (chance rises too), so it is the 13.6 and not the 46.0 to quote. By role
+    on f44567cf, this PR (main core in brackets): Solo 35.0 vs 26.0 chance
+    (17.3 vs 17.0), Jungle 65.0 vs 42.4 (54.9 vs 38.3), Mid 52.5 vs 38.7
+    (42.9 vs 31.7), Carry 42.5 vs 23.8 (26.2 vs 16.1), Support 30.6 vs 30.8
+    (19.0 vs 20.8). Support is still at chance.
+
+    **What it costs, measured on f44567cf against the `model` build** (the
+    combat model, `side_by_side`'s four damage and two survival figures,
+    weighted over 2, 4 and 6 items):
+
+                                         main core   this PR's core
+        damage vs `model`, median          -1.8%        -3.0%
+        survival vs `model`, median         0.0%         0.0%
+        damage vs community, median        +2.1%        -0.4%
+        Kinetic / Amanita / The Reaper    42/40/13      28/30/6
+        Ichor better / community better    19 / 18      12 / 15
+        trade-off / level                  30 / 15      31 / 28
+
+    81 of 98 cores change. The damage figure is §4.26's second finding again
+    (it read -3.9% sustained in September), and it comes from the same
+    simulation that overrated The Reaper in the v2 whole-build test, which is
+    why the pro match decided this and the simulation did not.
+
+    **The gates, and why none of them decides it.** `model_audit heldout`
+    reads +0.1675 tuning / +0.2274 held-out win-weighted, Spearman +0.0000,
+    PASS: circular, because demoting unmeasured items promotes recorded ones,
+    which is what it counts (§4.26), and Half 1 is invisible to it because
+    `validate.compute` assembles its own core off the pooled record. The
+    control reads the same coverage before and after (it zeroes `win`). The
+    frozen reference builds move on 74 lines over all ten gods, Conquest only
+    (Joust and Arena zero `win`), with no reference verdict moving and no
+    `model` line among them: The Reaper leaves 20 builds, Kinetic Cuirass 16,
+    Jotunn's Revenge 12; Riptalon arrives in 14, Book of Thoth in 10. They
+    read the pooled record by design, so they show Half 2 alone.
+    Bellona's `core` swaps Shield Splitter for Hide of the Nemean Lion and her
+    `KNOWN_POWER_DROPS` pair stops occurring (`test_model_audit`).
+
+    **REVISIT IF** a second pro set disagrees, or SmiteSource's permission
+    lets this check run as a gate. Of the five builds a reviewer judged on
+    #162, both halves together fix Nox and keep Ullr fixed; Mercury still
+    relies on crit, Hachiman still has no Devourer's Gauntlet, and Merlin's
+    six does not move.
+
 Reading 1–5 through §1: each made `efficiency` more informative but less like
 the community's data, which the gate punishes by construction. That is a
 hypothesis, not a proof — but re-running them against the *old* metric will
@@ -3080,7 +3172,11 @@ side-by-side verdicts alone.
   session), Ichor's cores would hold them 103 and 100 times where the pros
   finished them 6 and 4 times. The same trace found both items cheap for
   their stats in `efficiency`. No fix has been tested; §4.35 already halved
-  efficiency's share in `quality` for the same template.
+  efficiency's share in `quality` for the same template. **Partly addressed
+  for the lead build only (§4.36, 2026-12-26):** with unmeasured items marked
+  down, Kinetic Cuirass falls from 42 to 28 Conquest `core` builds and Amanita
+  Charm from 40 to 30. The `model` build, which never reads `win`, still
+  holds them as above, so the pricing itself is unfixed.
 
 ### Two thirds of the shipped builds rest on nothing measurable
 The builds are no longer *identical* to Conquest's, at least:
@@ -3254,6 +3350,9 @@ instrument that can see this at all, says the discounted builds are worse.
 placeholder's location, which is already the least-committal one available; it
 is the 0.45 weight it is entered at with no uncertainty term. That is the
 number named above, and §4.26 adds that it cannot be examined either.
+**Since 2026-12-26 the repair ships ON at 1.0 (§4.36)**, chosen on 240 pro
+builds rather than on either instrument above, so an unmeasured item now loses
+to every measured one in Conquest. The 0.45 weight is still unexamined.
 
 ### ~~Our Carries over-buy defence, and one item is why~~ — fixed 2026-08-22
 The role split (§2, §3) found it and deliberately did not fix it: the

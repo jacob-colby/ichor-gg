@@ -8,12 +8,17 @@ import argparse
 import sys
 from pathlib import Path
 
-from smite import assemble, hybrid, efficiency, notes, scoring
+from smite import aspect_matches, assemble, hybrid, efficiency, notes, scoring
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DATA_ROOT = REPO_ROOT / "data"
 WEIGHTS_PATH = DATA_ROOT / "_weights.yaml"
 TAGS_PATH = DATA_ROOT / "_tags.yaml"
+#: The per-match store the lead build reads its no-aspect record from
+#: (`lead_noaspect_record`). None everywhere but `main`, which sets it, the way
+#: `side_by_side.MATCH_STORE` works: the frozen reference builds, the audits
+#: and the tests keep the pooled record and never read the live store.
+NOASPECT_STORE = None
 BUILDS_ROOT = REPO_ROOT / "data" / "builds"
 
 MODES = ["Conquest", "Joust", "Arena"]
@@ -232,11 +237,33 @@ def assemble_flavor_core(god, items, god_build, weights, tags_map, mode, eff_sco
     return core, rows, profile
 
 
+def kit_record(god, god_build, mode, aspect_overlay, weights, items_by_name):
+    """The community record a build for this kit reads its win and pick rates
+    off.
+
+    THE LEAD BUILD READS THE PLAYERS ON ITS OWN KIT (Jacob, 2026-12-26). A
+    base-kit Conquest god whose aspect is played in a fifth of games or more
+    had its win and pick rates read off a record that pools both kits: Nox's
+    base core bought Genji's Guard, Kinetic Cuirass and Amanita Charm because
+    47% of her players run the Silent Night tank build. The same no-aspect
+    record the comparison already reads (#213) replaces it here, for every
+    base-kit build. 29 gods qualify on main `f44567cf`. `build_quality`'s
+    `rebuild_core` calls this too, so the two builders stay one path.
+    Evidence and the pro-build check: docs/STATE.md, register §4.36.
+    """
+    if (weights.get("lead_noaspect_record") and mode.lower() == "conquest"
+            and aspect_overlay is None and god_build and NOASPECT_STORE is not None):
+        god_build, _ = aspect_matches.with_noaspect_record(god["name"], god_build, items_by_name,
+                                                           NOASPECT_STORE)
+    return god_build
+
+
 def _build_entry_set(god, items, god_build, weights, tags_map, mode, eff_scores,
                      items_by_name, starter, flex_count, aspect_overlay, aspect_name,
                      gold_values=None, relic=None):
     entries = []
     core_rows = core_profile = None
+    god_build = kit_record(god, god_build, mode, aspect_overlay, weights, items_by_name)
     # Buy order reads THIS mode's own community record and nothing else.
     #
     # `god_build` is the note for `mode`, and Joust and Arena notes carry no
@@ -485,6 +512,15 @@ def _family_moves(base_entries, aspect_entries):
 
 
 def main(argv=None):
+    global NOASPECT_STORE
+    saved, NOASPECT_STORE = NOASPECT_STORE, aspect_matches.STORE_ROOT
+    try:
+        return _main(argv)
+    finally:
+        NOASPECT_STORE = saved
+
+
+def _main(argv=None):
     parser = argparse.ArgumentParser(description="Score SMITE 2 items and build suggestions")
     parser.add_argument("--efficiency-report", action="store_true",
                         help="write the god-agnostic item efficiency table")

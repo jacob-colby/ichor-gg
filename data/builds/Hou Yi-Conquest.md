@@ -121,15 +121,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
-  - Jotunn's Revenge
   - Tyrfing
+  - Dagger of Frenzy
   - Dominance
   - Qin's Blade
   - Demon Blade
   - Deathbringer
   flex_slots:
   - Deathbringer
-  - Jotunn's Revenge
+  - Dagger of Frenzy
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -150,18 +150,18 @@ builds:
     Parashu, Runeforged Hammer, Musashi''s Dual Swords, Pendulum Blade, Sun Beam Bow,
     Odysseus'' Bow.'
   slot_scores:
-    Jotunn's Revenge:
-      total: 0.48
-      efficiency: 0.66
-      win: 0.45
-      pick: 0.0
-      fit: 0.29
     Tyrfing:
       total: 0.54
       efficiency: 0.54
       win: 0.5
       pick: 0.3
       fit: 0.71
+    Dagger of Frenzy:
+      total: 0.43
+      efficiency: 0.43
+      win: 0.4
+      pick: 0.76
+      fit: 0.42
     Dominance:
       total: 0.57
       efficiency: 0.47
@@ -188,6 +188,7 @@ builds:
       fit: 0.49
   community_ordered:
   - Tyrfing
+  - Dagger of Frenzy
   - Dominance
   - Qin's Blade
   - Demon Blade
@@ -215,7 +216,7 @@ builds:
   - Qin's Blade
   - Deathbringer
   flex_slots:
-  - Deathbringer
+  - Jotunn's Revenge
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -237,15 +238,15 @@ builds:
     Hammer, Barbed Carver, Shield Splitter, Avenging Blade, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.5
+      total: 0.3
       efficiency: 0.66
-      win: 0.45
+      win: 0.0
       pick: 0.0
       fit: 0.44
     Transcendence:
-      total: 0.41
+      total: 0.21
       efficiency: 0.49
-      win: 0.45
+      win: 0.0
       pick: 0.0
       fit: 0.24
     Tyrfing:
@@ -282,15 +283,15 @@ builds:
 - source: suggested
   archetype: crit
   slot_order:
+  - Rage
   - Tyrfing
-  - Musashi's Dual Swords
   - Dominance
   - Qin's Blade
   - Demon Blade
   - Deathbringer
   flex_slots:
   - Qin's Blade
-  - Musashi's Dual Swords
+  - Rage
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -311,18 +312,18 @@ builds:
     Parashu, Berserker''s Shield, Runeforged Hammer, Pendulum Blade, Sun Beam Bow,
     Odysseus'' Bow.'
   slot_scores:
+    Rage:
+      total: 0.26
+      efficiency: 0.49
+      win: 0.0
+      pick: 0.18
+      fit: 0.52
     Tyrfing:
       total: 0.53
       efficiency: 0.54
       win: 0.5
       pick: 0.3
       fit: 0.67
-    Musashi's Dual Swords:
-      total: 0.41
-      efficiency: 0.37
-      win: 0.45
-      pick: 0.0
-      fit: 0.52
     Dominance:
       total: 0.56
       efficiency: 0.47
@@ -348,6 +349,7 @@ builds:
       pick: 0.48
       fit: 0.52
   community_ordered:
+  - Rage
   - Tyrfing
   - Dominance
   - Qin's Blade
@@ -358,25 +360,25 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Berserker's Shield
-  - Kinetic Cuirass
-  - Shield of the Phoenix
-  - Dominance
   - Tyrfing
-  - Amanita Charm
+  - Bloodforge
+  - Dominance
+  - Qin's Blade
+  - Demon Blade
+  - Deathbringer
   flex_slots:
-  - Shield of the Phoenix
-  - Kinetic Cuirass
+  - Deathbringer
+  - Bloodforge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -387,59 +389,63 @@ builds:
     Scale, Chandra''s Grace, Erosion, Shifter''s Shield, Lernaean Bow, Toxic Blade,
     Regrowth Striders, Umbral Link, Glorious Pridwen, Spirit Robe.'
   slot_scores:
-    Berserker's Shield:
-      total: 0.52
-      efficiency: 0.72
-      win: 0.45
-      pick: 0.0
-      fit: 0.45
-    Kinetic Cuirass:
-      total: 0.49
-      efficiency: 0.61
-      win: 0.45
-      pick: 0.0
-      fit: 0.47
-    Shield of the Phoenix:
-      total: 0.49
-      efficiency: 0.58
-      win: 0.45
-      pick: 0.0
-      fit: 0.58
-    Dominance:
-      total: 0.54
-      efficiency: 0.47
-      win: 0.6
-      pick: 0.87
-      fit: 0.41
     Tyrfing:
       total: 0.5
       efficiency: 0.54
       win: 0.5
       pick: 0.3
       fit: 0.48
-    Amanita Charm:
-      total: 0.55
-      efficiency: 0.69
-      win: 0.45
-      pick: 0.0
-      fit: 0.67
+    Bloodforge:
+      total: 0.43
+      efficiency: 0.53
+      win: 0.33
+      pick: 0.33
+      fit: 0.49
+    Dominance:
+      total: 0.54
+      efficiency: 0.47
+      win: 0.6
+      pick: 0.87
+      fit: 0.41
+    Qin's Blade:
+      total: 0.47
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.48
+      fit: 0.46
+    Demon Blade:
+      total: 0.45
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.37
+      fit: 0.49
+    Deathbringer:
+      total: 0.45
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.48
+      fit: 0.31
   community_ordered:
-  - Dominance
   - Tyrfing
+  - Bloodforge
+  - Dominance
+  - Qin's Blade
+  - Demon Blade
+  - Deathbringer
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: anti-tank
   slot_order:
-  - Jotunn's Revenge
   - Tyrfing
+  - Dagger of Frenzy
   - Dominance
-  - The Reaper
-  - Tekko-Kagi
-  - Silverbranch Bow
+  - Qin's Blade
+  - Demon Blade
+  - Deathbringer
   flex_slots:
-  - Tekko-Kagi
-  - Silverbranch Bow
+  - Deathbringer
+  - Dagger of Frenzy
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -460,59 +466,63 @@ builds:
     Blade, The Executioner, Barbed Carver, Oath-Sworn Spear, Screeching Gargoyle,
     Odysseus'' Bow, Musashi''s Dual Swords.'
   slot_scores:
-    Jotunn's Revenge:
-      total: 0.51
-      efficiency: 0.66
-      win: 0.45
-      pick: 0.0
-      fit: 0.49
     Tyrfing:
       total: 0.51
       efficiency: 0.54
       win: 0.5
       pick: 0.3
       fit: 0.54
+    Dagger of Frenzy:
+      total: 0.41
+      efficiency: 0.43
+      win: 0.4
+      pick: 0.76
+      fit: 0.3
     Dominance:
       total: 0.54
       efficiency: 0.47
       win: 0.6
       pick: 0.87
       fit: 0.45
-    The Reaper:
-      total: 0.48
-      efficiency: 0.55
-      win: 0.45
-      pick: 0.0
-      fit: 0.54
-    Tekko-Kagi:
+    Qin's Blade:
       total: 0.47
-      efficiency: 0.48
-      win: 0.45
-      pick: 0.0
-      fit: 0.68
-    Silverbranch Bow:
-      total: 0.47
-      efficiency: 0.5
-      win: 0.45
-      pick: 0.0
-      fit: 0.63
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.48
+      fit: 0.5
+    Demon Blade:
+      total: 0.46
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.37
+      fit: 0.56
+    Deathbringer:
+      total: 0.46
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.48
+      fit: 0.35
   community_ordered:
   - Tyrfing
+  - Dagger of Frenzy
   - Dominance
+  - Qin's Blade
+  - Demon Blade
+  - Deathbringer
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Jotunn's Revenge
   - Tyrfing
+  - Dagger of Frenzy
   - Dominance
   - Qin's Blade
   - Demon Blade
   - Deathbringer
   flex_slots:
-  - Jotunn's Revenge
   - Deathbringer
+  - Dagger of Frenzy
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -533,18 +543,18 @@ builds:
     Runeforged Hammer, Odysseus'' Bow, Musashi''s Dual Swords, Hastened Fatalis, The
     Executioner.'
   slot_scores:
-    Jotunn's Revenge:
-      total: 0.47
-      efficiency: 0.66
-      win: 0.45
-      pick: 0.0
-      fit: 0.22
     Tyrfing:
       total: 0.53
       efficiency: 0.54
       win: 0.5
       pick: 0.3
       fit: 0.7
+    Dagger of Frenzy:
+      total: 0.44
+      efficiency: 0.43
+      win: 0.4
+      pick: 0.76
+      fit: 0.45
     Dominance:
       total: 0.55
       efficiency: 0.47
@@ -571,6 +581,7 @@ builds:
       fit: 0.38
   community_ordered:
   - Tyrfing
+  - Dagger of Frenzy
   - Dominance
   - Qin's Blade
   - Demon Blade
@@ -610,9 +621,9 @@ builds:
     Screeching Gargoyle, Gladiator''s Shield.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.5
+      total: 0.3
       efficiency: 0.66
-      win: 0.45
+      win: 0.0
       pick: 0.0
       fit: 0.43
     Tyrfing:
@@ -622,9 +633,9 @@ builds:
       pick: 0.3
       fit: 0.47
     Hydra's Lament:
-      total: 0.47
+      total: 0.26
       efficiency: 0.54
-      win: 0.45
+      win: 0.0
       pick: 0.0
       fit: 0.5
     Dominance:
@@ -634,9 +645,9 @@ builds:
       pick: 0.87
       fit: 0.39
     Arondight:
-      total: 0.45
+      total: 0.25
       efficiency: 0.53
-      win: 0.45
+      win: 0.0
       pick: 0.0
       fit: 0.4
     Qin's Blade:
@@ -654,15 +665,15 @@ builds:
 - source: suggested
   archetype: intelligence
   slot_order:
-  - Jotunn's Revenge
   - Tyrfing
-  - Death Metal
+  - Dagger of Frenzy
   - Dominance
-  - Rod of Tahuti
-  - Soul Gem
+  - Qin's Blade
+  - Demon Blade
+  - Deathbringer
   flex_slots:
-  - Tyrfing
-  - Jotunn's Revenge
+  - Deathbringer
+  - Dagger of Frenzy
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -686,59 +697,63 @@ builds:
     Soul Reaver, Titan''s Bane, Heartseeker, The World Stone, Golden Blade, Pendulum
     Blade, Toxic Blade.'
   slot_scores:
-    Jotunn's Revenge:
-      total: 0.49
-      efficiency: 0.66
-      win: 0.45
-      pick: 0.0
-      fit: 0.36
     Tyrfing:
       total: 0.5
       efficiency: 0.54
       win: 0.5
       pick: 0.3
       fit: 0.47
-    Death Metal:
-      total: 0.51
-      efficiency: 0.65
-      win: 0.45
-      pick: 0.0
-      fit: 0.5
+    Dagger of Frenzy:
+      total: 0.41
+      efficiency: 0.43
+      win: 0.4
+      pick: 0.76
+      fit: 0.25
     Dominance:
       total: 0.54
       efficiency: 0.47
       win: 0.6
       pick: 0.87
       fit: 0.39
-    Rod of Tahuti:
-      total: 0.54
-      efficiency: 0.81
-      win: 0.45
-      pick: 0.0
-      fit: 0.35
-    Soul Gem:
-      total: 0.5
-      efficiency: 0.59
-      win: 0.45
-      pick: 0.0
-      fit: 0.63
+    Qin's Blade:
+      total: 0.46
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.48
+      fit: 0.45
+    Demon Blade:
+      total: 0.45
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.37
+      fit: 0.47
+    Deathbringer:
+      total: 0.45
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.48
+      fit: 0.29
   community_ordered:
   - Tyrfing
+  - Dagger of Frenzy
   - Dominance
+  - Qin's Blade
+  - Demon Blade
+  - Deathbringer
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: str-int
   slot_order:
-  - Jotunn's Revenge
   - Tyrfing
-  - Death Metal
+  - Dagger of Frenzy
   - Dominance
-  - Rod of Tahuti
-  - Soul Gem
+  - Qin's Blade
+  - Demon Blade
+  - Deathbringer
   flex_slots:
-  - Soul Gem
-  - Jotunn's Revenge
+  - Deathbringer
+  - Dagger of Frenzy
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -761,45 +776,49 @@ builds:
     Titan''s Bane, Heartseeker, Doom Orb, Golden Blade, Avatar''s Parashu, Soul Reaver,
     The World Stone, Toxic Blade, Pendulum Blade, Barbed Carver.'
   slot_scores:
-    Jotunn's Revenge:
-      total: 0.49
-      efficiency: 0.66
-      win: 0.45
-      pick: 0.0
-      fit: 0.36
     Tyrfing:
       total: 0.51
       efficiency: 0.54
       win: 0.5
       pick: 0.3
       fit: 0.55
-    Death Metal:
-      total: 0.51
-      efficiency: 0.65
-      win: 0.45
-      pick: 0.0
-      fit: 0.55
+    Dagger of Frenzy:
+      total: 0.41
+      efficiency: 0.43
+      win: 0.4
+      pick: 0.76
+      fit: 0.27
     Dominance:
       total: 0.55
       efficiency: 0.47
       win: 0.6
       pick: 0.87
       fit: 0.47
-    Rod of Tahuti:
-      total: 0.54
-      efficiency: 0.81
-      win: 0.45
-      pick: 0.0
-      fit: 0.33
-    Soul Gem:
-      total: 0.49
-      efficiency: 0.59
-      win: 0.45
-      pick: 0.0
-      fit: 0.53
+    Qin's Blade:
+      total: 0.47
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.48
+      fit: 0.47
+    Demon Blade:
+      total: 0.47
+      efficiency: 0.39
+      win: 0.5
+      pick: 0.37
+      fit: 0.57
+    Deathbringer:
+      total: 0.46
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.48
+      fit: 0.37
   community_ordered:
   - Tyrfing
+  - Dagger of Frenzy
   - Dominance
+  - Qin's Blade
+  - Demon Blade
+  - Deathbringer
   starter: *id001
   relic: *id002
 - source: suggested
@@ -835,15 +854,15 @@ builds:
     Avatar''s Parashu, Pendulum Blade.'
   slot_scores:
     Golden Blade:
-      total: 0.45
+      total: 0.25
       efficiency: 0.45
-      win: 0.45
+      win: 0.0
       pick: 0.0
       fit: 0.61
     Lernaean Bow:
-      total: 0.46
+      total: 0.26
       efficiency: 0.48
-      win: 0.45
+      win: 0.0
       pick: 0.0
       fit: 0.59
     Tyrfing:

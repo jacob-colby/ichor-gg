@@ -181,8 +181,8 @@ from pathlib import Path
 
 import numpy as np
 
-from smite import (assemble, calibrate, combat, community_target, damage_value, efficiency,
-                   recommend, scoring)
+from smite import (aspect_matches, assemble, calibrate, combat, community_target, damage_value,
+                   efficiency, recommend, scoring)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 REPORT_PATH = REPO_ROOT / "data" / "Analysis" / "_build_quality.md"
@@ -1866,6 +1866,7 @@ def rebuild_core(god, items, god_build, weights, tags_map, mode, eff_scores,
     reporting a build nobody ships.
     """
     profile_ = scoring.resolve_profile(weights, mode, None)
+    god_build = recommend.kit_record(god, god_build, mode, None, weights, items_by_name)
     rows = scoring.score_god_items(god, items, god_build, eff_scores, weights,
                                    tags_map, profile_)
     core, _ = assemble.assemble_core_converged(
@@ -2112,6 +2113,17 @@ def build_parser():
 
 
 def main(argv=None):
+    # The shipped cores read the no-aspect record (`recommend.kit_record`), so
+    # `rebuild_core` reads the same store here or it assembles a build nobody
+    # ships.
+    saved, recommend.NOASPECT_STORE = recommend.NOASPECT_STORE, aspect_matches.STORE_ROOT
+    try:
+        return _main(argv)
+    finally:
+        recommend.NOASPECT_STORE = saved
+
+
+def _main(argv=None):
     args = build_parser().parse_args(argv)
 
     items = recommend.load_items()

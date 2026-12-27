@@ -144,7 +144,7 @@ ARCHETYPE = "model"
 
 #: An aspect played in more than this share of the god's community games is
 #: the kit the community build was made for. "Mostly plays" — a majority.
-ASPECT_MAJORITY = 0.5
+ASPECT_MAJORITY = aspect_matches.ASPECT_MAJORITY
 #: Aspects whose kit change `combat.py` simulates. None today: the scrape
 #: carries aspect TEXT, and turning it into arithmetic is per-aspect work.
 SIMULATED_ASPECTS = frozenset()
@@ -153,11 +153,11 @@ ASPECT_NOT_SIMULATED = "aspect not simulated"
 #: is compared against its no-aspect players (`noaspect_record`). One game in
 #: five: Nox's 46% is the case that showed the pooled six is a blend, and below
 #: a fifth the pool is mostly no-aspect games already.
-NOASPECT_ASPECT_SHARE = 0.20
+NOASPECT_ASPECT_SHARE = aspect_matches.NOASPECT_ASPECT_SHARE
 #: Fewer no-aspect games in the role than this keeps the pooled record. The
 #: same floor the god page's item evidence counts as a record
 #: (`tierlist.MIN_MATCHES`).
-NOASPECT_MIN_MATCHES = 100
+NOASPECT_MIN_MATCHES = aspect_matches.NOASPECT_MIN_MATCHES
 #: The per-match store `compare` reads the no-aspect six from. None (the
 #: default, and every test and audit) keeps the pooled record everywhere;
 #: `main` sets `aspect_matches.STORE_ROOT`.
@@ -1541,56 +1541,10 @@ def noaspect_record(god, build_note, items_by_name, root):
     games (module docstring, WHICH COMMUNITY), or None, and `source`, which
     says which record the comparison reads and why, for the page.
 
-    `entry` has the shape of a build note's community entry, so
-    `community_six`, `community_rates` and `item_evidence` read it unchanged:
-    each of six slots is the most bought shop item at that position, with its
-    pick rate (over every game read) and win rate, and the next three as
-    alternates; `god_win_rate` and `god_matches_played` are those games'."""
-    kit = kit_for(build_note)
-    share = kit.get("pick_rate") or 0.0
-    pooled = {"kind": "pooled", "aspect": kit.get("aspect"), "aspect_pick_rate": kit.get("pick_rate")}
-    if kit["kit"] != "base":
-        return None, dict(pooled, reason="the aspect is the kit")
-    if not kit.get("aspect"):
-        return None, dict(pooled, reason="no aspect in the record")
-    if share < NOASPECT_ASPECT_SHARE:
-        return None, dict(pooled, reason=f"aspect under {NOASPECT_ASPECT_SHARE:.0%} of games")
-    if root is None:
-        return None, dict(pooled, reason="no match store read")
-    slug_ = aspect_matches.god_slug(god["name"])
-    windows = aspect_matches.ordered_windows(aspect_matches.load_meta(root))
-    games = aspect_matches.load_god(root, slug_).get(windows[0], []) if windows else []
-    games = [g for g in games if g.get("aspect") is None]
-    roles = {}
-    for g in games:
-        roles[g.get("role")] = roles.get(g.get("role"), 0) + 1
-    role = max(roles, key=lambda r: (roles[r], str(r))) if roles else None
-    games = [g for g in games if g.get("role") == role]
-    where = {"window": windows[0] if windows else None, "role": role, "matches": len(games)}
-    if len(games) < NOASPECT_MIN_MATCHES:
-        return None, dict(pooled, **where, reason=f"{len(games)} no-aspect games, under "
-                          f"{NOASPECT_MIN_MATCHES}")
-    by_slug = {aspect_matches.god_slug(aspect_matches._fold(n)): n for n in items_by_name}
-    n = len(games)
-    slots = []
-    for i in range(6):
-        bought, won = {}, {}
-        for g in games:
-            items = g.get("items") or []
-            name = by_slug.get(items[i]) if i < len(items) and items[i] else None
-            if name:
-                bought[name] = bought.get(name, 0) + 1
-                won[name] = won.get(name, 0) + (g.get("placement") == 1)
-        ranked = sorted(bought, key=lambda k: (-bought[k], k))[:4]
-        if not ranked:
-            continue
-        rate = lambda k: {"name": k, "pick_rate": round(bought[k] / n, 3),
-                          "win_rate": round(won[k] / bought[k], 3)}
-        slots.append(dict(rate(ranked[0]), alternates=[rate(k) for k in ranked[1:]]))
-    wins = sum(g.get("placement") == 1 for g in games)
-    entry = {"source": "community", "slot_order": slots, "god_win_rate": round(wins / n, 3),
-             "god_matches_played": n}
-    return entry, dict(pooled, **where, kind="no aspect", reason=None)
+    The rule lives in `aspect_matches.noaspect_record`, so the god page's lead
+    build (`recommend`, which may not import this module) reads the same
+    record the comparison does; this passes it the comparison's kit."""
+    return aspect_matches.noaspect_record(god["name"], kit_for(build_note), items_by_name, root)
 
 
 def community_six(god, build_note, items_by_name):
@@ -1867,12 +1821,8 @@ def kit_for(build_note):
     pick rate: `{kit, aspect, pick_rate, win_rate, simulated}`. `kit` is
     "base" or the aspect's name; `simulated` is False only when the aspect is
     the fair kit and `combat.py` cannot play it."""
-    entry = next((b for b in build_note.get("builds") or [] if b.get("source") == "community"), {})
-    aspect, rate = entry.get("aspect"), entry.get("aspect_pick_rate")
-    on_aspect = bool(aspect) and rate is not None and rate > ASPECT_MAJORITY
-    return {"kit": aspect if on_aspect else "base", "aspect": aspect,
-            "pick_rate": rate, "win_rate": entry.get("aspect_win_rate"),
-            "simulated": (not on_aspect) or aspect in SIMULATED_ASPECTS}
+    kit = aspect_matches.record_kit(build_note)
+    return dict(kit, simulated=kit["kit"] == "base" or kit["aspect"] in SIMULATED_ASPECTS)
 
 
 def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=None,

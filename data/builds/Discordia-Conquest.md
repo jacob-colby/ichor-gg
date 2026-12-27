@@ -188,8 +188,8 @@ builds:
   - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - Chronos' Pendant
   - Obsidian Shard
+  - The Cosmic Horror
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -223,9 +223,9 @@ builds:
       pick: 0.28
       fit: 1.0
     The Cosmic Horror:
-      total: 0.56
+      total: 0.53
       efficiency: 0.52
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
@@ -271,11 +271,11 @@ builds:
   - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
-  - Heartwood Charm
+  - Soul Reaver
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - Heartwood Charm
+  - Soul Reaver
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -315,12 +315,12 @@ builds:
       win: 0.5
       pick: 0.28
       fit: 0.61
-    Heartwood Charm:
-      total: 0.51
-      efficiency: 0.57
-      win: 0.5
-      pick: 0.0
-      fit: 0.53
+    Soul Reaver:
+      total: 0.49
+      efficiency: 0.46
+      win: 0.52
+      pick: 0.18
+      fit: 0.59
     Rod of Tahuti:
       total: 0.61
       efficiency: 0.81
@@ -337,6 +337,7 @@ builds:
   - Book of Thoth
   - Chronos' Pendant
   - Spear of Desolation
+  - Soul Reaver
   - Rod of Tahuti
   - Soul Gem
   starter: *id001
@@ -351,8 +352,8 @@ builds:
   - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - Chronos' Pendant
   - Obsidian Shard
+  - The Cosmic Horror
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -386,9 +387,9 @@ builds:
       pick: 0.28
       fit: 0.78
     The Cosmic Horror:
-      total: 0.53
+      total: 0.49
       efficiency: 0.52
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 0.78
     Rod of Tahuti:
@@ -420,15 +421,15 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Genji's Guard
+  - Chronos' Pendant
   - Kinetic Cuirass
   - Spear of Desolation
   - Rod of Tahuti
   - Amanita Charm
   - Soul Gem
   flex_slots:
-  - Spear of Desolation
-  - Genji's Guard
+  - Chronos' Pendant
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -450,16 +451,16 @@ builds:
     of Darkness, Jade Scepter, Regrowth Striders, Glorious Pridwen, Bancroft''s Talon,
     Gladiator''s Shield, Spirit Robe.'
   slot_scores:
-    Genji's Guard:
-      total: 0.51
-      efficiency: 0.69
-      win: 0.5
-      pick: 0.0
-      fit: 0.26
+    Chronos' Pendant:
+      total: 0.5
+      efficiency: 0.56
+      win: 0.55
+      pick: 0.26
+      fit: 0.31
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.5
       efficiency: 0.61
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 0.61
     Spear of Desolation:
@@ -475,9 +476,9 @@ builds:
       pick: 0.33
       fit: 0.39
     Amanita Charm:
-      total: 0.59
+      total: 0.56
       efficiency: 0.69
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 0.81
     Soul Gem:
@@ -487,6 +488,7 @@ builds:
       pick: 0.3
       fit: 0.89
   community_ordered:
+  - Chronos' Pendant
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
@@ -495,15 +497,15 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
+  - Chronos' Pendant
   - Spear of Desolation
   - The Cosmic Horror
-  - Spear of the Magus
   - Rod of Tahuti
   - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - Obsidian Shard
-  - Spear of the Magus
+  - The Cosmic Horror
+  - Chronos' Pendant
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -524,6 +526,12 @@ builds:
     Ethereal Staff, Screeching Gargoyle, Death Metal, Helm of Radiance, Bracer of
     The Abyss, Typhon’s Heart, Staff of Myrddin, Bragi''s Harp.'
   slot_scores:
+    Chronos' Pendant:
+      total: 0.52
+      efficiency: 0.56
+      win: 0.55
+      pick: 0.26
+      fit: 0.44
     Spear of Desolation:
       total: 0.59
       efficiency: 0.59
@@ -531,17 +539,11 @@ builds:
       pick: 0.28
       fit: 1.0
     The Cosmic Horror:
-      total: 0.56
+      total: 0.53
       efficiency: 0.52
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 1.0
-    Spear of the Magus:
-      total: 0.55
-      efficiency: 0.56
-      win: 0.5
-      pick: 0.0
-      fit: 0.85
     Rod of Tahuti:
       total: 0.65
       efficiency: 0.81
@@ -561,6 +563,7 @@ builds:
       pick: 0.3
       fit: 1.0
   community_ordered:
+  - Chronos' Pendant
   - Spear of Desolation
   - Rod of Tahuti
   - Obsidian Shard
@@ -600,15 +603,15 @@ builds:
     Staff, Triton''s Conch, Helm of Radiance.'
   slot_scores:
     Bracer of The Abyss:
-      total: 0.47
+      total: 0.44
       efficiency: 0.53
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.5
+      total: 0.47
       efficiency: 0.58
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 0.48
     Spear of Desolation:
@@ -618,9 +621,9 @@ builds:
       pick: 0.28
       fit: 0.4
     Bragi's Harp:
-      total: 0.49
+      total: 0.45
       efficiency: 0.48
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 0.63
     Rod of Tahuti:
@@ -681,9 +684,9 @@ builds:
       pick: 0.26
       fit: 0.63
     Heartwood Charm:
-      total: 0.52
+      total: 0.49
       efficiency: 0.57
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 0.63
     Spear of Desolation:
@@ -699,9 +702,9 @@ builds:
       pick: 0.33
       fit: 0.37
     The Cosmic Horror:
-      total: 0.54
+      total: 0.51
       efficiency: 0.52
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 0.86
     Soul Gem:
@@ -756,15 +759,15 @@ builds:
       pick: 0.28
       fit: 1.0
     The Cosmic Horror:
-      total: 0.56
+      total: 0.53
       efficiency: 0.52
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 1.0
     Spear of the Magus:
-      total: 0.54
+      total: 0.51
       efficiency: 0.56
-      win: 0.5
+      win: 0.43
       pick: 0.0
       fit: 0.79
     Rod of Tahuti:

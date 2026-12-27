@@ -175,16 +175,16 @@
    "Conquest": {
     "builds": {
      "anti-tank": [
+      "Book of Thoth",
       "Spear of Desolation",
-      "Spear of the Magus",
       "The World Stone",
       "Rod of Tahuti",
       "Obsidian Shard",
       "Soul Gem"
      ],
      "anti-tank @ Aspect of Combustion": [
+      "Book of Thoth",
       "Spear of Desolation",
-      "Spear of the Magus",
       "The World Stone",
       "Rod of Tahuti",
       "Obsidian Shard",
@@ -207,20 +207,20 @@
       "Soul Gem"
      ],
      "bruiser": [
-      "Genji's Guard",
-      "Kinetic Cuirass",
       "Spear of Desolation",
-      "Shield of the Phoenix",
+      "Soul Reaver",
       "Rod of Tahuti",
-      "Amanita Charm"
+      "Obsidian Shard",
+      "Amanita Charm",
+      "Soul Gem"
      ],
      "bruiser @ Aspect of Combustion": [
-      "Genji's Guard",
-      "Kinetic Cuirass",
       "Spear of Desolation",
-      "Shield of the Phoenix",
+      "Soul Reaver",
       "Rod of Tahuti",
-      "Amanita Charm"
+      "Obsidian Shard",
+      "Amanita Charm",
+      "Soul Gem"
      ],
      "burst": [
       "Book of Thoth",
@@ -241,30 +241,30 @@
      "cooldown": [
       "Chronos' Pendant",
       "Spear of Desolation",
-      "Gem of Focus",
       "Rod of Tahuti",
+      "Soul Reaver",
       "Obsidian Shard",
       "Soul Gem"
      ],
      "cooldown @ Aspect of Combustion": [
       "Chronos' Pendant",
       "Spear of Desolation",
-      "Gem of Focus",
       "Rod of Tahuti",
+      "Soul Reaver",
       "Obsidian Shard",
       "Soul Gem"
      ],
      "core": [
+      "Book of Thoth",
       "Spear of Desolation",
-      "Spear of the Magus",
       "The World Stone",
       "Rod of Tahuti",
       "Obsidian Shard",
       "Soul Gem"
      ],
      "core @ Aspect of Combustion": [
+      "Book of Thoth",
       "Spear of Desolation",
-      "Spear of the Magus",
       "The World Stone",
       "Rod of Tahuti",
       "Obsidian Shard",
@@ -304,35 +304,35 @@
      ],
      "str-int": [
       "Book of Thoth",
-      "Jotunn's Revenge",
       "Spear of Desolation",
-      "Transcendence",
       "Rod of Tahuti",
-      "Obsidian Shard"
+      "Soul Reaver",
+      "Obsidian Shard",
+      "Soul Gem"
      ],
      "str-int @ Aspect of Combustion": [
       "Book of Thoth",
-      "Jotunn's Revenge",
       "Spear of Desolation",
-      "Transcendence",
       "Rod of Tahuti",
-      "Obsidian Shard"
+      "Soul Reaver",
+      "Obsidian Shard",
+      "Soul Gem"
      ],
      "strength": [
-      "Jotunn's Revenge",
-      "Tyrfing",
+      "Book of Thoth",
       "Spear of Desolation",
-      "Bragi's Harp",
       "Rod of Tahuti",
-      "Obsidian Shard"
+      "Soul Reaver",
+      "Obsidian Shard",
+      "Soul Gem"
      ],
      "strength @ Aspect of Combustion": [
-      "Jotunn's Revenge",
-      "Tyrfing",
+      "Book of Thoth",
       "Spear of Desolation",
-      "Bragi's Harp",
       "Rod of Tahuti",
-      "Obsidian Shard"
+      "Soul Reaver",
+      "Obsidian Shard",
+      "Soul Gem"
      ]
     },
     "verdict": "community better",
@@ -588,26 +588,26 @@
    "Conquest": {
     "builds": {
      "anti-tank": [
-      "Jotunn's Revenge",
-      "Tyrfing",
-      "The Reaper",
-      "Tekko-Kagi",
-      "Silverbranch Bow",
-      "The Crusher"
-     ],
-     "attack-speed": [
-      "Lernaean Bow",
+      "Avenging Blade",
       "Jotunn's Revenge",
       "Tyrfing",
       "Dominance",
       "Riptalon",
       "Silverbranch Bow"
      ],
+     "attack-speed": [
+      "Tyrfing",
+      "Odysseus' Bow",
+      "Dagger of Frenzy",
+      "Dominance",
+      "Riptalon",
+      "Silverbranch Bow"
+     ],
      "bruiser": [
       "Berserker's Shield",
-      "Kinetic Cuirass",
       "Tyrfing",
-      "Shield of the Phoenix",
+      "Dominance",
+      "Riptalon",
       "Silverbranch Bow",
       "Amanita Charm"
      ],
@@ -620,17 +620,17 @@
       "Silverbranch Bow"
      ],
      "core": [
-      "Lernaean Bow",
       "Jotunn's Revenge",
       "Tyrfing",
+      "Dagger of Frenzy",
       "Dominance",
-      "Tekko-Kagi",
+      "Riptalon",
       "Silverbranch Bow"
      ],
      "crit": [
       "Rage",
-      "Jotunn's Revenge",
       "Tyrfing",
+      "Dominance",
       "Silverbranch Bow",
       "Demon Blade",
       "Deathbringer"
@@ -647,8 +647,8 @@
       "Jotunn's Revenge",
       "Transcendence",
       "Tyrfing",
-      "Hydra's Lament",
-      "The Reaper",
+      "Dominance",
+      "Riptalon",
       "Silverbranch Bow"
      ],
      "model": [
@@ -817,44 +817,44 @@
    "Conquest": {
     "builds": {
      "anti-tank": [
-      "Stone of Binding",
-      "Kinetic Cuirass",
+      "Genji's Guard",
+      "Leviathan's Hide",
+      "Shell of Rebuke",
       "Freya's Tears",
-      "Gluttonous Grimoire",
-      "Spear of Desolation",
-      "Rod of Tahuti"
+      "Stampede",
+      "Gluttonous Grimoire"
      ],
      "attack-speed": [
-      "Kinetic Cuirass",
+      "Genji's Guard",
+      "Leviathan's Hide",
       "Nimble Ring",
       "Bragi's Harp",
       "Freya's Tears",
-      "Eros' Bow",
-      "Amanita Charm"
+      "Eros' Bow"
      ],
      "bruiser": [
       "Genji's Guard",
-      "Kinetic Cuirass",
+      "Leviathan's Hide",
       "Shield of the Phoenix",
       "Freya's Tears",
-      "Draconic Scale",
+      "Stampede",
       "Amanita Charm"
      ],
      "cooldown": [
       "Genji's Guard",
-      "Breastplate of Valor",
-      "Kinetic Cuirass",
+      "Leviathan's Hide",
+      "Stampede",
+      "Shell of Rebuke",
       "Freya's Tears",
-      "Spear of Desolation",
       "Soul Gem"
      ],
      "core": [
       "Genji's Guard",
-      "Kinetic Cuirass",
+      "Leviathan's Hide",
+      "Shell of Rebuke",
       "Freya's Tears",
-      "Draconic Scale",
-      "Amanita Charm",
-      "Erosion"
+      "Stampede",
+      "Amanita Charm"
      ],
      "model": [
       "Kinetic Cuirass",
@@ -866,18 +866,18 @@
      ],
      "str-int": [
       "Genji's Guard",
-      "Jotunn's Revenge",
-      "Kinetic Cuirass",
-      "Shield Splitter",
+      "Leviathan's Hide",
+      "Shell of Rebuke",
       "Freya's Tears",
+      "Stampede",
       "Amanita Charm"
      ],
      "strength": [
+      "Genji's Guard",
       "Berserker's Shield",
-      "Jotunn's Revenge",
-      "Kinetic Cuirass",
-      "Shield Splitter",
+      "Leviathan's Hide",
       "Freya's Tears",
+      "Stampede",
       "Amanita Charm"
      ]
     },
@@ -1030,12 +1030,12 @@
       "Amanita Charm"
      ],
      "attack-speed": [
-      "Golden Blade",
       "Berserker's Shield",
       "Tyrfing",
+      "Kinetic Cuirass",
       "Freya's Tears",
       "Hussar's Wings",
-      "Amanita Charm"
+      "Shogun's Ofuda"
      ],
      "bruiser": [
       "Berserker's Shield",
@@ -1049,13 +1049,13 @@
       "Genji's Guard",
       "Berserker's Shield",
       "Jotunn's Revenge",
+      "Kinetic Cuirass",
       "Freya's Tears",
-      "Hussar's Wings",
-      "Amanita Charm"
+      "Hussar's Wings"
      ],
      "core": [
       "Berserker's Shield",
-      "Shield Splitter",
+      "Hide of the Nemean Lion",
       "Kinetic Cuirass",
       "Freya's Tears",
       "Hussar's Wings",
@@ -1300,66 +1300,66 @@
     "builds": {
      "anti-tank": [
       "Jotunn's Revenge",
-      "The Reaper",
-      "Tekko-Kagi",
+      "Transcendence",
+      "Dominance",
+      "Riptalon",
       "Silverbranch Bow",
-      "The Crusher",
       "Deathbringer"
      ],
      "anti-tank @ Aspect of Strife": [
-      "Avenging Blade",
       "Berserker's Shield",
       "Jotunn's Revenge",
-      "The Reaper",
-      "Tekko-Kagi",
-      "The Crusher"
+      "Transcendence",
+      "Riptalon",
+      "Silverbranch Bow",
+      "Deathbringer"
      ],
      "attack-speed": [
-      "Jotunn's Revenge",
-      "The Reaper",
-      "Tekko-Kagi",
+      "Berserker's Shield",
+      "Transcendence",
+      "Dominance",
       "Riptalon",
       "Silverbranch Bow",
       "Deathbringer"
      ],
      "attack-speed @ Aspect of Strife": [
-      "Golden Blade",
-      "Toxic Blade",
+      "Devourer's Gauntlet",
       "Berserker's Shield",
-      "Jotunn's Revenge",
+      "Dominance",
       "Riptalon",
-      "The Reaper"
+      "Silverbranch Bow",
+      "Deathbringer"
      ],
      "bruiser": [
-      "Genji's Guard",
       "Berserker's Shield",
       "Jotunn's Revenge",
-      "Kinetic Cuirass",
-      "Shield of the Phoenix",
+      "Transcendence",
+      "Riptalon",
+      "Deathbringer",
       "Amanita Charm"
      ],
      "bruiser @ Aspect of Strife": [
-      "Genji's Guard",
       "Berserker's Shield",
       "Jotunn's Revenge",
-      "Kinetic Cuirass",
-      "The Reaper",
+      "Transcendence",
+      "Riptalon",
+      "Deathbringer",
       "Amanita Charm"
      ],
      "burst": [
+      "Berserker's Shield",
       "Jotunn's Revenge",
       "Transcendence",
-      "Hydra's Lament",
-      "The Reaper",
-      "Tekko-Kagi",
+      "Riptalon",
+      "Silverbranch Bow",
       "Deathbringer"
      ],
      "burst @ Aspect of Strife": [
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Transcendence",
-      "Hydra's Lament",
-      "The Reaper",
+      "Riptalon",
+      "Silverbranch Bow",
       "Deathbringer"
      ],
      "cooldown": [
@@ -1367,7 +1367,7 @@
       "Jotunn's Revenge",
       "Hydra's Lament",
       "Arondight",
-      "The Reaper",
+      "Riptalon",
       "Deathbringer"
      ],
      "cooldown @ Aspect of Strife": [
@@ -1381,24 +1381,24 @@
      "core": [
       "Jotunn's Revenge",
       "Transcendence",
-      "The Reaper",
-      "Tekko-Kagi",
+      "Dominance",
       "Riptalon",
+      "Silverbranch Bow",
       "Deathbringer"
      ],
      "core @ Aspect of Strife": [
+      "Devourer's Gauntlet",
       "Berserker's Shield",
       "Jotunn's Revenge",
-      "Runeforged Hammer",
-      "The Reaper",
+      "Transcendence",
       "Riptalon",
       "Deathbringer"
      ],
      "crit": [
       "Rage",
       "Jotunn's Revenge",
-      "The Reaper",
-      "Tekko-Kagi",
+      "Riptalon",
+      "Silverbranch Bow",
       "Demon Blade",
       "Deathbringer"
      ],
@@ -1406,24 +1406,24 @@
       "Rage",
       "Berserker's Shield",
       "Jotunn's Revenge",
-      "The Reaper",
+      "Riptalon",
       "Demon Blade",
       "Deathbringer"
      ],
      "mana-stack": [
-      "Jotunn's Revenge",
-      "Transcendence",
-      "Hydra's Lament",
-      "Dominance",
-      "The Reaper",
-      "Deathbringer"
-     ],
-     "mana-stack @ Aspect of Strife": [
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Transcendence",
-      "Hydra's Lament",
-      "The Reaper",
+      "Dominance",
+      "Riptalon",
+      "Deathbringer"
+     ],
+     "mana-stack @ Aspect of Strife": [
+      "Devourer's Gauntlet",
+      "Berserker's Shield",
+      "Jotunn's Revenge",
+      "Transcendence",
+      "Dominance",
       "Deathbringer"
      ],
      "model": [
@@ -1672,8 +1672,8 @@
    "Conquest": {
     "builds": {
      "anti-tank": [
+      "Breastplate of Valor",
       "Jotunn's Revenge",
-      "Kinetic Cuirass",
       "Genji's Guard",
       "Shell of Rebuke",
       "Freya's Tears",
@@ -1684,24 +1684,24 @@
       "Berserker's Shield",
       "Genji's Guard",
       "Tyrfing",
-      "Shell of Rebuke",
-      "Amanita Charm"
+      "Freya's Tears",
+      "Shell of Rebuke"
      ],
      "bruiser": [
-      "Jotunn's Revenge",
-      "Kinetic Cuirass",
+      "Breastplate of Valor",
       "Genji's Guard",
       "Shell of Rebuke",
-      "The Reaper",
+      "Regrowth Striders",
+      "Freya's Tears",
       "Amanita Charm"
      ],
      "burst": [
+      "Breastplate of Valor",
       "Jotunn's Revenge",
-      "Kinetic Cuirass",
       "Genji's Guard",
       "Shell of Rebuke",
       "Freya's Tears",
-      "Amanita Charm"
+      "Regrowth Striders"
      ],
      "cooldown": [
       "Breastplate of Valor",
@@ -1709,10 +1709,10 @@
       "Genji's Guard",
       "Shell of Rebuke",
       "Freya's Tears",
-      "Amanita Charm"
+      "Regrowth Striders"
      ],
      "core": [
-      "Jotunn's Revenge",
+      "Breastplate of Valor",
       "Kinetic Cuirass",
       "Genji's Guard",
       "Shell of Rebuke",
@@ -1720,12 +1720,12 @@
       "Amanita Charm"
      ],
      "mana-stack": [
+      "Breastplate of Valor",
       "Jotunn's Revenge",
-      "Transcendence",
       "Genji's Guard",
-      "Shell of Rebuke",
+      "Transcendence",
       "Freya's Tears",
-      "Amanita Charm"
+      "Shell of Rebuke"
      ],
      "model": [
       "Jotunn's Revenge",
@@ -1886,16 +1886,16 @@
     "builds": {
      "anti-tank": [
       "Jotunn's Revenge",
+      "Tyrfing",
       "The Reaper",
       "The Crusher",
       "Titan's Bane",
-      "Heartseeker",
       "Avatar's Parashu"
      ],
      "attack-speed": [
+      "Berserker's Shield",
       "Jotunn's Revenge",
       "Tyrfing",
-      "The Reaper",
       "Tekko-Kagi",
       "Riptalon",
       "Silverbranch Bow"
@@ -1903,41 +1903,41 @@
      "bruiser": [
       "Jotunn's Revenge",
       "Kinetic Cuirass",
-      "Shield of the Phoenix",
       "Hide of the Nemean Lion",
       "Freya's Tears",
+      "Shifter's Shield",
       "Amanita Charm"
      ],
      "burst": [
       "Jotunn's Revenge",
-      "Transcendence",
-      "The Reaper",
+      "Tyrfing",
+      "Hydra's Lament",
+      "Freya's Tears",
       "The Crusher",
-      "Titan's Bane",
-      "Heartseeker"
+      "Titan's Bane"
      ],
      "cooldown": [
       "Jotunn's Revenge",
+      "Tyrfing",
       "Hydra's Lament",
-      "Damaru",
       "Arondight",
       "Freya's Tears",
       "Pendulum Blade"
      ],
      "core": [
       "Jotunn's Revenge",
+      "Tyrfing",
       "The Reaper",
       "The Crusher",
       "Titan's Bane",
-      "Heartseeker",
       "Avatar's Parashu"
      ],
      "mana-stack": [
       "Jotunn's Revenge",
       "Transcendence",
-      "The Reaper",
-      "The Crusher",
-      "Titan's Bane",
+      "Tyrfing",
+      "Hydra's Lament",
+      "Freya's Tears",
       "Heartseeker"
      ],
      "model": [
@@ -2117,29 +2117,29 @@
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
-      "Shield of the Phoenix",
+      "The Reaper",
       "Titan's Bane",
       "Amanita Charm"
      ],
      "burst": [
       "Jotunn's Revenge",
-      "Transcendence",
       "Hydra's Lament",
       "The Reaper",
+      "Titan's Bane",
       "Heartseeker",
-      "Titan's Bane"
+      "Avatar's Parashu"
      ],
      "cooldown": [
       "Jotunn's Revenge",
       "Hydra's Lament",
       "Arondight",
-      "Pendulum Blade",
+      "The Reaper",
       "Heartseeker",
       "Titan's Bane"
      ],
      "core": [
       "Jotunn's Revenge",
-      "Transcendence",
+      "Hydra's Lament",
       "The Reaper",
       "Titan's Bane",
       "Heartseeker",
@@ -2319,44 +2319,44 @@
    "Conquest": {
     "builds": {
      "anti-tank": [
-      "Screeching Gargoyle",
       "Stone of Binding",
       "Genji's Guard",
       "Kinetic Cuirass",
       "Freya's Tears",
-      "Amanita Charm"
-     ],
-     "attack-speed": [
-      "Genji's Guard",
-      "Kinetic Cuirass",
-      "Bracer of The Abyss",
-      "Nimble Ring",
-      "Bragi's Harp",
-      "Amanita Charm"
-     ],
-     "bruiser": [
-      "Genji's Guard",
-      "Kinetic Cuirass",
-      "Shield of the Phoenix",
-      "Freya's Tears",
       "Hussar's Wings",
       "Amanita Charm"
      ],
+     "attack-speed": [
+      "Bracer of The Abyss",
+      "Kinetic Cuirass",
+      "Nimble Ring",
+      "Bragi's Harp",
+      "Freya's Tears",
+      "Amanita Charm"
+     ],
+     "bruiser": [
+      "Shield of the Phoenix",
+      "Kinetic Cuirass",
+      "Freya's Tears",
+      "Hussar's Wings",
+      "Amanita Charm",
+      "Stampede"
+     ],
      "cooldown": [
-      "Screeching Gargoyle",
       "Genji's Guard",
       "Breastplate of Valor",
       "Kinetic Cuirass",
       "Freya's Tears",
+      "Hussar's Wings",
       "Amanita Charm"
      ],
      "core": [
       "Genji's Guard",
       "Kinetic Cuirass",
       "Freya's Tears",
-      "Draconic Scale",
       "Hussar's Wings",
-      "Amanita Charm"
+      "Amanita Charm",
+      "Stampede"
      ],
      "hybrid": [
       "Kinetic Cuirass",
@@ -2375,19 +2375,19 @@
       "Erosion"
      ],
      "str-int": [
-      "Genji's Guard",
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
       "Freya's Tears",
+      "Hussar's Wings",
       "Amanita Charm"
      ],
      "strength": [
-      "Genji's Guard",
       "Berserker's Shield",
       "Jotunn's Revenge",
       "Kinetic Cuirass",
       "Freya's Tears",
+      "Hussar's Wings",
       "Amanita Charm"
      ]
     },
@@ -2548,11 +2548,11 @@
    "Conquest": {
     "builds": {
      "anti-tank": [
+      "Book of Thoth",
       "Spear of Desolation",
-      "Spear of the Magus",
       "The World Stone",
       "Rod of Tahuti",
-      "Dreamer's Idol",
+      "Obsidian Shard",
       "Soul Gem"
      ],
      "attack-speed": [
@@ -2564,42 +2564,42 @@
       "Soul Gem"
      ],
      "bruiser": [
-      "Genji's Guard",
+      "Book of Thoth",
       "Breastplate of Valor",
       "Spear of Desolation",
-      "Kinetic Cuirass",
+      "Rod of Tahuti",
       "Amanita Charm",
       "Soul Gem"
      ],
      "burst": [
-      "Bragi's Harp",
+      "Book of Thoth",
       "Spear of Desolation",
-      "Spear of the Magus",
+      "The World Stone",
       "Rod of Tahuti",
-      "Dreamer's Idol",
+      "Obsidian Shard",
       "Soul Gem"
      ],
      "cooldown": [
       "Book of Thoth",
-      "Chronos' Pendant",
+      "Breastplate of Valor",
       "Spear of Desolation",
       "Gem of Focus",
       "Rod of Tahuti",
       "Soul Gem"
      ],
      "core": [
-      "Bracer of The Abyss",
+      "Book of Thoth",
       "Spear of Desolation",
-      "Spear of the Magus",
+      "The World Stone",
       "Rod of Tahuti",
-      "Dreamer's Idol",
+      "Obsidian Shard",
       "Soul Gem"
      ],
      "mana-stack": [
       "Book of Thoth",
       "Bragi's Harp",
       "Spear of Desolation",
-      "Ancient Signet",
+      "The World Stone",
       "Rod of Tahuti",
       "Soul Gem"
      ],

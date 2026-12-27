@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pytest
 
-from smite import combat, passive_sim as ps, side_by_side as sbs
+from smite import aspect_matches, combat, passive_sim as ps, recommend, side_by_side as sbs
 
 FROZEN = Path(__file__).resolve().parent / "fixtures" / "frozen" / "side_by_side"
 PIPELINE = Path(__file__).resolve().parents[1]
@@ -485,6 +485,45 @@ def test_only_main_reads_the_store():
     """Every test, audit and sensitivity run reads the pooled record unless it
     passes a store: the frozen reference builds never see the match store."""
     assert sbs.MATCH_STORE is None
+
+
+# ── The lead build reads the same record (register §4.36) ───────────────
+
+def _lead_note(aspect="Aspect of X", rate=0.46):
+    note = _note(aspect, rate)
+    note["builds"][0].update(god_win_rate=0.5, god_matches_played=900, starter="Toy Starter")
+    note["builds"].append({"source": "ichor", "slot_order": [{"name": "Golf"}]})
+    return note
+
+
+def test_with_noaspect_record_swaps_the_community_slots_and_keeps_the_rest(tmp_path):
+    root = _store(tmp_path, [_game(MAGE)] * 150 + [_game(["golf"] * 6, aspect="aspect-of-x")] * 300)
+    note = _lead_note()
+    out, src = aspect_matches.with_noaspect_record("Toy", note, TOY_SHOP, root)
+    community, other = out["builds"]
+    assert src["kind"] == "no aspect"
+    assert [s["name"] for s in community["slot_order"]] == ["Alpha", "Beta", "Gamma", "Delta", "Echo", "Foxtrot"]
+    assert (community["god_matches_played"], community["god_win_rate"]) == (150, 1.0)
+    assert (community["aspect"], community["starter"]) == ("Aspect of X", "Toy Starter")
+    assert other == note["builds"][1]
+    assert note["builds"][0]["slot_order"] == []          # the input is not mutated
+
+
+def test_kit_record_reads_the_store_only_for_a_base_kit_conquest_build_when_main_sets_it(tmp_path,
+                                                                                       monkeypatch):
+    root = _store(tmp_path, [_game(MAGE)] * 150)
+    god, note, on = {"name": "Toy"}, _lead_note(), {"lead_noaspect_record": True}
+
+    def slots(mode="Conquest", overlay=None, weights=on):
+        built = recommend.kit_record(god, note, mode, overlay, weights, TOY_SHOP)
+        return [s["name"] for s in built["builds"][0]["slot_order"]]
+
+    assert recommend.NOASPECT_STORE is None and slots() == []        # tests and audits: pooled
+    monkeypatch.setattr(recommend, "NOASPECT_STORE", root)
+    assert slots() == ["Alpha", "Beta", "Gamma", "Delta", "Echo", "Foxtrot"]
+    assert slots(mode="Joust") == [] and slots(overlay={"aspect": "x"}) == []
+    assert slots(weights={}) == []
+    assert recommend.kit_record(god, None, "Conquest", None, on, TOY_SHOP) is None
 
 
 # ── Fairness: coverage, the 2/4/6 rule, phase labels ─────────────────────

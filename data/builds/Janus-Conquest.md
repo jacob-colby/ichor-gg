@@ -160,15 +160,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
+  - Chronos' Pendant
   - Spear of Desolation
-  - The Cosmic Horror
   - Rod of Tahuti
   - Soul Gem
   - Obsidian Shard
   - Dreamer's Idol
   flex_slots:
   - Obsidian Shard
-  - The Cosmic Horror
+  - Chronos' Pendant
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -189,17 +189,17 @@ builds:
     Death Metal, Helm of Radiance, Bracer of The Abyss, Staff of Myrddin, Rod of Asclepius,
     Typhon’s Heart, Bragi''s Harp.'
   slot_scores:
+    Chronos' Pendant:
+      total: 0.53
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.15
+      fit: 0.67
     Spear of Desolation:
       total: 0.61
       efficiency: 0.59
       win: 0.52
       pick: 0.32
-      fit: 1.0
-    The Cosmic Horror:
-      total: 0.56
-      efficiency: 0.52
-      win: 0.51
-      pick: 0.0
       fit: 1.0
     Rod of Tahuti:
       total: 0.65
@@ -226,6 +226,7 @@ builds:
       pick: 0.22
       fit: 0.78
   community_ordered:
+  - Chronos' Pendant
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
@@ -248,13 +249,13 @@ builds:
   archetype: mana-stack
   slot_order:
   - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
-  - Lotus Sickle
+  - Dreamer's Idol
   flex_slots:
-  - Lotus Sickle
+  - Ancient Signet
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -282,6 +283,12 @@ builds:
       win: 0.47
       pick: 0.22
       fit: 0.39
+    Ancient Signet:
+      total: 0.5
+      efficiency: 0.56
+      win: 0.49
+      pick: 0.17
+      fit: 0.49
     Spear of Desolation:
       total: 0.55
       efficiency: 0.59
@@ -294,44 +301,39 @@ builds:
       win: 0.51
       pick: 0.42
       fit: 0.57
-    Dreamer's Idol:
-      total: 0.57
-      efficiency: 0.54
-      win: 0.66
-      pick: 0.22
-      fit: 0.47
     Soul Gem:
       total: 0.53
       efficiency: 0.53
       win: 0.49
       pick: 0.37
       fit: 0.71
-    Lotus Sickle:
-      total: 0.52
-      efficiency: 0.56
-      win: 0.51
-      pick: 0.0
-      fit: 0.63
+    Dreamer's Idol:
+      total: 0.57
+      efficiency: 0.54
+      win: 0.66
+      pick: 0.22
+      fit: 0.47
   community_ordered:
   - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
+  - Dreamer's Idol
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: burst
   slot_order:
+  - Chronos' Pendant
   - Spear of Desolation
-  - The Cosmic Horror
   - Rod of Tahuti
   - Soul Gem
   - Obsidian Shard
   - Dreamer's Idol
   flex_slots:
   - Obsidian Shard
-  - The Cosmic Horror
+  - Chronos' Pendant
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -352,17 +354,17 @@ builds:
     Conch, Jade Scepter, Bancroft''s Talon, Divine Ruin, Ethereal Staff, Totem of
     Death, Staff of Myrddin.'
   slot_scores:
+    Chronos' Pendant:
+      total: 0.5
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.15
+      fit: 0.44
     Spear of Desolation:
       total: 0.57
       efficiency: 0.59
       win: 0.52
       pick: 0.32
-      fit: 0.78
-    The Cosmic Horror:
-      total: 0.53
-      efficiency: 0.52
-      win: 0.51
-      pick: 0.0
       fit: 0.78
     Rod of Tahuti:
       total: 0.62
@@ -389,6 +391,7 @@ builds:
       pick: 0.22
       fit: 0.56
   community_ordered:
+  - Chronos' Pendant
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
@@ -399,22 +402,22 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Kinetic Cuirass
   - Spear of Desolation
   - Rod of Tahuti
   - Dreamer's Idol
   - Soul Gem
+  - Obsidian Shard
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
   - Spear of Desolation
+  - Obsidian Shard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -429,12 +432,6 @@ builds:
     The Cosmic Horror, Helm of Darkness, Regrowth Striders, Glorious Pridwen, Gladiator''s
     Shield, Bancroft''s Talon, Spirit Robe.'
   slot_scores:
-    Kinetic Cuirass:
-      total: 0.53
-      efficiency: 0.61
-      win: 0.51
-      pick: 0.0
-      fit: 0.62
     Spear of Desolation:
       total: 0.53
       efficiency: 0.59
@@ -459,10 +456,16 @@ builds:
       win: 0.49
       pick: 0.37
       fit: 0.88
-    Amanita Charm:
-      total: 0.59
-      efficiency: 0.69
+    Obsidian Shard:
+      total: 0.51
+      efficiency: 0.54
       win: 0.51
+      pick: 0.33
+      fit: 0.47
+    Amanita Charm:
+      total: 0.54
+      efficiency: 0.69
+      win: 0.38
       pick: 0.0
       fit: 0.82
   community_ordered:
@@ -470,6 +473,7 @@ builds:
   - Rod of Tahuti
   - Dreamer's Idol
   - Soul Gem
+  - Obsidian Shard
   starter: *id001
   relic: *id002
 - source: suggested
@@ -511,9 +515,9 @@ builds:
       pick: 0.32
       fit: 1.0
     The Cosmic Horror:
-      total: 0.56
+      total: 0.5
       efficiency: 0.52
-      win: 0.51
+      win: 0.38
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
@@ -581,21 +585,21 @@ builds:
     Staff, Triton''s Conch.'
   slot_scores:
     Bracer of The Abyss:
-      total: 0.47
+      total: 0.42
       efficiency: 0.53
-      win: 0.51
+      win: 0.38
       pick: 0.0
       fit: 0.41
     Nimble Ring:
-      total: 0.5
+      total: 0.45
       efficiency: 0.58
-      win: 0.51
+      win: 0.38
       pick: 0.0
       fit: 0.49
     Bragi's Harp:
-      total: 0.49
+      total: 0.43
       efficiency: 0.48
-      win: 0.51
+      win: 0.38
       pick: 0.0
       fit: 0.64
     Rod of Tahuti:
@@ -625,15 +629,15 @@ builds:
 - source: suggested
   archetype: cooldown
   slot_order:
+  - Chronos' Pendant
   - Spear of Desolation
-  - The Cosmic Horror
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
-  - Lotus Sickle
+  - Obsidian Shard
+  - Dreamer's Idol
   flex_slots:
-  - The Cosmic Horror
-  - Lotus Sickle
+  - Chronos' Pendant
+  - Obsidian Shard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Talisman of Purification — CC-immunity / cleanse
@@ -655,17 +659,17 @@ builds:
     Screeching Gargoyle, Eye of Erebus, Freya''s Tears, Shield of the Phoenix, Gladiator''s
     Shield.'
   slot_scores:
+    Chronos' Pendant:
+      total: 0.53
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.15
+      fit: 0.65
     Spear of Desolation:
       total: 0.58
       efficiency: 0.59
       win: 0.52
       pick: 0.32
-      fit: 0.85
-    The Cosmic Horror:
-      total: 0.54
-      efficiency: 0.52
-      win: 0.51
-      pick: 0.0
       fit: 0.85
     Rod of Tahuti:
       total: 0.59
@@ -673,29 +677,31 @@ builds:
       win: 0.51
       pick: 0.42
       fit: 0.35
-    Dreamer's Idol:
-      total: 0.55
-      efficiency: 0.54
-      win: 0.66
-      pick: 0.22
-      fit: 0.35
     Soul Gem:
       total: 0.57
       efficiency: 0.53
       win: 0.49
       pick: 0.37
       fit: 0.95
-    Lotus Sickle:
-      total: 0.54
-      efficiency: 0.56
+    Obsidian Shard:
+      total: 0.5
+      efficiency: 0.54
       win: 0.51
-      pick: 0.0
-      fit: 0.75
+      pick: 0.33
+      fit: 0.45
+    Dreamer's Idol:
+      total: 0.55
+      efficiency: 0.54
+      win: 0.66
+      pick: 0.22
+      fit: 0.35
   community_ordered:
+  - Chronos' Pendant
   - Spear of Desolation
   - Rod of Tahuti
-  - Dreamer's Idol
   - Soul Gem
+  - Obsidian Shard
+  - Dreamer's Idol
   starter: *id001
   relic: *id002
 - source: suggested
@@ -737,15 +743,15 @@ builds:
       pick: 0.32
       fit: 1.0
     The Cosmic Horror:
-      total: 0.56
+      total: 0.5
       efficiency: 0.52
-      win: 0.51
+      win: 0.38
       pick: 0.0
       fit: 1.0
     Spear of the Magus:
-      total: 0.54
+      total: 0.48
       efficiency: 0.56
-      win: 0.51
+      win: 0.38
       pick: 0.0
       fit: 0.78
     Rod of Tahuti:
@@ -812,9 +818,9 @@ builds:
       pick: 0.32
       fit: 1.0
     The Cosmic Horror:
-      total: 0.56
+      total: 0.5
       efficiency: 0.52
-      win: 0.51
+      win: 0.38
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
