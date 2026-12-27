@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.52
-    win_rate: 0.4285
-    matches: 352
+    pick_rate: 0.51
+    win_rate: 0.4247
+    matches: 355
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.34
+    pick_rate: 0.35
     win_rate: 0.47
-    matches: 230
+    matches: 244
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Lotus Sickle
-    reason: Conquest community 59% win over 81 matches (vs 46% on this god), taking
+    reason: Conquest community 59% win over 84 matches (vs 46% on this god), taking
       the model's weakest slot from Lotus Sickle
   borrowed_from: Conquest
   starter: *id001

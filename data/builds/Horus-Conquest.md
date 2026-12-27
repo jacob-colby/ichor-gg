@@ -6,35 +6,35 @@ builds:
 - source: community
   aspect: Aspect of the Falcon
   aspect_pick_rate: 0.01
-  aspect_win_rate: 0.46
+  aspect_win_rate: 0.43
   slot_order:
   - name: Gauntlet of Thebes
-    pick_rate: 0.28
+    pick_rate: 0.29
     win_rate: 0.56
     alternates:
-    - name: Runeforged Hammer
-      pick_rate: 0.15
-      win_rate: 0.56
     - name: Stampede
       pick_rate: 0.15
       win_rate: 0.52
+    - name: Runeforged Hammer
+      pick_rate: 0.15
+      win_rate: 0.56
   - name: Stampede
     pick_rate: 0.17
     win_rate: 0.56
     alternates:
     - name: Freya's Tears
       pick_rate: 0.15
-      win_rate: 0.56
+      win_rate: 0.55
     - name: Genji's Guard
       pick_rate: 0.14
-      win_rate: 0.49
+      win_rate: 0.5
   - name: Freya's Tears
-    pick_rate: 0.2
+    pick_rate: 0.19
     win_rate: 0.57
     alternates:
     - name: Genji's Guard
       pick_rate: 0.15
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Stampede
       pick_rate: 0.09
       win_rate: 0.58
@@ -46,28 +46,28 @@ builds:
       pick_rate: 0.16
       win_rate: 0.54
     - name: Stampede
-      pick_rate: 0.07
+      pick_rate: 0.06
       win_rate: 0.6
   - name: Stone of Binding
-    pick_rate: 0.03
+    pick_rate: 0.04
     win_rate: 0.59
     alternates:
     - name: Freya's Tears
       pick_rate: 0.08
-      win_rate: 0.65
+      win_rate: 0.66
     - name: Shell of Rebuke
       pick_rate: 0.05
-      win_rate: 0.69
+      win_rate: 0.66
   - name: Sage's Ring
     pick_rate: 0.04
     win_rate: 0.67
     alternates:
     - name: Medal of Defense
       pick_rate: 0.03
-      win_rate: 0.52
+      win_rate: 0.49
     - name: Engraved Guard
       pick_rate: 0.03
-      win_rate: 0.72
+      win_rate: 0.71
   community_starters:
   - name: Selflessness
     pick_rate: 0.33
@@ -77,16 +77,16 @@ builds:
     win_rate: 0.62
   - name: Warrior's Axe
     pick_rate: 0.11
-    win_rate: 0.47
+    win_rate: 0.46
   community_relics:
   - name: Phantom Shell
     pick_rate: 0.52
     win_rate: 0.51
   - name: Blink Rune
     pick_rate: 0.2
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Sundering Arc
-    pick_rate: 0.17
+    pick_rate: 0.18
     win_rate: 0.57
   starter_sightings:
   - name: Selflessness
@@ -97,25 +97,25 @@ builds:
     win_rate: 0.62
   - name: Warrior's Axe
     pick_rate: 0.11
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Bluestone Pendant
     pick_rate: 0.09
-    win_rate: 0.57
+    win_rate: 0.55
   - name: War Flag
-    pick_rate: 0.09
-    win_rate: 0.49
+    pick_rate: 0.08
+    win_rate: 0.5
   - name: Sundering Axe
     pick_rate: 0.05
-    win_rate: 0.63
+    win_rate: 0.65
   - name: War Banner
     pick_rate: 0.04
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Bluestone Brooch
     pick_rate: 0.03
-    win_rate: 0.66
+    win_rate: 0.68
   - name: Bumba's Cudgel
     pick_rate: 0.03
-    win_rate: 0.6
+    win_rate: 0.57
   - name: Bumba's Hammer
     pick_rate: 0.02
     win_rate: 0.4
@@ -126,54 +126,54 @@ builds:
     pick_rate: 0.01
     win_rate: 0.5
   - name: Pendulum of the Ages
-    pick_rate: 0.002
-    win_rate: 0.67
-  - name: Sands Of Time
-    pick_rate: 0.002
-    win_rate: 1.0
+    pick_rate: 0.003
+    win_rate: 0.75
   - name: Phantom Shell
     pick_rate: 0.001
     win_rate: 0.0
+  - name: Sands Of Time
+    pick_rate: 0.001
+    win_rate: 1.0
   relic_sightings:
   - name: Phantom Shell
     pick_rate: 0.52
     win_rate: 0.51
   - name: Blink Rune
     pick_rate: 0.2
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Sundering Arc
-    pick_rate: 0.17
+    pick_rate: 0.18
     win_rate: 0.57
   - name: Purification Beads
     pick_rate: 0.05
-    win_rate: 0.63
+    win_rate: 0.59
   - name: Aegis of Acceleration
     pick_rate: 0.04
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Agility Relic
     pick_rate: 0.006
     win_rate: 0.62
   source_url: https://smitebrain.com/gods/horus/
-  last_verified: '2026-12-25'
-  god_win_rate: 0.552710843373494
-  god_matches_won: 734
-  god_matches_played: 1328
+  last_verified: '2026-12-26'
+  god_win_rate: 0.5507868383404864
+  god_matches_won: 770
+  god_matches_played: 1398
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-25'
-  god_matches_analyzed: 18541
+  god_window_end: '2026-12-26'
+  god_matches_analyzed: 19669
   starter:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.51
     win_rate: 0.5618
-    matches: 677
+    matches: 713
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.52
     win_rate: 0.51
-    matches: 691
+    matches: 727
     basis: community
 - source: suggested
   archetype: core
@@ -203,15 +203,15 @@ builds:
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield Splitter, Kinetic Cuirass, Jotunn''s Revenge,
     Berserker''s Shield, Shield of the Phoenix, Runeforged Hammer, Breastplate of
-    Valor, Hydra''s Lament, Draconic Scale, Erosion, Oni Hunter''s Garb, Shifter''s
-    Shield, Stone of Binding, The Reaper, Screeching Gargoyle, Xibalban Effigy, Gladiator''s
-    Shield, Arondight, Wyrmskin Hide, Avenging Blade, Tyrfing, Ragnarok''s Wake, Sanguine
-    Lash, Prophetic Cloak, Void Stone, Heartseeker, Hussar''s Wings.'
+    Valor, Hydra''s Lament, Draconic Scale, Erosion, Oni Hunter''s Garb, Stone of
+    Binding, Shifter''s Shield, The Reaper, Screeching Gargoyle, Xibalban Effigy,
+    Gladiator''s Shield, Arondight, Wyrmskin Hide, Avenging Blade, Tyrfing, Ragnarok''s
+    Wake, Sanguine Lash, Prophetic Cloak, Void Stone, Heartseeker, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
       total: 0.54
       efficiency: 0.69
-      win: 0.53
+      win: 0.52
       pick: 0.23
       fit: 0.31
     Jotunn's Revenge:
@@ -230,7 +230,7 @@ builds:
       total: 0.56
       efficiency: 0.61
       win: 0.57
-      pick: 0.31
+      pick: 0.3
       fit: 0.49
     Shield Splitter:
       total: 0.57
@@ -252,13 +252,13 @@ builds:
     upgrade: Heroism
     pick_rate: 0.51
     win_rate: 0.5618
-    matches: 677
+    matches: 713
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.52
     win_rate: 0.51
-    matches: 691
+    matches: 727
     basis: community
 - source: suggested
   archetype: bruiser
@@ -315,7 +315,7 @@ builds:
       total: 0.55
       efficiency: 0.61
       win: 0.57
-      pick: 0.31
+      pick: 0.3
       fit: 0.45
     Shield of the Phoenix:
       total: 0.57
@@ -343,7 +343,7 @@ builds:
   - Shield Splitter
   - Amanita Charm
   flex_slots:
-  - Stone of Binding
+  - Freya's Tears
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -370,7 +370,7 @@ builds:
       total: 0.54
       efficiency: 0.49
       win: 0.59
-      pick: 0.06
+      pick: 0.09
       fit: 0.66
     Jotunn's Revenge:
       total: 0.57
@@ -388,7 +388,7 @@ builds:
       total: 0.54
       efficiency: 0.61
       win: 0.57
-      pick: 0.31
+      pick: 0.3
       fit: 0.36
     Shield Splitter:
       total: 0.54
@@ -436,7 +436,7 @@ builds:
     this god: Berserker''s Shield, Amanita Charm, Kinetic Cuirass, Shield Splitter,
     Tyrfing, Jotunn''s Revenge, Golden Blade, Breastplate of Valor, Shield of the
     Phoenix, Runeforged Hammer, Oni Hunter''s Garb, Pharaoh''s Curse, Shogun''s Ofuda,
-    Draconic Scale, Stone of Binding, Hydra''s Lament, Erosion, Screeching Gargoyle,
+    Stone of Binding, Draconic Scale, Hydra''s Lament, Erosion, Screeching Gargoyle,
     Toxic Blade, Lernaean Bow, Shifter''s Shield, Silverbranch Bow, Qin''s Blade,
     Dominance, Ragnarok''s Wake, Gladiator''s Shield, Tekko-Kagi, Riptalon.'
   slot_scores:
@@ -462,7 +462,7 @@ builds:
       total: 0.54
       efficiency: 0.61
       win: 0.57
-      pick: 0.31
+      pick: 0.3
       fit: 0.34
     Tyrfing:
       total: 0.53
@@ -517,7 +517,7 @@ builds:
     Genji's Guard:
       total: 0.56
       efficiency: 0.69
-      win: 0.53
+      win: 0.52
       pick: 0.23
       fit: 0.44
     Breastplate of Valor:
@@ -536,7 +536,7 @@ builds:
       total: 0.57
       efficiency: 0.61
       win: 0.57
-      pick: 0.31
+      pick: 0.3
       fit: 0.58
     Kinetic Cuirass:
       total: 0.54
@@ -610,7 +610,7 @@ builds:
       total: 0.56
       efficiency: 0.61
       win: 0.57
-      pick: 0.31
+      pick: 0.3
       fit: 0.49
     Runeforged Hammer:
       total: 0.53
@@ -685,7 +685,7 @@ builds:
       total: 0.56
       efficiency: 0.61
       win: 0.57
-      pick: 0.31
+      pick: 0.3
       fit: 0.49
     Shell of Rebuke:
       total: 0.5
@@ -705,7 +705,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Runeforged Hammer
-    reason: community 65% win over 173 matches (vs 55% on this god), taking the model's
+    reason: community 65% win over 182 matches (vs 55% on this god), taking the model's
       weakest slot from Runeforged Hammer
   starter: *id001
   relic: *id002
@@ -798,7 +798,7 @@ community_aspects:
     - name: Phantom Shell
       share: 0.15
     matches_by_window:
-      ob50: 8
+      ob50: 9
       ob49: 33
       ob48: 47
 ---

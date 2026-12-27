@@ -9,17 +9,17 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Shifter's Shield
-    pick_rate: 0.29
+    pick_rate: 0.28
     win_rate: 0.48
     alternates:
     - name: Devourer's Gauntlet
       pick_rate: 0.19
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Runeforged Hammer
       pick_rate: 0.07
-      win_rate: 0.45
+      win_rate: 0.47
   - name: Brawler’s Beat Stick
-    pick_rate: 0.17
+    pick_rate: 0.16
     win_rate: 0.5
     alternates:
     - name: Shifter's Shield
@@ -30,11 +30,11 @@ builds:
       win_rate: 0.48
   - name: Freya's Tears
     pick_rate: 0.21
-    win_rate: 0.46
+    win_rate: 0.47
     alternates:
     - name: Brawler’s Beat Stick
       pick_rate: 0.1
-      win_rate: 0.51
+      win_rate: 0.5
     - name: Genji's Guard
       pick_rate: 0.09
       win_rate: 0.5
@@ -43,31 +43,31 @@ builds:
     win_rate: 0.52
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.16
-      win_rate: 0.51
+      pick_rate: 0.15
+      win_rate: 0.5
     - name: Sundering Echo
       pick_rate: 0.07
       win_rate: 0.58
   - name: Sundering Echo
     pick_rate: 0.06
-    win_rate: 0.65
+    win_rate: 0.66
     alternates:
     - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.64
+      win_rate: 0.63
     - name: Brawler’s Beat Stick
       pick_rate: 0.04
-      win_rate: 0.53
+      win_rate: 0.5
   - name: Medal of Defense
     pick_rate: 0.05
-    win_rate: 0.42
+    win_rate: 0.45
     alternates:
     - name: Hide of the Nemean Lion
       pick_rate: 0.03
       win_rate: 0.66
     - name: Sage's Ring
       pick_rate: 0.03
-      win_rate: 0.7
+      win_rate: 0.68
   community_starters:
   - name: Bluestone Brooch
     pick_rate: 0.43
@@ -80,14 +80,14 @@ builds:
     win_rate: 0.68
   community_relics:
   - name: Sundering Arc
-    pick_rate: 0.48
-    win_rate: 0.52
+    pick_rate: 0.49
+    win_rate: 0.51
   - name: Phantom Shell
     pick_rate: 0.18
     win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.14
-    win_rate: 0.52
+    win_rate: 0.51
   starter_sightings:
   - name: Bluestone Brooch
     pick_rate: 0.43
@@ -113,21 +113,21 @@ builds:
   - name: Hunter's Cowl
     pick_rate: 0.01
     win_rate: 0.5
+  - name: War Flag
+    pick_rate: 0.007
+    win_rate: 0.29
   - name: Heroism
     pick_rate: 0.005
     win_rate: 0.6
-  - name: War Flag
-    pick_rate: 0.005
-    win_rate: 0.2
+  - name: Conduit Gem
+    pick_rate: 0.004
+    win_rate: 0.25
   - name: Leather Cowl
     pick_rate: 0.004
     win_rate: 0.5
   - name: Archmage's Gem
     pick_rate: 0.003
     win_rate: 0.67
-  - name: Conduit Gem
-    pick_rate: 0.003
-    win_rate: 0.33
   - name: Pendulum of the Ages
     pick_rate: 0.002
     win_rate: 0.5
@@ -151,44 +151,44 @@ builds:
     win_rate: 1.0
   relic_sightings:
   - name: Sundering Arc
-    pick_rate: 0.48
-    win_rate: 0.52
+    pick_rate: 0.49
+    win_rate: 0.51
   - name: Phantom Shell
     pick_rate: 0.18
     win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.14
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.12
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Blink Rune
     pick_rate: 0.05
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Agility Relic
     pick_rate: 0.02
     win_rate: 0.55
   source_url: https://smitebrain.com/gods/hua-mulan/
-  last_verified: '2026-12-25'
-  god_win_rate: 0.5242105263157895
-  god_matches_won: 498
-  god_matches_played: 950
+  last_verified: '2026-12-26'
+  god_win_rate: 0.5224032586558045
+  god_matches_won: 513
+  god_matches_played: 982
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-25'
-  god_matches_analyzed: 18541
+  god_window_end: '2026-12-26'
+  god_matches_analyzed: 19669
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.77
     win_rate: 0.5184
-    matches: 732
+    matches: 756
     basis: community
   relic:
     name: Sundering Arc
-    pick_rate: 0.48
-    win_rate: 0.52
-    matches: 456
+    pick_rate: 0.49
+    win_rate: 0.51
+    matches: 481
     basis: community
 - source: suggested
   archetype: core
@@ -218,10 +218,10 @@ builds:
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, Shield Splitter, Kinetic Cuirass,
     Jotunn''s Revenge, Shield of the Phoenix, Breastplate of Valor, Tyrfing, Draconic
-    Scale, Erosion, Oni Hunter''s Garb, Golden Blade, Hydra''s Lament, Xibalban Effigy,
-    Screeching Gargoyle, Runeforged Hammer, Stone of Binding, Ragnarok''s Wake, Wyrmskin
-    Hide, Pharaoh''s Curse, Avenging Blade, Shogun''s Ofuda, Gladiator''s Shield,
-    Void Stone, Sanguine Lash, Prophetic Cloak, Hussar''s Wings.'
+    Scale, Erosion, Oni Hunter''s Garb, Golden Blade, Hydra''s Lament, Runeforged
+    Hammer, Xibalban Effigy, Screeching Gargoyle, Stone of Binding, Ragnarok''s Wake,
+    Wyrmskin Hide, Pharaoh''s Curse, Avenging Blade, Shogun''s Ofuda, Gladiator''s
+    Shield, Void Stone, Sanguine Lash, Prophetic Cloak, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
       total: 0.52
@@ -267,13 +267,13 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.77
     win_rate: 0.5184
-    matches: 732
+    matches: 756
     basis: community
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.48
-    win_rate: 0.52
-    matches: 456
+    pick_rate: 0.49
+    win_rate: 0.51
+    matches: 481
     basis: community
 - source: suggested
   archetype: bruiser
@@ -303,10 +303,10 @@ builds:
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, Shield of the Phoenix, Shield Splitter,
     Kinetic Cuirass, The Reaper, Phoenix Feather, Jotunn''s Revenge, Bloodforge, Yogi''s
-    Necklace, Tyrfing, Golden Blade, Chandra''s Grace, Draconic Scale, Erosion, Hydra''s
-    Lament, Runeforged Hammer, Avenging Blade, Riptalon, Regrowth Striders, Wyrmskin
-    Hide, Glorious Pridwen, Gladiator''s Shield, Umbral Link, Sanguine Lash, Spirit
-    Robe.'
+    Necklace, Tyrfing, Golden Blade, Chandra''s Grace, Runeforged Hammer, Draconic
+    Scale, Erosion, Hydra''s Lament, Avenging Blade, Riptalon, Regrowth Striders,
+    Wyrmskin Hide, Glorious Pridwen, Gladiator''s Shield, Umbral Link, Sanguine Lash,
+    Spirit Robe.'
   slot_scores:
     Berserker's Shield:
       total: 0.55
@@ -378,8 +378,8 @@ builds:
     Kinetic Cuirass, Screeching Gargoyle, Stone of Binding, Avenging Blade, The Reaper,
     Void Stone, Void Shield, Eye of the Storm, Shield of the Phoenix, The Crusher,
     Titan''s Bane, Tyrfing, Heartseeker, Draconic Scale, Tekko-Kagi, Erosion, Toxic
-    Blade, Golden Blade, Avatar''s Parashu, Silverbranch Bow, Pendulum Blade, Runeforged
-    Hammer, Riptalon.'
+    Blade, Runeforged Hammer, Golden Blade, Avatar''s Parashu, Silverbranch Bow, Pendulum
+    Blade, Riptalon.'
   slot_scores:
     Genji's Guard:
       total: 0.52
@@ -452,8 +452,8 @@ builds:
     Tyrfing, Jotunn''s Revenge, Golden Blade, Breastplate of Valor, Shield of the
     Phoenix, Oni Hunter''s Garb, Draconic Scale, Pharaoh''s Curse, Shogun''s Ofuda,
     Erosion, Xibalban Effigy, Toxic Blade, Hydra''s Lament, Screeching Gargoyle, Lernaean
-    Bow, Silverbranch Bow, Qin''s Blade, Stone of Binding, Dominance, Ragnarok''s
-    Wake, Runeforged Hammer, Gladiator''s Shield, Riptalon.'
+    Bow, Silverbranch Bow, Runeforged Hammer, Qin''s Blade, Stone of Binding, Dominance,
+    Ragnarok''s Wake, Gladiator''s Shield, Riptalon.'
   slot_scores:
     Golden Blade:
       total: 0.49
@@ -506,8 +506,8 @@ builds:
   - Hide of the Nemean Lion
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
   - Freya's Tears
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -526,8 +526,8 @@ builds:
     Jotunn''s Revenge, Kinetic Cuirass, Breastplate of Valor, Shield of the Phoenix,
     Shield Splitter, Screeching Gargoyle, Hydra''s Lament, Gladiator''s Shield, Oni
     Hunter''s Garb, Draconic Scale, Arondight, Erosion, Prophetic Cloak, Xibalban
-    Effigy, Tyrfing, Stone of Binding, Chandra''s Grace, Golden Blade, Ragnarok''s
-    Wake, Pharaoh''s Curse, Regrowth Striders, Void Stone, Runeforged Hammer, Glorious
+    Effigy, Tyrfing, Stone of Binding, Chandra''s Grace, Runeforged Hammer, Golden
+    Blade, Ragnarok''s Wake, Pharaoh''s Curse, Regrowth Striders, Void Stone, Glorious
     Pridwen, Pendulum Blade.'
   slot_scores:
     Genji's Guard:
@@ -551,7 +551,7 @@ builds:
     Freya's Tears:
       total: 0.52
       efficiency: 0.61
-      win: 0.46
+      win: 0.47
       pick: 0.33
       fit: 0.55
     Hide of the Nemean Lion:
@@ -624,9 +624,9 @@ builds:
       pick: 0.0
       fit: 0.55
     Freya's Tears:
-      total: 0.5
+      total: 0.51
       efficiency: 0.61
-      win: 0.46
+      win: 0.47
       pick: 0.33
       fit: 0.44
     Draconic Scale:

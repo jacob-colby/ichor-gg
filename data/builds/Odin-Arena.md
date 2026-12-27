@@ -72,14 +72,14 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.57
     win_rate: 0.5686
-    matches: 312
+    matches: 328
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Blink Rune
     pick_rate: 0.37
     win_rate: 0.51
-    matches: 202
+    matches: 213
     basis: community
     borrowed_from: Conquest
 - source: suggested

@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.68
-    win_rate: 0.5093
-    matches: 1064
+    win_rate: 0.5125
+    matches: 1124
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.68
+    pick_rate: 0.67
     win_rate: 0.53
-    matches: 1064
+    matches: 1108
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -747,13 +747,13 @@ builds:
   slot_order:
   - Toxic Blade
   - Jotunn's Revenge
+  - Tyrfing
   - The Reaper
   - Riptalon
   - Silverbranch Bow
-  - Deathbringer
   flex_slots:
+  - Tyrfing
   - Silverbranch Bow
-  - Deathbringer
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -782,6 +782,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.45
+    Tyrfing:
+      total: 0.54
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
     The Reaper:
       total: 0.6
       efficiency: 0.55
@@ -800,21 +806,11 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.47
-    Deathbringer:
-      total: 0.42
-      efficiency: 0.45
-      win: 0.5
-      pick: 0.0
-      fit: 0.38
   swaps:
-  - added: Deathbringer
-    removed: Lernaean Bow
-    reason: Conquest community 68% win over 125 matches (vs 53% on this god), taking
-      the model's weakest slot from Lernaean Bow
   - added: Silverbranch Bow
-    removed: Tyrfing
-    reason: Conquest community 59% win over 360 matches (vs 53% on this god), taking
-      the model's weakest slot from Tyrfing
+    removed: Lernaean Bow
+    reason: Conquest community 60% win over 380 matches (vs 53% on this god), taking
+      the model's weakest slot from Lernaean Bow
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

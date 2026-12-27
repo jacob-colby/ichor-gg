@@ -72,14 +72,14 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.77
     win_rate: 0.5184
-    matches: 732
+    matches: 756
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.48
-    win_rate: 0.52
-    matches: 456
+    pick_rate: 0.49
+    win_rate: 0.51
+    matches: 481
     basis: community
     borrowed_from: Conquest
 - source: suggested
