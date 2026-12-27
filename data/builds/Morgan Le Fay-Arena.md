@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.51
-    win_rate: 0.5024
-    matches: 410
+    pick_rate: 0.5
+    win_rate: 0.4884
+    matches: 455
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.36
-    win_rate: 0.47
-    matches: 289
+    win_rate: 0.48
+    matches: 328
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -1413,7 +1413,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: The Cosmic Horror
-    reason: Conquest community 64% win over 80 matches (vs 49% on this god), taking
+    reason: Conquest community 62% win over 91 matches (vs 49% on this god), taking
       the model's weakest slot from The Cosmic Horror
   borrowed_from: Conquest
   starter: *id001

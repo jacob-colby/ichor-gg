@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.77
-    win_rate: 0.5221
-    matches: 997
+    pick_rate: 0.78
+    win_rate: 0.5267
+    matches: 1174
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.53
-    matches: 816
+    matches: 948
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,7 +677,7 @@ builds:
   swaps:
   - added: Dominance
     removed: Golden Blade
-    reason: Conquest community 59% win over 492 matches (vs 54% on this god), taking
+    reason: Conquest community 58% win over 572 matches (vs 54% on this god), taking
       the model's weakest slot from Golden Blade
   borrowed_from: Conquest
   starter: *id001

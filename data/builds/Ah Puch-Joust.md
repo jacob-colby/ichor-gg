@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.67
-    win_rate: 0.5418
-    matches: 356
+    win_rate: 0.5279
+    matches: 421
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.46
-    win_rate: 0.55
-    matches: 245
+    pick_rate: 0.45
+    win_rate: 0.53
+    matches: 283
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -743,7 +743,7 @@ builds:
   swaps:
   - added: Gem of Isolation
     removed: Spear of the Magus
-    reason: Conquest community 68% win over 53 matches (vs 52% on this god), taking
+    reason: Conquest community 65% win over 63 matches (vs 51% on this god), taking
       the model's weakest slot from Spear of the Magus
   borrowed_from: Conquest
   starter: *id001
