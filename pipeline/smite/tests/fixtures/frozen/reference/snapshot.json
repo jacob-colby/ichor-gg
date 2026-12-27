@@ -660,8 +660,8 @@
       "Demon Blade"
      ]
     },
-    "verdict": "level",
-    "verdict_unwithheld": "level"
+    "verdict": "community better",
+    "verdict_unwithheld": "community better"
    },
    "Joust": {
     "builds": {
@@ -881,7 +881,7 @@
       "Amanita Charm"
      ]
     },
-    "verdict": "not enough simulated",
+    "verdict": "Ichor better",
     "verdict_unwithheld": "Ichor better"
    },
    "Joust": {
@@ -1078,8 +1078,8 @@
       "Erosion"
      ]
     },
-    "verdict": "community better",
-    "verdict_unwithheld": "community better"
+    "verdict": "trade-off",
+    "verdict_unwithheld": "trade-off"
    },
    "Joust": {
     "builds": {
@@ -1736,8 +1736,8 @@
       "Amanita Charm"
      ]
     },
-    "verdict": "trade-off",
-    "verdict_unwithheld": "trade-off"
+    "verdict": "early-game build",
+    "verdict_unwithheld": "early-game build"
    },
    "Joust": {
     "builds": {
@@ -2162,8 +2162,8 @@
       "Titan's Bane"
      ]
     },
-    "verdict": "trade-off",
-    "verdict_unwithheld": "trade-off"
+    "verdict": "level",
+    "verdict_unwithheld": "level"
    },
    "Joust": {
     "builds": {
@@ -2612,8 +2612,8 @@
       "Soul Gem"
      ]
     },
-    "verdict": "Ichor better",
-    "verdict_unwithheld": "Ichor better"
+    "verdict": "level",
+    "verdict_unwithheld": "level"
    },
    "Joust": {
     "builds": {

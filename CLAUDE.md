@@ -20,7 +20,8 @@ Five things that are easy to get wrong here, all expanded in that file:
    build (`core`) reads its own kit's players, and an item with no community
    record loses to one with a record (`unknown_win_shrink` 1.0, reversing
    §4.26) on a 240-build pro match; it costs about 3% simulated damage on
-   purpose. **§4.35 before it, also ON:** the
+   purpose. Since 2026-12-27 `side_by_side` judges that lead build, not
+   `model`. **§4.35 before it, also ON:** the
    model build weighs efficiency and fit evenly in Conquest, and the
    Intelligence gate counts the basic attack, which shuts it for every
    physical god, Neith included. It lowers leakage-free coverage on

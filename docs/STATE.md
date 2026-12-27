@@ -138,7 +138,7 @@ escape the passive blind spot; the report says so on the section.
 
 **Since 2026-11-02 there is a second instrument of that kind, and it closes
 most of the blind spot rather than printing it.** `side_by_side.py` runs our
-`model` core and the community's cleaned six through `combat.py` on a 10-second
+lead build and the community's cleaned six through `combat.py` on a 10-second
 event clock with item passives SIMULATED, one item at a time from its own text
 (`passive_sim.py` — never one price per passive class, which §4.20 refused and
 the 2026-11-02 passives analysis measured at ~0% recovered). It reports burst
@@ -146,8 +146,12 @@ and 10s sustained damage against a squishy and a tank taken as the medians of
 the community's own Mid and Support builds, effective cooldowns, crit EV,
 effective health on both channels (health-gated protection integrated over the
 bar), power at 2/4/6 items, and for every item only one side buys: its
-community pick and win rate, its passive's worth in numbers, and the model's
-own reason for not buying it. Each god gets a verdict under a rule written in
+community pick and win rate, its passive's worth in numbers, and Ichor's own
+reason for not buying it. **The lead build is `core` since 2026-12-27**
+(`side_by_side.ARCHETYPE`; Jacob, §4.36). It was the meta-free `model` core
+until then, a build that had never seen a win rate; `core` reads the
+community's win and pick rates, so a "level" against the community's six is
+partly built in. Each god gets a verdict under a rule written in
 the module docstring before the run. Items it cannot model honestly (kills,
 crowd control, actives, an attacker on us, movement) are marked `not
 simulated` with the reason, per build. It is a diagnostic and feeds nothing; a
@@ -2725,6 +2729,22 @@ shipped **off**. Numbers are in the named module.
     Bellona's `core` swaps Shield Splitter for Hide of the Nemean Lion and her
     `KNOWN_POWER_DROPS` pair stops occurring (`test_model_audit`).
 
+    **The verdict judges the lead build (Jacob, 2026-12-27, "Switch the
+    verdict").** `side_by_side.ARCHETYPE` is `core`, so the head-to-head
+    speaks for the six the page shows first; the Experimental (`model`) chip
+    now says the head-to-head is measured for Ichor's six, not it. Conquest,
+    98 gods, f44567cf: Ichor better 22 -> 12, community better 12 -> 15,
+    trade-off 22 -> 31, level 25 -> 28, not enough simulated 9 -> 6, early
+    game 2 -> 0, aspect not simulated 6 -> 6. Each item reason now reads the
+    lead build's own rank and blended score (`total`, `side_by_side.RANK_KEY`),
+    scored on the record it was built from. Six of the ten frozen reference
+    gods change Conquest verdict (Artemis level -> community better, Atlas
+    withheld -> Ichor better, Bellona community better -> trade-off, Chaac
+    trade-off -> early-game build, Thanatos trade-off -> level, Zeus Ichor
+    better -> level); Joust and Arena do not move, because their `core` is
+    their `model`. The cost is stated on `ARCHETYPE`: the judged build now
+    reads the community's rates, so agreement is partly built in.
+
     **REVISIT IF** a second pro set disagrees, or SmiteSource's permission
     lets this check run as a gate. Of the five builds a reviewer judged on
     #162, both halves together fix Nox and keep Ullr fixed; Mercury still
@@ -4202,7 +4222,7 @@ default-ON one (`price_crit_multipliers`, `price_conversions`,
 **Use `npm run build`, not `tsc --noEmit`** — the latter misses errors that the
 project reference build catches.
 
-Tests: `cd pipeline && python -m pytest smite/tests -q` (1790) ·
+Tests: `cd pipeline && python -m pytest smite/tests -q` (1792) ·
 `cd viewer && npm test -- --run` (1148).
 
 **A new patch's community window lands by itself** (Jacob, 2026-11-08; done
@@ -4341,7 +4361,7 @@ signal, and `stats_refresh` logs a `[patch sources]` cross-check against
 | Gods at 0% coverage | **Live in [CURRENT.md](CURRENT.md).** Dated readings, newest first. 3 — Cernunnos, Cupid, Mercury. (2026-11-08, the #124 refresh alone, which touched only `data/` and `viewer/public/`; recorded, not investigated.) Cernunnos is on it for the third reading running, 6 pairs and none matching. Cupid and Mercury are back, at 5 pairs each, after reading 20% on 2026-11-06 — the same two that were on it on 2026-11-03. Ah Puch, Athena, Atlas, Gilgamesh and Mordred now read 60%, 20%, 40%, 33% and 33%. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 6 — Ah Puch, Athena, Atlas, Cernunnos, Gilgamesh, Mordred (2026-11-06, the #117 refresh to the OB47 window alone, which changed no code, weights or tags; recorded, not investigated.) Each of the six has 5 or 6 community pairs and matches none, so one item either way moves a god on or off this row. Cernunnos is the only one carried over: Cupid, Guan Yu and Mercury now read 20%, 60% and 20%, on 5 pairs each. CHECKED THAT THIS IS REAL: all 95 gods are in `validate.compute`'s per-god denominator. Before that, 4 — Cernunnos, Cupid, Guan Yu, Mercury (2026-11-03, OB47; not investigated in that pass). On the 25 Aug – 7 Sep window it was 1, Mercury: The community window rebuilding (see Community sample) took Khepri off it, to 20% coverage; Mercury is the one god that crossed into it fresh, at 0.0% coverage and 0.0% win-weighted (`n=5` pairs, none matching). That is the third consecutive refresh window in which the single occupant of this row has been a different god — Ares/Yemoja, then Khepri, now Mercury — which is the strongest available sign that this row tracks the DATA and not the model. CHECKED THAT THIS IS REAL: all 90 gods are still in `validate.compute`'s per-god denominator, so nobody left by dropping out of the measure, which is the failure mode this row would otherwise hide |
 | Expert claims | 4 recorded · 3 resolved · 1 open (1 open by decision) |
 | Item effect-tag coverage | 132 of 140 buildable tagged · 8 reviewed, no tag warranted · 0 unreviewed |
-| Tests | 1790 pipeline · 1148 viewer |
+| Tests | 1792 pipeline · 1148 viewer |
 
 A row that opens **Live in [CURRENT.md](CURRENT.md).** is DAILY: its live figure
 is generated into [`docs/CURRENT.md`](CURRENT.md) by `python -m smite.doc_figures

@@ -4,8 +4,9 @@
                                                  #   and viewer/public/side_by_side.json
     python -m smite.side_by_side --god Medusa    # one god, to stdout
 
-`compare(god)` runs Ichor's `model` core (efficiency + fit, meta off — the
-build the model picks having never seen a win rate) and the community's
+`compare(god)` runs Ichor's lead build, the `core` archetype (efficiency and
+fit blended with the community's win and pick rates, the six the god page
+shows first; Jacob, 2026-12-27, register §4.36) and the community's
 CLEANED six (`community_six`) through `combat.py`, with every item passive
 `passive_sim` can model run inside a clock rather than priced. It returns
 every quantity the criterion names:
@@ -15,8 +16,8 @@ every quantity the criterion names:
   * effective health against physical and against magical damage
   * the same power figures at 2, 4 and 6 items
   * for every item only one side buys: the community's pick and win rate, what
-    its passive does in numbers, and why Ichor does not buy it, in the model's
-    own terms
+    its passive does in numbers, and why Ichor does not buy it, in the lead
+    build's own terms (its blended score, `total`)
   * a verdict under the rule in `verdict`, written down below
 
 IT IS A DIAGNOSTIC AND FEEDS NOTHING, for the reason `build_quality` gives
@@ -140,7 +141,19 @@ WINDOW = 10.0
 BREAKPOINTS = (2, 4, 6)
 BAND = 0.05
 SENSITIVITY_BANDS = (0.02, 0.05, 0.10)
-ARCHETYPE = "model"
+#: The build every verdict judges: the god page's lead build. Until
+#: 2026-12-27 it was `model`, the meta-free build, which the page then showed
+#: as Experimental below the lead, so every verdict spoke for a build readers
+#: did not see first (Jacob, "Switch the verdict"; register §4.36). On main
+#: `f44567cf` with #217's two fixes, the lead build reads 12 Ichor better and
+#: 15 community better in Conquest where `model` read 22 and 12. A build that
+#: reads the community's win and pick rates is now judged against the
+#: community's six, so agreement between the two is partly built in: read a
+#: "level" here with that in mind.
+ARCHETYPE = "core"
+#: The score the judged build ranks by (`scoring.score_god_items`): `total`
+#: for `core`, `quality` for `model`.
+RANK_KEY = {"core": "total", "model": "quality"}
 
 #: An aspect played in more than this share of the god's community games is
 #: the kit the community build was made for. "Mostly plays" — a majority.
@@ -1685,9 +1698,12 @@ def team_anti_heal(cuts_by_role, team=5):
 # ── The model's reasons ───────────────────────────────────────────────────
 
 class ModelView:
-    """The shipped scoring for the meta-free `model` archetype: each item's
-    efficiency, fit and quality on this god, with the pricing flags ON as
-    `recommend.main` runs them."""
+    """The shipped scoring behind the judged build (`ARCHETYPE`): each item's
+    efficiency, fit, win, pick, quality and total on this god, with the pricing
+    flags ON as `recommend.main` runs them, ranked by the judged build's own
+    score (`RANK_KEY`). In Conquest the rows read the same record the shipped
+    build did (`recommend.kit_record`), so a base-kit god whose aspect is
+    popular is scored on its no-aspect players."""
 
     def __init__(self, items, weights, tags_map):
         self.items, self.weights, self.tags_map = items, weights, tags_map
@@ -1700,31 +1716,43 @@ class ModelView:
     def rows(self, god, build_note, mode="Conquest"):
         before = efficiency.apply_pricing_flags(self.weights)
         try:
+            build_note = recommend.kit_record(god, build_note, mode, None, self.weights,
+                                              {it["name"]: it for it in self.items})
             profile_ = scoring.resolve_profile(self.weights, mode, None)
             rows = scoring.score_god_items(god, self.items, build_note, self.eff,
                                            self.weights, self.tags_map, profile_)
         finally:
             efficiency.restore_pricing_flags(before)
-        ranked = sorted(rows, key=lambda r: (-r["quality"], r["item"]))
+        key = RANK_KEY[ARCHETYPE]
+        ranked = sorted(rows, key=lambda r: (-r[key], r["item"]))
         return {r["item"]: dict(r, rank=i + 1) for i, r in enumerate(ranked)}
 
 
 def model_reason(rows, name, ours):
-    """Why Ichor does or does not buy `name`, in the model's own terms."""
+    """Why Ichor does or does not buy `name`, in the judged build's own terms:
+    its rank and score (`RANK_KEY`), and what goes into that score. The key
+    stays `model` in the JSON, which the viewer reads."""
+    key = RANK_KEY[ARCHETYPE]
     r = rows.get(name)
-    cut = min((rows[n]["quality"] for n in ours if n in rows), default=None)
+    cut = min((rows[n][key] for n in ours if n in rows), default=None)
     if r is None:
         return {"scored": False,
-                "text": "not in the model's pool for this god (fails the damage-type filter "
+                "text": "not in Ichor's pool for this god (fails the damage-type filter "
                         "or cannot take a core slot)"}
     out = {"scored": True, "rank": r["rank"], "quality": r["quality"],
            "efficiency": r["efficiency"], "fit": r["fit"], "cut": cut}
-    gap = (cut - r["quality"]) if cut is not None else 0.0
-    out["text"] = (f"model rank #{r['rank']}, quality {r['quality']:.3f} "
-                   f"(efficiency {r['efficiency']:.2f}, fit {r['fit']:.2f})"
+    if key == "total":
+        out.update(total=r["total"], win=r["win"], pick=r["pick"])
+        parts = (f"efficiency {r['efficiency']:.2f}, fit {r['fit']:.2f}, "
+                 f"win {r['win']:.2f}, pick {r['pick']:.2f}")
+    else:
+        parts = f"efficiency {r['efficiency']:.2f}, fit {r['fit']:.2f}"
+    gap = (cut - r[key]) if cut is not None else 0.0
+    out["text"] = (f"rank #{r['rank']}, score {r[key]:.3f} ({parts})"
                    + (f"; the weakest item Ichor kept scores {cut:.3f}" if cut is not None else ""))
-    if r["rank"] <= 6 and name not in ours:
-        out["text"] += "; ranked inside the six but the assembler's caps/coherence left it out"
+    if (r["rank"] <= 6 or gap < 0) and name not in ours:
+        out["text"] += ("; ranked inside the six" if r["rank"] <= 6 else "; scores above it")
+        out["text"] += " but the assembler's caps/coherence left it out"
     elif gap > 0:
         out["text"] += f", {gap:.3f} short"
     return out
@@ -1843,7 +1871,7 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
     if len(community) < 6:
         return None, f"community record makes {len(community)} of 6"
     if len(ours) < 6 or any(n not in items_by_name for n in ours):
-        return None, "no full model build"
+        return None, f"no full {ARCHETYPE} build"
     ours = ours[:6]
     kit = kit_for(build_note)
     p_ours = profile(god, ours, items_by_name, targets)
@@ -2200,7 +2228,7 @@ def god_lines(r):
         who = "Community only" if d["side"] == "community" else "Ichor only"
         L.append(f"- **{d['item']}** ({who}, {d['gold']:.0f}g) — {rates}. "
                  f"Passive [{d['passive']['status']}]: {d['passive']['summary']}{w}. "
-                 f"Model: {d['model']['text']}.")
+                 f"Ichor's score: {d['model']['text']}.")
         if d.get("best_swap"):
             bs = d["best_swap"]
             L.append(f"  - in Ichor's build for {bs['replaces']}: damage {_pct(bs['damage_axis'])}, "
@@ -2266,7 +2294,7 @@ def report_lines(rows, skipped, targets, data_patch, no_assists=None, sensitivit
     L = [f"# Ichor vs community, passives simulated — {MODE}", "",
          f"Data: {data_patch}. Level {LEVEL}, {WINDOW:.3g}s fight, {ENEMIES} enemies"
          + (f", an item every {MINUTES_PER_ITEM:.2f} min (from the mode's economy)" if borrowed else "")
-         + f". Ichor = the {MODE} `model` build (meta off); community = the cleaned six"
+         + f". Ichor = the {MODE} `{ARCHETYPE}` build (the god page's lead); community = the cleaned six"
          + (" **BORROWED FROM CONQUEST** — this mode has no community record of its own, so "
             "this is Ichor's mode build against what Conquest players build, not against what "
             f"{MODE} players build. Ichor's Conquest build is run beside it as a second reference"
@@ -2652,11 +2680,14 @@ def main(argv=None):
     items, gods, weights, tags_map, builds = load_inputs()
     global MATCH_STORE
     saved, MATCH_STORE = MATCH_STORE, aspect_matches.STORE_ROOT
+    # The judged build's reasons are scored on the record it was built from.
+    saved_lead, recommend.NOASPECT_STORE = recommend.NOASPECT_STORE, aspect_matches.STORE_ROOT
     try:
         with use_mode(args.mode, weights, builds, {it["name"]: it for it in items}, gods):
             return _main_in_mode(args, items, gods, weights, tags_map, builds)
     finally:
         MATCH_STORE = saved
+        recommend.NOASPECT_STORE = saved_lead
 
 
 def report_path(mode):

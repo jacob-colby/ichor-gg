@@ -24,6 +24,7 @@
  */
 import type { SideBySideData } from "../SideBySide";
 import { MEASURED_ARCHETYPE } from "./pageState";
+import { MAIN_LABEL } from "../../lib/focus";
 
 export type Mode = "conquest" | "joust" | "arena";
 
@@ -59,13 +60,11 @@ export interface VerdictInput {
    *  the six BEFORE them, and the sentence must say so. */
   draftSwaps?: number;
   /** Whose six is on screen. On the community's side the sentence is the one
-   *  the measured (Experimental) six reads (the measurement has both sixes in it); only off
+   *  the measured six (the main six) reads (the measurement has both sixes in it); only off
    *  Conquest does it change, to say whose record the borrowed six is. */
   side?: "ichor" | "community";
-  /** What the sentence calls Ichor's measured six. "Ichor's six" when that
-   *  six is the one on screen or the lead; the Community side passes
-   *  "Ichor's Experimental six" when the lead build is a different one, so
-   *  no reader takes the comparison as being about the lead. */
+  /** What the sentence calls Ichor's measured six. "Ichor's six" by default,
+   *  which is right while the measured six is the lead build. */
   ichorName?: string;
 }
 
@@ -102,7 +101,7 @@ export function verdictSentence(input: VerdictInput): Verdict {
   }
   if (archetype !== MEASURED_ARCHETYPE) {
     return { kind: "none", parts: [{
-      text: "The head-to-head is measured for the Experimental build, not this one." }] };
+      text: `The head-to-head is measured for ${MAIN_LABEL}, not this one.` }] };
   }
   if (!d) {
     return { kind: "none", parts: [{ text: `There's no measured comparison for ${god} yet.` }] };

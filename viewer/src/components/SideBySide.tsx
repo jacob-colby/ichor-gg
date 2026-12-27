@@ -309,7 +309,7 @@ function DiffItem({ d }: { d: Diff }) {
           </dd>
         </div>
         <div>
-          <dt className="inline text-faint">Model </dt>
+          <dt className="inline text-faint">Ichor&rsquo;s score </dt>
           <dd className="inline text-muted">{d.model.text.replace(/^model /, "")}</dd>
         </div>
         {d.best_swap && (

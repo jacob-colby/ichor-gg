@@ -37,7 +37,7 @@ import { useDraft, MODE_TEAM_SIZE } from "../../lib/draft";
 import { archetypeEntries, useDraftResult } from "../../lib/useDraftResult";
 import { useUrlState } from "../../lib/urlState";
 import { toHash } from "../../lib/useHashRoute";
-import { diffSix, focusOptions, hybridEvidence, swapLead, MAIN_LABEL, MEASURED_LABEL, type SlotSwap } from "../../lib/focus";
+import { diffSix, focusOptions, hybridEvidence, swapLead, MAIN_LABEL, EXPERIMENTAL_LABEL, type SlotSwap } from "../../lib/focus";
 import { mostPicked, transferFlags } from "../../lib/mostPicked";
 import { starterShare } from "../../lib/starters";
 import { godLane, laneTextClass } from "../../lib/roleAccent";
@@ -53,7 +53,7 @@ import { KitTile, type KitAlternative } from "./KitTile";
 import { MostPicked, TransferNotes } from "./MostPicked";
 import { anyAspectLine, communityLines, communitySix } from "./communityBuild";
 import { AspectCommunity, aspectCount, aspectEntry } from "./AspectCommunity";
-import { MAIN_ARCHETYPE, MEASURED_ARCHETYPE, decodePageQuery, encodePageQuery, aspectNote } from "./pageState";
+import { MAIN_ARCHETYPE, MEASURED_ARCHETYPE, EXPERIMENTAL_ARCHETYPE, decodePageQuery, encodePageQuery, aspectNote } from "./pageState";
 import { VerdictLine } from "./VerdictLine";
 import { ItemRow } from "./ItemRow";
 import { EnemyStrip } from "./EnemyStrip";
@@ -128,10 +128,12 @@ export function GodPage({ god, data, onView }: {
   // base), so a focus the dedupe folded away comes back as its own chip here.
   const options = useMemo(() => focusOptions(r.archetypes, MAIN_ARCHETYPE), [r.archetypes]);
   const mainOpt = options[0];
-  // The six the head-to-head measures: its own chip, or the main six itself
-  // when the two are the same build (Joust, Arena, and some Conquest gods).
-  const measuredOpt = options.find((o) => o.archetype === MEASURED_ARCHETYPE) ?? mainOpt;
-  const measuredIsMain = measuredOpt === mainOpt;
+  // The head-to-head measures the main six (`MEASURED_ARCHETYPE`). The
+  // Experimental chip is the model's own answer; it is a build of its own
+  // only where its six differs from the main one (not in Joust or Arena).
+  const experimentalOpt = options.find((o) => o.archetype === EXPERIMENTAL_ARCHETYPE);
+  const experimentalDiffers = !!experimentalOpt && !!mainOpt
+    && !(experimentalOpt.six.length === mainOpt.six.length && experimentalOpt.six.every((n) => mainOpt.six.includes(n)));
   const selected = options.find((o) => o.archetype === q.build) ?? mainOpt;
   // The entry `useDraftResult` is adapting — the survivor when `build=` names
   // a collapsed alias, so this can read `core` while the chip reads Burst.
@@ -146,8 +148,8 @@ export function GodPage({ god, data, onView }: {
   const aspectOfArch = suggested.find((b) => b.archetype === chipArch && !!b.aspect);
   const aspectChangesBuild = !!aspectOfArch && !sameOrder(aspectOfArch.slot_order, baseOfArch?.slot_order);
   const aspectOnBuild = q.aspect && r.aspectScored && aspectChangesBuild;
-  // The same question of the measured six, which is what the Community
-  // side's verdict speaks for whatever focus Ichor's side was left on.
+  // The same question of the measured (main) six, which is what the
+  // Community side's verdict speaks for whatever focus Ichor's side was left on.
   const baseOfMeasured = suggested.find((b) => b.archetype === MEASURED_ARCHETYPE && !b.aspect);
   const aspectOfMeasured = suggested.find((b) => b.archetype === MEASURED_ARCHETYPE && !!b.aspect);
   const aspectOnMeasured = q.aspect && r.aspectScored && !!aspectOfMeasured && !sameOrder(aspectOfMeasured.slot_order, baseOfMeasured?.slot_order);
@@ -173,13 +175,13 @@ export function GodPage({ god, data, onView }: {
 
   const verdict = cmp.loading && mode === "conquest" ? null : verdictSentence({
     d: cmp.data, god: god.name, mode,
-    // The Community side reads the sentence Ichor's measured six reads: the
-    // measurement holds both sixes, and the community has no focuses. It
-    // names that six as Experimental when the lead is a different build.
-    archetype: onCommunity ? MEASURED_ARCHETYPE : archetype,
-    shownSix: onCommunity ? measuredOpt?.six ?? [] : shipped,
-    aspectBuild: (onCommunity || archetype === MEASURED_ARCHETYPE ? aspectOnMeasured : aspectOnBuild) ? aspectName : null,
-    ichorName: onCommunity && !measuredIsMain ? `Ichor's ${MEASURED_LABEL} six` : undefined,
+    // The Community side reads the sentence Ichor's main six reads: the
+    // measurement holds both sixes, and the community has no focuses. The
+    // main chip is measured whatever archetype name its entry carries (the
+    // dedupe can hand it the `model` survivor when the two are one six).
+    archetype: onCommunity || isMain ? MEASURED_ARCHETYPE : archetype,
+    shownSix: onCommunity ? mainOpt?.six ?? [] : shipped,
+    aspectBuild: (onCommunity || isMain ? aspectOnMeasured : aspectOnBuild) ? aspectName : null,
     band: cmp.meta?.band, draftSwaps: onCommunity ? 0 : r.changeCount,
     side: onCommunity ? "community" : "ichor",
   });
@@ -287,7 +289,7 @@ export function GodPage({ god, data, onView }: {
   const buildLabel = isMain ? "Ichor's main six" : selected.label;
   // In Conquest the lead six is the blend with players' records, and the page
   // says so under the strip; in Joust and Arena it is the model alone.
-  const blendLine = isMain && mode === "conquest" && !measuredIsMain
+  const blendLine = isMain && mode === "conquest" && experimentalDiffers
     ? `${MAIN_LABEL} blends gold value and kit fit with ${god.name} players' win and pick rates.` : null;
   const listLabel = onCommunity ? (mode === "conquest" ? "The community's six" : "Conquest's community six")
     : isMain ? MAIN_LABEL : `${selected.label} build`;
@@ -298,10 +300,10 @@ export function GodPage({ god, data, onView }: {
   const evidenceFor = (s: SlotSwap) => hybridEvidence(
     hybridSwaps.find((h) => h.added === s.added && h.removed === s.removed), god.name, selected?.entry.borrowed_from);
   const adjustNote = isMain || !selected ? null
-    : selected.archetype === MEASURED_ARCHETYPE
-      ? `${MEASURED_LABEL} is the model's own answer, gold value and kit fit with no win or pick rate in it. It's the build the head-to-head measures.`
+    : selected.archetype === EXPERIMENTAL_ARCHETYPE
+      ? `${EXPERIMENTAL_LABEL} is the model's own answer, gold value and kit fit with no win or pick rate in it. The head-to-head measures ${MAIN_LABEL}, not this one.`
       : selected.archetype === "hybrid"
-        ? `Hybrid keeps the ${MEASURED_LABEL} build's strongest picks and lets a strong ${selected.entry.borrowed_from ? `${selected.entry.borrowed_from} ` : ""}player record take a weaker slot.`
+        ? `Hybrid keeps the ${EXPERIMENTAL_LABEL} build's strongest picks and lets a strong ${selected.entry.borrowed_from ? `${selected.entry.borrowed_from} ` : ""}player record take a weaker slot.`
         : null;
   const swapList = (list: SlotSwap[], evidence?: (s: SlotSwap) => string | null) => (
     <ul className="mt-1 space-y-0.5" data-testid="swap-list">
@@ -359,7 +361,7 @@ export function GodPage({ god, data, onView }: {
   );
 
   const why = (
-    <WhyPanel god={god.name} mode={mode} isModel={isMain} measuredIsMain={measuredIsMain} buildLabel={buildLabel}
+    <WhyPanel god={god.name} mode={mode} isModel={isMain} experimentalDiffers={experimentalDiffers} buildLabel={buildLabel}
       changes={r.result?.diff.changes ?? []} culprits={r.threatCulprits} enemiesKnown={r.enemiesKnown}
       comparison={cmp.data} meta={cmp.meta} kitLine={kitLine} />
   );

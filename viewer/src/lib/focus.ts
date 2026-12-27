@@ -12,9 +12,9 @@
  *
  * WHICH SIX IS THE MAIN ONE. `core`, since 2026-12-25 (Jacob's decision;
  * the evidence is on `MAIN_ARCHETYPE` in `pageState.ts`). Until then it was
- * `model`, the build the head-to-head measures (`side_by_side.ARCHETYPE`).
- * `model` is now an answer like the others, labelled Experimental, and the
- * verdict sentence names it when it is not the six on screen. In Joust and
+ * `model`, which was then the build the head-to-head measures. `model` is now
+ * an answer like the others, labelled Experimental, and since 2026-12-27 the
+ * head-to-head measures the main six instead (`side_by_side.ARCHETYPE`). In Joust and
  * Arena the two are the same six (both modes zero `win` and `pick`), so the
  * Experimental chip is dropped there as a duplicate of the main six.
  *
@@ -76,7 +76,7 @@ export interface FocusOption {
 export const MAIN_LABEL = "Ichor's six";
 
 /** The chip for the model's own build when it is not the main six. */
-export const MEASURED_LABEL = "Experimental";
+export const EXPERIMENTAL_LABEL = "Experimental";
 
 /** The slots that differ between `from` and `to`, paired in buy order. */
 export function diffSix(from: string[], to: string[]): SlotSwap[] {
@@ -103,7 +103,7 @@ export function focusOptions(archetypes: CuratedBuildEntry[], main = "model"): F
   const mainEntry = byName.get(mainName)!;
   const mainSix = mainEntry.slot_order as string[];
 
-  const labelOf = (name: string) => name === "model" ? MEASURED_LABEL
+  const labelOf = (name: string) => name === "model" ? EXPERIMENTAL_LABEL
     : tabLabel({ source: "suggested", archetype: name, slot_order: [] });
   const known = new Set<string>([mainName, ...FOCUS_ORDER, ...ANSWER_ORDER]);
   // A flavor the pipeline adds later still gets a chip, after the known ones.

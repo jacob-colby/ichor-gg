@@ -13,10 +13,15 @@ import { decodeMatchFilters, encodeMatchFilters, type MatchFilters } from "../..
  *  are the same six (both modes zero `win` and `pick`). */
 export const MAIN_ARCHETYPE = "core";
 
-/** The build `/side_by_side` measures (`side_by_side.ARCHETYPE`): the model's
- *  own answer, shown below the lead as Experimental. Every verdict speaks for
- *  this build and no other. */
-export const MEASURED_ARCHETYPE = "model";
+/** The build `/side_by_side` measures (`side_by_side.ARCHETYPE`): the lead
+ *  build itself, since 2026-12-27 (Jacob, "Switch the verdict"). Until then it
+ *  was `model`, shown below the lead as Experimental, so every verdict spoke
+ *  for a build the reader did not see first. */
+export const MEASURED_ARCHETYPE = MAIN_ARCHETYPE;
+
+/** The model's own answer, no win or pick rate in it: the Experimental chip.
+ *  The head-to-head does not measure it. */
+export const EXPERIMENTAL_ARCHETYPE = "model";
 
 export interface PageQuery {
   mode: Mode; aspect: boolean; build: string;
