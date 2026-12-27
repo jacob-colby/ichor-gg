@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.43
-    win_rate: 0.4363
-    matches: 223
+    win_rate: 0.4107
+    matches: 258
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.34
-    win_rate: 0.45
-    matches: 176
+    pick_rate: 0.35
+    win_rate: 0.44
+    matches: 210
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Shifter's Shield
-    reason: Conquest community 62% win over 78 matches (vs 48% on this god), taking
+    reason: Conquest community 59% win over 84 matches (vs 47% on this god), taking
       the model's weakest slot from Shifter's Shield
   borrowed_from: Conquest
   starter: *id001

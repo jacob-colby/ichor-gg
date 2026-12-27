@@ -127,8 +127,10 @@ abilities:
   - 'Ashwhorl Damage Scaling: 20% Strength'
   - 'Physical Protections Reduced: 2 | 3 | 4 | 5 | 6'
   - 'Debuff Duration: 3 seconds'
+  - 'Max Debuff Stacks: 4'
   - 'Ashwhorl Attack Speed: 6 | 7 | 8 | 9 | 10%'
   - 'Ashwhorl Buff Duration: 5 seconds'
+  - 'Ashwhorl Buff Max Stacks: 5'
   - 'Radius: 3.2 meters'
   - 'Cooldown: 14 seconds'
   - 'Cost: 60 | 65 | 70 | 75 | 80 mana'
@@ -140,6 +142,8 @@ abilities:
   - physical
   - debuff
   - debuff
+  - debuff
+  - buff
   - buff
   - buff
   - mechanic
@@ -224,7 +228,7 @@ aspects:
     and healing. Thistlethorn causes Acorn Blast to fire 5 projectiles and debuffs
     enemies.
 source_url: https://wiki.smite2.com/w/Ratatoskr
-last_verified: '2026-11-02'
+last_verified: '2026-12-27'
 ---
 <!-- WIKI:START -->
 - Ratatoskr Basic Attack
