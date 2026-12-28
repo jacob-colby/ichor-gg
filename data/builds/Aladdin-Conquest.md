@@ -9,7 +9,7 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Spear of Desolation
-    pick_rate: 0.41
+    pick_rate: 0.4
     win_rate: 0.51
     alternates:
     - name: Ancient Signet
@@ -23,17 +23,17 @@ builds:
     win_rate: 0.47
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.21
-      win_rate: 0.54
+      pick_rate: 0.22
+      win_rate: 0.53
     - name: Polynomicon
-      pick_rate: 0.12
+      pick_rate: 0.11
       win_rate: 0.6
   - name: Polynomicon
     pick_rate: 0.2
     win_rate: 0.51
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.19
+      pick_rate: 0.2
       win_rate: 0.49
     - name: Soul Gem
       pick_rate: 0.1
@@ -46,58 +46,58 @@ builds:
       pick_rate: 0.11
       win_rate: 0.52
     - name: Polynomicon
-      pick_rate: 0.08
-      win_rate: 0.52
+      pick_rate: 0.09
+      win_rate: 0.53
   - name: Obsidian Shard
     pick_rate: 0.24
-    win_rate: 0.6
+    win_rate: 0.59
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.09
-      win_rate: 0.57
+      win_rate: 0.58
     - name: Evil Eye
       pick_rate: 0.05
-      win_rate: 0.45
+      win_rate: 0.43
   - name: Dreamer's Idol
     pick_rate: 0.06
-    win_rate: 0.62
+    win_rate: 0.61
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.03
-      win_rate: 0.56
+      win_rate: 0.55
     - name: Blinking Abyss
       pick_rate: 0.02
       win_rate: 0.56
   community_starters:
   - name: Archmage's Gem
-    pick_rate: 0.59
+    pick_rate: 0.58
     win_rate: 0.56
   - name: Conduit Gem
     pick_rate: 0.22
     win_rate: 0.39
   - name: Bumba's Hammer
-    pick_rate: 0.07
-    win_rate: 0.54
+    pick_rate: 0.08
+    win_rate: 0.55
   community_relics:
   - name: Purification Beads
     pick_rate: 0.64
     win_rate: 0.5
   - name: Aegis of Acceleration
     pick_rate: 0.34
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Blink Rune
     pick_rate: 0.02
-    win_rate: 0.41
+    win_rate: 0.44
   starter_sightings:
   - name: Archmage's Gem
-    pick_rate: 0.59
+    pick_rate: 0.58
     win_rate: 0.56
   - name: Conduit Gem
     pick_rate: 0.22
     win_rate: 0.39
   - name: Bumba's Hammer
-    pick_rate: 0.07
-    win_rate: 0.54
+    pick_rate: 0.08
+    win_rate: 0.55
   - name: Bluestone Brooch
     pick_rate: 0.03
     win_rate: 0.66
@@ -106,7 +106,7 @@ builds:
     win_rate: 0.39
   - name: Pendulum of the Ages
     pick_rate: 0.03
-    win_rate: 0.6
+    win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.01
     win_rate: 0.2
@@ -114,7 +114,7 @@ builds:
     pick_rate: 0.01
     win_rate: 0.17
   - name: Bumba's Spear
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.6
   - name: Bumba's Golden Dagger
     pick_rate: 0.002
@@ -137,10 +137,10 @@ builds:
     win_rate: 0.5
   - name: Aegis of Acceleration
     pick_rate: 0.34
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Blink Rune
     pick_rate: 0.02
-    win_rate: 0.41
+    win_rate: 0.44
   - name: Sundering Arc
     pick_rate: 0.006
     win_rate: 0.14
@@ -151,26 +151,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/aladdin/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5055350553505535
-  god_matches_won: 548
-  god_matches_played: 1084
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5049063336306869
+  god_matches_won: 566
+  god_matches_played: 1121
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.81
-    win_rate: 0.5138
-    matches: 878
+    pick_rate: 0.8
+    win_rate: 0.5133
+    matches: 897
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.64
     win_rate: 0.5
-    matches: 694
+    matches: 717
     basis: community
 - source: suggested
   archetype: core
@@ -216,7 +216,7 @@ builds:
       total: 0.55
       efficiency: 0.59
       win: 0.51
-      pick: 0.41
+      pick: 0.4
       fit: 0.62
     Rod of Tahuti:
       total: 0.63
@@ -227,13 +227,13 @@ builds:
     Obsidian Shard:
       total: 0.56
       efficiency: 0.54
-      win: 0.6
+      win: 0.59
       pick: 0.52
       fit: 0.52
     Dreamer's Idol:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.18
       fit: 0.42
     Soul Gem:
@@ -251,15 +251,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.81
-    win_rate: 0.5138
-    matches: 878
+    pick_rate: 0.8
+    win_rate: 0.5133
+    matches: 897
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.64
     win_rate: 0.5
-    matches: 694
+    matches: 717
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -305,7 +305,7 @@ builds:
       total: 0.55
       efficiency: 0.59
       win: 0.51
-      pick: 0.41
+      pick: 0.4
       fit: 0.61
     Jotunn's Revenge:
       total: 0.58
@@ -320,9 +320,9 @@ builds:
       pick: 0.57
       fit: 0.57
     Obsidian Shard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.54
-      win: 0.6
+      win: 0.59
       pick: 0.52
       fit: 0.57
     Soul Gem:
@@ -383,7 +383,7 @@ builds:
       total: 0.57
       efficiency: 0.59
       win: 0.51
-      pick: 0.41
+      pick: 0.4
       fit: 0.78
     Rod of Tahuti:
       total: 0.65
@@ -394,13 +394,13 @@ builds:
     Obsidian Shard:
       total: 0.58
       efficiency: 0.54
-      win: 0.6
+      win: 0.59
       pick: 0.52
       fit: 0.66
     Dreamer's Idol:
       total: 0.56
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.18
       fit: 0.56
     Soul Gem:
@@ -538,7 +538,7 @@ builds:
       total: 0.57
       efficiency: 0.59
       win: 0.51
-      pick: 0.41
+      pick: 0.4
       fit: 0.74
     Rod of Tahuti:
       total: 0.65
@@ -547,15 +547,15 @@ builds:
       pick: 0.57
       fit: 0.6
     Obsidian Shard:
-      total: 0.59
+      total: 0.58
       efficiency: 0.54
-      win: 0.6
+      win: 0.59
       pick: 0.52
       fit: 0.7
     Dreamer's Idol:
-      total: 0.57
+      total: 0.56
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.18
       fit: 0.6
     Soul Gem:
@@ -657,8 +657,8 @@ builds:
   - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - Obsidian Shard
   - The Cosmic Horror
+  - Obsidian Shard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -692,7 +692,7 @@ builds:
       total: 0.58
       efficiency: 0.59
       win: 0.51
-      pick: 0.41
+      pick: 0.4
       fit: 0.85
     The Cosmic Horror:
       total: 0.55
@@ -709,7 +709,7 @@ builds:
     Obsidian Shard:
       total: 0.55
       efficiency: 0.54
-      win: 0.6
+      win: 0.59
       pick: 0.52
       fit: 0.45
     Soul Gem:
@@ -730,17 +730,17 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Tyrfing
+  - Tekko-Kagi
   - Rod of Tahuti
   - Obsidian Shard
-  - Dreamer's Idol
   - Soul Gem
   flex_slots:
   - Tyrfing
-  - Dreamer's Idol
+  - Tekko-Kagi
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -772,6 +772,12 @@ builds:
       win: 0.53
       pick: 0.0
       fit: 0.7
+    Tekko-Kagi:
+      total: 0.53
+      efficiency: 0.48
+      win: 0.53
+      pick: 0.0
+      fit: 0.8
     Rod of Tahuti:
       total: 0.61
       efficiency: 0.81
@@ -779,17 +785,11 @@ builds:
       pick: 0.57
       fit: 0.33
     Obsidian Shard:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.6
+      win: 0.59
       pick: 0.52
       fit: 0.43
-    Dreamer's Idol:
-      total: 0.53
-      efficiency: 0.54
-      win: 0.62
-      pick: 0.18
-      fit: 0.33
     Soul Gem:
       total: 0.55
       efficiency: 0.53
@@ -799,7 +799,6 @@ builds:
   community_ordered:
   - Rod of Tahuti
   - Obsidian Shard
-  - Dreamer's Idol
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -813,8 +812,8 @@ builds:
   - Dreamer's Idol
   - Soul Gem
   flex_slots:
-  - Dreamer's Idol
   - Spear of Desolation
+  - Dreamer's Idol
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -847,7 +846,7 @@ builds:
       total: 0.56
       efficiency: 0.59
       win: 0.51
-      pick: 0.41
+      pick: 0.4
       fit: 0.69
     Rod of Tahuti:
       total: 0.65
@@ -858,13 +857,13 @@ builds:
     Obsidian Shard:
       total: 0.58
       efficiency: 0.54
-      win: 0.6
+      win: 0.59
       pick: 0.52
       fit: 0.66
     Dreamer's Idol:
       total: 0.56
       efficiency: 0.54
-      win: 0.62
+      win: 0.61
       pick: 0.18
       fit: 0.56
     Soul Gem:
@@ -1017,7 +1016,7 @@ builds:
     Obsidian Shard:
       total: 0.56
       efficiency: 0.54
-      win: 0.6
+      win: 0.59
       pick: 0.52
       fit: 0.52
     Heartseeker:
@@ -1032,11 +1031,11 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Soul Gem
-    reason: community 60% win over 260 matches (vs 51% on this god), taking the model's
+    reason: community 59% win over 269 matches (vs 50% on this god), taking the model's
       weakest slot from Soul Gem
   - added: Rod of Tahuti
     removed: Titan's Bane
-    reason: community 56% win over 369 matches (vs 51% on this god), taking the model's
+    reason: community 56% win over 381 matches (vs 50% on this god), taking the model's
       weakest slot from Titan's Bane
   starter: *id001
   relic: *id002

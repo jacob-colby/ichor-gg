@@ -6,28 +6,28 @@ builds:
 - source: community
   aspect: Aspect of the Thickbark
   aspect_pick_rate: 0.3
-  aspect_win_rate: 0.54
+  aspect_win_rate: 0.53
   slot_order:
   - name: Briskberry Acorn
-    pick_rate: 0.59
+    pick_rate: 0.6
     win_rate: 0.51
     alternates:
     - name: Ashwhorl Acorn
       pick_rate: 0.22
       win_rate: 0.55
     - name: Thistlethorn Acorn
-      pick_rate: 0.14
-      win_rate: 0.49
+      pick_rate: 0.13
+      win_rate: 0.5
   - name: Thistlethorn Acorn
     pick_rate: 0.43
     win_rate: 0.53
     alternates:
     - name: Briskberry Acorn
       pick_rate: 0.26
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Ashwhorl Acorn
       pick_rate: 0.08
-      win_rate: 0.5
+      win_rate: 0.51
   - name: Jotunn's Revenge
     pick_rate: 0.34
     win_rate: 0.52
@@ -36,7 +36,7 @@ builds:
       pick_rate: 0.22
       win_rate: 0.54
     - name: Briskberry Acorn
-      pick_rate: 0.07
+      pick_rate: 0.08
       win_rate: 0.56
   - name: Heartseeker
     pick_rate: 0.16
@@ -47,10 +47,10 @@ builds:
       win_rate: 0.54
     - name: The Crusher
       pick_rate: 0.11
-      win_rate: 0.5
+      win_rate: 0.49
   - name: The Crusher
     pick_rate: 0.1
-    win_rate: 0.54
+    win_rate: 0.55
     alternates:
     - name: Heartseeker
       pick_rate: 0.24
@@ -58,16 +58,16 @@ builds:
     - name: Titan's Bane
       pick_rate: 0.06
       win_rate: 0.43
-  - name: Titan's Bane
+  - name: Skeggox
     pick_rate: 0.05
-    win_rate: 0.59
+    win_rate: 0.49
     alternates:
     - name: Heartseeker
       pick_rate: 0.07
       win_rate: 0.62
-    - name: Skeggox
+    - name: Titan's Bane
       pick_rate: 0.05
-      win_rate: 0.49
+      win_rate: 0.59
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.26
@@ -77,17 +77,17 @@ builds:
     win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.13
-    win_rate: 0.49
+    win_rate: 0.5
   community_relics:
   - name: Purification Beads
     pick_rate: 0.48
     win_rate: 0.5
   - name: Aegis of Acceleration
-    pick_rate: 0.22
+    pick_rate: 0.21
     win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.15
-    win_rate: 0.52
+    win_rate: 0.53
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.26
@@ -97,7 +97,7 @@ builds:
     win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.13
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Bumba's Cudgel
     pick_rate: 0.12
     win_rate: 0.36
@@ -109,7 +109,7 @@ builds:
     win_rate: 0.55
   - name: Conduit Gem
     pick_rate: 0.03
-    win_rate: 0.36
+    win_rate: 0.38
   - name: Pendulum of the Ages
     pick_rate: 0.03
     win_rate: 0.54
@@ -118,15 +118,15 @@ builds:
     win_rate: 0.41
   - name: Sands Of Time
     pick_rate: 0.02
-    win_rate: 0.42
+    win_rate: 0.39
   - name: Sundering Axe
     pick_rate: 0.02
-    win_rate: 0.54
+    win_rate: 0.52
   - name: Warrior's Axe
     pick_rate: 0.01
     win_rate: 0.44
   - name: Blood-soaked Shroud
-    pick_rate: 0.007
+    pick_rate: 0.006
     win_rate: 0.6
   - name: Vampiric Shroud
     pick_rate: 0.004
@@ -148,47 +148,47 @@ builds:
     win_rate: 0.0
   - name: Sharpshooter's Arrow
     pick_rate: 0.001
-    win_rate: 0.0
+    win_rate: 0.5
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.48
     win_rate: 0.5
   - name: Aegis of Acceleration
-    pick_rate: 0.22
+    pick_rate: 0.21
     win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.15
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Phantom Shell
     pick_rate: 0.08
     win_rate: 0.52
   - name: Blink Rune
     pick_rate: 0.07
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Magic Acorn
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/ratatoskr/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5129053606882858
-  god_matches_won: 775
-  god_matches_played: 1511
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5119124275595621
+  god_matches_won: 795
+  god_matches_played: 1553
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.38
     win_rate: 0.4832
-    matches: 574
+    matches: 590
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.48
     win_rate: 0.5
-    matches: 725
+    matches: 745
     basis: community
 - source: suggested
   archetype: core
@@ -200,8 +200,8 @@ builds:
   - The Crusher
   - Titan's Bane
   flex_slots:
-  - Ashwhorl Acorn
   - The Crusher
+  - Ashwhorl Acorn
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -232,7 +232,7 @@ builds:
       total: 0.59
       efficiency: 0.73
       win: 0.51
-      pick: 0.59
+      pick: 0.6
       fit: 0.52
     Thistlethorn Acorn:
       total: 0.61
@@ -247,9 +247,9 @@ builds:
       pick: 0.53
       fit: 1.0
     The Crusher:
-      total: 0.57
+      total: 0.58
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.22
       fit: 1.0
     Titan's Bane:
@@ -270,13 +270,13 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.38
     win_rate: 0.4832
-    matches: 574
+    matches: 590
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.48
     win_rate: 0.5
-    matches: 725
+    matches: 745
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -320,7 +320,7 @@ builds:
       total: 0.56
       efficiency: 0.73
       win: 0.51
-      pick: 0.59
+      pick: 0.6
       fit: 0.29
     Thistlethorn Acorn:
       total: 0.58
@@ -395,7 +395,7 @@ builds:
       total: 0.55
       efficiency: 0.73
       win: 0.51
-      pick: 0.59
+      pick: 0.6
       fit: 0.22
     Thistlethorn Acorn:
       total: 0.58
@@ -410,9 +410,9 @@ builds:
       pick: 0.53
       fit: 0.78
     The Crusher:
-      total: 0.52
+      total: 0.53
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.22
       fit: 0.66
     Titan's Bane:
@@ -473,7 +473,7 @@ builds:
       total: 0.62
       efficiency: 0.83
       win: 0.51
-      pick: 0.59
+      pick: 0.6
       fit: 0.44
     Thistlethorn Acorn:
       total: 0.62
@@ -542,7 +542,7 @@ builds:
       total: 0.56
       efficiency: 0.73
       win: 0.51
-      pick: 0.59
+      pick: 0.6
       fit: 0.33
     Thistlethorn Acorn:
       total: 0.57
@@ -563,9 +563,9 @@ builds:
       pick: 0.0
       fit: 0.94
     The Crusher:
-      total: 0.57
+      total: 0.58
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.22
       fit: 1.0
     Titan's Bane:
@@ -624,7 +624,7 @@ builds:
       total: 0.54
       efficiency: 0.73
       win: 0.51
-      pick: 0.59
+      pick: 0.6
       fit: 0.17
     Thistlethorn Acorn:
       total: 0.57
@@ -700,7 +700,7 @@ builds:
       total: 0.54
       efficiency: 0.73
       win: 0.51
-      pick: 0.59
+      pick: 0.6
       fit: 0.15
     Thistlethorn Acorn:
       total: 0.61
@@ -784,9 +784,9 @@ builds:
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.57
+      total: 0.58
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.22
       fit: 1.0
     Heartseeker:
@@ -826,22 +826,22 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 395
-    wins: 211
+    window_end: '2026-12-28'
+    matches: 403
+    wins: 214
     win_share: 0.53
     aggregate:
-      aspect_matches: 451
-      aspect_win_rate: 0.537
-      no_aspect_matches: 1060
-      no_aspect_win_rate: 0.503
+      aspect_matches: 468
+      aspect_win_rate: 0.534
+      no_aspect_matches: 1085
+      no_aspect_win_rate: 0.502
     roles:
     - role: Solo
-      matches: 264
-      share: 0.67
+      matches: 267
+      share: 0.66
     - role: Support
-      matches: 104
-      share: 0.26
+      matches: 109
+      share: 0.27
     - role: Jungle
       matches: 27
       share: 0.07
@@ -849,29 +849,29 @@ community_aspects:
     base_role_share: 0.07
     role_shift:
       role: Solo
-      share: 0.67
-      says: 'most Aspect of the Thickbark players do not play Jungle: Solo 67%, Jungle
+      share: 0.66
+      says: 'most Aspect of the Thickbark players do not play Jungle: Solo 66%, Jungle
         7%'
     items:
     - name: Ashwhorl Acorn
       share: 0.98
     - name: Briskberry Acorn
-      share: 0.94
+      share: 0.95
     - name: Thistlethorn Acorn
-      share: 0.81
+      share: 0.82
     - name: Genji's Guard
-      share: 0.47
+      share: 0.46
     - name: Shield of the Phoenix
       share: 0.42
     - name: Freya's Tears
-      share: 0.4
+      share: 0.39
     - name: Breastplate of Valor
       share: 0.21
     - name: Brawler’s Beat Stick
       share: 0.19
     starters:
     - name: Bluestone Brooch
-      share: 0.53
+      share: 0.54
     - name: Bluestone Pendant
       share: 0.27
     - name: Sundering Axe
@@ -879,17 +879,17 @@ community_aspects:
     - name: Bumba's Hammer
       share: 0.04
     - name: Blood-soaked Shroud
-      share: 0.03
+      share: 0.02
     - name: Bumba's Cudgel
-      share: 0.03
+      share: 0.02
     - name: Warrior's Axe
-      share: 0.03
+      share: 0.02
     - name: Vampiric Shroud
       share: 0.01
     - name: Heroism
-      share: 0.01
+      share: 0.0
     - name: Leather Cowl
-      share: 0.01
+      share: 0.0
     - name: Pendulum of the Ages
       share: 0.0
     relics:
@@ -900,7 +900,7 @@ community_aspects:
     - name: Purification Beads
       share: 0.15
     matches_by_window:
-      ob50: 395
+      ob50: 403
       ob49: 454
       ob48: 687
     unmapped_slugs:

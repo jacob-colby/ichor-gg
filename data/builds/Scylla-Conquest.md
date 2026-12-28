@@ -13,21 +13,21 @@ builds:
     win_rate: 0.52
     alternates:
     - name: Book of Thoth
-      pick_rate: 0.3
+      pick_rate: 0.29
       win_rate: 0.49
     - name: Ancient Signet
       pick_rate: 0.12
       win_rate: 0.59
   - name: Book of Thoth
     pick_rate: 0.14
-    win_rate: 0.51
+    win_rate: 0.52
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.39
+      pick_rate: 0.4
       win_rate: 0.51
     - name: Ancient Signet
       pick_rate: 0.08
-      win_rate: 0.5
+      win_rate: 0.49
   - name: Rod of Tahuti
     pick_rate: 0.26
     win_rate: 0.49
@@ -39,7 +39,7 @@ builds:
       pick_rate: 0.07
       win_rate: 0.57
   - name: Obsidian Shard
-    pick_rate: 0.17
+    pick_rate: 0.18
     win_rate: 0.53
     alternates:
     - name: Rod of Tahuti
@@ -50,7 +50,7 @@ builds:
       win_rate: 0.53
   - name: Evil Eye
     pick_rate: 0.06
-    win_rate: 0.42
+    win_rate: 0.4
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.21
@@ -64,10 +64,10 @@ builds:
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.07
-      win_rate: 0.54
+      win_rate: 0.55
     - name: Evil Eye
-      pick_rate: 0.05
-      win_rate: 0.46
+      pick_rate: 0.04
+      win_rate: 0.45
   community_starters:
   - name: Archmage's Gem
     pick_rate: 0.53
@@ -77,7 +77,7 @@ builds:
     win_rate: 0.45
   - name: Pendulum of the Ages
     pick_rate: 0.05
-    win_rate: 0.59
+    win_rate: 0.6
   community_relics:
   - name: Purification Beads
     pick_rate: 0.55
@@ -97,10 +97,10 @@ builds:
     win_rate: 0.45
   - name: Pendulum of the Ages
     pick_rate: 0.05
-    win_rate: 0.59
+    win_rate: 0.6
   - name: Sands Of Time
     pick_rate: 0.03
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Bluestone Brooch
     pick_rate: 0.008
     win_rate: 0.54
@@ -114,11 +114,14 @@ builds:
     pick_rate: 0.005
     win_rate: 0.33
   - name: Sundering Axe
-    pick_rate: 0.004
-    win_rate: 0.71
+    pick_rate: 0.005
+    win_rate: 0.62
   - name: Bumba's Cudgel
     pick_rate: 0.002
     win_rate: 0.5
+  - name: Hunter's Cowl
+    pick_rate: 0.002
+    win_rate: 0.67
   - name: Selflessness
     pick_rate: 0.002
     win_rate: 0.25
@@ -129,9 +132,6 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   - name: Heroism
-    pick_rate: 0.001
-    win_rate: 0.5
-  - name: Hunter's Cowl
     pick_rate: 0.001
     win_rate: 0.5
   - name: Leather Cowl
@@ -161,31 +161,31 @@ builds:
     win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.02
-    win_rate: 0.61
+    win_rate: 0.59
   - name: Agility Relic
     pick_rate: 0.001
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/scylla/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.516109785202864
-  god_matches_won: 865
-  god_matches_played: 1676
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5177016831108532
+  god_matches_won: 892
+  god_matches_played: 1723
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.88
     win_rate: 0.5162
-    matches: 1475
+    matches: 1516
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.51
-    matches: 922
+    matches: 948
     basis: community
 - source: suggested
   archetype: core
@@ -244,10 +244,10 @@ builds:
       pick: 0.4
       fit: 0.79
     Obsidian Shard:
-      total: 0.57
+      total: 0.58
       efficiency: 0.54
       win: 0.53
-      pick: 0.28
+      pick: 0.3
       fit: 0.89
     Soul Gem:
       total: 0.57
@@ -265,13 +265,13 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.88
     win_rate: 0.5162
-    matches: 1475
+    matches: 1516
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.51
-    matches: 922
+    matches: 948
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -308,7 +308,7 @@ builds:
     Book of Thoth:
       total: 0.47
       efficiency: 0.49
-      win: 0.51
+      win: 0.52
       pick: 0.19
       fit: 0.39
     Spear of Desolation:
@@ -333,7 +333,7 @@ builds:
       total: 0.53
       efficiency: 0.54
       win: 0.53
-      pick: 0.28
+      pick: 0.3
       fit: 0.57
     Soul Gem:
       total: 0.53
@@ -409,7 +409,7 @@ builds:
       total: 0.54
       efficiency: 0.54
       win: 0.53
-      pick: 0.28
+      pick: 0.3
       fit: 0.66
     Soul Gem:
       total: 0.55
@@ -558,7 +558,7 @@ builds:
       total: 0.58
       efficiency: 0.54
       win: 0.53
-      pick: 0.28
+      pick: 0.3
       fit: 0.95
     Soul Gem:
       total: 0.57
@@ -778,10 +778,10 @@ builds:
       pick: 0.4
       fit: 0.79
     Obsidian Shard:
-      total: 0.57
+      total: 0.58
       efficiency: 0.54
       win: 0.53
-      pick: 0.28
+      pick: 0.3
       fit: 0.89
     Soul Gem:
       total: 0.57
@@ -813,40 +813,40 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 92
-    wins: 48
+    window_end: '2026-12-28'
+    matches: 94
+    wins: 49
     win_share: 0.52
     aggregate:
-      aspect_matches: 113
+      aspect_matches: 115
       aspect_win_rate: 0.513
-      no_aspect_matches: 1563
-      no_aspect_win_rate: 0.516
+      no_aspect_matches: 1608
+      no_aspect_win_rate: 0.518
     roles:
     - role: Support
       matches: 67
-      share: 0.73
+      share: 0.71
     - role: Solo
-      matches: 17
-      share: 0.18
+      matches: 19
+      share: 0.2
     - role: Mid
       matches: 7
-      share: 0.08
+      share: 0.07
     - role: Jungle
       matches: 1
       share: 0.01
     base_role: Mid
-    base_role_share: 0.08
+    base_role_share: 0.07
     role_shift:
       role: Support
-      share: 0.73
-      says: 'most Aspect of the Devourer players do not play Mid: Support 73%, Mid
-        8%'
+      share: 0.71
+      says: 'most Aspect of the Devourer players do not play Mid: Support 71%, Mid
+        7%'
     items:
     - name: Genji's Guard
-      share: 0.78
+      share: 0.79
     - name: Breastplate of Valor
-      share: 0.72
+      share: 0.71
     - name: Yogi's Necklace
       share: 0.65
     - name: Freya's Tears
@@ -854,9 +854,9 @@ community_aspects:
     - name: Ethereal Staff
       share: 0.18
     - name: Prophetic Cloak
-      share: 0.16
+      share: 0.17
     - name: Gauntlet of Thebes
-      share: 0.15
+      share: 0.16
     - name: Book of Thoth
       share: 0.14
     starters:
@@ -865,9 +865,9 @@ community_aspects:
     - name: Conduit Gem
       share: 0.26
     - name: Sundering Axe
-      share: 0.08
+      share: 0.09
     - name: Warrior's Axe
-      share: 0.08
+      share: 0.07
     - name: Sands Of Time
       share: 0.03
     - name: Selflessness
@@ -891,10 +891,10 @@ community_aspects:
       share: 0.29
     - name: Sundering Arc
       share: 0.22
-    - name: Aegis of Acceleration
+    - name: Purification Beads
       share: 0.21
     matches_by_window:
-      ob50: 92
+      ob50: 94
       ob49: 128
       ob48: 149
 ---

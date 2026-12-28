@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.3
-    win_rate: 0.6047
-    matches: 510
+    win_rate: 0.5983
+    matches: 528
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.31
+    pick_rate: 0.32
     win_rate: 0.49
-    matches: 527
+    matches: 563
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Gauntlet of Thebes
     removed: Erosion
-    reason: Conquest community 60% win over 272 matches (vs 53% on this god), taking
+    reason: Conquest community 60% win over 282 matches (vs 53% on this god), taking
       the model's weakest slot from Erosion
   borrowed_from: Conquest
   starter: *id001

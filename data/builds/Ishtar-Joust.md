@@ -72,14 +72,14 @@ builds:
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.62
     win_rate: 0.5555
-    matches: 985
+    matches: 1014
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.58
     win_rate: 0.56
-    matches: 921
+    matches: 948
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -547,15 +547,15 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
-  - Lernaean Bow
   - Tyrfing
   - Bloodforge
   - Riptalon
+  - Silverbranch Bow
   - Demon Blade
   - Deathbringer
   flex_slots:
-  - Lernaean Bow
   - Deathbringer
+  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -572,12 +572,6 @@ builds:
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Joust — math + mode profile (no meta win/pick data).
   slot_scores:
-    Lernaean Bow:
-      total: 0.57
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.66
     Tyrfing:
       total: 0.66
       efficiency: 0.54
@@ -596,6 +590,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.82
+    Silverbranch Bow:
+      total: 0.42
+      efficiency: 0.41
+      win: 0.5
+      pick: 0.0
+      fit: 0.44
     Demon Blade:
       total: 0.63
       efficiency: 0.39
@@ -611,8 +611,12 @@ builds:
   swaps:
   - added: Deathbringer
     removed: Golden Blade
-    reason: Conquest community 63% win over 302 matches (vs 56% on this god), taking
+    reason: Conquest community 63% win over 311 matches (vs 56% on this god), taking
       the model's weakest slot from Golden Blade
+  - added: Silverbranch Bow
+    removed: Lernaean Bow
+    reason: Conquest community 63% win over 229 matches (vs 56% on this god), taking
+      the model's weakest slot from Lernaean Bow
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

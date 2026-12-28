@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Shattering
-  aspect_pick_rate: 0.003
+  aspect_pick_rate: 0.002
   aspect_win_rate: 0.2
   slot_order:
   - name: Devourer's Gauntlet
@@ -13,58 +13,58 @@ builds:
     win_rate: 0.58
     alternates:
     - name: Gauntlet of Thebes
-      pick_rate: 0.14
+      pick_rate: 0.15
       win_rate: 0.47
     - name: Avenging Blade
       pick_rate: 0.09
       win_rate: 0.52
   - name: Berserker's Shield
-    pick_rate: 0.32
-    win_rate: 0.57
+    pick_rate: 0.31
+    win_rate: 0.58
     alternates:
     - name: Shogun's Ofuda
       pick_rate: 0.15
       win_rate: 0.55
     - name: Stampede
       pick_rate: 0.1
-      win_rate: 0.47
+      win_rate: 0.46
   - name: Shogun's Ofuda
     pick_rate: 0.19
     win_rate: 0.54
     alternates:
     - name: Berserker's Shield
-      pick_rate: 0.12
+      pick_rate: 0.13
       win_rate: 0.6
     - name: Freya's Tears
       pick_rate: 0.08
-      win_rate: 0.51
+      win_rate: 0.5
   - name: Freya's Tears
     pick_rate: 0.14
     win_rate: 0.52
     alternates:
     - name: Shogun's Ofuda
       pick_rate: 0.1
-      win_rate: 0.63
+      win_rate: 0.65
     - name: Dagger of Frenzy
       pick_rate: 0.07
       win_rate: 0.65
   - name: Kinetic Cuirass
     pick_rate: 0.08
-    win_rate: 0.7
+    win_rate: 0.69
     alternates:
     - name: Freya's Tears
       pick_rate: 0.09
       win_rate: 0.56
     - name: Hussar's Wings
       pick_rate: 0.04
-      win_rate: 0.53
+      win_rate: 0.54
   - name: Medal of Defense
     pick_rate: 0.05
-    win_rate: 0.51
+    win_rate: 0.5
     alternates:
     - name: Freya's Tears
       pick_rate: 0.03
-      win_rate: 0.68
+      win_rate: 0.69
     - name: Hussar's Wings
       pick_rate: 0.03
       win_rate: 0.67
@@ -76,7 +76,7 @@ builds:
     pick_rate: 0.26
     win_rate: 0.48
   - name: Selflessness
-    pick_rate: 0.11
+    pick_rate: 0.1
     win_rate: 0.47
   community_relics:
   - name: Agility Relic
@@ -96,10 +96,10 @@ builds:
     pick_rate: 0.26
     win_rate: 0.48
   - name: Selflessness
-    pick_rate: 0.11
+    pick_rate: 0.1
     win_rate: 0.47
   - name: War Flag
-    pick_rate: 0.09
+    pick_rate: 0.1
     win_rate: 0.45
   - name: Heroism
     pick_rate: 0.06
@@ -108,17 +108,17 @@ builds:
     pick_rate: 0.05
     win_rate: 0.52
   - name: Warrior's Axe
-    pick_rate: 0.03
-    win_rate: 0.43
+    pick_rate: 0.04
+    win_rate: 0.42
   - name: Bluestone Pendant
     pick_rate: 0.02
     win_rate: 0.53
   - name: Gilded Arrow
     pick_rate: 0.02
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Sharpshooter's Arrow
     pick_rate: 0.02
-    win_rate: 0.59
+    win_rate: 0.58
   - name: Sundering Axe
     pick_rate: 0.02
     win_rate: 0.55
@@ -131,30 +131,30 @@ builds:
   - name: Bumba's Hammer
     pick_rate: 0.008
     win_rate: 0.56
-  - name: Sands Of Time
-    pick_rate: 0.006
-    win_rate: 0.27
   - name: Bumba's Spear
     pick_rate: 0.005
     win_rate: 0.6
+  - name: Sands Of Time
+    pick_rate: 0.005
+    win_rate: 0.27
   - name: Conduit Gem
-    pick_rate: 0.004
-    win_rate: 0.29
-  - name: Archmage's Gem
     pick_rate: 0.003
-    win_rate: 0.2
+    win_rate: 0.29
   - name: Death's Toll
     pick_rate: 0.003
-    win_rate: 0.67
-  - name: Pendulum of the Ages
-    pick_rate: 0.003
-    win_rate: 0.6
-  - name: Bumba's Golden Dagger
+    win_rate: 0.57
+  - name: Archmage's Gem
     pick_rate: 0.002
-    win_rate: 0.0
+    win_rate: 0.2
   - name: Death's Embrace
     pick_rate: 0.002
     win_rate: 0.25
+  - name: Pendulum of the Ages
+    pick_rate: 0.002
+    win_rate: 0.6
+  - name: Bumba's Golden Dagger
+    pick_rate: 0.001
+    win_rate: 0.0
   relic_sightings:
   - name: Agility Relic
     pick_rate: 0.48
@@ -170,31 +170,31 @@ builds:
     win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.06
-    win_rate: 0.47
+    win_rate: 0.48
   - name: Aegis of Acceleration
     pick_rate: 0.05
-    win_rate: 0.54
+    win_rate: 0.55
   source_url: https://smitebrain.com/gods/ymir/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5263157894736842
-  god_matches_won: 1050
-  god_matches_played: 1995
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5266764561918746
+  god_matches_won: 1076
+  god_matches_played: 2043
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.53
     win_rate: 0.5666
-    matches: 1057
+    matches: 1083
     basis: community
   relic:
     name: Agility Relic
     pick_rate: 0.48
     win_rate: 0.57
-    matches: 958
+    matches: 981
     basis: community
 - source: suggested
   archetype: core
@@ -237,9 +237,9 @@ builds:
       pick: 0.0
       fit: 0.34
     Kinetic Cuirass:
-      total: 0.65
+      total: 0.64
       efficiency: 0.61
-      win: 0.7
+      win: 0.69
       pick: 0.17
       fit: 0.74
     Freya's Tears:
@@ -275,13 +275,13 @@ builds:
     upgrade: Hunter's Cowl
     pick_rate: 0.53
     win_rate: 0.5666
-    matches: 1057
+    matches: 1083
     basis: community
   relic: &id002
     name: Agility Relic
     pick_rate: 0.48
     win_rate: 0.57
-    matches: 958
+    matches: 981
     basis: community
 - source: suggested
   archetype: bruiser
@@ -325,7 +325,7 @@ builds:
     Kinetic Cuirass:
       total: 0.64
       efficiency: 0.61
-      win: 0.7
+      win: 0.69
       pick: 0.17
       fit: 0.73
     Shield of the Phoenix:
@@ -410,9 +410,9 @@ builds:
       pick: 0.0
       fit: 0.24
     Kinetic Cuirass:
-      total: 0.62
+      total: 0.61
       efficiency: 0.61
-      win: 0.7
+      win: 0.69
       pick: 0.17
       fit: 0.54
     Freya's Tears:
@@ -472,9 +472,9 @@ builds:
       pick: 0.0
       fit: 0.2
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
-      win: 0.7
+      win: 0.69
       pick: 0.17
       fit: 0.48
     Bracer of The Abyss:
@@ -560,7 +560,7 @@ builds:
     Kinetic Cuirass:
       total: 0.61
       efficiency: 0.61
-      win: 0.7
+      win: 0.69
       pick: 0.17
       fit: 0.52
     Freya's Tears:
@@ -623,10 +623,10 @@ builds:
       pick: 0.0
       fit: 0.21
     Berserker's Shield:
-      total: 0.58
+      total: 0.59
       efficiency: 0.72
-      win: 0.57
-      pick: 0.44
+      win: 0.58
+      pick: 0.42
       fit: 0.33
     Jotunn's Revenge:
       total: 0.54
@@ -635,9 +635,9 @@ builds:
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
-      win: 0.7
+      win: 0.69
       pick: 0.17
       fit: 0.49
     Shield Splitter:
@@ -700,10 +700,10 @@ builds:
       pick: 0.0
       fit: 0.2
     Berserker's Shield:
-      total: 0.57
+      total: 0.58
       efficiency: 0.72
-      win: 0.57
-      pick: 0.44
+      win: 0.58
+      pick: 0.42
       fit: 0.28
     Jotunn's Revenge:
       total: 0.53
@@ -712,9 +712,9 @@ builds:
       pick: 0.0
       fit: 0.36
     Kinetic Cuirass:
-      total: 0.61
+      total: 0.6
       efficiency: 0.61
-      win: 0.7
+      win: 0.69
       pick: 0.17
       fit: 0.48
     Shield Splitter:
@@ -768,9 +768,9 @@ builds:
     Mail, Phoenix Feather, Leviathan''s Hide, Hide of the Nemean Lion, Glorious Pridwen.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.65
+      total: 0.64
       efficiency: 0.61
-      win: 0.7
+      win: 0.69
       pick: 0.17
       fit: 0.74
     Draconic Scale:

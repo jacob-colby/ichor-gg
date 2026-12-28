@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Vigilance
-  aspect_pick_rate: 0.44
+  aspect_pick_rate: 0.43
   aspect_win_rate: 0.57
   slot_order:
   - name: Devourer's Gauntlet
@@ -17,7 +17,7 @@ builds:
       win_rate: 0.6
     - name: Shifter's Shield
       pick_rate: 0.04
-      win_rate: 0.5
+      win_rate: 0.51
   - name: Dagger of Frenzy
     pick_rate: 0.38
     win_rate: 0.45
@@ -40,11 +40,11 @@ builds:
       win_rate: 0.47
   - name: Deathbringer
     pick_rate: 0.09
-    win_rate: 0.47
+    win_rate: 0.48
     alternates:
     - name: Dominance
-      pick_rate: 0.08
-      win_rate: 0.44
+      pick_rate: 0.09
+      win_rate: 0.43
     - name: Freya's Tears
       pick_rate: 0.08
       win_rate: 0.57
@@ -57,24 +57,24 @@ builds:
       win_rate: 0.49
     - name: Freya's Tears
       pick_rate: 0.05
-      win_rate: 0.6
+      win_rate: 0.61
   - name: Skeggox
     pick_rate: 0.03
-    win_rate: 0.41
+    win_rate: 0.42
     alternates:
     - name: Deathbringer
       pick_rate: 0.04
-      win_rate: 0.58
-    - name: Hunter's Bow
+      win_rate: 0.57
+    - name: Blinking Abyss
       pick_rate: 0.03
-      win_rate: 0.42
+      win_rate: 0.47
   community_starters:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.26
+    pick_rate: 0.27
     win_rate: 0.52
   - name: Bluestone Brooch
     pick_rate: 0.15
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Gilded Arrow
     pick_rate: 0.13
     win_rate: 0.29
@@ -83,18 +83,18 @@ builds:
     pick_rate: 0.46
     win_rate: 0.49
   - name: Aegis of Acceleration
-    pick_rate: 0.26
+    pick_rate: 0.25
     win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.14
     win_rate: 0.63
   starter_sightings:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.26
+    pick_rate: 0.27
     win_rate: 0.52
   - name: Bluestone Brooch
     pick_rate: 0.15
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Gilded Arrow
     pick_rate: 0.13
     win_rate: 0.29
@@ -106,13 +106,13 @@ builds:
     win_rate: 0.58
   - name: Sundering Axe
     pick_rate: 0.06
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Leather Cowl
     pick_rate: 0.05
     win_rate: 0.37
   - name: Warrior's Axe
     pick_rate: 0.04
-    win_rate: 0.6
+    win_rate: 0.61
   - name: Death's Embrace
     pick_rate: 0.03
     win_rate: 0.55
@@ -122,18 +122,18 @@ builds:
   - name: War Flag
     pick_rate: 0.009
     win_rate: 0.46
+  - name: Archmage's Gem
+    pick_rate: 0.006
+    win_rate: 0.19
   - name: Bumba's Hammer
     pick_rate: 0.006
     win_rate: 0.47
-  - name: Archmage's Gem
-    pick_rate: 0.005
-    win_rate: 0.21
-  - name: Selflessness
-    pick_rate: 0.005
-    win_rate: 0.42
   - name: War Banner
     pick_rate: 0.005
     win_rate: 0.79
+  - name: Selflessness
+    pick_rate: 0.004
+    win_rate: 0.42
   - name: Conduit Gem
     pick_rate: 0.003
     win_rate: 0.29
@@ -152,21 +152,21 @@ builds:
   - name: Blood-soaked Shroud
     pick_rate: 0.001
     win_rate: 0.5
+  - name: Bumba's Golden Dagger
+    pick_rate: 0.001
+    win_rate: 1.0
   - name: Bumba's Spear
     pick_rate: 0.001
     win_rate: 0.5
   - name: Vampiric Shroud
     pick_rate: 0.001
     win_rate: 0.0
-  - name: Bumba's Golden Dagger
-    pick_rate: 0.0
-    win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.46
     win_rate: 0.49
   - name: Aegis of Acceleration
-    pick_rate: 0.26
+    pick_rate: 0.25
     win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.14
@@ -179,28 +179,28 @@ builds:
     win_rate: 0.5
   - name: Agility Relic
     pick_rate: 0.03
-    win_rate: 0.54
+    win_rate: 0.55
   source_url: https://smitebrain.com/gods/heimdallr/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5092209258562288
-  god_matches_won: 1353
-  god_matches_played: 2657
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5077035950110051
+  god_matches_won: 1384
+  god_matches_played: 2726
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.39
-    win_rate: 0.4433
-    matches: 1036
+    pick_rate: 0.4
+    win_rate: 0.4453
+    matches: 1090
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.46
     win_rate: 0.49
-    matches: 1222
+    matches: 1254
     basis: community
 - source: suggested
   archetype: core
@@ -276,15 +276,15 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.39
-    win_rate: 0.4433
-    matches: 1036
+    pick_rate: 0.4
+    win_rate: 0.4453
+    matches: 1090
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.46
     win_rate: 0.49
-    matches: 1222
+    matches: 1254
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -375,8 +375,8 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Freya's Tears — magical protection
-    swap_item: Freya's Tears
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -397,7 +397,7 @@ builds:
       pick: 0.0
       fit: 0.52
     Jotunn's Revenge:
-      total: 0.48
+      total: 0.49
       efficiency: 0.66
       win: 0.47
       pick: 0.0
@@ -423,7 +423,7 @@ builds:
     Deathbringer:
       total: 0.46
       efficiency: 0.45
-      win: 0.47
+      win: 0.48
       pick: 0.15
       fit: 0.52
   community_ordered:
@@ -442,7 +442,7 @@ builds:
   - Shifter's Shield
   - Amanita Charm
   flex_slots:
-  - Shield of the Phoenix
+  - Shifter's Shield
   - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
@@ -471,7 +471,7 @@ builds:
       pick: 0.0
       fit: 0.44
     Kinetic Cuirass:
-      total: 0.49
+      total: 0.5
       efficiency: 0.61
       win: 0.47
       pick: 0.0
@@ -495,7 +495,7 @@ builds:
       pick: 0.16
       fit: 0.37
     Amanita Charm:
-      total: 0.55
+      total: 0.56
       efficiency: 0.69
       win: 0.47
       pick: 0.0
@@ -532,7 +532,7 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Jotunn''s Revenge, The Reaper, Tyrfing, Tekko-Kagi, Silverbranch
-    Bow, Eye of the Storm, The Crusher, Demon Blade, Titan''s Bane, Riptalon, Heartseeker,
+    Bow, Eye of the Storm, The Crusher, Titan''s Bane, Riptalon, Demon Blade, Heartseeker,
     Toxic Blade, Avatar''s Parashu, Lernaean Bow, Hydra''s Lament, Pendulum Blade,
     Avenging Blade, Rage, Golden Blade, Bloodforge, Qin''s Blade, Arondight, The Executioner,
     Barbed Carver, Oath-Sworn Spear, Screeching Gargoyle, Musashi''s Dual Swords.'
@@ -658,7 +658,7 @@ builds:
   - Eye of Erebus
   - Demon Blade
   flex_slots:
-  - Arondight
+  - Eye of Erebus
   - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
@@ -814,21 +814,21 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 929
-    wins: 533
+    window_end: '2026-12-28'
+    matches: 934
+    wins: 537
     win_share: 0.57
     aggregate:
-      aspect_matches: 1162
-      aspect_win_rate: 0.57
-      no_aspect_matches: 1495
-      no_aspect_win_rate: 0.462
+      aspect_matches: 1183
+      aspect_win_rate: 0.571
+      no_aspect_matches: 1543
+      no_aspect_win_rate: 0.459
     roles:
     - role: Solo
-      matches: 671
+      matches: 675
       share: 0.72
     - role: Support
-      matches: 173
+      matches: 174
       share: 0.19
     - role: Jungle
       matches: 57
@@ -903,6 +903,8 @@ community_aspects:
       share: 0.0
     - name: Bumba's Cudgel
       share: 0.0
+    - name: Bumba's Golden Dagger
+      share: 0.0
     - name: Bumba's Spear
       share: 0.0
     - name: Gilded Arrow
@@ -915,6 +917,6 @@ community_aspects:
     - name: Aegis of Acceleration
       share: 0.18
     matches_by_window:
-      ob50: 929
+      ob50: 934
       ob49: 1066
 ---

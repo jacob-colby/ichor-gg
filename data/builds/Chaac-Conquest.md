@@ -6,25 +6,25 @@ builds:
 - source: community
   aspect: Aspect of Fulmination
   aspect_pick_rate: 0.29
-  aspect_win_rate: 0.56
+  aspect_win_rate: 0.57
   slot_order:
   - name: Bancroft's Talon
     pick_rate: 0.22
     win_rate: 0.47
     alternates:
     - name: Devourer's Gauntlet
-      pick_rate: 0.18
-      win_rate: 0.59
+      pick_rate: 0.19
+      win_rate: 0.58
     - name: Shifter's Shield
       pick_rate: 0.1
       win_rate: 0.46
   - name: Prophetic Cloak
-    pick_rate: 0.12
-    win_rate: 0.5
+    pick_rate: 0.13
+    win_rate: 0.48
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.12
-      win_rate: 0.58
+      win_rate: 0.59
     - name: Breastplate of Valor
       pick_rate: 0.08
       win_rate: 0.5
@@ -33,33 +33,33 @@ builds:
     win_rate: 0.49
     alternates:
     - name: Brawler’s Beat Stick
-      pick_rate: 0.09
+      pick_rate: 0.08
       win_rate: 0.43
     - name: Genji's Guard
-      pick_rate: 0.09
+      pick_rate: 0.08
       win_rate: 0.5
   - name: Genji's Guard
     pick_rate: 0.07
-    win_rate: 0.69
+    win_rate: 0.67
     alternates:
     - name: Freya's Tears
       pick_rate: 0.12
-      win_rate: 0.58
+      win_rate: 0.57
     - name: Brawler’s Beat Stick
       pick_rate: 0.06
-      win_rate: 0.64
+      win_rate: 0.61
   - name: Sundering Echo
     pick_rate: 0.05
     win_rate: 0.41
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.12
+      pick_rate: 0.13
       win_rate: 0.64
     - name: Soul Reaver
       pick_rate: 0.03
       win_rate: 0.58
   - name: Medal of Defense
-    pick_rate: 0.03
+    pick_rate: 0.02
     win_rate: 0.56
     alternates:
     - name: Veve Charm
@@ -70,18 +70,18 @@ builds:
       win_rate: 0.57
   community_starters:
   - name: Bluestone Brooch
-    pick_rate: 0.36
+    pick_rate: 0.37
     win_rate: 0.61
   - name: Bluestone Pendant
     pick_rate: 0.35
     win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.06
-    win_rate: 0.48
+    win_rate: 0.45
   community_relics:
   - name: Sundering Arc
-    pick_rate: 0.35
-    win_rate: 0.51
+    pick_rate: 0.36
+    win_rate: 0.52
   - name: Blink Rune
     pick_rate: 0.19
     win_rate: 0.5
@@ -90,23 +90,23 @@ builds:
     win_rate: 0.44
   starter_sightings:
   - name: Bluestone Brooch
-    pick_rate: 0.36
+    pick_rate: 0.37
     win_rate: 0.61
   - name: Bluestone Pendant
     pick_rate: 0.35
     win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.06
-    win_rate: 0.48
+    win_rate: 0.45
   - name: Conduit Gem
     pick_rate: 0.05
     win_rate: 0.29
   - name: Sundering Axe
-    pick_rate: 0.05
+    pick_rate: 0.04
     win_rate: 0.69
   - name: Pendulum of the Ages
     pick_rate: 0.03
-    win_rate: 0.44
+    win_rate: 0.4
   - name: Warrior's Axe
     pick_rate: 0.03
     win_rate: 0.17
@@ -120,18 +120,18 @@ builds:
     pick_rate: 0.01
     win_rate: 0.5
   - name: Blood-soaked Shroud
-    pick_rate: 0.009
+    pick_rate: 0.008
     win_rate: 0.67
   - name: Bumba's Hammer
     pick_rate: 0.006
     win_rate: 0.5
+  - name: Leather Cowl
+    pick_rate: 0.006
+    win_rate: 0.0
   - name: Death's Embrace
     pick_rate: 0.003
     win_rate: 1.0
   - name: Death's Toll
-    pick_rate: 0.003
-    win_rate: 0.0
-  - name: Leather Cowl
     pick_rate: 0.003
     win_rate: 0.0
   - name: Selflessness
@@ -139,8 +139,8 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Sundering Arc
-    pick_rate: 0.35
-    win_rate: 0.51
+    pick_rate: 0.36
+    win_rate: 0.52
   - name: Blink Rune
     pick_rate: 0.19
     win_rate: 0.5
@@ -152,31 +152,31 @@ builds:
     win_rate: 0.43
   - name: Purification Beads
     pick_rate: 0.14
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Agility Relic
     pick_rate: 0.01
     win_rate: 0.75
   source_url: https://smitebrain.com/gods/chaac/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.4943181818181818
-  god_matches_won: 174
-  god_matches_played: 352
+  last_verified: '2026-12-28'
+  god_win_rate: 0.49584487534626037
+  god_matches_won: 179
+  god_matches_played: 361
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.71
-    win_rate: 0.5213
-    matches: 250
+    pick_rate: 0.72
+    win_rate: 0.5225
+    matches: 260
     basis: community
   relic:
     name: Sundering Arc
-    pick_rate: 0.35
-    win_rate: 0.51
-    matches: 123
+    pick_rate: 0.36
+    win_rate: 0.52
+    matches: 130
     basis: community
 - source: suggested
   archetype: core
@@ -188,8 +188,8 @@ builds:
   - Shifter's Shield
   - Amanita Charm
   flex_slots:
-  - Jotunn's Revenge
   - Shifter's Shield
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -212,9 +212,9 @@ builds:
     Blade, Gladiator''s Shield, Void Stone, Sanguine Lash, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
-      total: 0.6
+      total: 0.59
       efficiency: 0.69
-      win: 0.69
+      win: 0.67
       pick: 0.12
       fit: 0.26
     Jotunn's Revenge:
@@ -238,7 +238,7 @@ builds:
     Shifter's Shield:
       total: 0.52
       efficiency: 0.51
-      win: 0.58
+      win: 0.59
       pick: 0.16
       fit: 0.48
     Amanita Charm:
@@ -253,15 +253,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.71
-    win_rate: 0.5213
-    matches: 250
+    pick_rate: 0.72
+    win_rate: 0.5225
+    matches: 260
     basis: community
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.35
-    win_rate: 0.51
-    matches: 123
+    pick_rate: 0.36
+    win_rate: 0.52
+    matches: 130
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -297,9 +297,9 @@ builds:
     Gladiator''s Shield, Pendulum Blade, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
-      total: 0.6
+      total: 0.59
       efficiency: 0.69
-      win: 0.69
+      win: 0.67
       pick: 0.12
       fit: 0.27
     Jotunn's Revenge:
@@ -370,9 +370,9 @@ builds:
     Wake, Avenging Blade, Wyrmskin Hide, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
-      total: 0.6
+      total: 0.59
       efficiency: 0.69
-      win: 0.69
+      win: 0.67
       pick: 0.12
       fit: 0.26
     Jotunn's Revenge:
@@ -394,9 +394,9 @@ builds:
       pick: 0.0
       fit: 0.38
     Shifter's Shield:
-      total: 0.5
+      total: 0.51
       efficiency: 0.51
-      win: 0.58
+      win: 0.59
       pick: 0.16
       fit: 0.36
     Amanita Charm:
@@ -446,7 +446,7 @@ builds:
     Genji's Guard:
       total: 0.59
       efficiency: 0.69
-      win: 0.69
+      win: 0.67
       pick: 0.12
       fit: 0.24
     Jotunn's Revenge:
@@ -517,9 +517,9 @@ builds:
     Shield, Wyrmskin Hide, Sanguine Lash, Tekko-Kagi, Oath-Sworn Spear.'
   slot_scores:
     Genji's Guard:
-      total: 0.59
+      total: 0.58
       efficiency: 0.69
-      win: 0.69
+      win: 0.67
       pick: 0.12
       fit: 0.22
     Jotunn's Revenge:
@@ -543,7 +543,7 @@ builds:
     Shifter's Shield:
       total: 0.51
       efficiency: 0.51
-      win: 0.58
+      win: 0.59
       pick: 0.16
       fit: 0.41
     Amanita Charm:
@@ -597,9 +597,9 @@ builds:
       pick: 0.0
       fit: 0.51
     Genji's Guard:
-      total: 0.59
+      total: 0.58
       efficiency: 0.69
-      win: 0.69
+      win: 0.67
       pick: 0.12
       fit: 0.19
     Berserker's Shield:
@@ -647,8 +647,8 @@ builds:
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
+    swap: Shifter's Shield — magical protection
+    swap_item: Shifter's Shield
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -665,9 +665,9 @@ builds:
     Void Shield.'
   slot_scores:
     Genji's Guard:
-      total: 0.62
+      total: 0.61
       efficiency: 0.69
-      win: 0.69
+      win: 0.67
       pick: 0.12
       fit: 0.4
     Breastplate of Valor:
@@ -798,59 +798,62 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 79
-    wins: 47
+    window_end: '2026-12-28'
+    matches: 81
+    wins: 48
     win_share: 0.59
     aggregate:
-      aspect_matches: 101
-      aspect_win_rate: 0.564
-      no_aspect_matches: 251
-      no_aspect_win_rate: 0.466
+      aspect_matches: 105
+      aspect_win_rate: 0.571
+      no_aspect_matches: 256
+      no_aspect_win_rate: 0.465
     roles:
     - role: Solo
-      matches: 59
-      share: 0.75
+      matches: 60
+      share: 0.74
     - role: Jungle
       matches: 11
       share: 0.14
     - role: Mid
       matches: 8
       share: 0.1
+    - role: Carry
+      matches: 1
+      share: 0.01
     - role: Support
       matches: 1
       share: 0.01
     base_role: Solo
-    base_role_share: 0.75
+    base_role_share: 0.74
     role_shift: null
     items:
     - name: Freya's Tears
       share: 0.38
     - name: Shifter's Shield
-      share: 0.33
+      share: 0.32
     - name: Devourer's Gauntlet
-      share: 0.28
+      share: 0.3
     - name: Jotunn's Revenge
-      share: 0.24
+      share: 0.25
     - name: Eye of the Storm
-      share: 0.22
+      share: 0.21
+    - name: Heartseeker
+      share: 0.2
     - name: Totem of Death
       share: 0.2
-    - name: Heartseeker
-      share: 0.19
     - name: Brawler’s Beat Stick
-      share: 0.18
+      share: 0.17
     starters:
     - name: Bluestone Brooch
-      share: 0.54
+      share: 0.56
     - name: Bluestone Pendant
       share: 0.25
     - name: Archmage's Gem
       share: 0.11
     - name: Blood-soaked Shroud
-      share: 0.03
+      share: 0.02
     - name: Conduit Gem
-      share: 0.03
+      share: 0.02
     - name: Bumba's Cudgel
       share: 0.01
     - name: Bumba's Hammer
@@ -863,9 +866,9 @@ community_aspects:
     - name: Aegis of Acceleration
       share: 0.25
     - name: Blink Rune
-      share: 0.18
+      share: 0.19
     matches_by_window:
-      ob50: 79
+      ob50: 81
       ob49: 114
       ob48: 98
 ---

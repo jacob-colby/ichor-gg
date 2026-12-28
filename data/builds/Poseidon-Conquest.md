@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of the Trident
   aspect_pick_rate: 0.18
-  aspect_win_rate: 0.52
+  aspect_win_rate: 0.53
   slot_order:
   - name: Spear of Desolation
     pick_rate: 0.27
@@ -16,25 +16,25 @@ builds:
       pick_rate: 0.24
       win_rate: 0.58
     - name: Book of Thoth
-      pick_rate: 0.14
-      win_rate: 0.54
+      pick_rate: 0.15
+      win_rate: 0.53
   - name: The World Stone
     pick_rate: 0.07
-    win_rate: 0.49
+    win_rate: 0.48
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.34
+      pick_rate: 0.33
       win_rate: 0.53
     - name: Doom Orb
       pick_rate: 0.07
       win_rate: 0.48
   - name: Nimble Ring
     pick_rate: 0.26
-    win_rate: 0.53
+    win_rate: 0.54
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.2
-      win_rate: 0.54
+      win_rate: 0.53
     - name: Spear of Desolation
       pick_rate: 0.05
       win_rate: 0.63
@@ -54,20 +54,20 @@ builds:
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.11
-      win_rate: 0.56
+      win_rate: 0.57
     - name: Evil Eye
       pick_rate: 0.06
       win_rate: 0.49
   - name: Blinking Abyss
     pick_rate: 0.04
-    win_rate: 0.69
+    win_rate: 0.68
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.06
-      win_rate: 0.57
+      win_rate: 0.58
     - name: Evil Eye
       pick_rate: 0.04
-      win_rate: 0.44
+      win_rate: 0.45
   community_starters:
   - name: Pendulum of the Ages
     pick_rate: 0.36
@@ -77,17 +77,17 @@ builds:
     win_rate: 0.42
   - name: Archmage's Gem
     pick_rate: 0.13
-    win_rate: 0.59
+    win_rate: 0.6
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.58
+    pick_rate: 0.59
     win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.4
-    win_rate: 0.54
-  - name: Blink Rune
-    pick_rate: 0.006
-    win_rate: 0.69
+    win_rate: 0.55
+  - name: Agility Relic
+    pick_rate: 0.005
+    win_rate: 0.55
   starter_sightings:
   - name: Pendulum of the Ages
     pick_rate: 0.36
@@ -97,7 +97,7 @@ builds:
     win_rate: 0.42
   - name: Archmage's Gem
     pick_rate: 0.13
-    win_rate: 0.59
+    win_rate: 0.6
   - name: Conduit Gem
     pick_rate: 0.08
     win_rate: 0.49
@@ -112,16 +112,16 @@ builds:
     win_rate: 0.65
   - name: Leather Cowl
     pick_rate: 0.02
-    win_rate: 0.3
+    win_rate: 0.31
   - name: Death's Embrace
     pick_rate: 0.01
     win_rate: 0.69
   - name: Bumba's Hammer
     pick_rate: 0.009
-    win_rate: 0.64
+    win_rate: 0.65
   - name: Bumba's Spear
     pick_rate: 0.009
-    win_rate: 0.45
+    win_rate: 0.48
   - name: Death's Toll
     pick_rate: 0.008
     win_rate: 0.6
@@ -134,15 +134,15 @@ builds:
   - name: Blood-soaked Shroud
     pick_rate: 0.004
     win_rate: 0.7
-  - name: Bluestone Pendant
-    pick_rate: 0.003
-    win_rate: 0.67
   - name: Vampiric Shroud
     pick_rate: 0.003
-    win_rate: 0.67
+    win_rate: 0.57
   - name: Bluestone Brooch
     pick_rate: 0.002
     win_rate: 0.5
+  - name: Bluestone Pendant
+    pick_rate: 0.002
+    win_rate: 0.67
   - name: Sundering Axe
     pick_rate: 0.001
     win_rate: 0.67
@@ -157,44 +157,44 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.58
+    pick_rate: 0.59
     win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.4
-    win_rate: 0.54
-  - name: Blink Rune
-    pick_rate: 0.006
-    win_rate: 0.69
+    win_rate: 0.55
   - name: Agility Relic
     pick_rate: 0.005
     win_rate: 0.55
+  - name: Blink Rune
+    pick_rate: 0.005
+    win_rate: 0.69
   - name: Phantom Shell
     pick_rate: 0.005
     win_rate: 0.67
   - name: Sundering Arc
-    pick_rate: 0.003
+    pick_rate: 0.002
     win_rate: 0.17
   source_url: https://smitebrain.com/gods/poseidon/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5353364367329666
-  god_matches_won: 1265
-  god_matches_played: 2363
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5367464905037159
+  god_matches_won: 1300
+  god_matches_played: 2422
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.54
     win_rate: 0.5267
-    matches: 1276
+    matches: 1308
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.58
+    pick_rate: 0.59
     win_rate: 0.53
-    matches: 1371
+    matches: 1429
     basis: community
 - source: suggested
   archetype: core
@@ -274,13 +274,13 @@ builds:
     upgrade: Pendulum of the Ages
     pick_rate: 0.54
     win_rate: 0.5267
-    matches: 1276
+    matches: 1308
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.58
+    pick_rate: 0.59
     win_rate: 0.53
-    matches: 1371
+    matches: 1429
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -310,15 +310,15 @@ builds:
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Soul
     Gem, Death Metal, Heartwood Charm, The Cosmic Horror, Ancient Signet, Polynomicon,
     Spear of the Magus, Chronos'' Pendant, Dreamer''s Idol, Gluttonous Grimoire, Bragi''s
-    Harp, Soul Reaver, Gem of Focus, Book of Thoth, The World Stone, Blood-Bound Book,
+    Harp, Soul Reaver, Gem of Focus, Book of Thoth, Blood-Bound Book, The World Stone,
     Triton''s Conch, Bancroft''s Talon, Genji''s Guard, Jade Scepter, Divine Ruin,
     Ethereal Staff, Wish-Granting Pearl, Necronomicon, Staff of Myrddin.'
   slot_scores:
     Book of Thoth:
       total: 0.48
       efficiency: 0.49
-      win: 0.54
-      pick: 0.14
+      win: 0.53
+      pick: 0.15
       fit: 0.39
     Spear of Desolation:
       total: 0.55
@@ -613,7 +613,7 @@ builds:
     this god: Soul Gem, Gluttonous Grimoire, Bragi''s Harp, Bracer of The Abyss, Death
     Metal, Blood-Bound Book, The Cosmic Horror, Spear of the Magus, Heartwood Charm,
     Ancient Signet, Dreamer''s Idol, Chronos'' Pendant, Polynomicon, Bancroft''s Talon,
-    Soul Reaver, Gem of Focus, Book of Thoth, Typhon’s Heart, The World Stone, Jade
+    Soul Reaver, Gem of Focus, Typhon’s Heart, Book of Thoth, The World Stone, Jade
     Scepter, Divine Ruin, Ethereal Staff, Triton''s Conch, Helm of Radiance.'
   slot_scores:
     Bracer of The Abyss:
@@ -629,9 +629,9 @@ builds:
       pick: 0.0
       fit: 0.63
     Nimble Ring:
-      total: 0.53
+      total: 0.54
       efficiency: 0.58
-      win: 0.53
+      win: 0.54
       pick: 0.4
       fit: 0.48
     Rod of Tahuti:
@@ -765,8 +765,8 @@ builds:
     Idol, The Reaper, Pendulum Blade, Gluttonous Grimoire, Heartwood Charm, Lernaean
     Bow, Arondight, Avatar''s Parashu, Chronos'' Pendant, Dominance, Ancient Signet,
     Silverbranch Bow, Polynomicon, Golden Blade, Bracer of The Abyss, Gem of Focus,
-    Soul Reaver, Runeforged Hammer, Toxic Blade, Triton''s Conch, Qin''s Blade, The
-    World Stone, Avenging Blade.'
+    Soul Reaver, Runeforged Hammer, Toxic Blade, Triton''s Conch, Qin''s Blade, Avenging
+    Blade, The World Stone.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.57
@@ -787,9 +787,9 @@ builds:
       pick: 0.27
       fit: 0.55
     Nimble Ring:
-      total: 0.49
+      total: 0.5
       efficiency: 0.52
-      win: 0.53
+      win: 0.54
       pick: 0.4
       fit: 0.35
     Rod of Tahuti:
@@ -842,15 +842,15 @@ builds:
     Hydra''s Lament, Gluttonous Grimoire, The Crusher, Titan''s Bane, Heartwood Charm,
     Heartseeker, Chronos'' Pendant, Bragi''s Harp, Tyrfing, Pendulum Blade, Ancient
     Signet, The Reaper, Avatar''s Parashu, Polynomicon, Arondight, Gem of Focus, Soul
-    Reaver, Blood-Bound Book, The World Stone, Tekko-Kagi, Triton''s Conch, Book of
-    Thoth, Runeforged Hammer, Shield Splitter, Divine Ruin, Avenging Blade, Dominance,
+    Reaver, Blood-Bound Book, Tekko-Kagi, Triton''s Conch, The World Stone, Runeforged
+    Hammer, Book of Thoth, Shield Splitter, Divine Ruin, Avenging Blade, Dominance,
     Ethereal Staff, Golden Blade, Silverbranch Bow.'
   slot_scores:
     Book of Thoth:
-      total: 0.47
+      total: 0.46
       efficiency: 0.49
-      win: 0.54
-      pick: 0.14
+      win: 0.53
+      pick: 0.15
       fit: 0.31
     Jotunn's Revenge:
       total: 0.58
@@ -982,18 +982,18 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 340
-    wins: 180
+    window_end: '2026-12-28'
+    matches: 344
+    wins: 184
     win_share: 0.53
     aggregate:
-      aspect_matches: 421
-      aspect_win_rate: 0.525
-      no_aspect_matches: 1942
+      aspect_matches: 428
+      aspect_win_rate: 0.53
+      no_aspect_matches: 1994
       no_aspect_win_rate: 0.538
     roles:
     - role: Carry
-      matches: 263
+      matches: 266
       share: 0.77
     - role: Jungle
       matches: 44
@@ -1002,7 +1002,7 @@ community_aspects:
       matches: 22
       share: 0.06
     - role: Solo
-      matches: 11
+      matches: 12
       share: 0.03
     base_role: Mid
     base_role_share: 0.06
@@ -1012,7 +1012,7 @@ community_aspects:
       says: 'most Aspect of the Trident players do not play Mid: Carry 77%, Mid 6%'
     items:
     - name: Devourer's Gauntlet
-      share: 0.66
+      share: 0.67
     - name: Dominance
       share: 0.51
     - name: Dagger of Frenzy
@@ -1020,13 +1020,13 @@ community_aspects:
     - name: Deathbringer
       share: 0.49
     - name: Demon Blade
-      share: 0.46
+      share: 0.47
     - name: Silverbranch Bow
       share: 0.27
     - name: The Executioner
-      share: 0.24
+      share: 0.25
     - name: Bracer of The Abyss
-      share: 0.2
+      share: 0.19
     starters:
     - name: Sharpshooter's Arrow
       share: 0.51
@@ -1064,11 +1064,11 @@ community_aspects:
     - name: Purification Beads
       share: 0.59
     - name: Aegis of Acceleration
-      share: 0.39
+      share: 0.38
     - name: Agility Relic
       share: 0.02
     matches_by_window:
-      ob50: 340
+      ob50: 344
       ob49: 253
       ob48: 119
 ---

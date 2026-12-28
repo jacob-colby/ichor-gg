@@ -20,11 +20,11 @@ builds:
       win_rate: 0.42
   - name: Shifter's Shield
     pick_rate: 0.25
-    win_rate: 0.52
+    win_rate: 0.53
     alternates:
     - name: Brawler’s Beat Stick
       pick_rate: 0.11
-      win_rate: 0.47
+      win_rate: 0.46
     - name: Hydra's Lament
       pick_rate: 0.07
       win_rate: 0.46
@@ -34,23 +34,23 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.13
-      win_rate: 0.51
+      win_rate: 0.52
     - name: Shifter's Shield
       pick_rate: 0.09
       win_rate: 0.52
   - name: Freya's Tears
     pick_rate: 0.14
-    win_rate: 0.47
+    win_rate: 0.46
     alternates:
     - name: Heartseeker
       pick_rate: 0.11
       win_rate: 0.54
     - name: Sundering Echo
       pick_rate: 0.09
-      win_rate: 0.61
+      win_rate: 0.6
   - name: Sundering Echo
     pick_rate: 0.07
-    win_rate: 0.57
+    win_rate: 0.56
     alternates:
     - name: Freya's Tears
       pick_rate: 0.09
@@ -74,45 +74,45 @@ builds:
     win_rate: 0.58
   - name: Bumba's Cudgel
     pick_rate: 0.21
-    win_rate: 0.38
+    win_rate: 0.39
   - name: Bluestone Brooch
     pick_rate: 0.1
     win_rate: 0.53
   community_relics:
   - name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.46
+    win_rate: 0.47
   - name: Blink Rune
     pick_rate: 0.29
     win_rate: 0.48
   - name: Purification Beads
     pick_rate: 0.15
-    win_rate: 0.48
+    win_rate: 0.49
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.38
     win_rate: 0.58
   - name: Bumba's Cudgel
     pick_rate: 0.21
-    win_rate: 0.38
+    win_rate: 0.39
   - name: Bluestone Brooch
     pick_rate: 0.1
     win_rate: 0.53
   - name: Hunter's Cowl
     pick_rate: 0.08
-    win_rate: 0.57
+    win_rate: 0.56
   - name: Bluestone Pendant
     pick_rate: 0.06
     win_rate: 0.37
   - name: Leather Cowl
     pick_rate: 0.06
-    win_rate: 0.39
+    win_rate: 0.4
   - name: Death's Embrace
     pick_rate: 0.02
-    win_rate: 0.53
+    win_rate: 0.54
   - name: Death's Toll
     pick_rate: 0.02
-    win_rate: 0.37
+    win_rate: 0.38
   - name: Archmage's Gem
     pick_rate: 0.01
     win_rate: 0.41
@@ -121,7 +121,7 @@ builds:
     win_rate: 0.3
   - name: Warrior's Axe
     pick_rate: 0.01
-    win_rate: 0.35
+    win_rate: 0.36
   - name: Conduit Gem
     pick_rate: 0.007
     win_rate: 0.25
@@ -130,7 +130,7 @@ builds:
     win_rate: 0.38
   - name: Bumba's Golden Dagger
     pick_rate: 0.004
-    win_rate: 0.17
+    win_rate: 0.29
   - name: Vampiric Shroud
     pick_rate: 0.004
     win_rate: 0.17
@@ -155,43 +155,43 @@ builds:
   relic_sightings:
   - name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.46
+    win_rate: 0.47
   - name: Blink Rune
     pick_rate: 0.29
     win_rate: 0.48
   - name: Purification Beads
     pick_rate: 0.15
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.14
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Phantom Shell
     pick_rate: 0.09
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Agility Relic
-    pick_rate: 0.01
-    win_rate: 0.38
+    pick_rate: 0.02
+    win_rate: 0.41
   source_url: https://smitebrain.com/gods/ravana/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.48557397176181705
-  god_matches_won: 791
-  god_matches_played: 1629
+  last_verified: '2026-12-28'
+  god_win_rate: 0.4859365649311789
+  god_matches_won: 812
+  god_matches_played: 1671
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.59
-    win_rate: 0.5088
-    matches: 961
+    win_rate: 0.5124
+    matches: 986
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.46
-    matches: 505
+    win_rate: 0.47
+    matches: 518
     basis: community
 - source: suggested
   archetype: core
@@ -269,14 +269,14 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.59
-    win_rate: 0.5088
-    matches: 961
+    win_rate: 0.5124
+    matches: 986
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.46
-    matches: 505
+    win_rate: 0.47
+    matches: 518
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -707,7 +707,7 @@ builds:
     Freya's Tears:
       total: 0.51
       efficiency: 0.61
-      win: 0.47
+      win: 0.46
       pick: 0.23
       fit: 0.52
     Shield of the Phoenix:
@@ -813,15 +813,15 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
+    window_end: '2026-12-28'
     matches: 148
     wins: 63
     win_share: 0.43
     aggregate:
-      aspect_matches: 169
-      aspect_win_rate: 0.426
-      no_aspect_matches: 1460
-      no_aspect_win_rate: 0.492
+      aspect_matches: 171
+      aspect_win_rate: 0.427
+      no_aspect_matches: 1500
+      no_aspect_win_rate: 0.493
     roles:
     - role: Solo
       matches: 105

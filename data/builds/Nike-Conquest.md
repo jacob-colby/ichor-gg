@@ -9,7 +9,7 @@ builds:
   aspect_win_rate: 0.52
   slot_order:
   - name: Jotunn's Revenge
-    pick_rate: 0.29
+    pick_rate: 0.3
     win_rate: 0.51
     alternates:
     - name: Shifter's Shield
@@ -24,22 +24,22 @@ builds:
     alternates:
     - name: Transcendence
       pick_rate: 0.13
-      win_rate: 0.55
+      win_rate: 0.54
     - name: Brawler’s Beat Stick
       pick_rate: 0.12
-      win_rate: 0.52
+      win_rate: 0.53
   - name: Freya's Tears
     pick_rate: 0.14
     win_rate: 0.53
     alternates:
     - name: Brawler’s Beat Stick
-      pick_rate: 0.12
-      win_rate: 0.48
+      pick_rate: 0.11
+      win_rate: 0.49
     - name: Heartseeker
       pick_rate: 0.1
       win_rate: 0.57
   - name: Heartseeker
-    pick_rate: 0.15
+    pick_rate: 0.16
     win_rate: 0.51
     alternates:
     - name: Freya's Tears
@@ -54,12 +54,12 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.06
-      win_rate: 0.6
+      win_rate: 0.59
     - name: Heartseeker
       pick_rate: 0.06
-      win_rate: 0.59
+      win_rate: 0.57
   - name: Skeggox
-    pick_rate: 0.04
+    pick_rate: 0.03
     win_rate: 0.58
     alternates:
     - name: Medal of Defense
@@ -70,34 +70,34 @@ builds:
       win_rate: 0.5
   community_starters:
   - name: Bluestone Brooch
-    pick_rate: 0.34
+    pick_rate: 0.33
     win_rate: 0.61
   - name: Bluestone Pendant
-    pick_rate: 0.27
+    pick_rate: 0.26
     win_rate: 0.42
   - name: Archmage's Gem
     pick_rate: 0.17
-    win_rate: 0.54
+    win_rate: 0.53
   community_relics:
   - name: Sundering Arc
     pick_rate: 0.28
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.25
     win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.22
-    win_rate: 0.5
+    win_rate: 0.51
   starter_sightings:
   - name: Bluestone Brooch
-    pick_rate: 0.34
+    pick_rate: 0.33
     win_rate: 0.61
   - name: Bluestone Pendant
-    pick_rate: 0.27
+    pick_rate: 0.26
     win_rate: 0.42
   - name: Archmage's Gem
     pick_rate: 0.17
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Conduit Gem
     pick_rate: 0.11
     win_rate: 0.37
@@ -106,7 +106,7 @@ builds:
     win_rate: 0.57
   - name: Sundering Axe
     pick_rate: 0.02
-    win_rate: 0.6
+    win_rate: 0.64
   - name: Warrior's Axe
     pick_rate: 0.02
     win_rate: 0.48
@@ -121,7 +121,7 @@ builds:
     win_rate: 0.46
   - name: Sands Of Time
     pick_rate: 0.01
-    win_rate: 0.27
+    win_rate: 0.31
   - name: Bumba's Hammer
     pick_rate: 0.007
     win_rate: 0.5
@@ -149,16 +149,16 @@ builds:
   relic_sightings:
   - name: Sundering Arc
     pick_rate: 0.28
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.25
     win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.22
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Blink Rune
     pick_rate: 0.13
-    win_rate: 0.61
+    win_rate: 0.6
   - name: Phantom Shell
     pick_rate: 0.12
     win_rate: 0.46
@@ -166,26 +166,26 @@ builds:
     pick_rate: 0.007
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/nike/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5106186518928901
-  god_matches_won: 553
-  god_matches_played: 1083
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5116279069767442
+  god_matches_won: 572
+  god_matches_played: 1118
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.61
-    win_rate: 0.5259
-    matches: 661
+    pick_rate: 0.59
+    win_rate: 0.5263
+    matches: 660
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.28
-    win_rate: 0.49
-    matches: 303
+    win_rate: 0.5
+    matches: 313
     basis: community
 - source: suggested
   archetype: core
@@ -230,7 +230,7 @@ builds:
       total: 0.53
       efficiency: 0.66
       win: 0.51
-      pick: 0.29
+      pick: 0.3
       fit: 0.39
     Kinetic Cuirass:
       total: 0.54
@@ -262,15 +262,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.61
-    win_rate: 0.5259
-    matches: 661
+    pick_rate: 0.59
+    win_rate: 0.5263
+    matches: 660
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.28
-    win_rate: 0.49
-    matches: 303
+    win_rate: 0.5
+    matches: 313
     basis: community
 - source: suggested
   archetype: bruiser
@@ -309,7 +309,7 @@ builds:
       total: 0.54
       efficiency: 0.66
       win: 0.51
-      pick: 0.29
+      pick: 0.3
       fit: 0.4
     Kinetic Cuirass:
       total: 0.54
@@ -389,7 +389,7 @@ builds:
       total: 0.56
       efficiency: 0.66
       win: 0.51
-      pick: 0.29
+      pick: 0.3
       fit: 0.54
     Kinetic Cuirass:
       total: 0.52
@@ -541,7 +541,7 @@ builds:
       total: 0.54
       efficiency: 0.66
       win: 0.51
-      pick: 0.29
+      pick: 0.3
       fit: 0.42
     Kinetic Cuirass:
       total: 0.53
@@ -603,7 +603,7 @@ builds:
       total: 0.53
       efficiency: 0.66
       win: 0.51
-      pick: 0.29
+      pick: 0.3
       fit: 0.39
     Kinetic Cuirass:
       total: 0.54
@@ -658,27 +658,27 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 384
-    wins: 203
+    window_end: '2026-12-28'
+    matches: 390
+    wins: 207
     win_share: 0.53
     aggregate:
-      aspect_matches: 494
-      aspect_win_rate: 0.522
-      no_aspect_matches: 589
-      no_aspect_win_rate: 0.501
+      aspect_matches: 514
+      aspect_win_rate: 0.523
+      no_aspect_matches: 604
+      no_aspect_win_rate: 0.502
     roles:
     - role: Jungle
-      matches: 225
-      share: 0.59
+      matches: 228
+      share: 0.58
     - role: Solo
-      matches: 82
+      matches: 83
       share: 0.21
     - role: Mid
-      matches: 71
+      matches: 72
       share: 0.18
     - role: Carry
-      matches: 3
+      matches: 4
       share: 0.01
     - role: Support
       matches: 3
@@ -687,20 +687,20 @@ community_aspects:
     base_role_share: 0.21
     role_shift:
       role: Jungle
-      share: 0.59
-      says: 'most Aspect of Victorious Conquest players do not play Solo: Jungle 59%,
+      share: 0.58
+      says: 'most Aspect of Victorious Conquest players do not play Solo: Jungle 58%,
         Solo 21%'
     items:
     - name: Jotunn's Revenge
       share: 0.92
     - name: Heartseeker
       share: 0.75
-    - name: Transcendence
-      share: 0.57
     - name: The Crusher
       share: 0.57
+    - name: Transcendence
+      share: 0.57
     - name: Pendulum Blade
-      share: 0.29
+      share: 0.28
     - name: Blinking Abyss
       share: 0.25
     - name: Titan's Bane
@@ -711,7 +711,7 @@ community_aspects:
     - name: Archmage's Gem
       share: 0.44
     - name: Bluestone Brooch
-      share: 0.27
+      share: 0.26
     - name: Conduit Gem
       share: 0.15
     - name: Bluestone Pendant
@@ -734,13 +734,13 @@ community_aspects:
       share: 0.0
     relics:
     - name: Purification Beads
-      share: 0.44
+      share: 0.43
     - name: Aegis of Acceleration
       share: 0.36
     - name: Blink Rune
       share: 0.13
     matches_by_window:
-      ob50: 384
+      ob50: 390
       ob49: 459
       ob48: 480
 ---

@@ -36,8 +36,8 @@ builds:
       pick_rate: 0.09
       win_rate: 0.48
     - name: The Executioner
-      pick_rate: 0.08
-      win_rate: 0.53
+      pick_rate: 0.09
+      win_rate: 0.52
   - name: Deathbringer
     pick_rate: 0.46
     win_rate: 0.54
@@ -49,7 +49,7 @@ builds:
       pick_rate: 0.11
       win_rate: 0.5
   - name: Demon Blade
-    pick_rate: 0.21
+    pick_rate: 0.2
     win_rate: 0.6
     alternates:
     - name: Deathbringer
@@ -64,10 +64,10 @@ builds:
     alternates:
     - name: Blinking Abyss
       pick_rate: 0.05
-      win_rate: 0.58
+      win_rate: 0.6
     - name: Demon Blade
       pick_rate: 0.05
-      win_rate: 0.6
+      win_rate: 0.58
   community_starters:
   - name: Sharpshooter's Arrow
     pick_rate: 0.67
@@ -77,16 +77,16 @@ builds:
     win_rate: 0.4
   - name: Hunter's Cowl
     pick_rate: 0.01
-    win_rate: 0.71
+    win_rate: 0.67
   community_relics:
   - name: Purification Beads
     pick_rate: 0.48
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.31
-    win_rate: 0.59
+    win_rate: 0.58
   - name: Agility Relic
-    pick_rate: 0.21
+    pick_rate: 0.2
     win_rate: 0.62
   starter_sightings:
   - name: Sharpshooter's Arrow
@@ -97,7 +97,7 @@ builds:
     win_rate: 0.4
   - name: Hunter's Cowl
     pick_rate: 0.01
-    win_rate: 0.71
+    win_rate: 0.67
   - name: Leather Cowl
     pick_rate: 0.01
     win_rate: 0.45
@@ -122,12 +122,12 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.48
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.31
-    win_rate: 0.59
+    win_rate: 0.58
   - name: Agility Relic
-    pick_rate: 0.21
+    pick_rate: 0.2
     win_rate: 0.62
   - name: Blink Rune
     pick_rate: 0.002
@@ -136,26 +136,26 @@ builds:
     pick_rate: 0.002
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/jing-wei/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5444874274661509
-  god_matches_won: 563
-  god_matches_played: 1034
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5428571428571428
+  god_matches_won: 570
+  god_matches_played: 1050
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.96
     win_rate: 0.5466
-    matches: 993
+    matches: 1008
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.48
-    win_rate: 0.48
-    matches: 496
+    win_rate: 0.49
+    matches: 504
     basis: community
 - source: suggested
   archetype: core
@@ -223,7 +223,7 @@ builds:
       total: 0.56
       efficiency: 0.39
       win: 0.6
-      pick: 0.45
+      pick: 0.43
       fit: 0.87
   community_ordered:
   - Rage
@@ -236,13 +236,13 @@ builds:
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.96
     win_rate: 0.5466
-    matches: 993
+    matches: 1008
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.48
-    win_rate: 0.48
-    matches: 496
+    win_rate: 0.49
+    matches: 504
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -310,7 +310,7 @@ builds:
       total: 0.5
       efficiency: 0.39
       win: 0.6
-      pick: 0.45
+      pick: 0.43
       fit: 0.5
   community_ordered:
   - Rage
@@ -348,8 +348,7 @@ builds:
     this god: Rage, Lernaean Bow, Golden Blade, Odysseus'' Bow, Qin''s Blade, Tyrfing,
     Bloodforge, Tekko-Kagi, The Reaper, Musashi''s Dual Swords, Barbed Carver, Berserker''s
     Shield, Runeforged Hammer, Shield Splitter, Riptalon, Sun Beam Bow, Avenging Blade,
-    The Crusher, Toxic Blade, Vital Amplifier, Heartseeker, The Executioner, Sanguine
-    Lash.'
+    The Crusher, Toxic Blade, Vital Amplifier, Heartseeker, Sanguine Lash, The Executioner.'
   slot_scores:
     Lernaean Bow:
       total: 0.5
@@ -385,7 +384,7 @@ builds:
       total: 0.56
       efficiency: 0.39
       win: 0.6
-      pick: 0.45
+      pick: 0.43
       fit: 0.88
   community_ordered:
   - Rage
@@ -497,8 +496,8 @@ builds:
     for this god: The Reaper, Tekko-Kagi, Rage, Eye of the Storm, Riptalon, The Crusher,
     Titan''s Bane, Jotunn''s Revenge, Heartseeker, Toxic Blade, Avatar''s Parashu,
     Lernaean Bow, Odysseus'' Bow, Avenging Blade, Qin''s Blade, Golden Blade, Bloodforge,
-    Tyrfing, Pendulum Blade, The Executioner, Barbed Carver, Oath-Sworn Spear, Runeforged
-    Hammer, Musashi''s Dual Swords.'
+    Tyrfing, Pendulum Blade, Barbed Carver, Oath-Sworn Spear, Runeforged Hammer, The
+    Executioner, Musashi''s Dual Swords.'
   slot_scores:
     Rage:
       total: 0.51
@@ -528,7 +527,7 @@ builds:
       total: 0.52
       efficiency: 0.39
       win: 0.6
-      pick: 0.45
+      pick: 0.43
       fit: 0.58
     Silverbranch Bow:
       total: 0.52
@@ -606,10 +605,10 @@ builds:
       pick: 0.77
       fit: 0.41
     Demon Blade:
-      total: 0.54
+      total: 0.53
       efficiency: 0.39
       win: 0.6
-      pick: 0.45
+      pick: 0.43
       fit: 0.71
   community_ordered:
   - Rage
@@ -686,7 +685,7 @@ builds:
       total: 0.51
       efficiency: 0.39
       win: 0.6
-      pick: 0.45
+      pick: 0.43
       fit: 0.51
   community_ordered:
   - Rage
@@ -755,7 +754,7 @@ builds:
       total: 0.56
       efficiency: 0.39
       win: 0.6
-      pick: 0.45
+      pick: 0.43
       fit: 0.87
     Qin's Blade:
       total: 0.49

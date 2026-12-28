@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of the Passionate Storm
   aspect_pick_rate: 0.41
-  aspect_win_rate: 0.61
+  aspect_win_rate: 0.62
   slot_order:
   - name: Devourer's Gauntlet
     pick_rate: 0.81
@@ -14,10 +14,10 @@ builds:
     alternates:
     - name: Tyrfing
       pick_rate: 0.12
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Bloodforge
       pick_rate: 0.02
-      win_rate: 0.39
+      win_rate: 0.38
   - name: Dagger of Frenzy
     pick_rate: 0.49
     win_rate: 0.57
@@ -27,7 +27,7 @@ builds:
       win_rate: 0.55
     - name: Demon Blade
       pick_rate: 0.1
-      win_rate: 0.64
+      win_rate: 0.65
   - name: Dominance
     pick_rate: 0.27
     win_rate: 0.56
@@ -44,20 +44,20 @@ builds:
     alternates:
     - name: Silverbranch Bow
       pick_rate: 0.17
-      win_rate: 0.52
+      win_rate: 0.51
     - name: The Executioner
       pick_rate: 0.16
       win_rate: 0.61
   - name: Silverbranch Bow
-    pick_rate: 0.13
-    win_rate: 0.62
+    pick_rate: 0.14
+    win_rate: 0.63
     alternates:
     - name: Deathbringer
       pick_rate: 0.14
       win_rate: 0.62
     - name: The Executioner
       pick_rate: 0.09
-      win_rate: 0.6
+      win_rate: 0.61
   - name: Manchu Bow
     pick_rate: 0.06
     win_rate: 0.52
@@ -84,10 +84,10 @@ builds:
     win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.36
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Agility Relic
     pick_rate: 0.05
-    win_rate: 0.63
+    win_rate: 0.62
   starter_sightings:
   - name: Sharpshooter's Arrow
     pick_rate: 0.42
@@ -103,7 +103,7 @@ builds:
     win_rate: 0.5
   - name: Death's Embrace
     pick_rate: 0.03
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Death's Toll
     pick_rate: 0.02
     win_rate: 0.48
@@ -137,10 +137,10 @@ builds:
     win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.36
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Agility Relic
     pick_rate: 0.05
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Phantom Shell
     pick_rate: 0.008
     win_rate: 0.38
@@ -151,26 +151,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/ishtar/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5554156171284634
-  god_matches_won: 882
-  god_matches_played: 1588
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5571865443425077
+  god_matches_won: 911
+  god_matches_played: 1635
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.62
     win_rate: 0.5555
-    matches: 985
+    matches: 1014
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.58
     win_rate: 0.56
-    matches: 921
+    matches: 948
     basis: community
 - source: suggested
   archetype: core
@@ -229,9 +229,9 @@ builds:
       pick: 0.18
       fit: 0.64
     Demon Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.39
-      win: 0.64
+      win: 0.65
       pick: 0.14
       fit: 0.87
     Deathbringer:
@@ -251,13 +251,13 @@ builds:
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.62
     win_rate: 0.5555
-    matches: 985
+    matches: 1014
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.58
     win_rate: 0.56
-    matches: 921
+    matches: 948
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -318,8 +318,8 @@ builds:
     Silverbranch Bow:
       total: 0.52
       efficiency: 0.5
-      win: 0.62
-      pick: 0.28
+      win: 0.63
+      pick: 0.3
       fit: 0.33
     Qin's Blade:
       total: 0.51
@@ -391,9 +391,9 @@ builds:
       pick: 0.18
       fit: 0.62
     Demon Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.39
-      win: 0.64
+      win: 0.65
       pick: 0.14
       fit: 0.88
     Deathbringer:
@@ -437,8 +437,8 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, Kinetic Cuirass, Shield Splitter,
-    Phoenix Feather, Shield of the Phoenix, Yogi''s Necklace, Golden Blade, Runeforged
-    Hammer, Demon Blade, Oni Hunter''s Garb, Draconic Scale, The Reaper, Pharaoh''s
+    Phoenix Feather, Shield of the Phoenix, Yogi''s Necklace, Golden Blade, Demon
+    Blade, Runeforged Hammer, Oni Hunter''s Garb, Draconic Scale, The Reaper, Pharaoh''s
     Curse, Shogun''s Ofuda, Erosion, Shifter''s Shield, Lernaean Bow, Ragnarok''s
     Wake, Avenging Blade, Umbral Link, Wyrmskin Hide, Riptalon, Spirit Robe, Glorious
     Pridwen, Bloodforge.'
@@ -487,14 +487,14 @@ builds:
   archetype: anti-tank
   slot_order:
   - Tyrfing
-  - Eye of the Storm
   - Qin's Blade
   - The Reaper
   - Tekko-Kagi
   - Silverbranch Bow
+  - Demon Blade
   flex_slots:
   - Qin's Blade
-  - Eye of the Storm
+  - Demon Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -509,7 +509,7 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: The Reaper, Tekko-Kagi, Eye of the Storm, Demon Blade, The Crusher,
+    for this god: The Reaper, Tekko-Kagi, Demon Blade, Eye of the Storm, The Crusher,
     Titan''s Bane, Jotunn''s Revenge, Riptalon, Heartseeker, Avatar''s Parashu, Toxic
     Blade, Lernaean Bow, Avenging Blade, Rage, Golden Blade, Pendulum Blade, Hydra''s
     Lament, Barbed Carver, Oath-Sworn Spear, Runeforged Hammer, Musashi''s Dual Swords,
@@ -521,12 +521,6 @@ builds:
       win: 0.55
       pick: 0.15
       fit: 0.55
-    Eye of the Storm:
-      total: 0.52
-      efficiency: 0.54
-      win: 0.56
-      pick: 0.0
-      fit: 0.51
     Qin's Blade:
       total: 0.52
       efficiency: 0.42
@@ -546,29 +540,36 @@ builds:
       pick: 0.0
       fit: 0.71
     Silverbranch Bow:
-      total: 0.56
+      total: 0.57
       efficiency: 0.5
-      win: 0.62
-      pick: 0.28
+      win: 0.63
+      pick: 0.3
       fit: 0.63
+    Demon Blade:
+      total: 0.52
+      efficiency: 0.39
+      win: 0.65
+      pick: 0.14
+      fit: 0.57
   community_ordered:
   - Tyrfing
   - Qin's Blade
   - Silverbranch Bow
+  - Demon Blade
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: attack-speed
   slot_order:
   - Tyrfing
-  - Dagger of Frenzy
   - Dominance
   - Qin's Blade
+  - Silverbranch Bow
   - Demon Blade
   - Deathbringer
   flex_slots:
+  - Silverbranch Bow
   - Deathbringer
-  - Dagger of Frenzy
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -595,12 +596,6 @@ builds:
       win: 0.55
       pick: 0.15
       fit: 0.77
-    Dagger of Frenzy:
-      total: 0.52
-      efficiency: 0.43
-      win: 0.57
-      pick: 0.67
-      fit: 0.5
     Dominance:
       total: 0.52
       efficiency: 0.47
@@ -613,10 +608,16 @@ builds:
       win: 0.65
       pick: 0.18
       fit: 0.7
+    Silverbranch Bow:
+      total: 0.52
+      efficiency: 0.41
+      win: 0.63
+      pick: 0.3
+      fit: 0.5
     Demon Blade:
       total: 0.54
       efficiency: 0.39
-      win: 0.64
+      win: 0.65
       pick: 0.14
       fit: 0.7
     Deathbringer:
@@ -627,9 +628,9 @@ builds:
       fit: 0.4
   community_ordered:
   - Tyrfing
-  - Dagger of Frenzy
   - Dominance
   - Qin's Blade
+  - Silverbranch Bow
   - Demon Blade
   - Deathbringer
   starter: *id001
@@ -699,7 +700,7 @@ builds:
     Demon Blade:
       total: 0.51
       efficiency: 0.39
-      win: 0.64
+      win: 0.65
       pick: 0.14
       fit: 0.49
   community_ordered:
@@ -771,9 +772,9 @@ builds:
       pick: 0.18
       fit: 0.64
     Demon Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.39
-      win: 0.64
+      win: 0.65
       pick: 0.14
       fit: 0.87
   community_ordered:
@@ -789,12 +790,12 @@ builds:
   - Golden Blade
   - Lernaean Bow
   - Tyrfing
-  - Dominance
+  - Silverbranch Bow
   - Demon Blade
   - Deathbringer
   flex_slots:
-  - Dominance
   - Deathbringer
+  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -833,16 +834,16 @@ builds:
       win: 0.55
       pick: 0.15
       fit: 0.78
-    Dominance:
-      total: 0.54
-      efficiency: 0.47
-      win: 0.56
-      pick: 0.42
-      fit: 0.66
+    Silverbranch Bow:
+      total: 0.51
+      efficiency: 0.41
+      win: 0.63
+      pick: 0.3
+      fit: 0.44
     Demon Blade:
-      total: 0.56
+      total: 0.57
       efficiency: 0.39
-      win: 0.64
+      win: 0.65
       pick: 0.14
       fit: 0.87
     Deathbringer:
@@ -853,14 +854,18 @@ builds:
       fit: 0.55
   community_ordered:
   - Tyrfing
-  - Dominance
+  - Silverbranch Bow
   - Demon Blade
   - Deathbringer
   swaps:
   - added: Deathbringer
     removed: Qin's Blade
-    reason: community 63% win over 302 matches (vs 56% on this god), taking the model's
+    reason: community 63% win over 311 matches (vs 56% on this god), taking the model's
       weakest slot from Qin's Blade
+  - added: Silverbranch Bow
+    removed: Dominance
+    reason: community 63% win over 229 matches (vs 56% on this god), taking the model's
+      weakest slot from Dominance
   starter: *id001
   relic: *id002
 community_aspects:
@@ -881,21 +886,21 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 540
-    wins: 333
+    window_end: '2026-12-28'
+    matches: 547
+    wins: 339
     win_share: 0.62
     aggregate:
-      aspect_matches: 659
-      aspect_win_rate: 0.61
-      no_aspect_matches: 929
-      no_aspect_win_rate: 0.517
+      aspect_matches: 676
+      aspect_win_rate: 0.617
+      no_aspect_matches: 959
+      no_aspect_win_rate: 0.515
     roles:
     - role: Carry
-      matches: 414
+      matches: 419
       share: 0.77
     - role: Jungle
-      matches: 77
+      matches: 79
       share: 0.14
     - role: Solo
       matches: 45
@@ -908,13 +913,13 @@ community_aspects:
     role_shift: null
     items:
     - name: Devourer's Gauntlet
-      share: 0.82
+      share: 0.81
     - name: The Executioner
       share: 0.48
     - name: Deathbringer
       share: 0.44
     - name: Dominance
-      share: 0.42
+      share: 0.43
     - name: Dagger of Frenzy
       share: 0.42
     - name: Silverbranch Bow
@@ -925,7 +930,7 @@ community_aspects:
       share: 0.31
     starters:
     - name: Hunter's Cowl
-      share: 0.36
+      share: 0.35
     - name: Sharpshooter's Arrow
       share: 0.28
     - name: Leather Cowl
@@ -956,7 +961,7 @@ community_aspects:
     - name: Agility Relic
       share: 0.09
     matches_by_window:
-      ob50: 540
+      ob50: 547
       ob49: 481
       ob48: 357
 ---

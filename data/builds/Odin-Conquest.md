@@ -14,40 +14,40 @@ builds:
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.16
-      win_rate: 0.56
-    - name: Transcendence
+      win_rate: 0.57
+    - name: Runeforged Hammer
       pick_rate: 0.03
-      win_rate: 0.47
+      win_rate: 0.45
   - name: Breastplate of Valor
     pick_rate: 0.14
-    win_rate: 0.46
+    win_rate: 0.47
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.13
-      win_rate: 0.52
+      win_rate: 0.53
     - name: Shifter's Shield
       pick_rate: 0.12
       win_rate: 0.59
   - name: Genji's Guard
-    pick_rate: 0.15
+    pick_rate: 0.16
     win_rate: 0.54
     alternates:
     - name: Freya's Tears
       pick_rate: 0.15
-      win_rate: 0.47
+      win_rate: 0.49
     - name: Shifter's Shield
       pick_rate: 0.1
-      win_rate: 0.53
+      win_rate: 0.54
   - name: Freya's Tears
     pick_rate: 0.14
     win_rate: 0.46
     alternates:
+    - name: Genji's Guard
+      pick_rate: 0.1
+      win_rate: 0.49
     - name: Brawler’s Beat Stick
       pick_rate: 0.1
       win_rate: 0.58
-    - name: Genji's Guard
-      pick_rate: 0.1
-      win_rate: 0.46
   - name: Brawler’s Beat Stick
     pick_rate: 0.05
     win_rate: 0.53
@@ -57,14 +57,14 @@ builds:
       win_rate: 0.51
     - name: Sundering Echo
       pick_rate: 0.04
-      win_rate: 0.59
+      win_rate: 0.61
   - name: Sage's Ring
     pick_rate: 0.04
     win_rate: 0.78
     alternates:
     - name: Medal of Defense
       pick_rate: 0.03
-      win_rate: 0.55
+      win_rate: 0.52
     - name: Engraved Guard
       pick_rate: 0.03
       win_rate: 0.5
@@ -73,7 +73,7 @@ builds:
     pick_rate: 0.33
     win_rate: 0.61
   - name: Bumba's Cudgel
-    pick_rate: 0.25
+    pick_rate: 0.24
     win_rate: 0.48
   - name: Bluestone Brooch
     pick_rate: 0.15
@@ -84,7 +84,7 @@ builds:
     win_rate: 0.51
   - name: Sundering Arc
     pick_rate: 0.22
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Purification Beads
     pick_rate: 0.18
     win_rate: 0.61
@@ -93,7 +93,7 @@ builds:
     pick_rate: 0.33
     win_rate: 0.61
   - name: Bumba's Cudgel
-    pick_rate: 0.25
+    pick_rate: 0.24
     win_rate: 0.48
   - name: Bluestone Brooch
     pick_rate: 0.15
@@ -106,7 +106,7 @@ builds:
     win_rate: 0.62
   - name: Warrior's Axe
     pick_rate: 0.03
-    win_rate: 0.33
+    win_rate: 0.37
   - name: Selflessness
     pick_rate: 0.02
     win_rate: 0.27
@@ -115,7 +115,10 @@ builds:
     win_rate: 0.67
   - name: Hunter's Cowl
     pick_rate: 0.01
-    win_rate: 0.57
+    win_rate: 0.62
+  - name: Sands Of Time
+    pick_rate: 0.01
+    win_rate: 0.43
   - name: War Banner
     pick_rate: 0.01
     win_rate: 0.33
@@ -128,11 +131,8 @@ builds:
   - name: Pendulum of the Ages
     pick_rate: 0.009
     win_rate: 0.83
-  - name: Sands Of Time
-    pick_rate: 0.009
-    win_rate: 0.33
   - name: War Flag
-    pick_rate: 0.008
+    pick_rate: 0.007
     win_rate: 0.6
   - name: Archmage's Gem
     pick_rate: 0.006
@@ -144,7 +144,7 @@ builds:
     pick_rate: 0.006
     win_rate: 0.5
   - name: Vampiric Shroud
-    pick_rate: 0.002
+    pick_rate: 0.001
     win_rate: 0.0
   relic_sightings:
   - name: Blink Rune
@@ -152,40 +152,40 @@ builds:
     win_rate: 0.51
   - name: Sundering Arc
     pick_rate: 0.22
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Purification Beads
     pick_rate: 0.18
     win_rate: 0.61
+  - name: Phantom Shell
+    pick_rate: 0.12
+    win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.11
-    win_rate: 0.52
-  - name: Phantom Shell
-    pick_rate: 0.11
-    win_rate: 0.51
+    win_rate: 0.53
   - name: Agility Relic
-    pick_rate: 0.008
+    pick_rate: 0.007
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/odin/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5301204819277109
-  god_matches_won: 352
-  god_matches_played: 664
+  last_verified: '2026-12-28'
+  god_win_rate: 0.532448377581121
+  god_matches_won: 361
+  god_matches_played: 678
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.58
-    win_rate: 0.554
-    matches: 385
+    pick_rate: 0.57
+    win_rate: 0.5553
+    matches: 386
     basis: community
   relic:
     name: Blink Rune
     pick_rate: 0.37
     win_rate: 0.51
-    matches: 246
+    matches: 251
     basis: community
 - source: suggested
   archetype: core
@@ -204,8 +204,8 @@ builds:
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Draconic Scale — magical protection
-    swap_item: Draconic Scale
+    swap: Freya's Tears — magical protection
+    swap_item: Freya's Tears
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -214,10 +214,10 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield Splitter, Kinetic Cuirass, Berserker''s Shield,
-    Shield of the Phoenix, Runeforged Hammer, Draconic Scale, The Reaper, Erosion,
-    Oni Hunter''s Garb, Xibalban Effigy, Screeching Gargoyle, Stone of Binding, The
-    Crusher, Ragnarok''s Wake, Titan''s Bane, Wyrmskin Hide, Avenging Blade, Gladiator''s
-    Shield, Heartseeker, Void Stone, Sanguine Lash, Prophetic Cloak, Hussar''s Wings.'
+    Shield of the Phoenix, Draconic Scale, The Reaper, Erosion, Oni Hunter''s Garb,
+    Xibalban Effigy, Screeching Gargoyle, Stone of Binding, The Crusher, Ragnarok''s
+    Wake, Titan''s Bane, Wyrmskin Hide, Avenging Blade, Gladiator''s Shield, Heartseeker,
+    Void Stone, Runeforged Hammer, Sanguine Lash, Prophetic Cloak, Hussar''s Wings.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.56
@@ -229,12 +229,12 @@ builds:
       total: 0.54
       efficiency: 0.69
       win: 0.54
-      pick: 0.23
+      pick: 0.25
       fit: 0.27
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.59
     Shifter's Shield:
@@ -246,13 +246,13 @@ builds:
     Shield Splitter:
       total: 0.55
       efficiency: 0.65
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.54
     Amanita Charm:
-      total: 0.56
+      total: 0.55
       efficiency: 0.69
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.49
   community_ordered:
@@ -262,15 +262,15 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.58
-    win_rate: 0.554
-    matches: 385
+    pick_rate: 0.57
+    win_rate: 0.5553
+    matches: 386
     basis: community
   relic: &id002
     name: Blink Rune
     pick_rate: 0.37
     win_rate: 0.51
-    matches: 246
+    matches: 251
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -298,10 +298,10 @@ builds:
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Amanita
-    Charm, Shield Splitter, Kinetic Cuirass, Berserker''s Shield, Runeforged Hammer,
-    Shield of the Phoenix, Oni Hunter''s Garb, The Reaper, Draconic Scale, Heartseeker,
-    Erosion, Xibalban Effigy, Eye of the Storm, Screeching Gargoyle, The Crusher,
-    Tyrfing, Titan''s Bane, Avenging Blade, Stone of Binding, Ragnarok''s Wake, Wyrmskin
+    Charm, Shield Splitter, Kinetic Cuirass, Berserker''s Shield, Shield of the Phoenix,
+    Oni Hunter''s Garb, The Reaper, Draconic Scale, Heartseeker, Erosion, Xibalban
+    Effigy, Eye of the Storm, Screeching Gargoyle, The Crusher, Tyrfing, Titan''s
+    Bane, Avenging Blade, Stone of Binding, Ragnarok''s Wake, Runeforged Hammer, Wyrmskin
     Hide, Gladiator''s Shield, Pendulum Blade, Sanguine Lash.'
   slot_scores:
     Jotunn's Revenge:
@@ -314,36 +314,35 @@ builds:
       total: 0.54
       efficiency: 0.69
       win: 0.54
-      pick: 0.23
+      pick: 0.25
       fit: 0.27
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.44
     Shield Splitter:
       total: 0.53
       efficiency: 0.65
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.41
     Transcendence:
-      total: 0.42
+      total: 0.44
       efficiency: 0.49
-      win: 0.47
-      pick: 0.03
+      win: 0.53
+      pick: 0.0
       fit: 0.23
     Amanita Charm:
       total: 0.53
       efficiency: 0.69
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.34
   community_ordered:
   - Jotunn's Revenge
   - Genji's Guard
-  - Transcendence
   starter: *id001
   relic: *id002
 - source: suggested
@@ -373,11 +372,10 @@ builds:
     swap_item: Brawler’s Beat Stick
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield of the Phoenix, The Reaper, Shield Splitter, Kinetic
-    Cuirass, Phoenix Feather, Berserker''s Shield, Bloodforge, Runeforged Hammer,
-    Yogi''s Necklace, Chandra''s Grace, Draconic Scale, Erosion, Regrowth Striders,
-    Avenging Blade, The Crusher, Glorious Pridwen, Wyrmskin Hide, Gladiator''s Shield,
-    Heartseeker, Umbral Link, Devourer''s Gauntlet, Riptalon, Sanguine Lash, Spirit
-    Robe.'
+    Cuirass, Phoenix Feather, Berserker''s Shield, Bloodforge, Yogi''s Necklace, Chandra''s
+    Grace, Draconic Scale, Erosion, Regrowth Striders, Avenging Blade, The Crusher,
+    Glorious Pridwen, Wyrmskin Hide, Gladiator''s Shield, Runeforged Hammer, Heartseeker,
+    Umbral Link, Devourer''s Gauntlet, Riptalon, Sanguine Lash, Spirit Robe.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.56
@@ -389,30 +387,30 @@ builds:
       total: 0.53
       efficiency: 0.69
       win: 0.54
-      pick: 0.23
+      pick: 0.25
       fit: 0.24
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.57
     Shield Splitter:
       total: 0.54
       efficiency: 0.65
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.48
     Shield of the Phoenix:
       total: 0.55
       efficiency: 0.58
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.72
     Amanita Charm:
       total: 0.6
       efficiency: 0.69
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.77
   community_ordered:
@@ -448,15 +446,15 @@ builds:
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Amanita Charm, Shield Splitter, Kinetic Cuirass, Screeching Gargoyle,
     Stone of Binding, The Reaper, Berserker''s Shield, Avenging Blade, Void Stone,
-    Void Shield, Eye of the Storm, Shield of the Phoenix, The Crusher, Runeforged
-    Hammer, Titan''s Bane, Heartseeker, Draconic Scale, Erosion, Avatar''s Parashu,
-    Pendulum Blade, Gladiator''s Shield, Wyrmskin Hide, Sanguine Lash, Toxic Blade,
-    Oath-Sworn Spear.'
+    Void Shield, Eye of the Storm, Shield of the Phoenix, The Crusher, Titan''s Bane,
+    Heartseeker, Draconic Scale, Erosion, Avatar''s Parashu, Pendulum Blade, Gladiator''s
+    Shield, Wyrmskin Hide, Runeforged Hammer, Sanguine Lash, Toxic Blade, Oath-Sworn
+    Spear.'
   slot_scores:
     Screeching Gargoyle:
       total: 0.52
       efficiency: 0.53
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.62
     Jotunn's Revenge:
@@ -469,24 +467,24 @@ builds:
       total: 0.53
       efficiency: 0.69
       win: 0.54
-      pick: 0.23
+      pick: 0.25
       fit: 0.22
     Kinetic Cuirass:
       total: 0.53
       efficiency: 0.61
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.5
     Shield Splitter:
       total: 0.53
       efficiency: 0.65
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.44
     Amanita Charm:
       total: 0.54
       efficiency: 0.69
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.4
   community_ordered:
@@ -521,15 +519,15 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Berserker''s Shield, Amanita Charm, Kinetic Cuirass, Shield Splitter,
-    Tyrfing, Golden Blade, Shield of the Phoenix, Runeforged Hammer, Toxic Blade,
-    Draconic Scale, Silverbranch Bow, Pharaoh''s Curse, Shogun''s Ofuda, Erosion,
-    The Reaper, Screeching Gargoyle, Lernaean Bow, Tekko-Kagi, Qin''s Blade, Stone
-    of Binding, Dominance, Riptalon, Ragnarok''s Wake, Gladiator''s Shield, Heartseeker.'
+    Tyrfing, Golden Blade, Shield of the Phoenix, Toxic Blade, Draconic Scale, Silverbranch
+    Bow, Pharaoh''s Curse, Shogun''s Ofuda, Erosion, The Reaper, Screeching Gargoyle,
+    Lernaean Bow, Tekko-Kagi, Qin''s Blade, Stone of Binding, Dominance, Riptalon,
+    Ragnarok''s Wake, Gladiator''s Shield, Heartseeker, Runeforged Hammer.'
   slot_scores:
     Golden Blade:
-      total: 0.5
+      total: 0.49
       efficiency: 0.51
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.52
     Jotunn's Revenge:
@@ -542,24 +540,24 @@ builds:
       total: 0.53
       efficiency: 0.69
       win: 0.54
-      pick: 0.23
+      pick: 0.25
       fit: 0.19
     Berserker's Shield:
-      total: 0.56
+      total: 0.55
       efficiency: 0.72
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.42
     Tyrfing:
       total: 0.51
       efficiency: 0.54
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.52
     Amanita Charm:
-      total: 0.54
+      total: 0.53
       efficiency: 0.69
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.35
   community_ordered:
@@ -587,18 +585,18 @@ builds:
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Shifter's Shield — physical protection
+    swap_item: Shifter's Shield
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Amanita Charm, Kinetic Cuirass, Shield
     of the Phoenix, Shield Splitter, Berserker''s Shield, Screeching Gargoyle, Gladiator''s
-    Shield, Oni Hunter''s Garb, Draconic Scale, Runeforged Hammer, Arondight, Erosion,
-    Prophetic Cloak, Xibalban Effigy, The Reaper, Stone of Binding, Chandra''s Grace,
-    Pendulum Blade, Ragnarok''s Wake, Regrowth Striders, Void Stone, Glorious Pridwen,
-    Void Shield, Heartseeker.'
+    Shield, Oni Hunter''s Garb, Draconic Scale, Arondight, Erosion, Prophetic Cloak,
+    Xibalban Effigy, The Reaper, Stone of Binding, Chandra''s Grace, Pendulum Blade,
+    Ragnarok''s Wake, Regrowth Striders, Void Stone, Glorious Pridwen, Void Shield,
+    Heartseeker, Runeforged Hammer.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.57
@@ -610,18 +608,18 @@ builds:
       total: 0.56
       efficiency: 0.69
       win: 0.54
-      pick: 0.23
+      pick: 0.25
       fit: 0.41
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.48
     Shield Splitter:
       total: 0.52
       efficiency: 0.65
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.36
     Freya's Tears:
@@ -633,7 +631,7 @@ builds:
     Shield of the Phoenix:
       total: 0.52
       efficiency: 0.58
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.52
   community_ordered:
@@ -684,13 +682,13 @@ builds:
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.59
     Shield Splitter:
       total: 0.55
       efficiency: 0.65
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.54
     Freya's Tears:
@@ -702,13 +700,13 @@ builds:
     Draconic Scale:
       total: 0.5
       efficiency: 0.53
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.49
     Amanita Charm:
-      total: 0.56
+      total: 0.55
       efficiency: 0.69
-      win: 0.54
+      win: 0.53
       pick: 0.0
       fit: 0.49
   community_ordered:

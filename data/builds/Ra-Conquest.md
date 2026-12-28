@@ -9,7 +9,7 @@ builds:
   aspect_win_rate: 0.49
   slot_order:
   - name: Spear of Desolation
-    pick_rate: 0.32
+    pick_rate: 0.31
     win_rate: 0.52
     alternates:
     - name: Book of Thoth
@@ -17,14 +17,14 @@ builds:
       win_rate: 0.55
     - name: Doom Orb
       pick_rate: 0.22
-      win_rate: 0.55
+      win_rate: 0.54
   - name: The World Stone
     pick_rate: 0.08
-    win_rate: 0.55
+    win_rate: 0.54
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.37
-      win_rate: 0.55
+      win_rate: 0.54
     - name: Book of Thoth
       pick_rate: 0.08
       win_rate: 0.51
@@ -34,13 +34,13 @@ builds:
     alternates:
     - name: Nimble Ring
       pick_rate: 0.16
-      win_rate: 0.55
+      win_rate: 0.54
     - name: The World Stone
       pick_rate: 0.11
-      win_rate: 0.51
+      win_rate: 0.52
   - name: Nimble Ring
-    pick_rate: 0.24
-    win_rate: 0.58
+    pick_rate: 0.25
+    win_rate: 0.57
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.26
@@ -54,7 +54,7 @@ builds:
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.08
-      win_rate: 0.59
+      win_rate: 0.58
     - name: Nimble Ring
       pick_rate: 0.08
       win_rate: 0.55
@@ -64,7 +64,7 @@ builds:
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.06
-      win_rate: 0.59
+      win_rate: 0.58
     - name: Evil Eye
       pick_rate: 0.04
       win_rate: 0.46
@@ -73,31 +73,31 @@ builds:
     pick_rate: 0.37
     win_rate: 0.57
   - name: Archmage's Gem
-    pick_rate: 0.22
+    pick_rate: 0.23
     win_rate: 0.58
   - name: Sands Of Time
     pick_rate: 0.2
-    win_rate: 0.45
+    win_rate: 0.44
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.51
-    win_rate: 0.52
+    pick_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.43
     win_rate: 0.55
   - name: Phantom Shell
     pick_rate: 0.04
-    win_rate: 0.55
+    win_rate: 0.54
   starter_sightings:
   - name: Pendulum of the Ages
     pick_rate: 0.37
     win_rate: 0.57
   - name: Archmage's Gem
-    pick_rate: 0.22
+    pick_rate: 0.23
     win_rate: 0.58
   - name: Sands Of Time
     pick_rate: 0.2
-    win_rate: 0.45
+    win_rate: 0.44
   - name: Conduit Gem
     pick_rate: 0.15
     win_rate: 0.5
@@ -106,25 +106,25 @@ builds:
     win_rate: 0.73
   - name: Leather Cowl
     pick_rate: 0.008
-    win_rate: 0.55
-  - name: Bluestone Brooch
-    pick_rate: 0.006
-    win_rate: 0.6
+    win_rate: 0.52
   - name: Selflessness
     pick_rate: 0.006
     win_rate: 0.59
+  - name: Bluestone Brooch
+    pick_rate: 0.005
+    win_rate: 0.6
   - name: Bluestone Pendant
     pick_rate: 0.005
-    win_rate: 0.38
+    win_rate: 0.33
   - name: Heroism
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.67
   - name: Bumba's Cudgel
     pick_rate: 0.003
     win_rate: 0.57
   - name: Bumba's Hammer
     pick_rate: 0.003
-    win_rate: 0.29
+    win_rate: 0.38
   - name: Blood-soaked Shroud
     pick_rate: 0.001
     win_rate: 0.33
@@ -145,44 +145,44 @@ builds:
     win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.51
-    win_rate: 0.52
+    pick_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.43
     win_rate: 0.55
   - name: Phantom Shell
     pick_rate: 0.04
-    win_rate: 0.55
+    win_rate: 0.54
   - name: Blink Rune
     pick_rate: 0.007
     win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.006
-    win_rate: 0.31
+    win_rate: 0.35
   - name: Agility Relic
     pick_rate: 0.003
     win_rate: 0.43
   source_url: https://smitebrain.com/gods/ra/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5346831646044244
-  god_matches_won: 1426
-  god_matches_played: 2667
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5335997094079187
+  god_matches_won: 1469
+  god_matches_played: 2753
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.57
-    win_rate: 0.5279
-    matches: 1520
+    win_rate: 0.5244
+    matches: 1569
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.51
-    win_rate: 0.52
-    matches: 1360
+    pick_rate: 0.52
+    win_rate: 0.53
+    matches: 1432
     basis: community
 - source: suggested
   archetype: core
@@ -221,12 +221,12 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 1.0
     The Cosmic Horror:
       total: 0.58
       efficiency: 0.52
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
@@ -244,13 +244,13 @@ builds:
     Lotus Sickle:
       total: 0.56
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.79
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
   community_ordered:
@@ -261,14 +261,14 @@ builds:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.57
-    win_rate: 0.5279
-    matches: 1520
+    win_rate: 0.5244
+    matches: 1569
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.51
-    win_rate: 0.52
-    matches: 1360
+    pick_rate: 0.52
+    win_rate: 0.53
+    matches: 1432
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -312,7 +312,7 @@ builds:
       total: 0.55
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.61
     Rod of Tahuti:
       total: 0.64
@@ -327,15 +327,15 @@ builds:
       pick: 0.37
       fit: 0.57
     Lotus Sickle:
-      total: 0.54
+      total: 0.53
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.63
     Soul Gem:
       total: 0.54
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.71
   community_ordered:
@@ -381,12 +381,12 @@ builds:
       total: 0.57
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.78
     The Cosmic Horror:
-      total: 0.55
+      total: 0.54
       efficiency: 0.52
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.78
     Rod of Tahuti:
@@ -402,15 +402,15 @@ builds:
       pick: 0.37
       fit: 0.66
     Lotus Sickle:
-      total: 0.53
+      total: 0.52
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.54
     Soul Gem:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.88
   community_ordered:
@@ -455,13 +455,13 @@ builds:
     Genji's Guard:
       total: 0.53
       efficiency: 0.69
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.3
     Kinetic Cuirass:
       total: 0.55
       efficiency: 0.61
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.6
     Rod of Tahuti:
@@ -479,13 +479,13 @@ builds:
     Amanita Charm:
       total: 0.61
       efficiency: 0.69
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.8
     Soul Gem:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.9
   community_ordered:
@@ -530,18 +530,18 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 1.0
     The Cosmic Horror:
       total: 0.58
       efficiency: 0.52
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
     Spear of the Magus:
       total: 0.56
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.81
     Rod of Tahuti:
@@ -559,7 +559,7 @@ builds:
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
   community_ordered:
@@ -603,20 +603,20 @@ builds:
     Bracer of The Abyss:
       total: 0.49
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.4
     Bragi's Harp:
-      total: 0.51
+      total: 0.5
       efficiency: 0.48
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.62
     Nimble Ring:
-      total: 0.56
+      total: 0.55
       efficiency: 0.58
-      win: 0.58
-      pick: 0.4
+      win: 0.57
+      pick: 0.42
       fit: 0.48
     Rod of Tahuti:
       total: 0.59
@@ -633,7 +633,7 @@ builds:
     Soul Gem:
       total: 0.54
       efficiency: 0.59
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.58
   community_ordered:
@@ -685,12 +685,12 @@ builds:
       total: 0.58
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.85
     The Cosmic Horror:
-      total: 0.56
+      total: 0.55
       efficiency: 0.52
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.85
     Rod of Tahuti:
@@ -700,15 +700,15 @@ builds:
       pick: 0.48
       fit: 0.35
     Lotus Sickle:
-      total: 0.56
+      total: 0.55
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.75
     Soul Gem:
-      total: 0.58
+      total: 0.57
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.95
   community_ordered:
@@ -754,12 +754,12 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 1.0
     The Cosmic Horror:
       total: 0.58
       efficiency: 0.52
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
     Rod of Tahuti:
@@ -777,99 +777,19 @@ builds:
     Lotus Sickle:
       total: 0.56
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.79
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
   community_ordered:
   - Spear of Desolation
   - Rod of Tahuti
   - Obsidian Shard
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Spear of Desolation
-  - The Cosmic Horror
-  - Nimble Ring
-  - Rod of Tahuti
-  - Spear of the Magus
-  - Lotus Sickle
-  flex_slots:
-  - Spear of the Magus
-  - Nimble Ring
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Dreamer's Idol — CC-immunity / cleanse
-    swap_item: Dreamer's Idol
-  - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
-  - vs_tag: physical_heavy
-    swap: Helm of Radiance — physical protection
-    swap_item: Helm of Radiance
-  - vs_tag: sustain
-    swap: Divine Ruin — anti-heal
-    swap_item: Divine Ruin
-  rationale: 'The model''s core, corrected where the community is clearly right (efficiency
-    + fit + win/pick). Underrated for this god: Soul Gem, The Cosmic Horror, Lotus
-    Sickle, Gluttonous Grimoire, Spear of the Magus, Heartwood Charm, Chronos'' Pendant,
-    Dreamer''s Idol, Gem of Focus, The World Stone, Soul Reaver, Ancient Signet, Polynomicon,
-    Staff of Myrddin, Blood-Bound Book, Divine Ruin, Ethereal Staff, Jade Scepter,
-    Bancroft''s Talon, Death Metal, Helm of Radiance, Bracer of The Abyss, Rod of
-    Asclepius, Typhon’s Heart, Bragi''s Harp.'
-  slot_scores:
-    Spear of Desolation:
-      total: 0.61
-      efficiency: 0.59
-      win: 0.52
-      pick: 0.32
-      fit: 1.0
-    The Cosmic Horror:
-      total: 0.58
-      efficiency: 0.52
-      win: 0.55
-      pick: 0.0
-      fit: 1.0
-    Nimble Ring:
-      total: 0.47
-      efficiency: 0.36
-      win: 0.58
-      pick: 0.4
-      fit: 0.41
-    Rod of Tahuti:
-      total: 0.66
-      efficiency: 0.81
-      win: 0.54
-      pick: 0.48
-      fit: 0.72
-    Spear of the Magus:
-      total: 0.55
-      efficiency: 0.56
-      win: 0.55
-      pick: 0.0
-      fit: 0.72
-    Lotus Sickle:
-      total: 0.56
-      efficiency: 0.56
-      win: 0.55
-      pick: 0.0
-      fit: 0.79
-  community_ordered:
-  - Spear of Desolation
-  - Nimble Ring
-  - Rod of Tahuti
-  swaps:
-  - added: Nimble Ring
-    removed: Obsidian Shard
-    reason: community 58% win over 640 matches (vs 53% on this god), taking the model's
-      weakest slot from Obsidian Shard
   starter: *id001
   relic: *id002
 - source: suggested
@@ -882,7 +802,7 @@ builds:
   - Lotus Sickle
   - Soul Gem
   flex_slots:
-  - Spear of Desolation
+  - Genji's Guard
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -915,12 +835,12 @@ builds:
       total: 0.55
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.65
     Genji's Guard:
       total: 0.55
       efficiency: 0.69
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.42
     Rod of Tahuti:
@@ -932,13 +852,13 @@ builds:
     Lotus Sickle:
       total: 0.56
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.79
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
   community_ordered:
@@ -995,7 +915,7 @@ builds:
     Lotus Sickle:
       total: 0.57
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.83
     Obsidian Shard:
@@ -1007,13 +927,13 @@ builds:
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
     Triton's Conch:
-      total: 0.54
+      total: 0.53
       efficiency: 0.46
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.87
   community_ordered:
@@ -1066,7 +986,7 @@ builds:
       total: 0.55
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.62
     Rod of Tahuti:
       total: 0.62
@@ -1081,15 +1001,15 @@ builds:
       pick: 0.37
       fit: 0.55
     Lotus Sickle:
-      total: 0.56
+      total: 0.55
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.76
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
   community_ordered:
@@ -1134,15 +1054,15 @@ builds:
     Shield, Mystical Mail, Eros'' Bow, Umbral Link.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.56
+      total: 0.55
       efficiency: 0.61
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.67
     Lotus Sickle:
       total: 0.54
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.66
     Rod of Tahuti:
@@ -1154,19 +1074,19 @@ builds:
     Amanita Charm:
       total: 0.64
       efficiency: 0.69
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
     Erosion:
-      total: 0.56
+      total: 0.55
       efficiency: 0.52
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.87
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
   community_ordered:
@@ -1208,16 +1128,16 @@ builds:
     Conch, Stone of Binding.'
   slot_scores:
     Void Stone:
-      total: 0.56
+      total: 0.55
       efficiency: 0.47
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.96
     Spear of Desolation:
       total: 0.57
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.74
     Rod of Tahuti:
       total: 0.63
@@ -1232,15 +1152,15 @@ builds:
       pick: 0.37
       fit: 0.66
     Lotus Sickle:
-      total: 0.55
+      total: 0.54
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.68
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
   community_ordered:
@@ -1284,16 +1204,16 @@ builds:
     Erosion, Umbral Link.'
   slot_scores:
     Bragi's Harp:
-      total: 0.49
+      total: 0.48
       efficiency: 0.48
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.49
     Nimble Ring:
-      total: 0.54
+      total: 0.53
       efficiency: 0.58
-      win: 0.58
-      pick: 0.4
+      win: 0.57
+      pick: 0.42
       fit: 0.35
     Rod of Tahuti:
       total: 0.58
@@ -1304,19 +1224,19 @@ builds:
     Lotus Sickle:
       total: 0.53
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.57
     Eros' Bow:
       total: 0.52
       efficiency: 0.51
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.66
     Soul Gem:
-      total: 0.6
+      total: 0.59
       efficiency: 0.59
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.96
   community_ordered:
@@ -1330,13 +1250,13 @@ builds:
   slot_order:
   - Genji's Guard
   - Spear of Desolation
-  - The Cosmic Horror
   - Rod of Tahuti
+  - Obsidian Shard
   - Lotus Sickle
   - Soul Gem
   flex_slots:
   - Spear of Desolation
-  - The Cosmic Horror
+  - Obsidian Shard
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -1361,20 +1281,14 @@ builds:
     Genji's Guard:
       total: 0.56
       efficiency: 0.69
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.49
     Spear of Desolation:
       total: 0.56
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
-      fit: 0.67
-    The Cosmic Horror:
-      total: 0.53
-      efficiency: 0.52
-      win: 0.55
-      pick: 0.0
+      pick: 0.31
       fit: 0.67
     Rod of Tahuti:
       total: 0.59
@@ -1382,21 +1296,28 @@ builds:
       win: 0.54
       pick: 0.48
       fit: 0.27
+    Obsidian Shard:
+      total: 0.53
+      efficiency: 0.54
+      win: 0.59
+      pick: 0.37
+      fit: 0.37
     Lotus Sickle:
       total: 0.58
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.91
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
   community_ordered:
   - Spear of Desolation
   - Rod of Tahuti
+  - Obsidian Shard
   starter: *id001
   relic: *id002
   aspect: Aspect of Thermotherapy
@@ -1434,21 +1355,21 @@ builds:
     the Magus, Oni Hunter''s Garb, Sphere of Negation, Spectral Armor.'
   slot_scores:
     Void Stone:
-      total: 0.53
+      total: 0.52
       efficiency: 0.47
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.75
     Spear of Desolation:
       total: 0.55
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.65
     The Cosmic Horror:
-      total: 0.53
+      total: 0.52
       efficiency: 0.52
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.65
     Rod of Tahuti:
@@ -1460,13 +1381,13 @@ builds:
     Lotus Sickle:
       total: 0.56
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.79
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 1.0
   community_ordered:
@@ -1478,15 +1399,15 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
-  - Spear of Desolation
   - Void Stone
-  - Nimble Ring
+  - Spear of Desolation
+  - Rod of Tahuti
   - Obsidian Shard
   - Lotus Sickle
-  - Doublet of Binding
+  - Soul Gem
   flex_slots:
+  - Rod of Tahuti
   - Obsidian Shard
-  - Nimble Ring
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -1509,24 +1430,24 @@ builds:
     Yogi''s Necklace, Spear of the Magus, Oni Hunter''s Garb, Sphere of Negation,
     Spectral Armor.'
   slot_scores:
+    Void Stone:
+      total: 0.52
+      efficiency: 0.47
+      win: 0.54
+      pick: 0.0
+      fit: 0.75
     Spear of Desolation:
       total: 0.55
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.65
-    Void Stone:
-      total: 0.53
-      efficiency: 0.47
-      win: 0.55
-      pick: 0.0
-      fit: 0.75
-    Nimble Ring:
-      total: 0.43
-      efficiency: 0.36
-      win: 0.58
-      pick: 0.4
-      fit: 0.13
+    Rod of Tahuti:
+      total: 0.61
+      efficiency: 0.81
+      win: 0.54
+      pick: 0.48
+      fit: 0.39
     Obsidian Shard:
       total: 0.55
       efficiency: 0.54
@@ -1536,28 +1457,24 @@ builds:
     Lotus Sickle:
       total: 0.56
       efficiency: 0.56
-      win: 0.55
+      win: 0.54
       pick: 0.0
       fit: 0.79
-    Doublet of Binding:
-      total: 0.52
-      efficiency: 0.5
-      win: 0.55
+    Soul Gem:
+      total: 0.58
+      efficiency: 0.53
+      win: 0.54
       pick: 0.0
-      fit: 0.65
+      fit: 1.0
   community_ordered:
   - Spear of Desolation
-  - Nimble Ring
+  - Rod of Tahuti
   - Obsidian Shard
   swaps:
   - added: Obsidian Shard
     removed: The Cosmic Horror
-    reason: community 59% win over 453 matches (vs 53% on this god), taking the model's
+    reason: community 59% win over 468 matches (vs 53% on this god), taking the model's
       weakest slot from The Cosmic Horror
-  - added: Nimble Ring
-    removed: Rod of Tahuti
-    reason: community 58% win over 640 matches (vs 53% on this god), taking the model's
-      weakest slot from Rod of Tahuti
   starter: *id001
   relic: *id002
   aspect: Aspect of Thermotherapy
@@ -1579,22 +1496,22 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 145
-    wins: 75
+    window_end: '2026-12-28'
+    matches: 147
+    wins: 76
     win_share: 0.52
     aggregate:
-      aspect_matches: 195
-      aspect_win_rate: 0.492
-      no_aspect_matches: 2472
-      no_aspect_win_rate: 0.538
+      aspect_matches: 202
+      aspect_win_rate: 0.49
+      no_aspect_matches: 2551
+      no_aspect_win_rate: 0.537
     roles:
     - role: Support
       matches: 100
-      share: 0.69
+      share: 0.68
     - role: Solo
-      matches: 39
-      share: 0.27
+      matches: 41
+      share: 0.28
     - role: Mid
       matches: 5
       share: 0.03
@@ -1605,20 +1522,20 @@ community_aspects:
     base_role_share: 0.03
     role_shift:
       role: Support
-      share: 0.69
-      says: 'most Aspect of Thermotherapy players do not play Mid: Support 69%, Mid
+      share: 0.68
+      says: 'most Aspect of Thermotherapy players do not play Mid: Support 68%, Mid
         3%'
     items:
     - name: Chandra's Grace
       share: 0.75
     - name: Rod of Asclepius
-      share: 0.72
+      share: 0.71
     - name: Freya's Tears
-      share: 0.61
+      share: 0.62
     - name: Heartwood Charm
       share: 0.59
     - name: Lifebinder
-      share: 0.28
+      share: 0.29
     - name: Genji's Guard
       share: 0.17
     - name: Shell of Rebuke
@@ -1635,7 +1552,7 @@ community_aspects:
     - name: Selflessness
       share: 0.08
     - name: Bluestone Brooch
-      share: 0.06
+      share: 0.05
     - name: Bumba's Hammer
       share: 0.04
     - name: Bluestone Pendant
@@ -1666,7 +1583,7 @@ community_aspects:
     - name: Aegis of Acceleration
       share: 0.12
     matches_by_window:
-      ob50: 145
+      ob50: 147
       ob49: 108
       ob48: 114
 ---
