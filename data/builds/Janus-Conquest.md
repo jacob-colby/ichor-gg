@@ -9,7 +9,7 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Spear of Desolation
-    pick_rate: 0.32
+    pick_rate: 0.31
     win_rate: 0.52
     alternates:
     - name: Book of Thoth
@@ -23,7 +23,7 @@ builds:
     win_rate: 0.5
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.35
+      pick_rate: 0.36
       win_rate: 0.48
     - name: Book of Thoth
       pick_rate: 0.09
@@ -34,7 +34,7 @@ builds:
     alternates:
     - name: Soul Gem
       pick_rate: 0.25
-      win_rate: 0.49
+      win_rate: 0.5
     - name: Spear of Desolation
       pick_rate: 0.13
       win_rate: 0.52
@@ -44,7 +44,7 @@ builds:
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.34
-      win_rate: 0.53
+      win_rate: 0.54
     - name: Soul Gem
       pick_rate: 0.12
       win_rate: 0.53
@@ -57,24 +57,24 @@ builds:
       win_rate: 0.57
     - name: Rod of Tahuti
       pick_rate: 0.1
-      win_rate: 0.57
+      win_rate: 0.58
   - name: Dreamer's Idol
     pick_rate: 0.06
     win_rate: 0.67
     alternates:
+    - name: Blinking Abyss
+      pick_rate: 0.06
+      win_rate: 0.65
     - name: Obsidian Shard
       pick_rate: 0.06
       win_rate: 0.54
-    - name: Blinking Abyss
-      pick_rate: 0.06
-      win_rate: 0.64
   community_starters:
   - name: Archmage's Gem
     pick_rate: 0.42
     win_rate: 0.55
   - name: Conduit Gem
     pick_rate: 0.25
-    win_rate: 0.38
+    win_rate: 0.39
   - name: Pendulum of the Ages
     pick_rate: 0.22
     win_rate: 0.59
@@ -87,20 +87,20 @@ builds:
     win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.01
-    win_rate: 0.33
+    win_rate: 0.35
   starter_sightings:
   - name: Archmage's Gem
     pick_rate: 0.42
     win_rate: 0.55
   - name: Conduit Gem
     pick_rate: 0.25
-    win_rate: 0.38
+    win_rate: 0.39
   - name: Pendulum of the Ages
     pick_rate: 0.22
     win_rate: 0.59
   - name: Sands Of Time
     pick_rate: 0.1
-    win_rate: 0.38
+    win_rate: 0.37
   - name: Bluestone Brooch
     pick_rate: 0.001
     win_rate: 0.5
@@ -125,7 +125,7 @@ builds:
     win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.01
-    win_rate: 0.33
+    win_rate: 0.35
   - name: Agility Relic
     pick_rate: 0.001
     win_rate: 0.4
@@ -136,26 +136,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/janus/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.4964500273074823
-  god_matches_won: 1818
-  god_matches_played: 3662
+  last_verified: '2026-12-28'
+  god_win_rate: 0.4985321590605818
+  god_matches_won: 1868
+  god_matches_played: 3747
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.67
-    win_rate: 0.4866
-    matches: 2454
+    win_rate: 0.4903
+    matches: 2510
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.62
     win_rate: 0.5
-    matches: 2270
+    matches: 2323
     basis: community
 - source: suggested
   archetype: core
@@ -193,7 +193,7 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 1.0
     The Cosmic Horror:
       total: 0.56
@@ -210,7 +210,7 @@ builds:
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.49
+      win: 0.5
       pick: 0.39
       fit: 1.0
     Obsidian Shard:
@@ -235,14 +235,14 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.67
-    win_rate: 0.4866
-    matches: 2454
+    win_rate: 0.4903
+    matches: 2510
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.62
     win_rate: 0.5
-    matches: 2270
+    matches: 2323
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -286,7 +286,7 @@ builds:
       total: 0.55
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.61
     Rod of Tahuti:
       total: 0.62
@@ -301,9 +301,9 @@ builds:
       pick: 0.18
       fit: 0.47
     Soul Gem:
-      total: 0.53
+      total: 0.54
       efficiency: 0.53
-      win: 0.49
+      win: 0.5
       pick: 0.39
       fit: 0.71
     Lotus Sickle:
@@ -356,7 +356,7 @@ builds:
       total: 0.57
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.78
     The Cosmic Horror:
       total: 0.53
@@ -373,7 +373,7 @@ builds:
     Soul Gem:
       total: 0.56
       efficiency: 0.53
-      win: 0.49
+      win: 0.5
       pick: 0.39
       fit: 0.88
     Obsidian Shard:
@@ -439,7 +439,7 @@ builds:
       total: 0.53
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.48
     Rod of Tahuti:
       total: 0.59
@@ -456,7 +456,7 @@ builds:
     Soul Gem:
       total: 0.56
       efficiency: 0.53
-      win: 0.49
+      win: 0.5
       pick: 0.39
       fit: 0.88
     Amanita Charm:
@@ -482,7 +482,7 @@ builds:
   - Obsidian Shard
   - Dreamer's Idol
   flex_slots:
-  - Soul Gem
+  - Obsidian Shard
   - The Cosmic Horror
   situational_swaps:
   - vs_tag: heavy_cc
@@ -508,7 +508,7 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 1.0
     The Cosmic Horror:
       total: 0.56
@@ -525,7 +525,7 @@ builds:
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.49
+      win: 0.5
       pick: 0.39
       fit: 1.0
     Obsidian Shard:
@@ -605,9 +605,9 @@ builds:
       pick: 0.42
       fit: 0.3
     Soul Gem:
-      total: 0.53
+      total: 0.54
       efficiency: 0.59
-      win: 0.49
+      win: 0.5
       pick: 0.39
       fit: 0.57
     Dreamer's Idol:
@@ -659,7 +659,7 @@ builds:
       total: 0.58
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 0.85
     The Cosmic Horror:
       total: 0.54
@@ -682,7 +682,7 @@ builds:
     Soul Gem:
       total: 0.57
       efficiency: 0.53
-      win: 0.49
+      win: 0.5
       pick: 0.39
       fit: 0.95
     Lotus Sickle:
@@ -734,7 +734,7 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 1.0
     The Cosmic Horror:
       total: 0.56
@@ -757,7 +757,7 @@ builds:
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.49
+      win: 0.5
       pick: 0.39
       fit: 1.0
     Obsidian Shard:
@@ -809,7 +809,7 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.52
-      pick: 0.32
+      pick: 0.31
       fit: 1.0
     The Cosmic Horror:
       total: 0.56
@@ -826,7 +826,7 @@ builds:
     Soul Gem:
       total: 0.58
       efficiency: 0.53
-      win: 0.49
+      win: 0.5
       pick: 0.39
       fit: 1.0
     Obsidian Shard:
@@ -850,7 +850,7 @@ builds:
   swaps:
   - added: Dreamer's Idol
     removed: Spear of the Magus
-    reason: community 67% win over 220 matches (vs 50% on this god), taking the model's
+    reason: community 67% win over 225 matches (vs 50% on this god), taking the model's
       weakest slot from Spear of the Magus
   starter: *id001
   relic: *id002

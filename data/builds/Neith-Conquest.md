@@ -17,9 +17,9 @@ builds:
       win_rate: 0.48
     - name: Spear of Desolation
       pick_rate: 0.15
-      win_rate: 0.49
+      win_rate: 0.48
   - name: Spear of Desolation
-    pick_rate: 0.17
+    pick_rate: 0.16
     win_rate: 0.5
     alternates:
     - name: Book of Thoth
@@ -27,7 +27,7 @@ builds:
       win_rate: 0.57
     - name: Dagger of Frenzy
       pick_rate: 0.09
-      win_rate: 0.48
+      win_rate: 0.49
   - name: Rod of Tahuti
     pick_rate: 0.14
     win_rate: 0.42
@@ -40,34 +40,34 @@ builds:
       win_rate: 0.49
   - name: Obsidian Shard
     pick_rate: 0.1
-    win_rate: 0.45
+    win_rate: 0.44
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.18
-      win_rate: 0.51
+      pick_rate: 0.19
+      win_rate: 0.52
     - name: Silverbranch Bow
       pick_rate: 0.06
-      win_rate: 0.58
+      win_rate: 0.57
   - name: Silverbranch Bow
     pick_rate: 0.06
     win_rate: 0.6
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.12
-      win_rate: 0.54
+      win_rate: 0.55
     - name: Rod of Tahuti
       pick_rate: 0.07
-      win_rate: 0.56
+      win_rate: 0.55
   - name: Manchu Bow
     pick_rate: 0.04
-    win_rate: 0.52
+    win_rate: 0.55
     alternates:
     - name: Evil Eye
       pick_rate: 0.03
-      win_rate: 0.5
-    - name: Rod of Tahuti
+      win_rate: 0.51
+    - name: Obsidian Shard
       pick_rate: 0.03
-      win_rate: 0.47
+      win_rate: 0.44
   community_starters:
   - name: Archmage's Gem
     pick_rate: 0.32
@@ -77,17 +77,17 @@ builds:
     win_rate: 0.43
   - name: Death's Embrace
     pick_rate: 0.1
-    win_rate: 0.58
+    win_rate: 0.59
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.65
+    pick_rate: 0.64
     win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.34
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Phantom Shell
-    pick_rate: 0.006
-    win_rate: 0.86
+    pick_rate: 0.007
+    win_rate: 0.75
   starter_sightings:
   - name: Archmage's Gem
     pick_rate: 0.32
@@ -97,10 +97,10 @@ builds:
     win_rate: 0.43
   - name: Death's Embrace
     pick_rate: 0.1
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Sharpshooter's Arrow
     pick_rate: 0.07
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Death's Toll
     pick_rate: 0.06
     win_rate: 0.51
@@ -115,10 +115,10 @@ builds:
     win_rate: 0.4
   - name: Leather Cowl
     pick_rate: 0.04
-    win_rate: 0.38
+    win_rate: 0.39
   - name: Bluestone Brooch
     pick_rate: 0.03
-    win_rate: 0.62
+    win_rate: 0.63
   - name: Bluestone Pendant
     pick_rate: 0.02
     win_rate: 0.52
@@ -139,14 +139,14 @@ builds:
     win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.65
+    pick_rate: 0.64
     win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.34
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Phantom Shell
-    pick_rate: 0.006
-    win_rate: 0.86
+    pick_rate: 0.007
+    win_rate: 0.75
   - name: Agility Relic
     pick_rate: 0.003
     win_rate: 0.5
@@ -154,26 +154,26 @@ builds:
     pick_rate: 0.002
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/neith/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5021607605877269
-  god_matches_won: 581
-  god_matches_played: 1157
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5041876046901173
+  god_matches_won: 602
+  god_matches_played: 1194
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.5
     win_rate: 0.4876
-    matches: 578
+    matches: 597
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.65
+    pick_rate: 0.64
     win_rate: 0.49
-    matches: 752
+    matches: 764
     basis: community
 - source: suggested
   archetype: core
@@ -205,7 +205,7 @@ builds:
     Lernaean Bow, Hydra''s Lament, Dominance, Eye of the Storm, Riptalon, The Crusher,
     Titan''s Bane, Demon Blade, Rage, Heartseeker, Golden Blade, Bloodforge, Arondight,
     Toxic Blade, Qin''s Blade, Pendulum Blade, Avatar''s Parashu, Deathbringer, Barbed
-    Carver, Berserker''s Shield, Runeforged Hammer, Dagger of Frenzy, Musashi''s Dual
+    Carver, Berserker''s Shield, Dagger of Frenzy, Runeforged Hammer, Musashi''s Dual
     Swords, Odysseus'' Bow, Sun Beam Bow.'
   slot_scores:
     Lernaean Bow:
@@ -251,13 +251,13 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.5
     win_rate: 0.4876
-    matches: 578
+    matches: 597
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.65
+    pick_rate: 0.64
     win_rate: 0.49
-    matches: 752
+    matches: 764
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -435,7 +435,7 @@ builds:
     Tekko-Kagi, Eye of the Storm, The Crusher, Titan''s Bane, Heartseeker, Lernaean
     Bow, Dominance, Arondight, Pendulum Blade, Riptalon, Avatar''s Parashu, Rage,
     Bloodforge, Toxic Blade, Qin''s Blade, Golden Blade, Demon Blade, Deathbringer,
-    Damaru, Runeforged Hammer, Barbed Carver, Avenging Blade, Dagger of Frenzy, Odysseus''
+    Damaru, Runeforged Hammer, Barbed Carver, Dagger of Frenzy, Avenging Blade, Odysseus''
     Bow, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
@@ -653,9 +653,9 @@ builds:
     this god: Silverbranch Bow, Jotunn''s Revenge, Tyrfing, The Reaper, Tekko-Kagi,
     Riptalon, Lernaean Bow, Hydra''s Lament, Dominance, Qin''s Blade, Golden Blade,
     Toxic Blade, Eye of the Storm, The Crusher, Titan''s Bane, Heartseeker, Rage,
-    Demon Blade, Bloodforge, Arondight, Avatar''s Parashu, Pendulum Blade, Dagger
-    of Frenzy, Deathbringer, Berserker''s Shield, Barbed Carver, Runeforged Hammer,
-    Sun Beam Bow, Odysseus'' Bow, Musashi''s Dual Swords.'
+    Demon Blade, Bloodforge, Arondight, Dagger of Frenzy, Avatar''s Parashu, Pendulum
+    Blade, Deathbringer, Berserker''s Shield, Barbed Carver, Runeforged Hammer, Sun
+    Beam Bow, Odysseus'' Bow, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.51
@@ -821,7 +821,7 @@ builds:
       total: 0.51
       efficiency: 0.59
       win: 0.5
-      pick: 0.23
+      pick: 0.22
       fit: 0.46
     Silverbranch Bow:
       total: 0.51
@@ -898,7 +898,7 @@ builds:
       total: 0.5
       efficiency: 0.59
       win: 0.5
-      pick: 0.23
+      pick: 0.22
       fit: 0.39
     Silverbranch Bow:
       total: 0.51
@@ -1015,18 +1015,18 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 358
-    wins: 201
+    window_end: '2026-12-28'
+    matches: 363
+    wins: 205
     win_share: 0.56
     aggregate:
-      aspect_matches: 421
-      aspect_win_rate: 0.549
-      no_aspect_matches: 736
-      no_aspect_win_rate: 0.476
+      aspect_matches: 434
+      aspect_win_rate: 0.551
+      no_aspect_matches: 760
+      no_aspect_win_rate: 0.478
     roles:
     - role: Carry
-      matches: 343
+      matches: 348
       share: 0.96
     - role: Mid
       matches: 11
@@ -1056,7 +1056,7 @@ community_aspects:
       share: 0.32
     starters:
     - name: Death's Embrace
-      share: 0.3
+      share: 0.29
     - name: Sharpshooter's Arrow
       share: 0.18
     - name: Hunter's Cowl
@@ -1066,7 +1066,7 @@ community_aspects:
     - name: Leather Cowl
       share: 0.08
     - name: Gilded Arrow
-      share: 0.06
+      share: 0.07
     - name: Pendulum of the Ages
       share: 0.02
     - name: Archmage's Gem
@@ -1087,7 +1087,7 @@ community_aspects:
     - name: Agility Relic
       share: 0.0
     matches_by_window:
-      ob50: 358
+      ob50: 363
       ob49: 321
       ob48: 321
 ---

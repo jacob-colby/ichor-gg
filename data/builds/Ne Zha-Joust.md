@@ -72,14 +72,14 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.28
     win_rate: 0.48
-    matches: 424
+    matches: 437
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.41
     win_rate: 0.45
-    matches: 621
+    matches: 640
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Deathbringer
     removed: Titan's Bane
-    reason: Conquest community 54% win over 409 matches (vs 48% on this god), taking
+    reason: Conquest community 54% win over 422 matches (vs 48% on this god), taking
       the model's weakest slot from Titan's Bane
   borrowed_from: Conquest
   starter: *id001

@@ -14,7 +14,7 @@ builds:
     alternates:
     - name: Chandra's Grace
       pick_rate: 0.1
-      win_rate: 0.6
+      win_rate: 0.58
     - name: Shifter's Shield
       pick_rate: 0.1
       win_rate: 0.51
@@ -37,14 +37,14 @@ builds:
       win_rate: 0.53
     - name: Genji's Guard
       pick_rate: 0.06
-      win_rate: 0.55
+      win_rate: 0.54
   - name: Shell of Rebuke
     pick_rate: 0.06
     win_rate: 0.54
     alternates:
     - name: Freya's Tears
       pick_rate: 0.13
-      win_rate: 0.56
+      win_rate: 0.57
     - name: Rod of Asclepius
       pick_rate: 0.1
       win_rate: 0.61
@@ -54,30 +54,30 @@ builds:
     alternates:
     - name: Shell of Rebuke
       pick_rate: 0.07
-      win_rate: 0.67
+      win_rate: 0.66
     - name: Freya's Tears
       pick_rate: 0.06
-      win_rate: 0.7
+      win_rate: 0.71
   - name: Medal of Defense
     pick_rate: 0.04
     win_rate: 0.58
     alternates:
     - name: Engraved Guard
       pick_rate: 0.02
-      win_rate: 0.61
+      win_rate: 0.6
     - name: Sage's Ring
       pick_rate: 0.02
-      win_rate: 0.71
+      win_rate: 0.69
   community_starters:
   - name: Bluestone Pendant
     pick_rate: 0.22
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Bluestone Brooch
-    pick_rate: 0.18
-    win_rate: 0.64
+    pick_rate: 0.19
+    win_rate: 0.63
   - name: Selflessness
-    pick_rate: 0.14
-    win_rate: 0.5
+    pick_rate: 0.15
+    win_rate: 0.51
   community_relics:
   - name: Phantom Shell
     pick_rate: 0.44
@@ -91,34 +91,37 @@ builds:
   starter_sightings:
   - name: Bluestone Pendant
     pick_rate: 0.22
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Bluestone Brooch
-    pick_rate: 0.18
-    win_rate: 0.64
+    pick_rate: 0.19
+    win_rate: 0.63
   - name: Selflessness
-    pick_rate: 0.14
-    win_rate: 0.5
+    pick_rate: 0.15
+    win_rate: 0.51
   - name: Heroism
     pick_rate: 0.09
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Bumba's Hammer
     pick_rate: 0.07
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Sands Of Time
     pick_rate: 0.07
     win_rate: 0.5
   - name: Bumba's Cudgel
-    pick_rate: 0.06
+    pick_rate: 0.05
     win_rate: 0.47
   - name: Conduit Gem
     pick_rate: 0.05
     win_rate: 0.62
   - name: Pendulum of the Ages
     pick_rate: 0.03
-    win_rate: 0.64
+    win_rate: 0.62
   - name: Archmage's Gem
     pick_rate: 0.02
-    win_rate: 0.53
+    win_rate: 0.55
+  - name: Warrior's Axe
+    pick_rate: 0.02
+    win_rate: 0.52
   - name: Blood-soaked Shroud
     pick_rate: 0.01
     win_rate: 0.65
@@ -127,19 +130,16 @@ builds:
     win_rate: 0.5
   - name: War Banner
     pick_rate: 0.01
-    win_rate: 0.4
+    win_rate: 0.44
   - name: War Flag
     pick_rate: 0.01
     win_rate: 0.55
-  - name: Warrior's Axe
-    pick_rate: 0.01
-    win_rate: 0.48
   - name: Hunter's Cowl
     pick_rate: 0.004
-    win_rate: 0.83
+    win_rate: 0.86
   - name: Leather Cowl
-    pick_rate: 0.002
-    win_rate: 0.33
+    pick_rate: 0.003
+    win_rate: 0.5
   - name: Gilded Arrow
     pick_rate: 0.001
     win_rate: 0.0
@@ -166,26 +166,26 @@ builds:
     pick_rate: 0.003
     win_rate: 0.75
   source_url: https://smitebrain.com/gods/artio/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5455720749838396
-  god_matches_won: 844
-  god_matches_played: 1547
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5452261306532663
+  god_matches_won: 868
+  god_matches_played: 1592
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.5575
-    matches: 619
+    pick_rate: 0.41
+    win_rate: 0.5495
+    matches: 653
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.44
     win_rate: 0.54
-    matches: 681
+    matches: 700
     basis: community
 - source: suggested
   archetype: core
@@ -265,15 +265,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.5575
-    matches: 619
+    pick_rate: 0.41
+    win_rate: 0.5495
+    matches: 653
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.44
     win_rate: 0.54
-    matches: 681
+    matches: 700
     basis: community
 - source: suggested
   archetype: bruiser
@@ -304,8 +304,8 @@ builds:
     this god: Amanita Charm, Shield of the Phoenix, Soul Gem, Genji''s Guard, Shield
     Splitter, Kinetic Cuirass, Rod of Tahuti, The Reaper, Phoenix Feather, Jotunn''s
     Revenge, Berserker''s Shield, Gluttonous Grimoire, Bloodforge, Blood-Bound Book,
-    Chandra''s Grace, Runeforged Hammer, Yogi''s Necklace, Rod of Asclepius, Ethereal
-    Staff, Draconic Scale, Oni Hunter''s Garb, Erosion, Bancroft''s Talon, Hydra''s
+    Runeforged Hammer, Yogi''s Necklace, Rod of Asclepius, Ethereal Staff, Chandra''s
+    Grace, Draconic Scale, Oni Hunter''s Garb, Erosion, Bancroft''s Talon, Hydra''s
     Lament, Soul Locket, Avenging Blade, Regrowth Striders, Glorious Pridwen, Wyrmskin
     Hide, Ragnarok''s Wake, Gladiator''s Shield, Umbral Link, Sphere of Negation,
     Void Stone, Devourer''s Gauntlet, Triton''s Conch, Void Shield, Shifter''s Shield,
@@ -533,9 +533,9 @@ builds:
     Charm, Soul Gem, Jotunn''s Revenge, Shield of the Phoenix, Kinetic Cuirass, Breastplate
     of Valor, Shield Splitter, Lotus Sickle, Gluttonous Grimoire, Spear of Desolation,
     Berserker''s Shield, Screeching Gargoyle, Hydra''s Lament, Heartwood Charm, Chronos''
-    Pendant, Gladiator''s Shield, Prophetic Cloak, The Cosmic Horror, Chandra''s Grace,
-    Arondight, Oni Hunter''s Garb, Draconic Scale, Runeforged Hammer, Erosion, Gem
-    of Focus, Xibalban Effigy, Midgardian Mail, Eye of Erebus, Helm of Darkness, Stone
+    Pendant, Gladiator''s Shield, Prophetic Cloak, The Cosmic Horror, Arondight, Oni
+    Hunter''s Garb, Draconic Scale, Runeforged Hammer, Erosion, Gem of Focus, Chandra''s
+    Grace, Xibalban Effigy, Midgardian Mail, Eye of Erebus, Helm of Darkness, Stone
     of Binding, Ragnarok''s Wake, Damaru, Regrowth Striders, Pendulum Blade, Glorious
     Pridwen, Void Stone, Void Shield, Shifter''s Shield, Totem of Death.'
   slot_scores:
@@ -827,27 +827,27 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 806
-    wins: 490
+    window_end: '2026-12-28'
+    matches: 822
+    wins: 501
     win_share: 0.61
     aggregate:
-      aspect_matches: 1050
-      aspect_win_rate: 0.579
-      no_aspect_matches: 497
-      no_aspect_win_rate: 0.475
+      aspect_matches: 1081
+      aspect_win_rate: 0.578
+      no_aspect_matches: 511
+      no_aspect_win_rate: 0.476
     roles:
     - role: Support
-      matches: 546
+      matches: 557
       share: 0.68
     - role: Solo
-      matches: 202
+      matches: 205
       share: 0.25
     - role: Mid
       matches: 34
       share: 0.04
     - role: Jungle
-      matches: 23
+      matches: 25
       share: 0.03
     - role: Carry
       matches: 1
@@ -869,7 +869,7 @@ community_aspects:
     - name: Shell of Rebuke
       share: 0.22
     - name: Genji's Guard
-      share: 0.2
+      share: 0.21
     - name: Shifter's Shield
       share: 0.17
     starters:
@@ -891,9 +891,9 @@ community_aspects:
       share: 0.03
     - name: Bumba's Hammer
       share: 0.02
-    - name: Sundering Axe
-      share: 0.01
     - name: Warrior's Axe
+      share: 0.02
+    - name: Sundering Axe
       share: 0.01
     - name: Blood-soaked Shroud
       share: 0.01
@@ -915,11 +915,11 @@ community_aspects:
     - name: Phantom Shell
       share: 0.43
     - name: Aegis of Acceleration
-      share: 0.18
+      share: 0.19
     - name: Purification Beads
       share: 0.17
     matches_by_window:
-      ob50: 806
+      ob50: 822
       ob49: 468
       ob48: 482
 ---

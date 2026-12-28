@@ -10,7 +10,7 @@ builds:
   slot_order:
   - name: Hydra's Lament
     pick_rate: 0.33
-    win_rate: 0.52
+    win_rate: 0.53
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.24
@@ -20,11 +20,11 @@ builds:
       win_rate: 0.54
   - name: Jotunn's Revenge
     pick_rate: 0.19
-    win_rate: 0.54
+    win_rate: 0.55
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.2
-      win_rate: 0.54
+      win_rate: 0.53
     - name: Berserker's Shield
       pick_rate: 0.1
       win_rate: 0.52
@@ -34,7 +34,7 @@ builds:
     alternates:
     - name: Pendulum Blade
       pick_rate: 0.06
-      win_rate: 0.44
+      win_rate: 0.45
     - name: Berserker's Shield
       pick_rate: 0.05
       win_rate: 0.52
@@ -43,8 +43,8 @@ builds:
     win_rate: 0.62
     alternates:
     - name: Blinking Abyss
-      pick_rate: 0.06
-      win_rate: 0.53
+      pick_rate: 0.07
+      win_rate: 0.54
     - name: Freya's Tears
       pick_rate: 0.06
       win_rate: 0.64
@@ -64,13 +64,13 @@ builds:
     alternates:
     - name: Titan's Bane
       pick_rate: 0.03
-      win_rate: 0.62
+      win_rate: 0.64
     - name: Magi's Cloak
       pick_rate: 0.03
       win_rate: 0.66
   community_starters:
   - name: Bumba's Hammer
-    pick_rate: 0.33
+    pick_rate: 0.34
     win_rate: 0.6
   - name: Bumba's Cudgel
     pick_rate: 0.21
@@ -81,16 +81,16 @@ builds:
   community_relics:
   - name: Purification Beads
     pick_rate: 0.52
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.16
     win_rate: 0.58
-  - name: Blink Rune
-    pick_rate: 0.12
-    win_rate: 0.49
+  - name: Sundering Arc
+    pick_rate: 0.13
+    win_rate: 0.53
   starter_sightings:
   - name: Bumba's Hammer
-    pick_rate: 0.33
+    pick_rate: 0.34
     win_rate: 0.6
   - name: Bumba's Cudgel
     pick_rate: 0.21
@@ -100,7 +100,7 @@ builds:
     win_rate: 0.65
   - name: Leather Cowl
     pick_rate: 0.11
-    win_rate: 0.39
+    win_rate: 0.4
   - name: Archmage's Gem
     pick_rate: 0.02
     win_rate: 0.65
@@ -109,7 +109,7 @@ builds:
     win_rate: 0.5
   - name: Bluestone Pendant
     pick_rate: 0.02
-    win_rate: 0.55
+    win_rate: 0.52
   - name: Bumba's Golden Dagger
     pick_rate: 0.02
     win_rate: 0.31
@@ -158,16 +158,16 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.52
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.16
     win_rate: 0.58
+  - name: Sundering Arc
+    pick_rate: 0.13
+    win_rate: 0.53
   - name: Blink Rune
     pick_rate: 0.12
     win_rate: 0.49
-  - name: Sundering Arc
-    pick_rate: 0.12
-    win_rate: 0.54
   - name: Phantom Shell
     pick_rate: 0.05
     win_rate: 0.42
@@ -175,26 +175,26 @@ builds:
     pick_rate: 0.02
     win_rate: 0.36
   source_url: https://smitebrain.com/gods/nemesis/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5224609375
-  god_matches_won: 535
-  god_matches_played: 1024
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5231660231660231
+  god_matches_won: 542
+  god_matches_played: 1036
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.54
-    win_rate: 0.5183
-    matches: 553
+    pick_rate: 0.55
+    win_rate: 0.5198
+    matches: 570
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.52
-    win_rate: 0.52
-    matches: 532
+    win_rate: 0.53
+    matches: 539
     basis: community
 - source: suggested
   archetype: core
@@ -231,7 +231,7 @@ builds:
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.66
-      win: 0.54
+      win: 0.55
       pick: 0.26
       fit: 0.52
     Tyrfing:
@@ -271,15 +271,15 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.54
-    win_rate: 0.5183
-    matches: 553
+    pick_rate: 0.55
+    win_rate: 0.5198
+    matches: 570
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
-    win_rate: 0.52
-    matches: 532
+    win_rate: 0.53
+    matches: 539
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -316,7 +316,7 @@ builds:
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.66
-      win: 0.54
+      win: 0.55
       pick: 0.26
       fit: 0.52
     Transcendence:
@@ -326,9 +326,9 @@ builds:
       pick: 0.0
       fit: 0.28
     Hydra's Lament:
-      total: 0.51
+      total: 0.52
       efficiency: 0.54
-      win: 0.52
+      win: 0.53
       pick: 0.33
       fit: 0.49
     Tyrfing:
@@ -463,9 +463,9 @@ builds:
     of Frenzy, Pendulum Blade, Screeching Gargoyle, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.58
+      total: 0.59
       efficiency: 0.66
-      win: 0.54
+      win: 0.55
       pick: 0.26
       fit: 0.64
     Tyrfing:
@@ -539,7 +539,7 @@ builds:
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.66
-      win: 0.54
+      win: 0.55
       pick: 0.26
       fit: 0.32
     Tyrfing:
@@ -607,13 +607,13 @@ builds:
     Silverbranch Bow, Damaru, Tekko-Kagi, Eye of the Storm, Lernaean Bow, Genji''s
     Guard, Dominance, Qin''s Blade, Golden Blade, Toxic Blade, Freya''s Tears, The
     Reaper, Breastplate of Valor, Totem of Death, Rage, Avatar''s Parashu, Chandra''s
-    Grace, Demon Blade, Riptalon, Screeching Gargoyle, Shield of the Phoenix, Pendulum
-    Blade, Gladiator''s Shield.'
+    Grace, Demon Blade, Riptalon, Screeching Gargoyle, Pendulum Blade, Shield of the
+    Phoenix, Gladiator''s Shield.'
   slot_scores:
     Jotunn's Revenge:
       total: 0.58
       efficiency: 0.66
-      win: 0.54
+      win: 0.55
       pick: 0.26
       fit: 0.59
     Tyrfing:
@@ -623,9 +623,9 @@ builds:
       pick: 0.0
       fit: 0.47
     Hydra's Lament:
-      total: 0.52
+      total: 0.53
       efficiency: 0.54
-      win: 0.52
+      win: 0.53
       pick: 0.33
       fit: 0.55
     Arondight:
@@ -694,7 +694,7 @@ builds:
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.66
-      win: 0.54
+      win: 0.55
       pick: 0.26
       fit: 0.52
     Tyrfing:
@@ -761,7 +761,7 @@ builds:
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.66
-      win: 0.54
+      win: 0.55
       pick: 0.26
       fit: 0.52
     Tyrfing:
@@ -800,7 +800,7 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Golden Blade
-    reason: community 62% win over 195 matches (vs 52% on this god), taking the model's
+    reason: community 62% win over 197 matches (vs 52% on this god), taking the model's
       weakest slot from Golden Blade
   starter: *id001
   relic: *id002
@@ -822,18 +822,18 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 206
+    window_end: '2026-12-28'
+    matches: 208
     wins: 108
     win_share: 0.52
     aggregate:
-      aspect_matches: 260
-      aspect_win_rate: 0.512
-      no_aspect_matches: 764
-      no_aspect_win_rate: 0.526
+      aspect_matches: 263
+      aspect_win_rate: 0.506
+      no_aspect_matches: 773
+      no_aspect_win_rate: 0.529
     roles:
     - role: Solo
-      matches: 184
+      matches: 186
       share: 0.89
     - role: Jungle
       matches: 20
@@ -849,11 +849,11 @@ community_aspects:
       says: 'most Aspect of Justice players do not play Jungle: Solo 89%, Jungle 10%'
     items:
     - name: Berserker's Shield
-      share: 0.53
+      share: 0.52
     - name: Devourer's Gauntlet
       share: 0.47
     - name: Brawler’s Beat Stick
-      share: 0.46
+      share: 0.45
     - name: Freya's Tears
       share: 0.43
     - name: Shifter's Shield
@@ -863,19 +863,19 @@ community_aspects:
     - name: Kinetic Cuirass
       share: 0.22
     - name: Avenging Blade
-      share: 0.17
+      share: 0.18
     starters:
     - name: Hunter's Cowl
-      share: 0.27
+      share: 0.26
     - name: Bumba's Hammer
       share: 0.18
     - name: Bumba's Cudgel
       share: 0.14
     - name: Leather Cowl
       share: 0.13
-    - name: Bluestone Brooch
-      share: 0.05
     - name: Bluestone Pendant
+      share: 0.06
+    - name: Bluestone Brooch
       share: 0.05
     - name: Sundering Axe
       share: 0.05
@@ -901,7 +901,7 @@ community_aspects:
     - name: Phantom Shell
       share: 0.15
     matches_by_window:
-      ob50: 206
+      ob50: 208
       ob49: 241
       ob48: 130
 ---

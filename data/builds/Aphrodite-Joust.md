@@ -72,14 +72,14 @@ builds:
     upgrade: Pendulum of the Ages
     pick_rate: 0.4
     win_rate: 0.4968
-    matches: 533
+    matches: 549
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.38
     win_rate: 0.51
-    matches: 507
+    matches: 521
     basis: community
     borrowed_from: Conquest
 - source: suggested

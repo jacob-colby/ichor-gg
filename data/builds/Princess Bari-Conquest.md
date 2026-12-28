@@ -17,20 +17,20 @@ builds:
       win_rate: 0.58
     - name: Devourer's Gauntlet
       pick_rate: 0.11
-      win_rate: 0.54
+      win_rate: 0.55
   - name: Chronos' Pendant
     pick_rate: 0.12
     win_rate: 0.55
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.23
-      win_rate: 0.54
+      win_rate: 0.53
     - name: Gem of Focus
       pick_rate: 0.08
       win_rate: 0.54
   - name: Rod of Tahuti
     pick_rate: 0.24
-    win_rate: 0.51
+    win_rate: 0.52
     alternates:
     - name: Soul Gem
       pick_rate: 0.11
@@ -40,14 +40,14 @@ builds:
       win_rate: 0.58
   - name: Obsidian Shard
     pick_rate: 0.12
-    win_rate: 0.48
+    win_rate: 0.49
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.27
-      win_rate: 0.53
+      pick_rate: 0.28
+      win_rate: 0.54
     - name: Blinking Abyss
       pick_rate: 0.05
-      win_rate: 0.55
+      win_rate: 0.57
   - name: Blinking Abyss
     pick_rate: 0.05
     win_rate: 0.53
@@ -57,10 +57,10 @@ builds:
       win_rate: 0.61
     - name: Rod of Tahuti
       pick_rate: 0.07
-      win_rate: 0.58
+      win_rate: 0.59
   - name: Killing Stone
     pick_rate: 0.04
-    win_rate: 0.58
+    win_rate: 0.59
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.04
@@ -71,13 +71,13 @@ builds:
   community_starters:
   - name: Archmage's Gem
     pick_rate: 0.32
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Conduit Gem
-    pick_rate: 0.18
-    win_rate: 0.5
+    pick_rate: 0.19
+    win_rate: 0.48
   - name: Pendulum of the Ages
     pick_rate: 0.11
-    win_rate: 0.54
+    win_rate: 0.55
   community_relics:
   - name: Purification Beads
     pick_rate: 0.52
@@ -91,19 +91,19 @@ builds:
   starter_sightings:
   - name: Archmage's Gem
     pick_rate: 0.32
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Conduit Gem
-    pick_rate: 0.18
-    win_rate: 0.5
+    pick_rate: 0.19
+    win_rate: 0.48
   - name: Pendulum of the Ages
     pick_rate: 0.11
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Bluestone Brooch
     pick_rate: 0.1
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Bluestone Pendant
     pick_rate: 0.06
-    win_rate: 0.45
+    win_rate: 0.44
   - name: Sands Of Time
     pick_rate: 0.06
     win_rate: 0.31
@@ -112,15 +112,15 @@ builds:
     win_rate: 0.52
   - name: Hunter's Cowl
     pick_rate: 0.04
-    win_rate: 0.69
+    win_rate: 0.71
   - name: Gilded Arrow
-    pick_rate: 0.02
-    win_rate: 0.43
+    pick_rate: 0.03
+    win_rate: 0.41
   - name: Leather Cowl
     pick_rate: 0.02
     win_rate: 0.38
   - name: Warrior's Axe
-    pick_rate: 0.01
+    pick_rate: 0.009
     win_rate: 0.38
   - name: Sundering Axe
     pick_rate: 0.007
@@ -132,10 +132,10 @@ builds:
     pick_rate: 0.005
     win_rate: 1.0
   - name: Bumba's Cudgel
-    pick_rate: 0.004
+    pick_rate: 0.003
     win_rate: 0.33
   - name: Death's Toll
-    pick_rate: 0.004
+    pick_rate: 0.003
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
@@ -148,8 +148,8 @@ builds:
     pick_rate: 0.007
     win_rate: 0.67
   - name: Phantom Shell
-    pick_rate: 0.005
-    win_rate: 0.0
+    pick_rate: 0.006
+    win_rate: 0.2
   - name: Blink Rune
     pick_rate: 0.002
     win_rate: 1.0
@@ -157,26 +157,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/princess-bari/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5219976218787158
-  god_matches_won: 439
-  god_matches_played: 841
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5250291036088475
+  god_matches_won: 451
+  god_matches_played: 859
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.5
-    win_rate: 0.5448
-    matches: 420
+    pick_rate: 0.51
+    win_rate: 0.5427
+    matches: 438
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.52
     win_rate: 0.49
-    matches: 437
+    matches: 447
     basis: community
 - source: suggested
   archetype: core
@@ -239,7 +239,7 @@ builds:
     Rod of Tahuti:
       total: 0.59
       efficiency: 0.81
-      win: 0.51
+      win: 0.52
       pick: 0.37
       fit: 0.36
     Soul Gem:
@@ -255,15 +255,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.5
-    win_rate: 0.5448
-    matches: 420
+    pick_rate: 0.51
+    win_rate: 0.5427
+    matches: 438
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
     win_rate: 0.49
-    matches: 437
+    matches: 447
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -324,9 +324,9 @@ builds:
       pick: 0.0
       fit: 0.64
     Rod of Tahuti:
-      total: 0.59
+      total: 0.6
       efficiency: 0.81
-      win: 0.51
+      win: 0.52
       pick: 0.37
       fit: 0.42
     Soul Gem:
@@ -394,9 +394,9 @@ builds:
       pick: 0.0
       fit: 0.61
     Rod of Tahuti:
-      total: 0.59
+      total: 0.6
       efficiency: 0.81
-      win: 0.51
+      win: 0.52
       pick: 0.37
       fit: 0.4
     The Cosmic Horror:
@@ -421,14 +421,14 @@ builds:
   archetype: bruiser
   slot_order:
   - Berserker's Shield
-  - Jotunn's Revenge
   - Kinetic Cuirass
   - Shield Splitter
+  - Rod of Tahuti
   - Amanita Charm
   - Soul Gem
   flex_slots:
+  - Kinetic Cuirass
   - Shield Splitter
-  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -449,8 +449,8 @@ builds:
     Necklace, Nimble Ring, Bancroft''s Talon, Bloodforge, Golden Blade, Freya''s Tears,
     Soul Locket, Lifebinder, Runeforged Hammer, Rod of Asclepius, Chandra''s Grace,
     Bragi''s Harp, Eros'' Bow, Toxic Blade, Sphere of Negation, Draconic Scale, Pharaoh''s
-    Curse, Shogun''s Ofuda, Silverbranch Bow, Regrowth Striders, Qin''s Blade, Glorious
-    Pridwen, Umbral Link, Devourer''s Gauntlet.'
+    Curse, Shogun''s Ofuda, Silverbranch Bow, Regrowth Striders, Devourer''s Gauntlet,
+    Qin''s Blade, Glorious Pridwen, Umbral Link.'
   slot_scores:
     Berserker's Shield:
       total: 0.56
@@ -458,12 +458,6 @@ builds:
       win: 0.54
       pick: 0.0
       fit: 0.41
-    Jotunn's Revenge:
-      total: 0.52
-      efficiency: 0.66
-      win: 0.54
-      pick: 0.0
-      fit: 0.28
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
@@ -476,6 +470,12 @@ builds:
       win: 0.54
       pick: 0.0
       fit: 0.32
+    Rod of Tahuti:
+      total: 0.57
+      efficiency: 0.81
+      win: 0.52
+      pick: 0.37
+      fit: 0.24
     Amanita Charm:
       total: 0.58
       efficiency: 0.69
@@ -489,6 +489,7 @@ builds:
       pick: 0.17
       fit: 0.77
   community_ordered:
+  - Rod of Tahuti
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -546,9 +547,9 @@ builds:
       pick: 0.0
       fit: 0.6
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.81
-      win: 0.51
+      win: 0.52
       pick: 0.37
       fit: 0.49
     Silverbranch Bow:
@@ -624,7 +625,7 @@ builds:
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.81
-      win: 0.51
+      win: 0.52
       pick: 0.37
       fit: 0.29
     Bragi's Harp:
@@ -700,7 +701,7 @@ builds:
     Rod of Tahuti:
       total: 0.57
       efficiency: 0.81
-      win: 0.51
+      win: 0.52
       pick: 0.37
       fit: 0.24
     Lotus Sickle:
@@ -784,7 +785,7 @@ builds:
     Rod of Tahuti:
       total: 0.59
       efficiency: 0.81
-      win: 0.51
+      win: 0.52
       pick: 0.37
       fit: 0.39
     Soul Gem:
@@ -861,7 +862,7 @@ builds:
     Rod of Tahuti:
       total: 0.59
       efficiency: 0.81
-      win: 0.51
+      win: 0.52
       pick: 0.37
       fit: 0.38
     Soul Gem:
@@ -932,7 +933,7 @@ builds:
     Rod of Tahuti:
       total: 0.59
       efficiency: 0.81
-      win: 0.51
+      win: 0.52
       pick: 0.37
       fit: 0.36
     Silverbranch Bow:

@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Shining Mist
   aspect_pick_rate: 0.05
-  aspect_win_rate: 0.53
+  aspect_win_rate: 0.54
   slot_order:
   - name: Ancient Signet
     pick_rate: 0.38
@@ -19,7 +19,7 @@ builds:
       pick_rate: 0.15
       win_rate: 0.59
   - name: Spear of Desolation
-    pick_rate: 0.27
+    pick_rate: 0.28
     win_rate: 0.6
     alternates:
     - name: Chronos' Pendant
@@ -34,20 +34,20 @@ builds:
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.15
-      win_rate: 0.6
+      win_rate: 0.61
     - name: The World Stone
       pick_rate: 0.13
-      win_rate: 0.59
+      win_rate: 0.6
   - name: Rod of Tahuti
     pick_rate: 0.33
     win_rate: 0.57
     alternates:
     - name: Obsidian Shard
-      pick_rate: 0.12
+      pick_rate: 0.11
       win_rate: 0.6
     - name: Soul Gem
       pick_rate: 0.08
-      win_rate: 0.64
+      win_rate: 0.63
   - name: Obsidian Shard
     pick_rate: 0.18
     win_rate: 0.59
@@ -58,70 +58,70 @@ builds:
     - name: Evil Eye
       pick_rate: 0.07
       win_rate: 0.59
-  - name: Oracle Staff
+  - name: Soul Reaver
     pick_rate: 0.05
     win_rate: 0.62
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.06
-      win_rate: 0.7
-    - name: Soul Reaver
+      win_rate: 0.71
+    - name: Oracle Staff
       pick_rate: 0.05
-      win_rate: 0.61
+      win_rate: 0.62
   community_starters:
   - name: Archmage's Gem
-    pick_rate: 0.41
-    win_rate: 0.62
+    pick_rate: 0.42
+    win_rate: 0.63
   - name: Conduit Gem
     pick_rate: 0.32
     win_rate: 0.53
   - name: Pendulum of the Ages
     pick_rate: 0.09
-    win_rate: 0.61
+    win_rate: 0.62
   community_relics:
   - name: Aegis of Acceleration
-    pick_rate: 0.5
+    pick_rate: 0.51
     win_rate: 0.6
   - name: Purification Beads
-    pick_rate: 0.48
+    pick_rate: 0.47
     win_rate: 0.55
   - name: Phantom Shell
     pick_rate: 0.008
     win_rate: 0.5
   starter_sightings:
   - name: Archmage's Gem
-    pick_rate: 0.41
-    win_rate: 0.62
+    pick_rate: 0.42
+    win_rate: 0.63
   - name: Conduit Gem
     pick_rate: 0.32
     win_rate: 0.53
   - name: Pendulum of the Ages
     pick_rate: 0.09
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Sands Of Time
     pick_rate: 0.06
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Bluestone Brooch
     pick_rate: 0.04
     win_rate: 0.59
   - name: Bluestone Pendant
     pick_rate: 0.03
-    win_rate: 0.4
+    win_rate: 0.39
   - name: Sharpshooter's Arrow
     pick_rate: 0.01
-    win_rate: 0.5
+    win_rate: 0.52
   - name: Gilded Arrow
     pick_rate: 0.009
     win_rate: 0.47
   - name: Hunter's Cowl
     pick_rate: 0.009
     win_rate: 0.78
+  - name: Death's Embrace
+    pick_rate: 0.006
+    win_rate: 0.45
   - name: Leather Cowl
     pick_rate: 0.006
     win_rate: 0.58
-  - name: Death's Embrace
-    pick_rate: 0.005
-    win_rate: 0.4
   - name: Death's Toll
     pick_rate: 0.005
     win_rate: 0.3
@@ -148,17 +148,17 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Aegis of Acceleration
-    pick_rate: 0.5
+    pick_rate: 0.51
     win_rate: 0.6
   - name: Purification Beads
-    pick_rate: 0.48
+    pick_rate: 0.47
     win_rate: 0.55
   - name: Phantom Shell
     pick_rate: 0.008
     win_rate: 0.5
   - name: Agility Relic
-    pick_rate: 0.006
-    win_rate: 0.58
+    pick_rate: 0.007
+    win_rate: 0.62
   - name: Blink Rune
     pick_rate: 0.005
     win_rate: 0.4
@@ -166,26 +166,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/nu-wa/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5723819301848049
-  god_matches_won: 1115
-  god_matches_played: 1948
+  last_verified: '2026-12-28'
+  god_win_rate: 0.576076076076076
+  god_matches_won: 1151
+  god_matches_played: 1998
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.73
-    win_rate: 0.5805
-    matches: 1422
+    pick_rate: 0.74
+    win_rate: 0.5868
+    matches: 1479
     basis: community
   relic:
     name: Aegis of Acceleration
-    pick_rate: 0.5
+    pick_rate: 0.51
     win_rate: 0.6
-    matches: 974
+    matches: 1019
     basis: community
 - source: suggested
   archetype: core
@@ -223,7 +223,7 @@ builds:
       total: 0.64
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 1.0
     The Cosmic Horror:
       total: 0.6
@@ -263,15 +263,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.73
-    win_rate: 0.5805
-    matches: 1422
+    pick_rate: 0.74
+    win_rate: 0.5868
+    matches: 1479
     basis: community
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.5
+    pick_rate: 0.51
     win_rate: 0.6
-    matches: 974
+    matches: 1019
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -315,7 +315,7 @@ builds:
       total: 0.59
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 0.61
     Rod of Tahuti:
       total: 0.65
@@ -391,7 +391,7 @@ builds:
       total: 0.61
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 0.78
     The Cosmic Horror:
       total: 0.57
@@ -474,7 +474,7 @@ builds:
       total: 0.57
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 0.49
     Rod of Tahuti:
       total: 0.63
@@ -536,7 +536,7 @@ builds:
       total: 0.64
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 1.0
     The Cosmic Horror:
       total: 0.6
@@ -623,7 +623,7 @@ builds:
       total: 0.55
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 0.4
     Bragi's Harp:
       total: 0.53
@@ -691,7 +691,7 @@ builds:
       total: 0.62
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 0.86
     The Cosmic Horror:
       total: 0.58
@@ -774,7 +774,7 @@ builds:
       total: 0.58
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 0.55
     Rod of Tahuti:
       total: 0.63
@@ -851,7 +851,7 @@ builds:
       total: 0.6
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 0.69
     Rod of Tahuti:
       total: 0.65
@@ -914,7 +914,7 @@ builds:
       total: 0.64
       efficiency: 0.59
       win: 0.6
-      pick: 0.37
+      pick: 0.38
       fit: 1.0
     The Cosmic Horror:
       total: 0.6
@@ -971,15 +971,15 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
+    window_end: '2026-12-28'
     matches: 79
     wins: 45
     win_share: 0.57
     aggregate:
-      aspect_matches: 92
-      aspect_win_rate: 0.533
-      no_aspect_matches: 1856
-      no_aspect_win_rate: 0.574
+      aspect_matches: 94
+      aspect_win_rate: 0.543
+      no_aspect_matches: 1904
+      no_aspect_win_rate: 0.578
     roles:
     - role: Carry
       matches: 60

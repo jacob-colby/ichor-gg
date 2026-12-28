@@ -97,14 +97,14 @@ builds:
     pick_rate: 0.33
     win_rate: 0.33
   source_url: https://smitebrain.com/gods/hou-yi/
-  last_verified: '2026-12-27'
+  last_verified: '2026-12-28'
   god_win_rate: 0.4444444444444444
   god_matches_won: 4
   god_matches_played: 9
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow

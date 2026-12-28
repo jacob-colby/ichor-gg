@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.48
-    win_rate: 0.5767
-    matches: 494
+    pick_rate: 0.47
+    win_rate: 0.5828
+    matches: 497
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Blink Rune
     pick_rate: 0.36
     win_rate: 0.56
-    matches: 370
+    matches: 381
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -545,11 +545,11 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Draconic Scale
-    reason: Conquest community 66% win over 103 matches (vs 54% on this god), taking
+    reason: Conquest community 66% win over 116 matches (vs 54% on this god), taking
       the model's weakest slot from Draconic Scale
   - added: Gauntlet of Thebes
     removed: Shield Splitter
-    reason: Conquest community 60% win over 309 matches (vs 54% on this god), taking
+    reason: Conquest community 60% win over 317 matches (vs 54% on this god), taking
       the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001

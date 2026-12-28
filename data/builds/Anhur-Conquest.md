@@ -9,15 +9,15 @@ builds:
   aspect_win_rate: 0.47
   slot_order:
   - name: Devourer's Gauntlet
-    pick_rate: 0.79
+    pick_rate: 0.78
     win_rate: 0.47
     alternates:
     - name: Tyrfing
       pick_rate: 0.09
-      win_rate: 0.5
+      win_rate: 0.49
     - name: Bloodforge
       pick_rate: 0.04
-      win_rate: 0.51
+      win_rate: 0.52
   - name: Dagger of Frenzy
     pick_rate: 0.57
     win_rate: 0.47
@@ -26,8 +26,8 @@ builds:
       pick_rate: 0.12
       win_rate: 0.53
     - name: Odysseus' Bow
-      pick_rate: 0.06
-      win_rate: 0.51
+      pick_rate: 0.07
+      win_rate: 0.5
   - name: Dominance
     pick_rate: 0.36
     win_rate: 0.45
@@ -74,17 +74,17 @@ builds:
     win_rate: 0.51
   - name: Gilded Arrow
     pick_rate: 0.24
-    win_rate: 0.36
+    win_rate: 0.37
   - name: Hunter's Cowl
-    pick_rate: 0.16
+    pick_rate: 0.15
     win_rate: 0.59
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.61
+    pick_rate: 0.62
     win_rate: 0.47
   - name: Aegis of Acceleration
-    pick_rate: 0.34
-    win_rate: 0.5
+    pick_rate: 0.33
+    win_rate: 0.49
   - name: Agility Relic
     pick_rate: 0.04
     win_rate: 0.61
@@ -94,19 +94,19 @@ builds:
     win_rate: 0.51
   - name: Gilded Arrow
     pick_rate: 0.24
-    win_rate: 0.36
+    win_rate: 0.37
   - name: Hunter's Cowl
-    pick_rate: 0.16
+    pick_rate: 0.15
     win_rate: 0.59
   - name: Leather Cowl
     pick_rate: 0.07
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Death's Embrace
     pick_rate: 0.04
-    win_rate: 0.43
+    win_rate: 0.44
   - name: Death's Toll
     pick_rate: 0.02
-    win_rate: 0.44
+    win_rate: 0.45
   - name: Bumba's Golden Dagger
     pick_rate: 0.005
     win_rate: 0.5
@@ -130,11 +130,11 @@ builds:
     win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.61
+    pick_rate: 0.62
     win_rate: 0.47
   - name: Aegis of Acceleration
-    pick_rate: 0.34
-    win_rate: 0.5
+    pick_rate: 0.33
+    win_rate: 0.49
   - name: Agility Relic
     pick_rate: 0.04
     win_rate: 0.61
@@ -145,29 +145,29 @@ builds:
     pick_rate: 0.006
     win_rate: 0.67
   - name: Sundering Arc
-    pick_rate: 0.001
-    win_rate: 0.0
+    pick_rate: 0.002
+    win_rate: 0.33
   source_url: https://smitebrain.com/gods/anhur/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.4816010329244674
-  god_matches_won: 746
-  god_matches_played: 1549
+  last_verified: '2026-12-28'
+  god_win_rate: 0.48042929292929293
+  god_matches_won: 761
+  god_matches_played: 1584
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.69
-    win_rate: 0.4578
-    matches: 1069
+    win_rate: 0.4613
+    matches: 1093
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.61
+    pick_rate: 0.62
     win_rate: 0.47
-    matches: 945
+    matches: 982
     basis: community
 - source: suggested
   archetype: core
@@ -195,8 +195,8 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Jotunn''s Revenge, Lernaean Bow, Demon Blade, Tekko-Kagi, The Reaper,
-    Rage, Bloodforge, Golden Blade, Hydra''s Lament, Riptalon, Eye of the Storm, The
+    this god: Jotunn''s Revenge, Lernaean Bow, Demon Blade, Tekko-Kagi, Bloodforge,
+    The Reaper, Rage, Golden Blade, Hydra''s Lament, Riptalon, Eye of the Storm, The
     Crusher, Titan''s Bane, Arondight, Heartseeker, Toxic Blade, Barbed Carver, Avatar''s
     Parashu, Berserker''s Shield, Runeforged Hammer, Musashi''s Dual Swords, Pendulum
     Blade, Odysseus'' Bow, Sun Beam Bow.'
@@ -246,14 +246,14 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.69
-    win_rate: 0.4578
-    matches: 1069
+    win_rate: 0.4613
+    matches: 1093
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.61
+    pick_rate: 0.62
     win_rate: 0.47
-    matches: 945
+    matches: 982
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -281,7 +281,7 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Jotunn''s
-    Revenge, Hydra''s Lament, The Reaper, Tekko-Kagi, Lernaean Bow, Heartseeker, Bloodforge,
+    Revenge, Hydra''s Lament, The Reaper, Bloodforge, Tekko-Kagi, Lernaean Bow, Heartseeker,
     Eye of the Storm, The Crusher, Titan''s Bane, Arondight, Rage, Golden Blade, Avatar''s
     Parashu, Pendulum Blade, Demon Blade, Riptalon, Transcendence, Runeforged Hammer,
     Barbed Carver, Toxic Blade, Shield Splitter, Avenging Blade, Odysseus'' Bow, Musashi''s
@@ -355,11 +355,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Crit / auto-attack skew (efficiency + fit + win/pick). Underrated for
-    this god: Jotunn''s Revenge, Demon Blade, Lernaean Bow, Rage, The Reaper, Tekko-Kagi,
-    Bloodforge, Golden Blade, Hydra''s Lament, Riptalon, Eye of the Storm, The Crusher,
-    Titan''s Bane, Arondight, Heartseeker, Toxic Blade, Barbed Carver, Musashi''s
-    Dual Swords, Avatar''s Parashu, Berserker''s Shield, Runeforged Hammer, Pendulum
-    Blade, Odysseus'' Bow, Sun Beam Bow.'
+    this god: Jotunn''s Revenge, Demon Blade, Lernaean Bow, Rage, Bloodforge, The
+    Reaper, Tekko-Kagi, Golden Blade, Hydra''s Lament, Riptalon, Eye of the Storm,
+    The Crusher, Titan''s Bane, Arondight, Heartseeker, Toxic Blade, Barbed Carver,
+    Musashi''s Dual Swords, Avatar''s Parashu, Berserker''s Shield, Runeforged Hammer,
+    Pendulum Blade, Odysseus'' Bow, Sun Beam Bow.'
   slot_scores:
     Rage:
       total: 0.47
@@ -430,7 +430,7 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Berserker''s Shield, Shield of the Phoenix, Kinetic Cuirass,
-    Shield Splitter, Phoenix Feather, The Reaper, Bloodforge, Yogi''s Necklace, Golden
+    Shield Splitter, Bloodforge, Phoenix Feather, The Reaper, Yogi''s Necklace, Golden
     Blade, Runeforged Hammer, Freya''s Tears, Riptalon, Pharaoh''s Curse, Draconic
     Scale, Shogun''s Ofuda, Chandra''s Grace, Erosion, Shifter''s Shield, Lernaean
     Bow, Regrowth Striders, Toxic Blade, Umbral Link, Glorious Pridwen, Demon Blade,
@@ -575,8 +575,8 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Jotunn''s Revenge, Lernaean Bow, Golden Blade, Riptalon, Tekko-Kagi,
-    The Reaper, Demon Blade, Bloodforge, Hydra''s Lament, Rage, Toxic Blade, Eye of
+    this god: Jotunn''s Revenge, Lernaean Bow, Golden Blade, Riptalon, Bloodforge,
+    Tekko-Kagi, The Reaper, Demon Blade, Hydra''s Lament, Rage, Toxic Blade, Eye of
     the Storm, The Crusher, Titan''s Bane, Arondight, Heartseeker, Berserker''s Shield,
     Sun Beam Bow, Barbed Carver, Runeforged Hammer, Odysseus'' Bow, Musashi''s Dual
     Swords, Hastened Fatalis.'
@@ -652,7 +652,7 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Jotunn''s Revenge, Hydra''s Lament,
-    Arondight, Lernaean Bow, Damaru, The Reaper, Bloodforge, Pendulum Blade, Genji''s
+    Arondight, Bloodforge, Lernaean Bow, Damaru, The Reaper, Pendulum Blade, Genji''s
     Guard, Tekko-Kagi, Rage, Demon Blade, Golden Blade, Riptalon, The Crusher, Titan''s
     Bane, Breastplate of Valor, Totem of Death, Heartseeker, Chandra''s Grace, Toxic
     Blade, Barbed Carver, Screeching Gargoyle, Gladiator''s Shield.'
@@ -790,21 +790,21 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 217
-    wins: 98
+    window_end: '2026-12-28'
+    matches: 219
+    wins: 99
     win_share: 0.45
     aggregate:
-      aspect_matches: 261
-      aspect_win_rate: 0.471
-      no_aspect_matches: 1288
-      no_aspect_win_rate: 0.484
+      aspect_matches: 264
+      aspect_win_rate: 0.47
+      no_aspect_matches: 1320
+      no_aspect_win_rate: 0.483
     roles:
     - role: Carry
-      matches: 191
+      matches: 192
       share: 0.88
     - role: Solo
-      matches: 19
+      matches: 20
       share: 0.09
     - role: Jungle
       matches: 4
@@ -818,9 +818,9 @@ community_aspects:
     items:
     - name: Devourer's Gauntlet
       share: 0.72
-    - name: Tyrfing
-      share: 0.49
     - name: The Executioner
+      share: 0.48
+    - name: Tyrfing
       share: 0.48
     - name: Dominance
       share: 0.45
@@ -829,18 +829,18 @@ community_aspects:
     - name: Silverbranch Bow
       share: 0.42
     - name: Qin's Blade
-      share: 0.35
+      share: 0.36
     - name: Odysseus' Bow
       share: 0.32
     starters:
     - name: Sharpshooter's Arrow
-      share: 0.34
+      share: 0.33
     - name: Hunter's Cowl
       share: 0.22
     - name: Gilded Arrow
       share: 0.18
     - name: Death's Embrace
-      share: 0.08
+      share: 0.09
     - name: Leather Cowl
       share: 0.07
     - name: Death's Toll
@@ -855,13 +855,13 @@ community_aspects:
       share: 0.0
     relics:
     - name: Purification Beads
-      share: 0.59
+      share: 0.58
     - name: Aegis of Acceleration
       share: 0.3
     - name: Agility Relic
       share: 0.09
     matches_by_window:
-      ob50: 217
+      ob50: 219
       ob49: 184
       ob48: 192
 ---

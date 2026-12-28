@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Transformation
   aspect_pick_rate: 0.14
-  aspect_win_rate: 0.46
+  aspect_win_rate: 0.45
   slot_order:
   - name: Shifter's Shield
     pick_rate: 0.24
@@ -19,14 +19,14 @@ builds:
       pick_rate: 0.14
       win_rate: 0.56
   - name: Brawler’s Beat Stick
-    pick_rate: 0.14
+    pick_rate: 0.15
     win_rate: 0.55
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.26
       win_rate: 0.55
     - name: Chronos' Pendant
-      pick_rate: 0.08
+      pick_rate: 0.07
       win_rate: 0.46
   - name: Freya's Tears
     pick_rate: 0.18
@@ -34,7 +34,7 @@ builds:
     alternates:
     - name: Brawler’s Beat Stick
       pick_rate: 0.22
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Shifter's Shield
       pick_rate: 0.07
       win_rate: 0.55
@@ -44,27 +44,27 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.21
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Brawler’s Beat Stick
       pick_rate: 0.07
       win_rate: 0.57
   - name: Rod of Tahuti
     pick_rate: 0.03
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Sundering Echo
       pick_rate: 0.09
       win_rate: 0.62
     - name: Freya's Tears
       pick_rate: 0.09
-      win_rate: 0.59
+      win_rate: 0.58
   - name: Medal of Defense
     pick_rate: 0.03
     win_rate: 0.49
     alternates:
     - name: Sundering Echo
       pick_rate: 0.03
-      win_rate: 0.58
+      win_rate: 0.59
     - name: Hide of the Nemean Lion
       pick_rate: 0.03
       win_rate: 0.55
@@ -84,7 +84,7 @@ builds:
     win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.22
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.2
     win_rate: 0.51
@@ -101,12 +101,12 @@ builds:
   - name: Conduit Gem
     pick_rate: 0.05
     win_rate: 0.43
-  - name: Warrior's Axe
-    pick_rate: 0.02
-    win_rate: 0.34
   - name: Sundering Axe
     pick_rate: 0.01
-    win_rate: 0.71
+    win_rate: 0.69
+  - name: Warrior's Axe
+    pick_rate: 0.01
+    win_rate: 0.34
   - name: Bumba's Cudgel
     pick_rate: 0.005
     win_rate: 0.4
@@ -146,7 +146,7 @@ builds:
     win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.22
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.2
     win_rate: 0.51
@@ -160,26 +160,26 @@ builds:
     pick_rate: 0.003
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/sun-wukong/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5307367433129986
-  god_matches_won: 1131
-  god_matches_played: 2131
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5309775126204681
+  god_matches_won: 1157
+  god_matches_played: 2179
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.8
     win_rate: 0.538
-    matches: 1705
+    matches: 1743
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.32
     win_rate: 0.5
-    matches: 682
+    matches: 697
     basis: community
 - source: suggested
   archetype: core
@@ -255,13 +255,13 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.8
     win_rate: 0.538
-    matches: 1705
+    matches: 1743
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.32
     win_rate: 0.5
-    matches: 682
+    matches: 697
     basis: community
 - source: suggested
   archetype: bruiser
@@ -641,21 +641,21 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 228
+    window_end: '2026-12-28'
+    matches: 229
     wins: 103
     win_share: 0.45
     aggregate:
-      aspect_matches: 300
-      aspect_win_rate: 0.457
-      no_aspect_matches: 1831
-      no_aspect_win_rate: 0.543
+      aspect_matches: 303
+      aspect_win_rate: 0.452
+      no_aspect_matches: 1876
+      no_aspect_win_rate: 0.544
     roles:
     - role: Solo
       matches: 103
       share: 0.45
     - role: Mid
-      matches: 96
+      matches: 97
       share: 0.42
     - role: Carry
       matches: 13
@@ -673,11 +673,11 @@ community_aspects:
     - name: Ancient Signet
       share: 0.75
     - name: Rod of Tahuti
-      share: 0.61
+      share: 0.62
     - name: Chronos' Pendant
       share: 0.6
     - name: Soul Reaver
-      share: 0.53
+      share: 0.52
     - name: Divine Ruin
       share: 0.51
     - name: Soul Gem
@@ -690,7 +690,7 @@ community_aspects:
     - name: Bluestone Brooch
       share: 0.39
     - name: Archmage's Gem
-      share: 0.33
+      share: 0.34
     - name: Conduit Gem
       share: 0.14
     - name: Bluestone Pendant
@@ -707,11 +707,11 @@ community_aspects:
     - name: Purification Beads
       share: 0.42
     - name: Aegis of Acceleration
-      share: 0.35
+      share: 0.34
     - name: Sundering Arc
       share: 0.14
     matches_by_window:
-      ob50: 228
+      ob50: 229
       ob49: 258
       ob48: 289
 ---

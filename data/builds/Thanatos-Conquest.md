@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Reaping
   aspect_pick_rate: 0.27
-  aspect_win_rate: 0.55
+  aspect_win_rate: 0.54
   slot_order:
   - name: Jotunn's Revenge
     pick_rate: 0.67
@@ -20,14 +20,14 @@ builds:
       win_rate: 0.61
   - name: Hydra's Lament
     pick_rate: 0.52
-    win_rate: 0.53
+    win_rate: 0.52
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.14
       win_rate: 0.56
     - name: The Reaper
       pick_rate: 0.09
-      win_rate: 0.46
+      win_rate: 0.45
   - name: The Reaper
     pick_rate: 0.29
     win_rate: 0.56
@@ -59,48 +59,48 @@ builds:
       pick_rate: 0.06
       win_rate: 0.53
   - name: Skeggox
-    pick_rate: 0.06
-    win_rate: 0.6
+    pick_rate: 0.07
+    win_rate: 0.59
     alternates:
+    - name: Titan's Bane
+      pick_rate: 0.05
+      win_rate: 0.65
     - name: Blinking Abyss
       pick_rate: 0.05
       win_rate: 0.62
-    - name: Titan's Bane
-      pick_rate: 0.05
-      win_rate: 0.66
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.41
     win_rate: 0.6
   - name: Bumba's Cudgel
     pick_rate: 0.26
-    win_rate: 0.46
+    win_rate: 0.45
   - name: Hunter's Cowl
     pick_rate: 0.14
-    win_rate: 0.6
+    win_rate: 0.58
   community_relics:
   - name: Purification Beads
     pick_rate: 0.41
     win_rate: 0.52
   - name: Blink Rune
     pick_rate: 0.3
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.25
-    win_rate: 0.56
+    win_rate: 0.55
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.41
     win_rate: 0.6
   - name: Bumba's Cudgel
     pick_rate: 0.26
-    win_rate: 0.46
+    win_rate: 0.45
   - name: Hunter's Cowl
     pick_rate: 0.14
-    win_rate: 0.6
+    win_rate: 0.58
   - name: Leather Cowl
     pick_rate: 0.07
-    win_rate: 0.35
+    win_rate: 0.36
   - name: Bumba's Spear
     pick_rate: 0.02
     win_rate: 0.5
@@ -110,21 +110,21 @@ builds:
   - name: Bluestone Brooch
     pick_rate: 0.01
     win_rate: 0.7
-  - name: Bluestone Pendant
-    pick_rate: 0.01
-    win_rate: 0.29
   - name: Bumba's Golden Dagger
     pick_rate: 0.01
     win_rate: 0.4
   - name: Conduit Gem
     pick_rate: 0.01
-    win_rate: 0.45
+    win_rate: 0.43
   - name: Sundering Axe
     pick_rate: 0.01
     win_rate: 0.67
   - name: Warrior's Axe
     pick_rate: 0.01
     win_rate: 0.32
+  - name: Bluestone Pendant
+    pick_rate: 0.009
+    win_rate: 0.29
   - name: Death's Embrace
     pick_rate: 0.004
     win_rate: 0.43
@@ -158,40 +158,40 @@ builds:
     win_rate: 0.52
   - name: Blink Rune
     pick_rate: 0.3
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.25
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Sundering Arc
-    pick_rate: 0.03
+    pick_rate: 0.02
     win_rate: 0.5
   - name: Phantom Shell
     pick_rate: 0.01
-    win_rate: 0.63
+    win_rate: 0.6
   - name: Agility Relic
     pick_rate: 0.005
     win_rate: 0.44
   source_url: https://smitebrain.com/gods/thanatos/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.527700055959709
-  god_matches_won: 943
-  god_matches_played: 1787
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5241454150841021
+  god_matches_won: 966
+  god_matches_played: 1843
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.67
-    win_rate: 0.5457
-    matches: 1197
+    win_rate: 0.5418
+    matches: 1235
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.41
     win_rate: 0.52
-    matches: 733
+    matches: 756
     basis: community
 - source: suggested
   archetype: core
@@ -234,7 +234,7 @@ builds:
     Hydra's Lament:
       total: 0.57
       efficiency: 0.54
-      win: 0.53
+      win: 0.52
       pick: 0.71
       fit: 0.71
     Eye of the Storm:
@@ -271,14 +271,14 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.67
-    win_rate: 0.5457
-    matches: 1197
+    win_rate: 0.5418
+    matches: 1235
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.41
     win_rate: 0.52
-    matches: 733
+    matches: 756
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -325,9 +325,9 @@ builds:
       pick: 0.0
       fit: 0.39
     Hydra's Lament:
-      total: 0.56
+      total: 0.55
       efficiency: 0.54
-      win: 0.53
+      win: 0.52
       pick: 0.71
       fit: 0.63
     The Crusher:
@@ -395,9 +395,9 @@ builds:
       pick: 0.67
       fit: 0.78
     Hydra's Lament:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.53
+      win: 0.52
       pick: 0.71
       fit: 0.54
     Eye of the Storm:
@@ -693,9 +693,9 @@ builds:
       pick: 0.67
       fit: 0.85
     Hydra's Lament:
-      total: 0.58
+      total: 0.57
       efficiency: 0.54
-      win: 0.53
+      win: 0.52
       pick: 0.71
       fit: 0.75
     Damaru:
@@ -821,21 +821,21 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 392
-    wins: 216
+    window_end: '2026-12-28'
+    matches: 399
+    wins: 219
     win_share: 0.55
     aggregate:
-      aspect_matches: 480
-      aspect_win_rate: 0.546
-      no_aspect_matches: 1307
-      no_aspect_win_rate: 0.521
+      aspect_matches: 496
+      aspect_win_rate: 0.544
+      no_aspect_matches: 1347
+      no_aspect_win_rate: 0.517
     roles:
     - role: Jungle
-      matches: 326
+      matches: 332
       share: 0.83
     - role: Solo
-      matches: 53
+      matches: 54
       share: 0.14
     - role: Support
       matches: 12
@@ -856,7 +856,7 @@ community_aspects:
     - name: The Reaper
       share: 0.39
     - name: Shifter's Shield
-      share: 0.26
+      share: 0.25
     - name: Titan's Bane
       share: 0.19
     - name: Blinking Abyss
@@ -900,13 +900,13 @@ community_aspects:
       share: 0.0
     relics:
     - name: Purification Beads
-      share: 0.36
+      share: 0.35
     - name: Aegis of Acceleration
       share: 0.33
     - name: Blink Rune
-      share: 0.2
+      share: 0.21
     matches_by_window:
-      ob50: 392
+      ob50: 399
       ob49: 553
       ob48: 409
 ---

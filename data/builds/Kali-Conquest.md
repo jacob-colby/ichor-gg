@@ -5,16 +5,16 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Unbound Destruction
-  aspect_pick_rate: 0.25
-  aspect_win_rate: 0.49
+  aspect_pick_rate: 0.24
+  aspect_win_rate: 0.5
   slot_order:
   - name: Tyrfing
     pick_rate: 0.44
-    win_rate: 0.53
+    win_rate: 0.54
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.08
-      win_rate: 0.56
+      win_rate: 0.54
     - name: Odysseus' Bow
       pick_rate: 0.07
       win_rate: 0.4
@@ -23,37 +23,37 @@ builds:
     win_rate: 0.51
     alternates:
     - name: Hastened Fatalis
-      pick_rate: 0.17
+      pick_rate: 0.16
       win_rate: 0.55
     - name: Polynomicon
       pick_rate: 0.06
-      win_rate: 0.53
+      win_rate: 0.54
   - name: Hastened Fatalis
     pick_rate: 0.13
-    win_rate: 0.45
+    win_rate: 0.46
     alternates:
     - name: Odysseus' Bow
       pick_rate: 0.11
       win_rate: 0.57
     - name: The Executioner
       pick_rate: 0.09
-      win_rate: 0.54
+      win_rate: 0.55
   - name: Silverbranch Bow
-    pick_rate: 0.14
+    pick_rate: 0.13
     win_rate: 0.44
     alternates:
     - name: Qin's Blade
-      pick_rate: 0.11
+      pick_rate: 0.1
       win_rate: 0.52
     - name: Rod of Tahuti
       pick_rate: 0.1
-      win_rate: 0.51
+      win_rate: 0.49
   - name: Qin's Blade
-    pick_rate: 0.08
+    pick_rate: 0.07
     win_rate: 0.49
     alternates:
     - name: Silverbranch Bow
-      pick_rate: 0.1
+      pick_rate: 0.09
       win_rate: 0.63
     - name: The Executioner
       pick_rate: 0.05
@@ -62,22 +62,22 @@ builds:
     pick_rate: 0.05
     win_rate: 0.52
     alternates:
+    - name: Qin's Blade
+      pick_rate: 0.05
+      win_rate: 0.61
     - name: Silverbranch Bow
       pick_rate: 0.05
       win_rate: 0.64
-    - name: Qin's Blade
-      pick_rate: 0.05
-      win_rate: 0.59
   community_starters:
   - name: Hunter's Cowl
     pick_rate: 0.21
     win_rate: 0.54
   - name: Archmage's Gem
-    pick_rate: 0.16
-    win_rate: 0.54
+    pick_rate: 0.17
+    win_rate: 0.55
   - name: Leather Cowl
     pick_rate: 0.13
-    win_rate: 0.41
+    win_rate: 0.42
   community_relics:
   - name: Purification Beads
     pick_rate: 0.53
@@ -87,17 +87,17 @@ builds:
     win_rate: 0.47
   - name: Aegis of Acceleration
     pick_rate: 0.11
-    win_rate: 0.52
+    win_rate: 0.53
   starter_sightings:
   - name: Hunter's Cowl
     pick_rate: 0.21
     win_rate: 0.54
   - name: Archmage's Gem
-    pick_rate: 0.16
-    win_rate: 0.54
+    pick_rate: 0.17
+    win_rate: 0.55
   - name: Leather Cowl
     pick_rate: 0.13
-    win_rate: 0.41
+    win_rate: 0.42
   - name: Death's Embrace
     pick_rate: 0.11
     win_rate: 0.59
@@ -109,25 +109,25 @@ builds:
     win_rate: 0.46
   - name: Bumba's Spear
     pick_rate: 0.05
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Bumba's Golden Dagger
     pick_rate: 0.04
-    win_rate: 0.38
+    win_rate: 0.4
   - name: Bumba's Hammer
     pick_rate: 0.04
     win_rate: 0.46
   - name: Sharpshooter's Arrow
     pick_rate: 0.03
     win_rate: 0.65
+  - name: Bluestone Brooch
+    pick_rate: 0.02
+    win_rate: 0.44
   - name: Bumba's Cudgel
     pick_rate: 0.02
     win_rate: 0.23
   - name: Gilded Arrow
     pick_rate: 0.02
     win_rate: 0.14
-  - name: Bluestone Brooch
-    pick_rate: 0.01
-    win_rate: 0.5
   - name: Pendulum of the Ages
     pick_rate: 0.01
     win_rate: 0.29
@@ -149,7 +149,7 @@ builds:
     win_rate: 0.47
   - name: Aegis of Acceleration
     pick_rate: 0.11
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Agility Relic
     pick_rate: 0.03
     win_rate: 0.53
@@ -157,26 +157,26 @@ builds:
     pick_rate: 0.009
     win_rate: 0.2
   source_url: https://smitebrain.com/gods/kali/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.48312611012433393
-  god_matches_won: 272
-  god_matches_played: 563
+  last_verified: '2026-12-28'
+  god_win_rate: 0.4852173913043478
+  god_matches_won: 279
+  god_matches_played: 575
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.34
-    win_rate: 0.4903
-    matches: 191
+    win_rate: 0.4941
+    matches: 195
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.53
     win_rate: 0.49
-    matches: 298
+    matches: 305
     basis: community
 - source: suggested
   archetype: core
@@ -225,7 +225,7 @@ builds:
     Tyrfing:
       total: 0.56
       efficiency: 0.54
-      win: 0.53
+      win: 0.54
       pick: 0.44
       fit: 0.72
     Dominance:
@@ -252,14 +252,14 @@ builds:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.34
-    win_rate: 0.4903
-    matches: 191
+    win_rate: 0.4941
+    matches: 195
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.53
     win_rate: 0.49
-    matches: 298
+    matches: 305
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -308,7 +308,7 @@ builds:
     Tyrfing:
       total: 0.53
       efficiency: 0.54
-      win: 0.53
+      win: 0.54
       pick: 0.44
       fit: 0.51
     Hydra's Lament:
@@ -343,7 +343,7 @@ builds:
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
-  - Tyrfing
+  - Kinetic Cuirass
   - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
@@ -387,7 +387,7 @@ builds:
     Tyrfing:
       total: 0.52
       efficiency: 0.54
-      win: 0.53
+      win: 0.54
       pick: 0.44
       fit: 0.47
     Shield of the Phoenix:
@@ -448,7 +448,7 @@ builds:
     Tyrfing:
       total: 0.54
       efficiency: 0.54
-      win: 0.53
+      win: 0.54
       pick: 0.44
       fit: 0.57
     Eye of the Storm:
@@ -524,9 +524,9 @@ builds:
       pick: 0.0
       fit: 0.32
     Tyrfing:
-      total: 0.55
+      total: 0.56
       efficiency: 0.54
-      win: 0.53
+      win: 0.54
       pick: 0.44
       fit: 0.69
     The Reaper:
@@ -593,7 +593,7 @@ builds:
     Tyrfing:
       total: 0.52
       efficiency: 0.54
-      win: 0.53
+      win: 0.54
       pick: 0.44
       fit: 0.44
     Hydra's Lament:
@@ -671,7 +671,7 @@ builds:
     Tyrfing:
       total: 0.56
       efficiency: 0.54
-      win: 0.53
+      win: 0.54
       pick: 0.44
       fit: 0.72
     Tekko-Kagi:
@@ -714,15 +714,15 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
+    window_end: '2026-12-28'
     matches: 105
     wins: 52
     win_share: 0.5
     aggregate:
-      aspect_matches: 138
-      aspect_win_rate: 0.493
-      no_aspect_matches: 425
-      no_aspect_win_rate: 0.48
+      aspect_matches: 139
+      aspect_win_rate: 0.496
+      no_aspect_matches: 436
+      no_aspect_win_rate: 0.482
     roles:
     - role: Carry
       matches: 97

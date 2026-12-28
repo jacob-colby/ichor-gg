@@ -16,15 +16,15 @@ builds:
       pick_rate: 0.22
       win_rate: 0.52
     - name: Barbed Carver
-      pick_rate: 0.06
-      win_rate: 0.38
+      pick_rate: 0.07
+      win_rate: 0.41
   - name: Hydra's Lament
-    pick_rate: 0.45
+    pick_rate: 0.44
     win_rate: 0.54
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.19
-      win_rate: 0.52
+      win_rate: 0.53
     - name: Barbed Carver
       pick_rate: 0.15
       win_rate: 0.53
@@ -33,11 +33,11 @@ builds:
     win_rate: 0.53
     alternates:
     - name: The Crusher
-      pick_rate: 0.14
-      win_rate: 0.5
+      pick_rate: 0.15
+      win_rate: 0.51
     - name: Hydra's Lament
       pick_rate: 0.14
-      win_rate: 0.5
+      win_rate: 0.51
   - name: Heartseeker
     pick_rate: 0.4
     win_rate: 0.5
@@ -49,18 +49,18 @@ builds:
       pick_rate: 0.06
       win_rate: 0.58
   - name: Titan's Bane
-    pick_rate: 0.12
+    pick_rate: 0.11
     win_rate: 0.56
     alternates:
     - name: Heartseeker
       pick_rate: 0.12
-      win_rate: 0.65
+      win_rate: 0.66
     - name: The Crusher
       pick_rate: 0.08
-      win_rate: 0.58
+      win_rate: 0.57
   - name: Skeggox
     pick_rate: 0.07
-    win_rate: 0.62
+    win_rate: 0.63
     alternates:
     - name: Titan's Bane
       pick_rate: 0.06
@@ -74,14 +74,14 @@ builds:
     win_rate: 0.59
   - name: Bumba's Cudgel
     pick_rate: 0.31
-    win_rate: 0.42
-  - name: Bluestone Brooch
-    pick_rate: 0.04
-    win_rate: 0.48
+    win_rate: 0.43
+  - name: Hunter's Cowl
+    pick_rate: 0.05
+    win_rate: 0.56
   community_relics:
   - name: Purification Beads
     pick_rate: 0.58
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.33
     win_rate: 0.49
@@ -94,19 +94,19 @@ builds:
     win_rate: 0.59
   - name: Bumba's Cudgel
     pick_rate: 0.31
-    win_rate: 0.42
+    win_rate: 0.43
+  - name: Hunter's Cowl
+    pick_rate: 0.05
+    win_rate: 0.56
   - name: Bluestone Brooch
     pick_rate: 0.04
-    win_rate: 0.48
-  - name: Hunter's Cowl
+    win_rate: 0.5
+  - name: Leather Cowl
     pick_rate: 0.04
-    win_rate: 0.57
+    win_rate: 0.42
   - name: Bluestone Pendant
     pick_rate: 0.03
     win_rate: 0.26
-  - name: Leather Cowl
-    pick_rate: 0.03
-    win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.008
     win_rate: 0.71
@@ -116,12 +116,12 @@ builds:
   - name: Bumba's Golden Dagger
     pick_rate: 0.006
     win_rate: 0.4
+  - name: Conduit Gem
+    pick_rate: 0.006
+    win_rate: 0.8
   - name: Pendulum of the Ages
     pick_rate: 0.006
     win_rate: 0.6
-  - name: Conduit Gem
-    pick_rate: 0.005
-    win_rate: 0.75
   - name: Death's Embrace
     pick_rate: 0.005
     win_rate: 0.5
@@ -143,7 +143,7 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.58
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.33
     win_rate: 0.49
@@ -152,7 +152,7 @@ builds:
     win_rate: 0.5
   - name: Agility Relic
     pick_rate: 0.02
-    win_rate: 0.62
+    win_rate: 0.59
   - name: Sundering Arc
     pick_rate: 0.02
     win_rate: 0.57
@@ -160,26 +160,26 @@ builds:
     pick_rate: 0.002
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/da-ji/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5128205128205128
-  god_matches_won: 440
-  god_matches_played: 858
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5159453302961275
+  god_matches_won: 453
+  god_matches_played: 878
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.81
-    win_rate: 0.5249
-    matches: 695
+    win_rate: 0.5288
+    matches: 711
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.58
-    win_rate: 0.52
-    matches: 498
+    win_rate: 0.53
+    matches: 509
     basis: community
 - source: suggested
   archetype: core
@@ -223,7 +223,7 @@ builds:
       total: 0.58
       efficiency: 0.54
       win: 0.54
-      pick: 0.61
+      pick: 0.6
       fit: 0.77
     Transcendence:
       total: 0.48
@@ -247,7 +247,7 @@ builds:
       total: 0.57
       efficiency: 0.49
       win: 0.56
-      pick: 0.26
+      pick: 0.24
       fit: 0.88
   community_ordered:
   - Jotunn's Revenge
@@ -259,14 +259,14 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.81
-    win_rate: 0.5249
-    matches: 695
+    win_rate: 0.5288
+    matches: 711
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.58
-    win_rate: 0.52
-    matches: 498
+    win_rate: 0.53
+    matches: 509
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -310,7 +310,7 @@ builds:
       total: 0.56
       efficiency: 0.54
       win: 0.54
-      pick: 0.61
+      pick: 0.6
       fit: 0.63
     Transcendence:
       total: 0.47
@@ -334,7 +334,7 @@ builds:
       total: 0.52
       efficiency: 0.49
       win: 0.56
-      pick: 0.26
+      pick: 0.24
       fit: 0.57
   community_ordered:
   - Jotunn's Revenge
@@ -383,10 +383,10 @@ builds:
       pick: 0.57
       fit: 0.78
     Hydra's Lament:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
       win: 0.54
-      pick: 0.61
+      pick: 0.6
       fit: 0.54
     Transcendence:
       total: 0.44
@@ -410,7 +410,7 @@ builds:
       total: 0.53
       efficiency: 0.49
       win: 0.56
-      pick: 0.26
+      pick: 0.24
       fit: 0.66
   community_ordered:
   - Jotunn's Revenge
@@ -423,15 +423,15 @@ builds:
 - source: suggested
   archetype: bruiser
   slot_order:
+  - Berserker's Shield
   - Jotunn's Revenge
-  - Hydra's Lament
   - Kinetic Cuirass
   - Shield Splitter
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
   - Kinetic Cuirass
-  - Hydra's Lament
+  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -440,8 +440,8 @@ builds:
     swap: Phoenix Feather — magical protection
     swap_item: Phoenix Feather
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Freya's Tears — physical protection
+    swap_item: Freya's Tears
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -453,18 +453,18 @@ builds:
     Bloodforge, Glorious Pridwen, Ragnarok''s Wake, Gladiator''s Shield, Void Stone,
     Spirit Robe.'
   slot_scores:
+    Berserker's Shield:
+      total: 0.53
+      efficiency: 0.66
+      win: 0.54
+      pick: 0.0
+      fit: 0.36
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.66
       win: 0.52
       pick: 0.57
       fit: 0.48
-    Hydra's Lament:
-      total: 0.53
-      efficiency: 0.54
-      win: 0.54
-      pick: 0.61
-      fit: 0.42
     Kinetic Cuirass:
       total: 0.55
       efficiency: 0.61
@@ -491,7 +491,6 @@ builds:
       fit: 0.82
   community_ordered:
   - Jotunn's Revenge
-  - Hydra's Lament
   starter: *id001
   relic: *id002
 - source: suggested
@@ -560,7 +559,7 @@ builds:
       total: 0.58
       efficiency: 0.49
       win: 0.56
-      pick: 0.26
+      pick: 0.24
       fit: 0.95
   community_ordered:
   - Jotunn's Revenge
@@ -611,7 +610,7 @@ builds:
       total: 0.52
       efficiency: 0.54
       win: 0.54
-      pick: 0.61
+      pick: 0.6
       fit: 0.36
     Tyrfing:
       total: 0.54
@@ -686,7 +685,7 @@ builds:
       total: 0.58
       efficiency: 0.54
       win: 0.54
-      pick: 0.61
+      pick: 0.6
       fit: 0.75
     Arondight:
       total: 0.52
@@ -710,7 +709,7 @@ builds:
       total: 0.5
       efficiency: 0.49
       win: 0.56
-      pick: 0.26
+      pick: 0.24
       fit: 0.45
   community_ordered:
   - Jotunn's Revenge
@@ -785,7 +784,7 @@ builds:
       total: 0.57
       efficiency: 0.49
       win: 0.56
-      pick: 0.26
+      pick: 0.24
       fit: 0.88
   community_ordered:
   - Jotunn's Revenge
@@ -812,68 +811,68 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 39
-    wins: 17
+    window_end: '2026-12-28'
+    matches: 43
+    wins: 19
     win_share: 0.44
     aggregate:
-      aspect_matches: 51
-      aspect_win_rate: 0.451
-      no_aspect_matches: 807
-      no_aspect_win_rate: 0.517
+      aspect_matches: 55
+      aspect_win_rate: 0.455
+      no_aspect_matches: 823
+      no_aspect_win_rate: 0.52
     roles:
     - role: Jungle
-      matches: 24
-      share: 0.62
+      matches: 25
+      share: 0.58
     - role: Solo
-      matches: 15
-      share: 0.38
+      matches: 18
+      share: 0.42
     base_role: Jungle
-    base_role_share: 0.62
+    base_role_share: 0.58
     role_shift: null
     items:
     - name: Berserker's Shield
-      share: 0.64
+      share: 0.65
     - name: Shogun's Ofuda
-      share: 0.44
+      share: 0.47
     - name: Dagger of Frenzy
-      share: 0.38
-    - name: Tyrfing
-      share: 0.33
+      share: 0.35
     - name: Golden Blade
-      share: 0.31
+      share: 0.35
     - name: Qin's Blade
-      share: 0.28
-    - name: Devourer's Gauntlet
-      share: 0.26
+      share: 0.3
+    - name: Tyrfing
+      share: 0.3
     - name: Freya's Tears
-      share: 0.21
+      share: 0.26
+    - name: Devourer's Gauntlet
+      share: 0.23
     starters:
     - name: Hunter's Cowl
-      share: 0.46
+      share: 0.49
     - name: Leather Cowl
       share: 0.28
     - name: Death's Embrace
-      share: 0.1
+      share: 0.09
     - name: Death's Toll
       share: 0.05
     - name: Bumba's Golden Dagger
-      share: 0.03
+      share: 0.02
     - name: Bumba's Spear
-      share: 0.03
+      share: 0.02
     - name: Gilded Arrow
-      share: 0.03
+      share: 0.02
     - name: Warrior's Axe
-      share: 0.03
+      share: 0.02
     relics:
     - name: Purification Beads
-      share: 0.49
+      share: 0.44
     - name: Agility Relic
-      share: 0.26
+      share: 0.33
     - name: Aegis of Acceleration
-      share: 0.15
+      share: 0.14
     matches_by_window:
-      ob50: 39
+      ob50: 43
       ob49: 72
       ob48: 86
 ---

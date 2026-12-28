@@ -10,10 +10,10 @@ builds:
   slot_order:
   - name: Book of Thoth
     pick_rate: 0.87
-    win_rate: 0.53
+    win_rate: 0.52
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.05
+      pick_rate: 0.04
       win_rate: 0.46
     - name: Doom Orb
       pick_rate: 0.02
@@ -37,7 +37,7 @@ builds:
       win_rate: 0.5
     - name: Spear of Desolation
       pick_rate: 0.08
-      win_rate: 0.47
+      win_rate: 0.45
   - name: Obsidian Shard
     pick_rate: 0.15
     win_rate: 0.52
@@ -50,11 +50,11 @@ builds:
       win_rate: 0.48
   - name: Soul Reaver
     pick_rate: 0.08
-    win_rate: 0.58
+    win_rate: 0.56
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.17
-      win_rate: 0.58
+      win_rate: 0.57
     - name: Rod of Tahuti
       pick_rate: 0.13
       win_rate: 0.58
@@ -64,51 +64,51 @@ builds:
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.05
-      win_rate: 0.7
+      win_rate: 0.68
     - name: Soul Reaver
       pick_rate: 0.05
       win_rate: 0.6
   community_starters:
   - name: Archmage's Gem
-    pick_rate: 0.42
+    pick_rate: 0.41
     win_rate: 0.58
   - name: Conduit Gem
     pick_rate: 0.24
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Pendulum of the Ages
     pick_rate: 0.19
-    win_rate: 0.58
+    win_rate: 0.57
   community_relics:
   - name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.42
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Phantom Shell
     pick_rate: 0.01
     win_rate: 0.65
   starter_sightings:
   - name: Archmage's Gem
-    pick_rate: 0.42
+    pick_rate: 0.41
     win_rate: 0.58
   - name: Conduit Gem
     pick_rate: 0.24
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Pendulum of the Ages
     pick_rate: 0.19
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Sands Of Time
     pick_rate: 0.1
-    win_rate: 0.37
+    win_rate: 0.38
   - name: Bluestone Brooch
-    pick_rate: 0.02
-    win_rate: 0.69
+    pick_rate: 0.03
+    win_rate: 0.71
   - name: Bluestone Pendant
     pick_rate: 0.008
     win_rate: 0.54
   - name: Bumba's Cudgel
-    pick_rate: 0.008
+    pick_rate: 0.007
     win_rate: 0.5
   - name: Bumba's Hammer
     pick_rate: 0.006
@@ -137,13 +137,13 @@ builds:
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.42
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Phantom Shell
     pick_rate: 0.01
     win_rate: 0.65
   - name: Blink Rune
     pick_rate: 0.009
-    win_rate: 0.86
+    win_rate: 0.8
   - name: Sundering Arc
     pick_rate: 0.006
     win_rate: 0.6
@@ -151,26 +151,26 @@ builds:
     pick_rate: 0.002
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/kukulkan/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5293367346938775
-  god_matches_won: 830
-  god_matches_played: 1568
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5255292652552926
+  god_matches_won: 844
+  god_matches_played: 1606
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.66
-    win_rate: 0.5255
-    matches: 1035
+    pick_rate: 0.65
+    win_rate: 0.5209
+    matches: 1044
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.54
-    matches: 862
+    matches: 883
     basis: community
 - source: suggested
   archetype: core
@@ -247,15 +247,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.66
-    win_rate: 0.5255
-    matches: 1035
+    pick_rate: 0.65
+    win_rate: 0.5209
+    matches: 1044
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.54
-    matches: 862
+    matches: 883
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -263,11 +263,11 @@ builds:
   - Book of Thoth
   - Death Metal
   - Spear of Desolation
+  - Heartwood Charm
   - Rod of Tahuti
-  - Soul Reaver
   - Soul Gem
   flex_slots:
-  - Soul Reaver
+  - Heartwood Charm
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -292,7 +292,7 @@ builds:
     Book of Thoth:
       total: 0.51
       efficiency: 0.49
-      win: 0.53
+      win: 0.52
       pick: 0.87
       fit: 0.39
     Death Metal:
@@ -307,18 +307,18 @@ builds:
       win: 0.53
       pick: 0.45
       fit: 0.61
+    Heartwood Charm:
+      total: 0.52
+      efficiency: 0.57
+      win: 0.53
+      pick: 0.0
+      fit: 0.53
     Rod of Tahuti:
       total: 0.64
       efficiency: 0.81
       win: 0.56
       pick: 0.37
       fit: 0.57
-    Soul Reaver:
-      total: 0.52
-      efficiency: 0.46
-      win: 0.58
-      pick: 0.17
-      fit: 0.59
     Soul Gem:
       total: 0.53
       efficiency: 0.53
@@ -329,21 +329,20 @@ builds:
   - Book of Thoth
   - Spear of Desolation
   - Rod of Tahuti
-  - Soul Reaver
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: burst
   slot_order:
-  - Book of Thoth
   - Spear of Desolation
   - The Cosmic Horror
+  - Spear of the Magus
   - Rod of Tahuti
   - Obsidian Shard
   - Soul Gem
   flex_slots:
   - Obsidian Shard
-  - Book of Thoth
+  - Spear of the Magus
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -364,12 +363,6 @@ builds:
     Conch, Jade Scepter, Bancroft''s Talon, Divine Ruin, Ethereal Staff, Totem of
     Death, Staff of Myrddin.'
   slot_scores:
-    Book of Thoth:
-      total: 0.49
-      efficiency: 0.49
-      win: 0.53
-      pick: 0.87
-      fit: 0.22
     Spear of Desolation:
       total: 0.58
       efficiency: 0.59
@@ -382,6 +375,12 @@ builds:
       win: 0.53
       pick: 0.0
       fit: 0.78
+    Spear of the Magus:
+      total: 0.52
+      efficiency: 0.56
+      win: 0.53
+      pick: 0.0
+      fit: 0.56
     Rod of Tahuti:
       total: 0.64
       efficiency: 0.81
@@ -401,7 +400,6 @@ builds:
       pick: 0.0
       fit: 0.88
   community_ordered:
-  - Book of Thoth
   - Spear of Desolation
   - Rod of Tahuti
   - Obsidian Shard
@@ -441,9 +439,9 @@ builds:
     Talon, Gladiator''s Shield, Spirit Robe.'
   slot_scores:
     Book of Thoth:
-      total: 0.49
+      total: 0.48
       efficiency: 0.49
-      win: 0.53
+      win: 0.52
       pick: 0.87
       fit: 0.21
     Kinetic Cuirass:
@@ -796,34 +794,34 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
-    matches: 126
+    window_end: '2026-12-28'
+    matches: 128
     wins: 71
-    win_share: 0.56
+    win_share: 0.55
     aggregate:
-      aspect_matches: 157
-      aspect_win_rate: 0.522
-      no_aspect_matches: 1411
-      no_aspect_win_rate: 0.53
+      aspect_matches: 160
+      aspect_win_rate: 0.519
+      no_aspect_matches: 1446
+      no_aspect_win_rate: 0.526
     roles:
     - role: Solo
-      matches: 61
+      matches: 62
       share: 0.48
     - role: Jungle
       matches: 35
-      share: 0.28
+      share: 0.27
     - role: Mid
       matches: 16
-      share: 0.13
+      share: 0.12
     - role: Support
-      matches: 14
-      share: 0.11
+      matches: 15
+      share: 0.12
     base_role: Mid
-    base_role_share: 0.13
+    base_role_share: 0.12
     role_shift:
       role: Solo
       share: 0.48
-      says: 'most Aspect of the Squall players do not play Mid: Solo 48%, Mid 13%'
+      says: 'most Aspect of the Squall players do not play Mid: Solo 48%, Mid 12%'
     items:
     - name: Book of Thoth
       share: 0.91
@@ -837,15 +835,15 @@ community_aspects:
       share: 0.31
     - name: Yogi's Necklace
       share: 0.21
-    - name: Polynomicon
-      share: 0.17
     - name: Bancroft's Talon
+      share: 0.17
+    - name: Polynomicon
       share: 0.17
     starters:
     - name: Archmage's Gem
       share: 0.59
     - name: Conduit Gem
-      share: 0.17
+      share: 0.18
     - name: Bumba's Hammer
       share: 0.06
     - name: Bluestone Brooch
@@ -864,13 +862,13 @@ community_aspects:
       share: 0.01
     relics:
     - name: Purification Beads
-      share: 0.47
+      share: 0.46
     - name: Aegis of Acceleration
       share: 0.38
     - name: Blink Rune
-      share: 0.06
+      share: 0.07
     matches_by_window:
-      ob50: 126
+      ob50: 128
       ob49: 201
       ob48: 289
 ---

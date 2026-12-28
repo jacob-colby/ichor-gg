@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.54
-    win_rate: 0.5183
-    matches: 553
+    pick_rate: 0.55
+    win_rate: 0.5198
+    matches: 570
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
-    win_rate: 0.52
-    matches: 532
+    win_rate: 0.53
+    matches: 539
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -545,7 +545,7 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Jotunn's Revenge
-    reason: Conquest community 62% win over 195 matches (vs 52% on this god), taking
+    reason: Conquest community 62% win over 197 matches (vs 52% on this god), taking
       the model's weakest slot from Jotunn's Revenge
   borrowed_from: Conquest
   starter: *id001

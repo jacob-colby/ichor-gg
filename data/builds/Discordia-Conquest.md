@@ -17,14 +17,14 @@ builds:
       win_rate: 0.47
     - name: Chronos' Pendant
       pick_rate: 0.2
-      win_rate: 0.52
+      win_rate: 0.53
   - name: Chronos' Pendant
     pick_rate: 0.18
-    win_rate: 0.53
+    win_rate: 0.52
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.26
-      win_rate: 0.51
+      win_rate: 0.5
     - name: Soul Reaver
       pick_rate: 0.12
       win_rate: 0.52
@@ -34,13 +34,13 @@ builds:
     alternates:
     - name: Soul Gem
       pick_rate: 0.19
-      win_rate: 0.52
+      win_rate: 0.51
     - name: Spear of Desolation
       pick_rate: 0.1
       win_rate: 0.47
   - name: Obsidian Shard
-    pick_rate: 0.15
-    win_rate: 0.47
+    pick_rate: 0.14
+    win_rate: 0.46
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.29
@@ -54,7 +54,7 @@ builds:
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.16
-      win_rate: 0.52
+      win_rate: 0.53
     - name: Rod of Tahuti
       pick_rate: 0.09
       win_rate: 0.52
@@ -64,7 +64,7 @@ builds:
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.05
-      win_rate: 0.69
+      win_rate: 0.68
     - name: Evil Eye
       pick_rate: 0.05
       win_rate: 0.51
@@ -80,7 +80,7 @@ builds:
     win_rate: 0.56
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.48
@@ -106,7 +106,7 @@ builds:
     win_rate: 0.37
   - name: Bluestone Pendant
     pick_rate: 0.06
-    win_rate: 0.46
+    win_rate: 0.45
   - name: Death's Embrace
     pick_rate: 0.01
     win_rate: 0.63
@@ -142,7 +142,7 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.51
   - name: Aegis of Acceleration
     pick_rate: 0.48
@@ -160,26 +160,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/discordia/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5023858214042263
-  god_matches_won: 737
-  god_matches_played: 1467
+  last_verified: '2026-12-28'
+  god_win_rate: 0.499330655957162
+  god_matches_won: 746
+  god_matches_played: 1494
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.55
     win_rate: 0.5056
-    matches: 807
+    matches: 822
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.51
-    matches: 748
+    matches: 777
     basis: community
 - source: suggested
   archetype: core
@@ -216,7 +216,7 @@ builds:
     Chronos' Pendant:
       total: 0.54
       efficiency: 0.56
-      win: 0.53
+      win: 0.52
       pick: 0.25
       fit: 0.63
     Spear of Desolation:
@@ -238,15 +238,15 @@ builds:
       pick: 0.33
       fit: 0.79
     Obsidian Shard:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.47
-      pick: 0.25
+      win: 0.46
+      pick: 0.23
       fit: 0.89
     Soul Gem:
-      total: 0.59
+      total: 0.58
       efficiency: 0.53
-      win: 0.52
+      win: 0.51
       pick: 0.3
       fit: 1.0
   community_ordered:
@@ -260,19 +260,19 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.55
     win_rate: 0.5056
-    matches: 807
+    matches: 822
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.51
-    matches: 748
+    matches: 777
     basis: community
 - source: suggested
   archetype: mana-stack
   slot_order:
   - Book of Thoth
-  - Chronos' Pendant
+  - Death Metal
   - Spear of Desolation
   - Heartwood Charm
   - Rod of Tahuti
@@ -306,12 +306,12 @@ builds:
       win: 0.47
       pick: 0.22
       fit: 0.39
-    Chronos' Pendant:
+    Death Metal:
       total: 0.51
-      efficiency: 0.56
-      win: 0.53
-      pick: 0.25
-      fit: 0.43
+      efficiency: 0.58
+      win: 0.49
+      pick: 0.0
+      fit: 0.57
     Spear of Desolation:
       total: 0.53
       efficiency: 0.59
@@ -333,12 +333,11 @@ builds:
     Soul Gem:
       total: 0.54
       efficiency: 0.53
-      win: 0.52
+      win: 0.51
       pick: 0.3
       fit: 0.71
   community_ordered:
   - Book of Thoth
-  - Chronos' Pendant
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
@@ -379,7 +378,7 @@ builds:
     Chronos' Pendant:
       total: 0.51
       efficiency: 0.56
-      win: 0.53
+      win: 0.52
       pick: 0.25
       fit: 0.44
     Spear of Desolation:
@@ -403,13 +402,13 @@ builds:
     Obsidian Shard:
       total: 0.51
       efficiency: 0.54
-      win: 0.47
-      pick: 0.25
+      win: 0.46
+      pick: 0.23
       fit: 0.66
     Soul Gem:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
-      win: 0.52
+      win: 0.51
       pick: 0.3
       fit: 0.88
   community_ordered:
@@ -484,9 +483,9 @@ builds:
       pick: 0.0
       fit: 0.81
     Soul Gem:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
-      win: 0.52
+      win: 0.51
       pick: 0.3
       fit: 0.89
   community_ordered:
@@ -505,7 +504,7 @@ builds:
   - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - The Cosmic Horror
+  - Obsidian Shard
   - Spear of the Magus
   situational_swaps:
   - vs_tag: heavy_cc
@@ -554,13 +553,13 @@ builds:
     Obsidian Shard:
       total: 0.55
       efficiency: 0.54
-      win: 0.47
-      pick: 0.25
+      win: 0.46
+      pick: 0.23
       fit: 0.95
     Soul Gem:
-      total: 0.59
+      total: 0.58
       efficiency: 0.53
-      win: 0.52
+      win: 0.51
       pick: 0.3
       fit: 1.0
   community_ordered:
@@ -635,7 +634,7 @@ builds:
     Soul Gem:
       total: 0.54
       efficiency: 0.59
-      win: 0.52
+      win: 0.51
       pick: 0.3
       fit: 0.58
   community_ordered:
@@ -680,7 +679,7 @@ builds:
     Chronos' Pendant:
       total: 0.54
       efficiency: 0.56
-      win: 0.53
+      win: 0.52
       pick: 0.25
       fit: 0.63
     Heartwood Charm:
@@ -708,9 +707,9 @@ builds:
       pick: 0.0
       fit: 0.86
     Soul Gem:
-      total: 0.58
+      total: 0.57
       efficiency: 0.53
-      win: 0.52
+      win: 0.51
       pick: 0.3
       fit: 0.96
   community_ordered:
@@ -777,15 +776,15 @@ builds:
       pick: 0.33
       fit: 0.79
     Obsidian Shard:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.47
-      pick: 0.25
+      win: 0.46
+      pick: 0.23
       fit: 0.89
     Soul Gem:
-      total: 0.59
+      total: 0.58
       efficiency: 0.53
-      win: 0.52
+      win: 0.51
       pick: 0.3
       fit: 1.0
   community_ordered:
@@ -813,15 +812,15 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-27'
+    window_end: '2026-12-28'
     matches: 69
     wins: 31
     win_share: 0.45
     aggregate:
       aspect_matches: 79
       aspect_win_rate: 0.443
-      no_aspect_matches: 1388
-      no_aspect_win_rate: 0.506
+      no_aspect_matches: 1415
+      no_aspect_win_rate: 0.502
     roles:
     - role: Carry
       matches: 56

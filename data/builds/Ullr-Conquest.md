@@ -9,12 +9,12 @@ builds:
   aspect_win_rate: null
   slot_order:
   - name: Transcendence
-    pick_rate: 0.9
+    pick_rate: 0.89
     win_rate: 0.51
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.04
-      win_rate: 0.44
+      win_rate: 0.45
     - name: Jotunn's Revenge
       pick_rate: 0.03
       win_rate: 0.57
@@ -27,24 +27,24 @@ builds:
       win_rate: 0.49
     - name: Transcendence
       pick_rate: 0.05
-      win_rate: 0.46
+      win_rate: 0.47
   - name: Jotunn's Revenge
-    pick_rate: 0.53
+    pick_rate: 0.52
     win_rate: 0.52
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.23
-      win_rate: 0.51
+      win_rate: 0.52
     - name: Talisman of Purification
       pick_rate: 0.05
-      win_rate: 0.45
+      win_rate: 0.46
   - name: Heartseeker
     pick_rate: 0.59
     win_rate: 0.55
     alternates:
     - name: The Crusher
       pick_rate: 0.11
-      win_rate: 0.44
+      win_rate: 0.45
     - name: Titan's Bane
       pick_rate: 0.06
       win_rate: 0.48
@@ -54,17 +54,17 @@ builds:
     alternates:
     - name: Heartseeker
       pick_rate: 0.14
-      win_rate: 0.54
+      win_rate: 0.55
     - name: The Crusher
       pick_rate: 0.08
-      win_rate: 0.56
+      win_rate: 0.55
   - name: Blinking Abyss
     pick_rate: 0.09
     win_rate: 0.6
     alternates:
     - name: Titan's Bane
       pick_rate: 0.08
-      win_rate: 0.63
+      win_rate: 0.64
     - name: Lucerne Hammer
       pick_rate: 0.05
       win_rate: 0.41
@@ -77,7 +77,7 @@ builds:
     win_rate: 0.45
   - name: Bluestone Brooch
     pick_rate: 0.06
-    win_rate: 0.48
+    win_rate: 0.49
   community_relics:
   - name: Purification Beads
     pick_rate: 0.63
@@ -97,13 +97,16 @@ builds:
     win_rate: 0.45
   - name: Bluestone Brooch
     pick_rate: 0.06
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Bluestone Pendant
     pick_rate: 0.05
     win_rate: 0.36
   - name: Archmage's Gem
-    pick_rate: 0.006
+    pick_rate: 0.005
     win_rate: 0.67
+  - name: Pendulum of the Ages
+    pick_rate: 0.003
+    win_rate: 0.4
   - name: Bumba's Spear
     pick_rate: 0.002
     win_rate: 0.67
@@ -113,9 +116,9 @@ builds:
   - name: Leather Cowl
     pick_rate: 0.002
     win_rate: 0.5
-  - name: Pendulum of the Ages
+  - name: Sands Of Time
     pick_rate: 0.002
-    win_rate: 0.5
+    win_rate: 0.25
   - name: Sharpshooter's Arrow
     pick_rate: 0.002
     win_rate: 0.67
@@ -131,9 +134,6 @@ builds:
   - name: Hunter's Cowl
     pick_rate: 0.001
     win_rate: 0.5
-  - name: Sands Of Time
-    pick_rate: 0.001
-    win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.63
@@ -151,26 +151,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/ullr/
-  last_verified: '2026-12-27'
-  god_win_rate: 0.5139146567717996
-  god_matches_won: 831
-  god_matches_played: 1617
+  last_verified: '2026-12-28'
+  god_win_rate: 0.5139056831922612
+  god_matches_won: 850
+  god_matches_played: 1654
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-27'
-  god_matches_analyzed: 22147
+  god_window_end: '2026-12-28'
+  god_matches_analyzed: 22790
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.87
     win_rate: 0.5213
-    matches: 1407
+    matches: 1439
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.51
-    matches: 1019
+    matches: 1042
     basis: community
 - source: suggested
   archetype: core
@@ -208,7 +208,7 @@ builds:
       total: 0.47
       efficiency: 0.49
       win: 0.51
-      pick: 0.9
+      pick: 0.89
       fit: 0.17
     Hydra's Lament:
       total: 0.53
@@ -220,7 +220,7 @@ builds:
       total: 0.57
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.42
     Tyrfing:
       total: 0.51
@@ -251,13 +251,13 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.87
     win_rate: 0.5213
-    matches: 1407
+    matches: 1439
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.51
-    matches: 1019
+    matches: 1042
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -295,7 +295,7 @@ builds:
       total: 0.48
       efficiency: 0.49
       win: 0.51
-      pick: 0.9
+      pick: 0.89
       fit: 0.24
     Hydra's Lament:
       total: 0.54
@@ -307,7 +307,7 @@ builds:
       total: 0.57
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.44
     Tyrfing:
       total: 0.5
@@ -377,7 +377,7 @@ builds:
       total: 0.47
       efficiency: 0.49
       win: 0.51
-      pick: 0.9
+      pick: 0.89
       fit: 0.15
     Hydra's Lament:
       total: 0.53
@@ -389,7 +389,7 @@ builds:
       total: 0.57
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.4
     Demon Blade:
       total: 0.47
@@ -442,10 +442,10 @@ builds:
     Bow, Musashi''s Dual Swords.'
   slot_scores:
     Transcendence:
-      total: 0.47
+      total: 0.46
       efficiency: 0.49
       win: 0.51
-      pick: 0.9
+      pick: 0.89
       fit: 0.13
     Hydra's Lament:
       total: 0.53
@@ -457,7 +457,7 @@ builds:
       total: 0.58
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.46
     Tyrfing:
       total: 0.49
@@ -528,7 +528,7 @@ builds:
       total: 0.46
       efficiency: 0.49
       win: 0.51
-      pick: 0.9
+      pick: 0.89
       fit: 0.12
     Hydra's Lament:
       total: 0.52
@@ -540,7 +540,7 @@ builds:
       total: 0.55
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.28
     Shield of the Phoenix:
       total: 0.53
@@ -596,7 +596,7 @@ builds:
       total: 0.47
       efficiency: 0.49
       win: 0.51
-      pick: 0.9
+      pick: 0.89
       fit: 0.14
     Hydra's Lament:
       total: 0.52
@@ -608,7 +608,7 @@ builds:
       total: 0.59
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.53
     The Reaper:
       total: 0.51
@@ -672,7 +672,7 @@ builds:
       total: 0.46
       efficiency: 0.49
       win: 0.51
-      pick: 0.9
+      pick: 0.89
       fit: 0.12
     Hydra's Lament:
       total: 0.52
@@ -684,7 +684,7 @@ builds:
       total: 0.56
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.33
     Tyrfing:
       total: 0.52
@@ -746,7 +746,7 @@ builds:
       total: 0.46
       efficiency: 0.49
       win: 0.51
-      pick: 0.9
+      pick: 0.89
       fit: 0.08
     Hydra's Lament:
       total: 0.54
@@ -758,7 +758,7 @@ builds:
       total: 0.58
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.48
     Arondight:
       total: 0.47
@@ -828,7 +828,7 @@ builds:
       total: 0.57
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.42
     Tyrfing:
       total: 0.51
@@ -901,7 +901,7 @@ builds:
       total: 0.57
       efficiency: 0.66
       win: 0.52
-      pick: 0.83
+      pick: 0.81
       fit: 0.42
     Tyrfing:
       total: 0.51
@@ -933,7 +933,7 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Dominance
-    reason: community 55% win over 954 matches (vs 51% on this god), taking the model's
+    reason: community 55% win over 976 matches (vs 51% on this god), taking the model's
       weakest slot from Dominance
   starter: *id001
   relic: *id002
