@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.88
-    win_rate: 0.5282
-    matches: 803
+    win_rate: 0.5303
+    matches: 855
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.56
-    win_rate: 0.52
-    matches: 511
+    pick_rate: 0.55
+    win_rate: 0.53
+    matches: 535
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Avatar's Parashu
     removed: Pendulum Blade
-    reason: Conquest community 65% win over 55 matches (vs 52% on this god), taking
+    reason: Conquest community 65% win over 58 matches (vs 52% on this god), taking
       the model's weakest slot from Pendulum Blade
   borrowed_from: Conquest
   starter: *id001

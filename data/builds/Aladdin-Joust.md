@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.8
-    win_rate: 0.5133
-    matches: 897
+    pick_rate: 0.81
+    win_rate: 0.5093
+    matches: 963
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.64
+    pick_rate: 0.63
     win_rate: 0.5
-    matches: 717
+    matches: 749
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -743,11 +743,11 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Titan's Bane
-    reason: Conquest community 59% win over 269 matches (vs 50% on this god), taking
+    reason: Conquest community 59% win over 285 matches (vs 50% on this god), taking
       the model's weakest slot from Titan's Bane
   - added: Rod of Tahuti
     removed: The Crusher
-    reason: Conquest community 56% win over 381 matches (vs 50% on this god), taking
+    reason: Conquest community 56% win over 404 matches (vs 50% on this god), taking
       the model's weakest slot from The Crusher
   borrowed_from: Conquest
   starter: *id001

@@ -5,19 +5,19 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Squall
-  aspect_pick_rate: 0.1
-  aspect_win_rate: 0.52
+  aspect_pick_rate: 0.11
+  aspect_win_rate: 0.55
   slot_order:
   - name: Book of Thoth
-    pick_rate: 0.87
+    pick_rate: 0.86
     win_rate: 0.52
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.04
-      win_rate: 0.46
+      win_rate: 0.47
     - name: Doom Orb
       pick_rate: 0.02
-      win_rate: 0.53
+      win_rate: 0.52
   - name: Spear of Desolation
     pick_rate: 0.33
     win_rate: 0.53
@@ -27,7 +27,7 @@ builds:
       win_rate: 0.54
     - name: Book of Thoth
       pick_rate: 0.07
-      win_rate: 0.51
+      win_rate: 0.52
   - name: Rod of Tahuti
     pick_rate: 0.24
     win_rate: 0.56
@@ -37,64 +37,64 @@ builds:
       win_rate: 0.5
     - name: Spear of Desolation
       pick_rate: 0.08
-      win_rate: 0.45
+      win_rate: 0.46
   - name: Obsidian Shard
     pick_rate: 0.15
-    win_rate: 0.52
+    win_rate: 0.51
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.27
-      win_rate: 0.57
+      pick_rate: 0.28
+      win_rate: 0.56
     - name: Soul Reaver
-      pick_rate: 0.1
+      pick_rate: 0.09
       win_rate: 0.48
   - name: Soul Reaver
     pick_rate: 0.08
-    win_rate: 0.56
+    win_rate: 0.57
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.17
-      win_rate: 0.57
+      win_rate: 0.58
     - name: Rod of Tahuti
       pick_rate: 0.13
-      win_rate: 0.58
+      win_rate: 0.57
   - name: Evil Eye
     pick_rate: 0.05
-    win_rate: 0.53
+    win_rate: 0.54
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.05
-      win_rate: 0.68
+      win_rate: 0.7
     - name: Soul Reaver
       pick_rate: 0.05
       win_rate: 0.6
   community_starters:
   - name: Archmage's Gem
-    pick_rate: 0.41
+    pick_rate: 0.42
     win_rate: 0.58
   - name: Conduit Gem
     pick_rate: 0.24
-    win_rate: 0.42
+    win_rate: 0.43
   - name: Pendulum of the Ages
     pick_rate: 0.19
     win_rate: 0.57
   community_relics:
   - name: Purification Beads
     pick_rate: 0.55
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.42
-    win_rate: 0.5
-  - name: Phantom Shell
+    win_rate: 0.51
+  - name: Blink Rune
     pick_rate: 0.01
-    win_rate: 0.65
+    win_rate: 0.86
   starter_sightings:
   - name: Archmage's Gem
-    pick_rate: 0.41
+    pick_rate: 0.42
     win_rate: 0.58
   - name: Conduit Gem
     pick_rate: 0.24
-    win_rate: 0.42
+    win_rate: 0.43
   - name: Pendulum of the Ages
     pick_rate: 0.19
     win_rate: 0.57
@@ -103,15 +103,15 @@ builds:
     win_rate: 0.38
   - name: Bluestone Brooch
     pick_rate: 0.03
-    win_rate: 0.71
+    win_rate: 0.7
+  - name: Bumba's Cudgel
+    pick_rate: 0.009
+    win_rate: 0.4
   - name: Bluestone Pendant
     pick_rate: 0.008
     win_rate: 0.54
-  - name: Bumba's Cudgel
-    pick_rate: 0.007
-    win_rate: 0.5
   - name: Bumba's Hammer
-    pick_rate: 0.006
+    pick_rate: 0.005
     win_rate: 0.78
   - name: War Banner
     pick_rate: 0.003
@@ -119,10 +119,10 @@ builds:
   - name: War Flag
     pick_rate: 0.003
     win_rate: 1.0
-  - name: Blood-soaked Shroud
-    pick_rate: 0.001
-    win_rate: 1.0
   - name: Sundering Axe
+    pick_rate: 0.002
+    win_rate: 1.0
+  - name: Blood-soaked Shroud
     pick_rate: 0.001
     win_rate: 1.0
   - name: Vampiric Shroud
@@ -134,16 +134,16 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.55
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.42
-    win_rate: 0.5
+    win_rate: 0.51
+  - name: Blink Rune
+    pick_rate: 0.01
+    win_rate: 0.86
   - name: Phantom Shell
     pick_rate: 0.01
-    win_rate: 0.65
-  - name: Blink Rune
-    pick_rate: 0.009
-    win_rate: 0.8
+    win_rate: 0.68
   - name: Sundering Arc
     pick_rate: 0.006
     win_rate: 0.6
@@ -151,26 +151,26 @@ builds:
     pick_rate: 0.002
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/kukulkan/
-  last_verified: '2026-12-28'
-  god_win_rate: 0.5255292652552926
-  god_matches_won: 844
-  god_matches_played: 1606
+  last_verified: '2026-12-29'
+  god_win_rate: 0.5266821345707656
+  god_matches_won: 908
+  god_matches_played: 1724
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-28'
-  god_matches_analyzed: 22790
+  god_window_end: '2026-12-29'
+  god_matches_analyzed: 23740
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.65
-    win_rate: 0.5209
-    matches: 1044
+    pick_rate: 0.66
+    win_rate: 0.5255
+    matches: 1138
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.55
-    win_rate: 0.54
-    matches: 883
+    win_rate: 0.53
+    matches: 948
     basis: community
 - source: suggested
   archetype: core
@@ -229,9 +229,9 @@ builds:
       pick: 0.37
       fit: 0.79
     Obsidian Shard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.54
-      win: 0.52
+      win: 0.51
       pick: 0.25
       fit: 0.89
     Soul Gem:
@@ -247,15 +247,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.65
-    win_rate: 0.5209
-    matches: 1044
+    pick_rate: 0.66
+    win_rate: 0.5255
+    matches: 1138
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.55
-    win_rate: 0.54
-    matches: 883
+    win_rate: 0.53
+    matches: 948
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -283,17 +283,17 @@ builds:
     swap: Divine Ruin — anti-heal
     swap_item: Divine Ruin
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Soul
-    Gem, Death Metal, Heartwood Charm, The Cosmic Horror, Ancient Signet, Doom Orb,
-    Spear of the Magus, Dreamer''s Idol, Gluttonous Grimoire, Bragi''s Harp, The World
-    Stone, Gem of Focus, Blood-Bound Book, Triton''s Conch, Bancroft''s Talon, Genji''s
-    Guard, Jade Scepter, Divine Ruin, Ethereal Staff, Wish-Granting Pearl, Necronomicon,
-    Staff of Myrddin.'
+    Gem, Death Metal, Heartwood Charm, The Cosmic Horror, Ancient Signet, Spear of
+    the Magus, Doom Orb, Dreamer''s Idol, Gluttonous Grimoire, Bragi''s Harp, The
+    World Stone, Gem of Focus, Blood-Bound Book, Triton''s Conch, Bancroft''s Talon,
+    Genji''s Guard, Jade Scepter, Divine Ruin, Ethereal Staff, Wish-Granting Pearl,
+    Necronomicon, Staff of Myrddin.'
   slot_scores:
     Book of Thoth:
       total: 0.51
       efficiency: 0.49
       win: 0.52
-      pick: 0.87
+      pick: 0.86
       fit: 0.39
     Death Metal:
       total: 0.53
@@ -390,7 +390,7 @@ builds:
     Obsidian Shard:
       total: 0.53
       efficiency: 0.54
-      win: 0.52
+      win: 0.51
       pick: 0.25
       fit: 0.66
     Soul Gem:
@@ -442,7 +442,7 @@ builds:
       total: 0.48
       efficiency: 0.49
       win: 0.52
-      pick: 0.87
+      pick: 0.86
       fit: 0.21
     Kinetic Cuirass:
       total: 0.54
@@ -537,9 +537,9 @@ builds:
       pick: 0.37
       fit: 0.85
     Obsidian Shard:
-      total: 0.58
+      total: 0.57
       efficiency: 0.54
-      win: 0.52
+      win: 0.51
       pick: 0.25
       fit: 0.95
     Soul Gem:
@@ -759,9 +759,9 @@ builds:
       pick: 0.37
       fit: 0.79
     Obsidian Shard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.54
-      win: 0.52
+      win: 0.51
       pick: 0.25
       fit: 0.89
     Soul Gem:
@@ -794,81 +794,81 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-28'
-    matches: 128
-    wins: 71
-    win_share: 0.55
+    window_end: '2026-12-29'
+    matches: 153
+    wins: 90
+    win_share: 0.59
     aggregate:
-      aspect_matches: 160
-      aspect_win_rate: 0.519
-      no_aspect_matches: 1446
-      no_aspect_win_rate: 0.526
+      aspect_matches: 187
+      aspect_win_rate: 0.545
+      no_aspect_matches: 1537
+      no_aspect_win_rate: 0.524
     roles:
     - role: Solo
-      matches: 62
-      share: 0.48
+      matches: 76
+      share: 0.5
     - role: Jungle
-      matches: 35
+      matches: 42
       share: 0.27
+    - role: Support
+      matches: 19
+      share: 0.12
     - role: Mid
       matches: 16
-      share: 0.12
-    - role: Support
-      matches: 15
-      share: 0.12
+      share: 0.1
     base_role: Mid
-    base_role_share: 0.12
+    base_role_share: 0.1
     role_shift:
       role: Solo
-      share: 0.48
-      says: 'most Aspect of the Squall players do not play Mid: Solo 48%, Mid 12%'
+      share: 0.5
+      says: 'most Aspect of the Squall players do not play Mid: Solo 50%, Mid 10%'
     items:
     - name: Book of Thoth
-      share: 0.91
-    - name: Genji's Guard
-      share: 0.71
+      share: 0.86
     - name: Breastplate of Valor
+      share: 0.71
+    - name: Genji's Guard
       share: 0.7
     - name: Rod of Tahuti
-      share: 0.41
+      share: 0.42
     - name: Blinking Abyss
-      share: 0.31
-    - name: Yogi's Necklace
-      share: 0.21
+      share: 0.32
     - name: Bancroft's Talon
-      share: 0.17
+      share: 0.19
+    - name: Yogi's Necklace
+      share: 0.19
     - name: Polynomicon
-      share: 0.17
+      share: 0.15
     starters:
     - name: Archmage's Gem
-      share: 0.59
+      share: 0.6
     - name: Conduit Gem
       share: 0.18
-    - name: Bumba's Hammer
-      share: 0.06
     - name: Bluestone Brooch
+      share: 0.05
+    - name: Bumba's Hammer
       share: 0.05
     - name: Bumba's Cudgel
       share: 0.05
     - name: Bluestone Pendant
       share: 0.02
-    - name: Pendulum of the Ages
-      share: 0.02
-    - name: Sands Of Time
-      share: 0.02
     - name: Sundering Axe
       share: 0.02
+    - name: Pendulum of the Ages
+      share: 0.01
+    - name: Sands Of Time
+      share: 0.01
     - name: Vampiric Shroud
       share: 0.01
     relics:
     - name: Purification Beads
-      share: 0.46
+      share: 0.41
     - name: Aegis of Acceleration
-      share: 0.38
+      share: 0.39
     - name: Blink Rune
-      share: 0.07
+      share: 0.1
     matches_by_window:
-      ob50: 128
+      ob50: 153
       ob49: 201
       ob48: 289
 ---

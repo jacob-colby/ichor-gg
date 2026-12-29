@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Unbound Destruction
-  aspect_pick_rate: 0.24
+  aspect_pick_rate: 0.25
   aspect_win_rate: 0.5
   slot_order:
   - name: Tyrfing
@@ -20,61 +20,61 @@ builds:
       win_rate: 0.4
   - name: Odysseus' Bow
     pick_rate: 0.19
-    win_rate: 0.51
+    win_rate: 0.52
     alternates:
     - name: Hastened Fatalis
       pick_rate: 0.16
-      win_rate: 0.55
+      win_rate: 0.54
     - name: Polynomicon
       pick_rate: 0.06
       win_rate: 0.54
   - name: Hastened Fatalis
-    pick_rate: 0.13
-    win_rate: 0.46
+    pick_rate: 0.12
+    win_rate: 0.47
     alternates:
     - name: Odysseus' Bow
       pick_rate: 0.11
-      win_rate: 0.57
+      win_rate: 0.55
     - name: The Executioner
       pick_rate: 0.09
       win_rate: 0.55
   - name: Silverbranch Bow
-    pick_rate: 0.13
+    pick_rate: 0.14
     win_rate: 0.44
     alternates:
-    - name: Qin's Blade
-      pick_rate: 0.1
-      win_rate: 0.52
     - name: Rod of Tahuti
       pick_rate: 0.1
-      win_rate: 0.49
+      win_rate: 0.5
+    - name: Qin's Blade
+      pick_rate: 0.1
+      win_rate: 0.5
   - name: Qin's Blade
-    pick_rate: 0.07
-    win_rate: 0.49
+    pick_rate: 0.08
+    win_rate: 0.51
     alternates:
     - name: Silverbranch Bow
       pick_rate: 0.09
-      win_rate: 0.63
+      win_rate: 0.64
     - name: The Executioner
       pick_rate: 0.05
       win_rate: 0.63
   - name: Blinking Abyss
     pick_rate: 0.05
-    win_rate: 0.52
+    win_rate: 0.5
     alternates:
     - name: Qin's Blade
       pick_rate: 0.05
-      win_rate: 0.61
+      win_rate: 0.62
     - name: Silverbranch Bow
       pick_rate: 0.05
-      win_rate: 0.64
+      win_rate: 0.66
   community_starters:
   - name: Hunter's Cowl
-    pick_rate: 0.21
-    win_rate: 0.54
+    pick_rate: 0.2
+    win_rate: 0.53
   - name: Archmage's Gem
-    pick_rate: 0.17
-    win_rate: 0.55
+    pick_rate: 0.16
+    win_rate: 0.56
   - name: Leather Cowl
     pick_rate: 0.13
     win_rate: 0.42
@@ -90,38 +90,38 @@ builds:
     win_rate: 0.53
   starter_sightings:
   - name: Hunter's Cowl
-    pick_rate: 0.21
-    win_rate: 0.54
+    pick_rate: 0.2
+    win_rate: 0.53
   - name: Archmage's Gem
-    pick_rate: 0.17
-    win_rate: 0.55
+    pick_rate: 0.16
+    win_rate: 0.56
   - name: Leather Cowl
     pick_rate: 0.13
     win_rate: 0.42
   - name: Death's Embrace
-    pick_rate: 0.11
+    pick_rate: 0.12
     win_rate: 0.59
   - name: Conduit Gem
     pick_rate: 0.08
-    win_rate: 0.35
+    win_rate: 0.33
   - name: Death's Toll
     pick_rate: 0.06
-    win_rate: 0.46
+    win_rate: 0.44
   - name: Bumba's Spear
     pick_rate: 0.05
-    win_rate: 0.62
+    win_rate: 0.65
   - name: Bumba's Golden Dagger
     pick_rate: 0.04
     win_rate: 0.4
   - name: Bumba's Hammer
     pick_rate: 0.04
-    win_rate: 0.46
+    win_rate: 0.44
   - name: Sharpshooter's Arrow
     pick_rate: 0.03
     win_rate: 0.65
   - name: Bluestone Brooch
     pick_rate: 0.02
-    win_rate: 0.44
+    win_rate: 0.4
   - name: Bumba's Cudgel
     pick_rate: 0.02
     win_rate: 0.23
@@ -130,16 +130,19 @@ builds:
     win_rate: 0.14
   - name: Pendulum of the Ages
     pick_rate: 0.01
-    win_rate: 0.29
+    win_rate: 0.44
   - name: Bluestone Pendant
     pick_rate: 0.005
     win_rate: 0.33
+  - name: Sands Of Time
+    pick_rate: 0.003
+    win_rate: 1.0
   - name: Blood-soaked Shroud
     pick_rate: 0.002
     win_rate: 0.0
-  - name: Sands Of Time
+  - name: Warrior's Axe
     pick_rate: 0.002
-    win_rate: 1.0
+    win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.53
@@ -154,29 +157,29 @@ builds:
     pick_rate: 0.03
     win_rate: 0.53
   - name: Sundering Arc
-    pick_rate: 0.009
-    win_rate: 0.2
+    pick_rate: 0.01
+    win_rate: 0.17
   source_url: https://smitebrain.com/gods/kali/
-  last_verified: '2026-12-28'
-  god_win_rate: 0.4852173913043478
-  god_matches_won: 279
-  god_matches_played: 575
+  last_verified: '2026-12-29'
+  god_win_rate: 0.48450244698205547
+  god_matches_won: 297
+  god_matches_played: 613
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-28'
-  god_matches_analyzed: 22790
+  god_window_end: '2026-12-29'
+  god_matches_analyzed: 23740
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.34
-    win_rate: 0.4941
-    matches: 195
+    pick_rate: 0.33
+    win_rate: 0.4867
+    matches: 202
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.53
     win_rate: 0.49
-    matches: 305
+    matches: 325
     basis: community
 - source: suggested
   archetype: core
@@ -251,15 +254,15 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.34
-    win_rate: 0.4941
-    matches: 195
+    pick_rate: 0.33
+    win_rate: 0.4867
+    matches: 202
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.53
     win_rate: 0.49
-    matches: 305
+    matches: 325
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -482,15 +485,15 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Lernaean Bow
   - Jotunn's Revenge
   - Tyrfing
+  - Qin's Blade
   - The Reaper
   - Tekko-Kagi
   - Riptalon
   flex_slots:
+  - Qin's Blade
   - The Reaper
-  - Lernaean Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -511,12 +514,6 @@ builds:
     Parashu, Arondight, Berserker''s Shield, Pendulum Blade, Deathbringer, Barbed
     Carver, Sun Beam Bow, Runeforged Hammer.'
   slot_scores:
-    Lernaean Bow:
-      total: 0.48
-      efficiency: 0.48
-      win: 0.52
-      pick: 0.0
-      fit: 0.51
     Jotunn's Revenge:
       total: 0.51
       efficiency: 0.66
@@ -529,6 +526,12 @@ builds:
       win: 0.54
       pick: 0.44
       fit: 0.69
+    Qin's Blade:
+      total: 0.48
+      efficiency: 0.42
+      win: 0.51
+      pick: 0.17
+      fit: 0.65
     The Reaper:
       total: 0.48
       efficiency: 0.55
@@ -549,6 +552,7 @@ builds:
       fit: 0.68
   community_ordered:
   - Tyrfing
+  - Qin's Blade
   starter: *id001
   relic: *id002
 - source: suggested
@@ -714,22 +718,22 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-28'
-    matches: 105
-    wins: 52
+    window_end: '2026-12-29'
+    matches: 118
+    wins: 59
     win_share: 0.5
     aggregate:
-      aspect_matches: 139
-      aspect_win_rate: 0.496
-      no_aspect_matches: 436
-      no_aspect_win_rate: 0.482
+      aspect_matches: 153
+      aspect_win_rate: 0.497
+      no_aspect_matches: 460
+      no_aspect_win_rate: 0.48
     roles:
     - role: Carry
-      matches: 97
+      matches: 108
       share: 0.92
     - role: Solo
-      matches: 6
-      share: 0.06
+      matches: 8
+      share: 0.07
     - role: Jungle
       matches: 2
       share: 0.02
@@ -746,41 +750,41 @@ community_aspects:
     - name: Tyrfing
       share: 0.69
     - name: Silverbranch Bow
-      share: 0.59
-    - name: The Executioner
-      share: 0.55
+      share: 0.61
     - name: Qin's Blade
       share: 0.54
+    - name: The Executioner
+      share: 0.53
     - name: Hastened Fatalis
-      share: 0.51
+      share: 0.5
     - name: Riptalon
       share: 0.3
     - name: Dominance
       share: 0.21
     starters:
     - name: Death's Embrace
-      share: 0.43
+      share: 0.45
     - name: Hunter's Cowl
-      share: 0.24
+      share: 0.22
     - name: Death's Toll
-      share: 0.15
+      share: 0.16
     - name: Sharpshooter's Arrow
-      share: 0.08
+      share: 0.07
     - name: Leather Cowl
       share: 0.06
     - name: Gilded Arrow
-      share: 0.04
+      share: 0.03
     - name: Bumba's Spear
       share: 0.01
     relics:
     - name: Purification Beads
-      share: 0.75
+      share: 0.74
     - name: Aegis of Acceleration
       share: 0.14
     - name: Agility Relic
-      share: 0.1
+      share: 0.13
     matches_by_window:
-      ob50: 105
+      ob50: 118
       ob49: 154
       ob48: 169
 ---

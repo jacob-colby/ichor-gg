@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.87
-    win_rate: 0.5213
-    matches: 1439
+    win_rate: 0.5255
+    matches: 1578
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.63
+    pick_rate: 0.64
     win_rate: 0.51
-    matches: 1042
+    matches: 1161
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,78 +608,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.8
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Lernaean Bow
-  - Toxic Blade
-  - Tyrfing
-  - The Reaper
-  - Riptalon
-  - Heartseeker
-  flex_slots:
-  - Toxic Blade
-  - Heartseeker
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Shield Splitter — magical protection
-    swap_item: Shield Splitter
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Lernaean Bow:
-      total: 0.55
-      efficiency: 0.48
-      win: 0.5
-      pick: 0.0
-      fit: 0.61
-    Toxic Blade:
-      total: 0.55
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.66
-    Tyrfing:
-      total: 0.56
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
-    The Reaper:
-      total: 0.61
-      efficiency: 0.55
-      win: 0.5
-      pick: 0.0
-      fit: 0.66
-    Riptalon:
-      total: 0.61
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.8
-    Heartseeker:
-      total: 0.48
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
-  swaps:
-  - added: Heartseeker
-    removed: Jotunn's Revenge
-    reason: Conquest community 55% win over 976 matches (vs 51% on this god), taking
-      the model's weakest slot from Jotunn's Revenge
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.37
-    win_rate: 0.5616
-    matches: 485
+    pick_rate: 0.38
+    win_rate: 0.5621
+    matches: 521
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.36
     win_rate: 0.49
-    matches: 472
+    matches: 494
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -609,13 +609,13 @@ builds:
       pick: 0.0
       fit: 0.42
   swaps:
-  - added: Devourer's Gauntlet
-    removed: Draconic Scale
-    reason: Conquest community 57% win over 433 matches (vs 51% on this god), taking
-      the model's weakest slot from Draconic Scale
   - added: Shogun's Ofuda
+    removed: Draconic Scale
+    reason: Conquest community 62% win over 123 matches (vs 51% on this god), taking
+      the model's weakest slot from Draconic Scale
+  - added: Devourer's Gauntlet
     removed: Shield Splitter
-    reason: Conquest community 61% win over 118 matches (vs 51% on this god), taking
+    reason: Conquest community 56% win over 453 matches (vs 51% on this god), taking
       the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001

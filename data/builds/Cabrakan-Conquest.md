@@ -6,35 +6,35 @@ builds:
 - source: community
   aspect: Aspect of the Rotund Jotunn
   aspect_pick_rate: 0.08
-  aspect_win_rate: 0.46
+  aspect_win_rate: 0.48
   slot_order:
   - name: Runeforged Hammer
     pick_rate: 0.25
-    win_rate: 0.57
+    win_rate: 0.56
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.2
       win_rate: 0.47
     - name: Gauntlet of Thebes
       pick_rate: 0.09
-      win_rate: 0.55
+      win_rate: 0.56
   - name: Shifter's Shield
-    pick_rate: 0.14
+    pick_rate: 0.13
     win_rate: 0.52
     alternates:
     - name: Freya's Tears
       pick_rate: 0.1
-      win_rate: 0.54
+      win_rate: 0.55
     - name: Prophetic Cloak
       pick_rate: 0.09
-      win_rate: 0.61
+      win_rate: 0.59
   - name: Freya's Tears
-    pick_rate: 0.24
+    pick_rate: 0.23
     win_rate: 0.58
     alternates:
     - name: Genji's Guard
       pick_rate: 0.09
-      win_rate: 0.6
+      win_rate: 0.59
     - name: Brawler’s Beat Stick
       pick_rate: 0.08
       win_rate: 0.48
@@ -44,92 +44,92 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.13
-      win_rate: 0.52
+      win_rate: 0.53
     - name: Sundering Echo
       pick_rate: 0.05
-      win_rate: 0.52
+      win_rate: 0.53
   - name: Sundering Echo
-    pick_rate: 0.05
-    win_rate: 0.44
+    pick_rate: 0.04
+    win_rate: 0.46
     alternates:
     - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.54
+      win_rate: 0.56
     - name: Genji's Guard
       pick_rate: 0.04
-      win_rate: 0.66
+      win_rate: 0.63
   - name: Medal of Defense
     pick_rate: 0.04
     win_rate: 0.53
     alternates:
     - name: Engraved Guard
       pick_rate: 0.03
-      win_rate: 0.61
+      win_rate: 0.64
     - name: Hide of the Nemean Lion
       pick_rate: 0.03
       win_rate: 0.52
   community_starters:
   - name: Bumba's Cudgel
     pick_rate: 0.25
-    win_rate: 0.48
+    win_rate: 0.47
   - name: Bumba's Hammer
-    pick_rate: 0.23
-    win_rate: 0.61
+    pick_rate: 0.22
+    win_rate: 0.62
   - name: Bluestone Pendant
     pick_rate: 0.12
-    win_rate: 0.47
+    win_rate: 0.45
   community_relics:
   - name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Phantom Shell
     pick_rate: 0.28
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Blink Rune
-    pick_rate: 0.16
+    pick_rate: 0.17
     win_rate: 0.4
   starter_sightings:
   - name: Bumba's Cudgel
     pick_rate: 0.25
-    win_rate: 0.48
+    win_rate: 0.47
   - name: Bumba's Hammer
-    pick_rate: 0.23
-    win_rate: 0.61
+    pick_rate: 0.22
+    win_rate: 0.62
   - name: Bluestone Pendant
     pick_rate: 0.12
-    win_rate: 0.47
+    win_rate: 0.45
   - name: Bluestone Brooch
     pick_rate: 0.1
-    win_rate: 0.58
+    win_rate: 0.6
   - name: Selflessness
     pick_rate: 0.1
-    win_rate: 0.55
+    win_rate: 0.56
+  - name: Archmage's Gem
+    pick_rate: 0.04
+    win_rate: 0.58
   - name: Heroism
     pick_rate: 0.04
     win_rate: 0.74
-  - name: Archmage's Gem
-    pick_rate: 0.03
-    win_rate: 0.59
-  - name: Conduit Gem
-    pick_rate: 0.03
-    win_rate: 0.2
   - name: Warrior's Axe
     pick_rate: 0.03
-    win_rate: 0.44
+    win_rate: 0.39
+  - name: Conduit Gem
+    pick_rate: 0.02
+    win_rate: 0.2
   - name: Sundering Axe
     pick_rate: 0.02
-    win_rate: 0.35
+    win_rate: 0.45
   - name: War Flag
     pick_rate: 0.02
-    win_rate: 0.29
+    win_rate: 0.25
   - name: War Banner
-    pick_rate: 0.008
-    win_rate: 0.33
+    pick_rate: 0.01
+    win_rate: 0.5
   - name: Pendulum of the Ages
     pick_rate: 0.004
     win_rate: 0.0
   - name: Vampiric Shroud
-    pick_rate: 0.003
+    pick_rate: 0.002
     win_rate: 0.0
   - name: Blood-soaked Shroud
     pick_rate: 0.001
@@ -143,56 +143,56 @@ builds:
   relic_sightings:
   - name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Phantom Shell
     pick_rate: 0.28
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Blink Rune
-    pick_rate: 0.16
+    pick_rate: 0.17
     win_rate: 0.4
   - name: Purification Beads
     pick_rate: 0.14
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Aegis of Acceleration
     pick_rate: 0.09
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Agility Relic
     pick_rate: 0.02
-    win_rate: 0.77
+    win_rate: 0.71
   source_url: https://smitebrain.com/gods/cabrakan/
-  last_verified: '2026-12-28'
-  god_win_rate: 0.5242966751918159
-  god_matches_won: 410
-  god_matches_played: 782
+  last_verified: '2026-12-29'
+  god_win_rate: 0.5236363636363637
+  god_matches_won: 432
+  god_matches_played: 825
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-28'
-  god_matches_analyzed: 22790
+  god_window_end: '2026-12-29'
+  god_matches_analyzed: 23740
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.48
-    win_rate: 0.5423
-    matches: 375
+    pick_rate: 0.47
+    win_rate: 0.5402
+    matches: 388
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.56
-    matches: 242
+    win_rate: 0.55
+    matches: 256
     basis: community
 - source: suggested
   archetype: core
   slot_order:
   - Genji's Guard
+  - Jotunn's Revenge
   - Kinetic Cuirass
-  - Shield Splitter
-  - Runeforged Hammer
   - Freya's Tears
+  - Shield Splitter
   - Amanita Charm
   flex_slots:
   - Genji's Guard
-  - Runeforged Hammer
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -209,13 +209,12 @@ builds:
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Amanita Charm, Shield Splitter, Kinetic Cuirass, Rod of Tahuti, Genji''s
     Guard, Jotunn''s Revenge, Berserker''s Shield, Gluttonous Grimoire, Shield of
-    the Phoenix, Soul Gem, Breastplate of Valor, Draconic Scale, Prophetic Cloak,
-    Erosion, Eye of Providence, Oni Hunter''s Garb, Xibalban Effigy, Hydra''s Lament,
-    Midgardian Mail, The Reaper, Phoenix Feather, Screeching Gargoyle, Leviathan''s
-    Hide, Stone of Binding, Mantle Of Discord, Helm of Darkness, Ragnarok''s Wake,
-    Magi''s Cloak, Wyrmskin Hide, Gladiator''s Shield, Avenging Blade, Ancile, Tyrfing,
-    Hide of the Nemean Lion, Void Stone, Sanguine Lash, Void Shield, Hussar''s Wings,
-    Heartseeker.'
+    the Phoenix, Soul Gem, Breastplate of Valor, Draconic Scale, Erosion, Eye of Providence,
+    Oni Hunter''s Garb, Xibalban Effigy, Prophetic Cloak, Hydra''s Lament, Midgardian
+    Mail, The Reaper, Phoenix Feather, Screeching Gargoyle, Leviathan''s Hide, Stone
+    of Binding, Mantle Of Discord, Helm of Darkness, Ragnarok''s Wake, Magi''s Cloak,
+    Wyrmskin Hide, Gladiator''s Shield, Avenging Blade, Ancile, Tyrfing, Hide of the
+    Nemean Lion, Void Stone, Sanguine Lash, Void Shield, Hussar''s Wings, Heartseeker.'
   slot_scores:
     Genji's Guard:
       total: 0.54
@@ -223,30 +222,30 @@ builds:
       win: 0.55
       pick: 0.12
       fit: 0.28
+    Jotunn's Revenge:
+      total: 0.53
+      efficiency: 0.66
+      win: 0.55
+      pick: 0.0
+      fit: 0.34
     Kinetic Cuirass:
       total: 0.55
       efficiency: 0.61
       win: 0.55
       pick: 0.0
       fit: 0.62
+    Freya's Tears:
+      total: 0.56
+      efficiency: 0.61
+      win: 0.58
+      pick: 0.36
+      fit: 0.47
     Shield Splitter:
       total: 0.56
       efficiency: 0.65
       win: 0.55
       pick: 0.0
       fit: 0.57
-    Runeforged Hammer:
-      total: 0.53
-      efficiency: 0.56
-      win: 0.57
-      pick: 0.25
-      fit: 0.44
-    Freya's Tears:
-      total: 0.56
-      efficiency: 0.61
-      win: 0.58
-      pick: 0.37
-      fit: 0.47
     Amanita Charm:
       total: 0.57
       efficiency: 0.69
@@ -255,20 +254,19 @@ builds:
       fit: 0.52
   community_ordered:
   - Genji's Guard
-  - Runeforged Hammer
   - Freya's Tears
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.48
-    win_rate: 0.5423
-    matches: 375
+    pick_rate: 0.47
+    win_rate: 0.5402
+    matches: 388
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.31
-    win_rate: 0.56
-    matches: 242
+    win_rate: 0.55
+    matches: 256
     basis: community
 - source: suggested
   archetype: bruiser
@@ -326,14 +324,14 @@ builds:
     Runeforged Hammer:
       total: 0.54
       efficiency: 0.56
-      win: 0.57
+      win: 0.56
       pick: 0.25
       fit: 0.5
     Freya's Tears:
       total: 0.55
       efficiency: 0.61
       win: 0.58
-      pick: 0.37
+      pick: 0.36
       fit: 0.41
     Amanita Charm:
       total: 0.61
@@ -400,10 +398,10 @@ builds:
       pick: 0.0
       fit: 0.49
     Freya's Tears:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
       win: 0.58
-      pick: 0.37
+      pick: 0.36
       fit: 0.35
     Shield Splitter:
       total: 0.54
@@ -479,7 +477,7 @@ builds:
       total: 0.54
       efficiency: 0.61
       win: 0.58
-      pick: 0.37
+      pick: 0.36
       fit: 0.33
     Tyrfing:
       total: 0.52
@@ -525,12 +523,12 @@ builds:
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Genji''s Guard, Amanita Charm, Rod
     of Tahuti, Soul Gem, Jotunn''s Revenge, Kinetic Cuirass, Shield of the Phoenix,
-    Breastplate of Valor, Shield Splitter, Prophetic Cloak, Berserker''s Shield, Gluttonous
-    Grimoire, Lotus Sickle, Spear of Desolation, Screeching Gargoyle, Hydra''s Lament,
-    Heartwood Charm, Chronos'' Pendant, Gladiator''s Shield, The Cosmic Horror, Draconic
-    Scale, Oni Hunter''s Garb, Arondight, Erosion, Xibalban Effigy, Gem of Focus,
-    Midgardian Mail, Helm of Darkness, Phoenix Feather, Chandra''s Grace, Stone of
-    Binding, Ragnarok''s Wake, Mantle Of Discord, Regrowth Striders, Glorious Pridwen,
+    Breastplate of Valor, Shield Splitter, Berserker''s Shield, Gluttonous Grimoire,
+    Lotus Sickle, Prophetic Cloak, Spear of Desolation, Screeching Gargoyle, Hydra''s
+    Lament, Heartwood Charm, Chronos'' Pendant, Gladiator''s Shield, The Cosmic Horror,
+    Draconic Scale, Oni Hunter''s Garb, Arondight, Erosion, Xibalban Effigy, Gem of
+    Focus, Midgardian Mail, Helm of Darkness, Phoenix Feather, Chandra''s Grace, Stone
+    of Binding, Ragnarok''s Wake, Mantle Of Discord, Regrowth Striders, Glorious Pridwen,
     Void Stone, Pendulum Blade, Void Shield, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
@@ -555,7 +553,7 @@ builds:
       total: 0.58
       efficiency: 0.61
       win: 0.58
-      pick: 0.37
+      pick: 0.36
       fit: 0.59
     Kinetic Cuirass:
       total: 0.54
@@ -632,7 +630,7 @@ builds:
       total: 0.54
       efficiency: 0.61
       win: 0.58
-      pick: 0.37
+      pick: 0.36
       fit: 0.35
     Shield Splitter:
       total: 0.55
@@ -708,7 +706,7 @@ builds:
       total: 0.54
       efficiency: 0.61
       win: 0.58
-      pick: 0.37
+      pick: 0.36
       fit: 0.35
     Shield Splitter:
       total: 0.54
@@ -779,7 +777,7 @@ builds:
       total: 0.56
       efficiency: 0.61
       win: 0.58
-      pick: 0.37
+      pick: 0.36
       fit: 0.47
     Draconic Scale:
       total: 0.51
@@ -821,73 +819,75 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-28'
-    matches: 55
-    wins: 27
-    win_share: 0.49
+    window_end: '2026-12-29'
+    matches: 57
+    wins: 29
+    win_share: 0.51
     aggregate:
-      aspect_matches: 61
-      aspect_win_rate: 0.459
-      no_aspect_matches: 721
-      no_aspect_win_rate: 0.53
+      aspect_matches: 63
+      aspect_win_rate: 0.476
+      no_aspect_matches: 762
+      no_aspect_win_rate: 0.528
     roles:
     - role: Mid
-      matches: 26
+      matches: 27
       share: 0.47
     - role: Jungle
-      matches: 21
-      share: 0.38
+      matches: 22
+      share: 0.39
     - role: Solo
       matches: 8
-      share: 0.15
+      share: 0.14
     base_role: Solo Support
-    base_role_share: 0.15
+    base_role_share: 0.14
     role_shift:
       role: Mid
       share: 0.47
       says: 'most Aspect of the Rotund Jotunn players do not play Solo/Support: Mid
-        47%, Solo/Support 15%'
+        47%, Solo/Support 14%'
     items:
     - name: Jotunn's Revenge
       share: 0.35
     - name: Ancient Signet
-      share: 0.31
+      share: 0.32
     - name: Hydra's Lament
-      share: 0.31
+      share: 0.32
     - name: Rod of Tahuti
-      share: 0.31
+      share: 0.32
     - name: Transcendence
-      share: 0.29
+      share: 0.3
     - name: Heartseeker
-      share: 0.25
+      share: 0.26
     - name: Soul Reaver
-      share: 0.25
+      share: 0.26
     - name: The Crusher
-      share: 0.25
+      share: 0.26
     starters:
     - name: Archmage's Gem
-      share: 0.31
+      share: 0.32
     - name: Conduit Gem
       share: 0.18
     - name: Bumba's Hammer
       share: 0.16
     - name: Bluestone Pendant
-      share: 0.15
+      share: 0.14
     - name: Bluestone Brooch
       share: 0.11
     - name: Bumba's Cudgel
       share: 0.05
     - name: Pendulum of the Ages
       share: 0.04
+    - name: Sundering Axe
+      share: 0.02
     relics:
     - name: Purification Beads
       share: 0.51
     - name: Aegis of Acceleration
-      share: 0.36
+      share: 0.37
     - name: Sundering Arc
       share: 0.07
     matches_by_window:
-      ob50: 55
+      ob50: 57
       ob49: 54
       ob48: 54
 ---
