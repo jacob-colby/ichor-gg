@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.3
-    win_rate: 0.5053
-    matches: 313
+    win_rate: 0.5097
+    matches: 339
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.37
-    win_rate: 0.53
-    matches: 386
+    pick_rate: 0.38
+    win_rate: 0.52
+    matches: 429
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.93
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Kinetic Cuirass
+  - Freya's Tears
+  - Spear of Desolation
+  - The Cosmic Horror
+  - Rod of Tahuti
+  - Lifebinder
+  flex_slots:
+  - Freya's Tears
+  - The Cosmic Horror
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Kinetic Cuirass:
+      total: 0.58
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
+    Freya's Tears:
+      total: 0.52
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.44
+    Spear of Desolation:
+      total: 0.53
+      efficiency: 0.59
+      win: 0.5
+      pick: 0.0
+      fit: 0.47
+    The Cosmic Horror:
+      total: 0.5
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.47
+    Rod of Tahuti:
+      total: 0.58
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.34
+    Lifebinder:
+      total: 0.54
+      efficiency: 0.47
+      win: 0.5
+      pick: 0.0
+      fit: 0.6
+  swaps:
+  - added: Lifebinder
+    removed: Lotus Sickle
+    reason: Conquest community 58% win over 226 matches (vs 51% on this god), taking
+      the model's weakest slot from Lotus Sickle
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

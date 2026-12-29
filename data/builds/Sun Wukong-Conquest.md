@@ -10,11 +10,11 @@ builds:
   slot_order:
   - name: Shifter's Shield
     pick_rate: 0.24
-    win_rate: 0.56
+    win_rate: 0.55
     alternates:
     - name: Eye of Erebus
       pick_rate: 0.23
-      win_rate: 0.56
+      win_rate: 0.57
     - name: Devourer's Gauntlet
       pick_rate: 0.14
       win_rate: 0.56
@@ -24,56 +24,56 @@ builds:
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.26
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Chronos' Pendant
-      pick_rate: 0.07
+      pick_rate: 0.08
       win_rate: 0.46
   - name: Freya's Tears
     pick_rate: 0.18
-    win_rate: 0.57
+    win_rate: 0.56
     alternates:
     - name: Brawler’s Beat Stick
       pick_rate: 0.22
-      win_rate: 0.56
+      win_rate: 0.57
     - name: Shifter's Shield
-      pick_rate: 0.07
-      win_rate: 0.55
+      pick_rate: 0.06
+      win_rate: 0.54
   - name: Sundering Echo
     pick_rate: 0.12
-    win_rate: 0.61
+    win_rate: 0.6
     alternates:
     - name: Freya's Tears
       pick_rate: 0.21
       win_rate: 0.56
     - name: Brawler’s Beat Stick
       pick_rate: 0.07
-      win_rate: 0.57
+      win_rate: 0.56
   - name: Rod of Tahuti
     pick_rate: 0.03
-    win_rate: 0.53
+    win_rate: 0.54
     alternates:
     - name: Sundering Echo
-      pick_rate: 0.09
+      pick_rate: 0.1
       win_rate: 0.62
     - name: Freya's Tears
       pick_rate: 0.09
       win_rate: 0.58
   - name: Medal of Defense
     pick_rate: 0.03
-    win_rate: 0.49
+    win_rate: 0.51
     alternates:
     - name: Sundering Echo
       pick_rate: 0.03
       win_rate: 0.59
-    - name: Hide of the Nemean Lion
-      pick_rate: 0.03
-      win_rate: 0.55
+    - name: Freya's Tears
+      pick_rate: 0.02
+      win_rate: 0.66
   community_starters:
   - name: Bluestone Brooch
-    pick_rate: 0.49
+    pick_rate: 0.5
     win_rate: 0.6
   - name: Bluestone Pendant
-    pick_rate: 0.31
+    pick_rate: 0.3
     win_rate: 0.44
   - name: Archmage's Gem
     pick_rate: 0.1
@@ -83,60 +83,60 @@ builds:
     pick_rate: 0.32
     win_rate: 0.5
   - name: Purification Beads
-    pick_rate: 0.22
-    win_rate: 0.56
+    pick_rate: 0.23
+    win_rate: 0.55
   - name: Aegis of Acceleration
     pick_rate: 0.2
-    win_rate: 0.51
+    win_rate: 0.5
   starter_sightings:
   - name: Bluestone Brooch
-    pick_rate: 0.49
+    pick_rate: 0.5
     win_rate: 0.6
   - name: Bluestone Pendant
-    pick_rate: 0.31
+    pick_rate: 0.3
     win_rate: 0.44
   - name: Archmage's Gem
     pick_rate: 0.1
     win_rate: 0.54
   - name: Conduit Gem
     pick_rate: 0.05
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Sundering Axe
     pick_rate: 0.01
     win_rate: 0.69
   - name: Warrior's Axe
     pick_rate: 0.01
-    win_rate: 0.34
+    win_rate: 0.36
   - name: Bumba's Cudgel
     pick_rate: 0.005
-    win_rate: 0.4
+    win_rate: 0.36
+  - name: Hunter's Cowl
+    pick_rate: 0.004
+    win_rate: 0.67
   - name: Pendulum of the Ages
     pick_rate: 0.004
     win_rate: 0.33
+  - name: Bumba's Hammer
+    pick_rate: 0.003
+    win_rate: 0.17
   - name: Blood-soaked Shroud
     pick_rate: 0.002
     win_rate: 0.75
-  - name: Bumba's Hammer
-    pick_rate: 0.002
-    win_rate: 0.2
-  - name: Hunter's Cowl
-    pick_rate: 0.002
-    win_rate: 0.4
   - name: Sands Of Time
     pick_rate: 0.002
     win_rate: 0.5
+  - name: Heroism
+    pick_rate: 0.001
+    win_rate: 1.0
   - name: Leather Cowl
+    pick_rate: 0.001
+    win_rate: 0.0
+  - name: Selflessness
     pick_rate: 0.001
     win_rate: 0.0
   - name: Vampiric Shroud
     pick_rate: 0.001
     win_rate: 0.33
-  - name: Heroism
-    pick_rate: 0.0
-    win_rate: 1.0
-  - name: Selflessness
-    pick_rate: 0.0
-    win_rate: 0.0
   - name: War Flag
     pick_rate: 0.0
     win_rate: 1.0
@@ -145,11 +145,11 @@ builds:
     pick_rate: 0.32
     win_rate: 0.5
   - name: Purification Beads
-    pick_rate: 0.22
-    win_rate: 0.56
+    pick_rate: 0.23
+    win_rate: 0.55
   - name: Aegis of Acceleration
     pick_rate: 0.2
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Phantom Shell
     pick_rate: 0.13
     win_rate: 0.51
@@ -160,26 +160,26 @@ builds:
     pick_rate: 0.003
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/sun-wukong/
-  last_verified: '2026-12-28'
-  god_win_rate: 0.5309775126204681
-  god_matches_won: 1157
-  god_matches_played: 2179
+  last_verified: '2026-12-29'
+  god_win_rate: 0.5285106382978724
+  god_matches_won: 1242
+  god_matches_played: 2350
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-28'
-  god_matches_analyzed: 22790
+  god_window_end: '2026-12-29'
+  god_matches_analyzed: 23740
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.8
-    win_rate: 0.538
-    matches: 1743
+    win_rate: 0.54
+    matches: 1880
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.32
     win_rate: 0.5
-    matches: 697
+    matches: 752
     basis: community
 - source: suggested
   archetype: core
@@ -201,8 +201,8 @@ builds:
     swap: Freya's Tears — magical protection
     swap_item: Freya's Tears
   - vs_tag: physical_heavy
-    swap: Shifter's Shield — physical protection
-    swap_item: Shifter's Shield
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -215,53 +215,53 @@ builds:
     Gladiator''s Shield, Barbed Carver.'
   slot_scores:
     Berserker's Shield:
-      total: 0.57
+      total: 0.56
       efficiency: 0.72
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.42
     Jotunn's Revenge:
       total: 0.53
       efficiency: 0.66
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.35
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.52
     Shield Splitter:
       total: 0.55
       efficiency: 0.65
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.48
     Runeforged Hammer:
-      total: 0.53
+      total: 0.52
       efficiency: 0.56
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.53
     Amanita Charm:
       total: 0.55
       efficiency: 0.69
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.42
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.8
-    win_rate: 0.538
-    matches: 1743
+    win_rate: 0.54
+    matches: 1880
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.32
     win_rate: 0.5
-    matches: 697
+    matches: 752
     basis: community
 - source: suggested
   archetype: bruiser
@@ -292,44 +292,44 @@ builds:
     this god: Amanita Charm, Berserker''s Shield, Shield of the Phoenix, Shield Splitter,
     Kinetic Cuirass, The Reaper, Phoenix Feather, Bloodforge, Jotunn''s Revenge, Runeforged
     Hammer, Yogi''s Necklace, Golden Blade, Tyrfing, Draconic Scale, Erosion, Chandra''s
-    Grace, Avenging Blade, Riptalon, Wyrmskin Hide, Pharaoh''s Curse, Devourer''s
-    Gauntlet, Shogun''s Ofuda, Ragnarok''s Wake, Umbral Link, Regrowth Striders, Glorious
+    Grace, Avenging Blade, Riptalon, Devourer''s Gauntlet, Wyrmskin Hide, Pharaoh''s
+    Curse, Shogun''s Ofuda, Ragnarok''s Wake, Umbral Link, Regrowth Striders, Glorious
     Pridwen, Sanguine Lash, Spirit Robe.'
   slot_scores:
     Berserker's Shield:
       total: 0.57
       efficiency: 0.72
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.45
     Kinetic Cuirass:
       total: 0.55
       efficiency: 0.61
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.61
     Shield Splitter:
       total: 0.55
       efficiency: 0.65
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.52
     Shield of the Phoenix:
-      total: 0.56
+      total: 0.55
       efficiency: 0.58
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.69
     Freya's Tears:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
-      win: 0.57
+      win: 0.56
       pick: 0.28
       fit: 0.35
     Amanita Charm:
       total: 0.61
       efficiency: 0.69
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.81
   community_ordered:
@@ -353,11 +353,11 @@ builds:
     swap: Avatar's Parashu — CC-immunity / cleanse
     swap_item: Avatar's Parashu
   - vs_tag: magic_heavy
-    swap: Freya's Tears — magical protection
-    swap_item: Freya's Tears
+    swap: Screeching Gargoyle — magical protection
+    swap_item: Screeching Gargoyle
   - vs_tag: physical_heavy
-    swap: Stone of Binding — physical protection
-    swap_item: Stone of Binding
+    swap: Freya's Tears — physical protection
+    swap_item: Freya's Tears
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -372,37 +372,37 @@ builds:
     Avenging Blade:
       total: 0.52
       efficiency: 0.48
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.71
     Berserker's Shield:
       total: 0.55
       efficiency: 0.72
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.3
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.66
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.54
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.4
     Shield Splitter:
       total: 0.53
       efficiency: 0.65
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.34
     Amanita Charm:
-      total: 0.54
+      total: 0.53
       efficiency: 0.69
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.3
   starter: *id001
@@ -443,37 +443,37 @@ builds:
     Golden Blade:
       total: 0.53
       efficiency: 0.51
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.68
     Berserker's Shield:
       total: 0.57
       efficiency: 0.72
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.47
     Kinetic Cuirass:
       total: 0.52
       efficiency: 0.61
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.4
     Shield Splitter:
       total: 0.52
       efficiency: 0.65
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.3
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.65
     Amanita Charm:
-      total: 0.54
+      total: 0.53
       efficiency: 0.69
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.3
   starter: *id001
@@ -515,37 +515,37 @@ builds:
     Genji's Guard:
       total: 0.55
       efficiency: 0.69
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.4
     Berserker's Shield:
-      total: 0.55
+      total: 0.54
       efficiency: 0.72
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.29
     Breastplate of Valor:
       total: 0.53
       efficiency: 0.63
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.4
     Jotunn's Revenge:
       total: 0.55
       efficiency: 0.66
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.45
     Freya's Tears:
       total: 0.55
       efficiency: 0.61
-      win: 0.57
+      win: 0.56
       pick: 0.28
       fit: 0.48
     Amanita Charm:
-      total: 0.54
+      total: 0.53
       efficiency: 0.69
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.29
   community_ordered:
@@ -588,37 +588,37 @@ builds:
     Golden Blade:
       total: 0.52
       efficiency: 0.51
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.65
     Berserker's Shield:
-      total: 0.57
+      total: 0.56
       efficiency: 0.72
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.42
     Kinetic Cuirass:
       total: 0.54
       efficiency: 0.61
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.52
     Shield Splitter:
       total: 0.55
       efficiency: 0.65
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.48
     Tyrfing:
       total: 0.52
       efficiency: 0.54
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.56
     Amanita Charm:
       total: 0.55
       efficiency: 0.69
-      win: 0.56
+      win: 0.55
       pick: 0.0
       fit: 0.42
   starter: *id001
@@ -641,65 +641,71 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-28'
-    matches: 229
-    wins: 103
+    window_end: '2026-12-29'
+    matches: 259
+    wins: 117
     win_share: 0.45
     aggregate:
-      aspect_matches: 303
+      aspect_matches: 332
       aspect_win_rate: 0.452
-      no_aspect_matches: 1876
-      no_aspect_win_rate: 0.544
+      no_aspect_matches: 2018
+      no_aspect_win_rate: 0.541
     roles:
-    - role: Solo
-      matches: 103
-      share: 0.45
     - role: Mid
-      matches: 97
-      share: 0.42
+      matches: 115
+      share: 0.44
+    - role: Solo
+      matches: 112
+      share: 0.43
     - role: Carry
       matches: 13
-      share: 0.06
+      share: 0.05
     - role: Jungle
-      matches: 9
-      share: 0.04
+      matches: 12
+      share: 0.05
     - role: Support
       matches: 7
       share: 0.03
     base_role: Solo
-    base_role_share: 0.45
-    role_shift: null
+    base_role_share: 0.43
+    role_shift:
+      role: Mid
+      share: 0.44
+      says: 'most Aspect of Transformation players do not play Solo: Mid 44%, Solo
+        43%'
     items:
     - name: Ancient Signet
-      share: 0.75
+      share: 0.76
     - name: Rod of Tahuti
-      share: 0.62
+      share: 0.63
     - name: Chronos' Pendant
-      share: 0.6
+      share: 0.61
     - name: Soul Reaver
-      share: 0.52
+      share: 0.53
     - name: Divine Ruin
-      share: 0.51
+      share: 0.52
     - name: Soul Gem
       share: 0.39
-    - name: Spear of Desolation
-      share: 0.25
     - name: Obsidian Shard
+      share: 0.26
+    - name: Spear of Desolation
       share: 0.24
     starters:
     - name: Bluestone Brooch
-      share: 0.39
+      share: 0.38
     - name: Archmage's Gem
-      share: 0.34
+      share: 0.35
     - name: Conduit Gem
       share: 0.14
     - name: Bluestone Pendant
-      share: 0.09
+      share: 0.08
     - name: Sundering Axe
       share: 0.02
     - name: Pendulum of the Ages
       share: 0.01
     - name: Hunter's Cowl
+      share: 0.01
+    - name: Heroism
       share: 0.0
     - name: Warrior's Axe
       share: 0.0
@@ -707,11 +713,11 @@ community_aspects:
     - name: Purification Beads
       share: 0.42
     - name: Aegis of Acceleration
-      share: 0.34
+      share: 0.36
     - name: Sundering Arc
-      share: 0.14
+      share: 0.13
     matches_by_window:
-      ob50: 229
+      ob50: 259
       ob49: 258
       ob48: 289
 ---

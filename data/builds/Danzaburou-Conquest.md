@@ -5,135 +5,135 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Fellowship
-  aspect_pick_rate: 0.12
+  aspect_pick_rate: 0.13
   aspect_win_rate: 0.51
   slot_order:
   - name: Transcendence
     pick_rate: 0.3
-    win_rate: 0.56
+    win_rate: 0.55
     alternates:
     - name: Devourer's Gauntlet
-      pick_rate: 0.21
-      win_rate: 0.49
+      pick_rate: 0.2
+      win_rate: 0.5
     - name: Ancient Signet
-      pick_rate: 0.1
-      win_rate: 0.49
+      pick_rate: 0.11
+      win_rate: 0.52
   - name: Book of Thoth
     pick_rate: 0.24
     win_rate: 0.54
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.12
-      win_rate: 0.5
+      win_rate: 0.51
     - name: Dagger of Frenzy
       pick_rate: 0.09
-      win_rate: 0.53
+      win_rate: 0.55
   - name: Polynomicon
-    pick_rate: 0.13
-    win_rate: 0.54
+    pick_rate: 0.14
+    win_rate: 0.53
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.08
-      win_rate: 0.48
+      win_rate: 0.49
     - name: Dominance
       pick_rate: 0.07
       win_rate: 0.49
   - name: Rod of Tahuti
     pick_rate: 0.19
-    win_rate: 0.58
+    win_rate: 0.57
     alternates:
     - name: Polynomicon
       pick_rate: 0.11
-      win_rate: 0.53
-    - name: The Executioner
+      win_rate: 0.54
+    - name: Obsidian Shard
       pick_rate: 0.05
-      win_rate: 0.56
+      win_rate: 0.42
   - name: Obsidian Shard
     pick_rate: 0.1
-    win_rate: 0.63
+    win_rate: 0.62
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.1
-      win_rate: 0.49
+      pick_rate: 0.11
+      win_rate: 0.5
     - name: Qin's Blade
       pick_rate: 0.05
       win_rate: 0.56
   - name: Evil Eye
     pick_rate: 0.03
-    win_rate: 0.51
+    win_rate: 0.54
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.05
-      win_rate: 0.54
+      win_rate: 0.57
     - name: Rod of Tahuti
       pick_rate: 0.03
-      win_rate: 0.47
+      win_rate: 0.48
   community_starters:
   - name: Archmage's Gem
-    pick_rate: 0.24
-    win_rate: 0.55
+    pick_rate: 0.25
+    win_rate: 0.54
   - name: Conduit Gem
     pick_rate: 0.13
-    win_rate: 0.42
+    win_rate: 0.44
   - name: Hunter's Cowl
-    pick_rate: 0.12
+    pick_rate: 0.11
     win_rate: 0.53
   community_relics:
   - name: Purification Beads
     pick_rate: 0.5
     win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.47
-    win_rate: 0.51
+    pick_rate: 0.46
+    win_rate: 0.5
   - name: Agility Relic
     pick_rate: 0.01
-    win_rate: 0.55
+    win_rate: 0.62
   starter_sightings:
   - name: Archmage's Gem
-    pick_rate: 0.24
-    win_rate: 0.55
+    pick_rate: 0.25
+    win_rate: 0.54
   - name: Conduit Gem
     pick_rate: 0.13
-    win_rate: 0.42
+    win_rate: 0.44
   - name: Hunter's Cowl
-    pick_rate: 0.12
+    pick_rate: 0.11
     win_rate: 0.53
   - name: Pendulum of the Ages
     pick_rate: 0.09
     win_rate: 0.54
   - name: Sharpshooter's Arrow
     pick_rate: 0.09
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Leather Cowl
     pick_rate: 0.07
-    win_rate: 0.43
+    win_rate: 0.44
   - name: Gilded Arrow
     pick_rate: 0.06
     win_rate: 0.47
   - name: Sands Of Time
     pick_rate: 0.05
-    win_rate: 0.45
+    win_rate: 0.42
   - name: Death's Embrace
     pick_rate: 0.03
     win_rate: 0.62
   - name: Bluestone Brooch
     pick_rate: 0.02
-    win_rate: 0.57
+    win_rate: 0.48
   - name: Bluestone Pendant
     pick_rate: 0.02
-    win_rate: 0.55
+    win_rate: 0.52
   - name: Bumba's Cudgel
     pick_rate: 0.02
-    win_rate: 0.56
+    win_rate: 0.58
   - name: Bumba's Hammer
     pick_rate: 0.02
-    win_rate: 0.63
+    win_rate: 0.64
   - name: Death's Toll
     pick_rate: 0.02
-    win_rate: 0.4
+    win_rate: 0.45
   - name: Sundering Axe
     pick_rate: 0.004
-    win_rate: 0.5
+    win_rate: 0.4
   - name: Bumba's Golden Dagger
     pick_rate: 0.002
     win_rate: 0.5
@@ -160,41 +160,41 @@ builds:
     pick_rate: 0.5
     win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.47
-    win_rate: 0.51
+    pick_rate: 0.46
+    win_rate: 0.5
   - name: Agility Relic
     pick_rate: 0.01
-    win_rate: 0.55
+    win_rate: 0.62
   - name: Phantom Shell
     pick_rate: 0.01
-    win_rate: 0.64
+    win_rate: 0.67
   - name: Blink Rune
     pick_rate: 0.008
-    win_rate: 0.67
+    win_rate: 0.6
   - name: Sundering Arc
     pick_rate: 0.007
     win_rate: 0.25
   source_url: https://smitebrain.com/gods/danzaburou/
-  last_verified: '2026-12-28'
-  god_win_rate: 0.5146666666666667
-  god_matches_won: 579
-  god_matches_played: 1125
+  last_verified: '2026-12-29'
+  god_win_rate: 0.513715710723192
+  god_matches_won: 618
+  god_matches_played: 1203
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-28'
-  god_matches_analyzed: 22790
+  god_window_end: '2026-12-29'
+  god_matches_analyzed: 23740
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.37
-    win_rate: 0.5043
-    matches: 416
+    pick_rate: 0.38
+    win_rate: 0.5058
+    matches: 457
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.5
     win_rate: 0.52
-    matches: 562
+    matches: 602
     basis: community
 - source: suggested
   archetype: core
@@ -225,8 +225,8 @@ builds:
     this god: Jotunn''s Revenge, Tyrfing, The Reaper, Tekko-Kagi, Lernaean Bow, Silverbranch
     Bow, Demon Blade, Eye of the Storm, Qin''s Blade, Hydra''s Lament, Rage, The Crusher,
     Titan''s Bane, Riptalon, Heartseeker, Golden Blade, Bloodforge, Dominance, Deathbringer,
-    Avatar''s Parashu, Toxic Blade, Arondight, Pendulum Blade, Barbed Carver, Runeforged
-    Hammer, Berserker''s Shield, Dagger of Frenzy, Musashi''s Dual Swords, Avenging
+    Avatar''s Parashu, Toxic Blade, Arondight, Pendulum Blade, Dagger of Frenzy, Barbed
+    Carver, Runeforged Hammer, Berserker''s Shield, Musashi''s Dual Swords, Avenging
     Blade, Odysseus'' Bow.'
   slot_scores:
     Lernaean Bow:
@@ -268,15 +268,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.37
-    win_rate: 0.5043
-    matches: 416
+    pick_rate: 0.38
+    win_rate: 0.5058
+    matches: 457
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.5
     win_rate: 0.52
-    matches: 562
+    matches: 602
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -319,7 +319,7 @@ builds:
     Transcendence:
       total: 0.47
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.3
       fit: 0.24
     Tyrfing:
@@ -379,9 +379,9 @@ builds:
     this god: Jotunn''s Revenge, Tyrfing, The Reaper, Tekko-Kagi, Lernaean Bow, Silverbranch
     Bow, Demon Blade, Rage, Eye of the Storm, Qin''s Blade, Riptalon, Hydra''s Lament,
     The Crusher, Titan''s Bane, Heartseeker, Deathbringer, Bloodforge, Golden Blade,
-    Dominance, Toxic Blade, Avatar''s Parashu, Arondight, Pendulum Blade, Barbed Carver,
-    Berserker''s Shield, Runeforged Hammer, Dagger of Frenzy, Musashi''s Dual Swords,
-    Avenging Blade, Odysseus'' Bow.'
+    Dominance, Toxic Blade, Avatar''s Parashu, Arondight, Pendulum Blade, Dagger of
+    Frenzy, Barbed Carver, Berserker''s Shield, Runeforged Hammer, Musashi''s Dual
+    Swords, Avenging Blade, Odysseus'' Bow.'
   slot_scores:
     Rage:
       total: 0.48
@@ -461,9 +461,9 @@ builds:
       pick: 0.0
       fit: 0.46
     Transcendence:
-      total: 0.46
+      total: 0.45
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.3
       fit: 0.13
     Tyrfing:
@@ -595,7 +595,7 @@ builds:
     Bow, Eye of the Storm, The Crusher, Titan''s Bane, Heartseeker, Riptalon, Avatar''s
     Parashu, Lernaean Bow, Toxic Blade, Hydra''s Lament, Pendulum Blade, Avenging
     Blade, Qin''s Blade, Rage, Demon Blade, Bloodforge, Golden Blade, Dominance, Arondight,
-    Deathbringer, The Executioner, Barbed Carver, Oath-Sworn Spear, Runeforged Hammer,
+    Deathbringer, Barbed Carver, Oath-Sworn Spear, Runeforged Hammer, The Executioner,
     Screeching Gargoyle, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
@@ -664,8 +664,8 @@ builds:
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
     this god: Tyrfing, Jotunn''s Revenge, Silverbranch Bow, Qin''s Blade, The Reaper,
     Tekko-Kagi, Riptalon, Lernaean Bow, Golden Blade, Toxic Blade, Hydra''s Lament,
-    Eye of the Storm, Demon Blade, The Crusher, Titan''s Bane, Rage, Heartseeker,
-    Bloodforge, Dominance, Dagger of Frenzy, Avatar''s Parashu, Deathbringer, Arondight,
+    Eye of the Storm, Demon Blade, The Crusher, Titan''s Bane, Rage, Dagger of Frenzy,
+    Heartseeker, Bloodforge, Dominance, Avatar''s Parashu, Deathbringer, Arondight,
     Berserker''s Shield, Pendulum Blade, Barbed Carver, Runeforged Hammer, Sun Beam
     Bow, Odysseus'' Bow, Musashi''s Dual Swords.'
   slot_scores:
@@ -809,9 +809,9 @@ builds:
     + win/pick). Underrated for this god: Death Metal, Soul Gem, Jotunn''s Revenge,
     Nimble Ring, Gluttonous Grimoire, Bragi''s Harp, Tyrfing, The Cosmic Horror, Heartwood
     Charm, Blood-Bound Book, Spear of the Magus, Chronos'' Pendant, The Reaper, Bracer
-    of The Abyss, Hydra''s Lament, Dreamer''s Idol, Tekko-Kagi, Doom Orb, Lernaean
-    Bow, Eye of the Storm, Silverbranch Bow, The Crusher, Gem of Focus, Titan''s Bane,
-    Bancroft''s Talon, Ancient Signet, Qin''s Blade, Soul Reaver, Heartseeker, Rage,
+    of The Abyss, Hydra''s Lament, Dreamer''s Idol, Ancient Signet, Tekko-Kagi, Doom
+    Orb, Lernaean Bow, Eye of the Storm, Silverbranch Bow, The Crusher, Gem of Focus,
+    Titan''s Bane, Bancroft''s Talon, Qin''s Blade, Soul Reaver, Heartseeker, Rage,
     The World Stone, Riptalon, Pendulum Blade, Demon Blade, Golden Blade, Dominance,
     Toxic Blade.'
   slot_scores:
@@ -830,19 +830,19 @@ builds:
     Spear of Desolation:
       total: 0.51
       efficiency: 0.59
-      win: 0.5
+      win: 0.51
       pick: 0.16
       fit: 0.45
     Obsidian Shard:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.63
+      win: 0.62
       pick: 0.22
       fit: 0.44
     Rod of Tahuti:
       total: 0.61
       efficiency: 0.81
-      win: 0.58
+      win: 0.57
       pick: 0.32
       fit: 0.34
     Soul Gem:
@@ -886,9 +886,9 @@ builds:
     + fit + win/pick). Underrated for this god: Death Metal, Soul Gem, Jotunn''s Revenge,
     Nimble Ring, Tyrfing, Gluttonous Grimoire, Bragi''s Harp, The Reaper, Tekko-Kagi,
     Spear of the Magus, Blood-Bound Book, Bracer of The Abyss, Lernaean Bow, Eye of
-    the Storm, Dreamer''s Idol, The Cosmic Horror, Hydra''s Lament, The Crusher, Titan''s
-    Bane, Silverbranch Bow, Heartseeker, Doom Orb, Rage, Qin''s Blade, Bloodforge,
-    Demon Blade, Ancient Signet, Avatar''s Parashu, Riptalon, Golden Blade, Soul Reaver,
+    the Storm, Dreamer''s Idol, The Cosmic Horror, Hydra''s Lament, The Crusher, Ancient
+    Signet, Titan''s Bane, Silverbranch Bow, Heartseeker, Doom Orb, Rage, Qin''s Blade,
+    Bloodforge, Demon Blade, Avatar''s Parashu, Riptalon, Golden Blade, Soul Reaver,
     Dominance, The World Stone, Deathbringer, Toxic Blade, Pendulum Blade, Barbed
     Carver.'
   slot_scores:
@@ -911,15 +911,15 @@ builds:
       pick: 0.0
       fit: 0.55
     Obsidian Shard:
-      total: 0.55
+      total: 0.54
       efficiency: 0.54
-      win: 0.63
+      win: 0.62
       pick: 0.22
       fit: 0.43
     Rod of Tahuti:
       total: 0.61
       efficiency: 0.81
-      win: 0.58
+      win: 0.57
       pick: 0.32
       fit: 0.33
     Soul Gem:
@@ -1024,69 +1024,69 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-28'
-    matches: 107
-    wins: 55
+    window_end: '2026-12-29'
+    matches: 122
+    wins: 62
     win_share: 0.51
     aggregate:
-      aspect_matches: 137
-      aspect_win_rate: 0.511
-      no_aspect_matches: 988
-      no_aspect_win_rate: 0.515
+      aspect_matches: 151
+      aspect_win_rate: 0.51
+      no_aspect_matches: 1052
+      no_aspect_win_rate: 0.514
     roles:
     - role: Carry
-      matches: 83
-      share: 0.78
-    - role: Solo
-      matches: 12
-      share: 0.11
+      matches: 93
+      share: 0.76
     - role: Jungle
-      matches: 10
-      share: 0.09
+      matches: 14
+      share: 0.11
+    - role: Solo
+      matches: 13
+      share: 0.11
     - role: Mid
       matches: 2
       share: 0.02
     base_role: Carry
-    base_role_share: 0.78
+    base_role_share: 0.76
     role_shift: null
     items:
     - name: Rod of Tahuti
-      share: 0.44
+      share: 0.43
     - name: Nimble Ring
-      share: 0.4
+      share: 0.39
     - name: Bragi's Harp
-      share: 0.35
+      share: 0.37
     - name: Bracer of The Abyss
-      share: 0.31
-    - name: Book of Thoth
-      share: 0.29
+      share: 0.3
     - name: The Executioner
       share: 0.29
+    - name: Book of Thoth
+      share: 0.28
     - name: Odysseus' Bow
-      share: 0.26
+      share: 0.25
     - name: Tyrfing
-      share: 0.23
+      share: 0.25
     starters:
     - name: Pendulum of the Ages
-      share: 0.2
-    - name: Death's Embrace
-      share: 0.14
+      share: 0.19
+    - name: Hunter's Cowl
+      share: 0.15
     - name: Sharpshooter's Arrow
       share: 0.14
-    - name: Hunter's Cowl
-      share: 0.13
+    - name: Death's Embrace
+      share: 0.12
     - name: Sands Of Time
       share: 0.09
+    - name: Leather Cowl
+      share: 0.08
     - name: Archmage's Gem
       share: 0.07
-    - name: Leather Cowl
-      share: 0.07
     - name: Death's Toll
-      share: 0.05
+      share: 0.07
     - name: Gilded Arrow
-      share: 0.05
-    - name: Conduit Gem
       share: 0.04
+    - name: Conduit Gem
+      share: 0.03
     - name: Bluestone Brooch
       share: 0.01
     - name: Bluestone Pendant
@@ -1097,11 +1097,11 @@ community_aspects:
     - name: Aegis of Acceleration
       share: 0.57
     - name: Purification Beads
-      share: 0.35
+      share: 0.34
     - name: Agility Relic
       share: 0.07
     matches_by_window:
-      ob50: 107
+      ob50: 122
       ob49: 160
       ob48: 42
 ---

@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Prey
   aspect_pick_rate: 0.09
-  aspect_win_rate: 0.45
+  aspect_win_rate: 0.46
   slot_order:
   - name: Gauntlet of Thebes
     pick_rate: 0.37
@@ -20,14 +20,14 @@ builds:
       win_rate: 0.58
   - name: Stampede
     pick_rate: 0.18
-    win_rate: 0.55
+    win_rate: 0.56
     alternates:
     - name: Genji's Guard
       pick_rate: 0.13
-      win_rate: 0.55
+      win_rate: 0.53
     - name: Freya's Tears
       pick_rate: 0.12
-      win_rate: 0.48
+      win_rate: 0.49
   - name: Freya's Tears
     pick_rate: 0.19
     win_rate: 0.52
@@ -43,31 +43,31 @@ builds:
     win_rate: 0.52
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.17
-      win_rate: 0.54
+      pick_rate: 0.18
+      win_rate: 0.53
     - name: Genji's Guard
       pick_rate: 0.07
-      win_rate: 0.56
+      win_rate: 0.55
   - name: Spectral Armor
     pick_rate: 0.04
-    win_rate: 0.46
+    win_rate: 0.48
     alternates:
     - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.64
+      win_rate: 0.63
     - name: Shell of Rebuke
       pick_rate: 0.05
       win_rate: 0.54
   - name: Sage's Ring
     pick_rate: 0.03
-    win_rate: 0.56
+    win_rate: 0.58
     alternates:
     - name: Medal of Defense
       pick_rate: 0.03
-      win_rate: 0.5
+      win_rate: 0.52
     - name: Engraved Guard
       pick_rate: 0.03
-      win_rate: 0.47
+      win_rate: 0.45
   community_starters:
   - name: Bluestone Pendant
     pick_rate: 0.29
@@ -81,12 +81,12 @@ builds:
   community_relics:
   - name: Phantom Shell
     pick_rate: 0.45
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Sundering Arc
     pick_rate: 0.28
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Blink Rune
-    pick_rate: 0.18
+    pick_rate: 0.19
     win_rate: 0.55
   starter_sightings:
   - name: Bluestone Pendant
@@ -99,84 +99,84 @@ builds:
     pick_rate: 0.19
     win_rate: 0.53
   - name: Heroism
-    pick_rate: 0.13
-    win_rate: 0.57
-  - name: Warrior's Axe
-    pick_rate: 0.05
-    win_rate: 0.53
+    pick_rate: 0.14
+    win_rate: 0.58
   - name: Sundering Axe
     pick_rate: 0.04
-    win_rate: 0.51
+    win_rate: 0.48
+  - name: Warrior's Axe
+    pick_rate: 0.04
+    win_rate: 0.52
   - name: Archmage's Gem
     pick_rate: 0.02
-    win_rate: 0.56
+    win_rate: 0.59
   - name: Conduit Gem
     pick_rate: 0.02
-    win_rate: 0.4
+    win_rate: 0.39
   - name: War Flag
     pick_rate: 0.02
-    win_rate: 0.6
+    win_rate: 0.59
   - name: War Banner
     pick_rate: 0.009
-    win_rate: 0.61
+    win_rate: 0.63
   - name: Bumba's Hammer
-    pick_rate: 0.004
-    win_rate: 0.38
+    pick_rate: 0.005
+    win_rate: 0.4
   - name: Pendulum of the Ages
-    pick_rate: 0.003
-    win_rate: 0.6
-  - name: Blood-soaked Shroud
     pick_rate: 0.002
-    win_rate: 0.0
+    win_rate: 0.6
   - name: Sands Of Time
     pick_rate: 0.002
     win_rate: 0.0
+  - name: Blood-soaked Shroud
+    pick_rate: 0.001
+    win_rate: 0.0
   - name: Bumba's Cudgel
     pick_rate: 0.001
-    win_rate: 0.5
+    win_rate: 0.33
   - name: Vampiric Shroud
     pick_rate: 0.001
     win_rate: 0.5
   relic_sightings:
   - name: Phantom Shell
     pick_rate: 0.45
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Sundering Arc
     pick_rate: 0.28
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Blink Rune
-    pick_rate: 0.18
+    pick_rate: 0.19
     win_rate: 0.55
   - name: Purification Beads
-    pick_rate: 0.05
+    pick_rate: 0.04
     win_rate: 0.43
   - name: Aegis of Acceleration
     pick_rate: 0.03
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Agility Relic
     pick_rate: 0.004
-    win_rate: 0.62
+    win_rate: 0.56
   source_url: https://smitebrain.com/gods/sobek/
-  last_verified: '2026-12-28'
-  god_win_rate: 0.5095508518327311
-  god_matches_won: 987
-  god_matches_played: 1937
+  last_verified: '2026-12-29'
+  god_win_rate: 0.5103514684641309
+  god_matches_won: 1060
+  god_matches_played: 2077
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-28'
-  god_matches_analyzed: 22790
+  god_window_end: '2026-12-29'
+  god_matches_analyzed: 23740
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.5
     win_rate: 0.4862
-    matches: 968
+    matches: 1038
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.45
-    win_rate: 0.49
-    matches: 872
+    win_rate: 0.5
+    matches: 935
     basis: community
 - source: suggested
   archetype: core
@@ -255,13 +255,13 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.5
     win_rate: 0.4862
-    matches: 968
+    matches: 1038
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.45
-    win_rate: 0.49
-    matches: 872
+    win_rate: 0.5
+    matches: 935
     basis: community
 - source: suggested
   archetype: bruiser
@@ -651,54 +651,54 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-28'
-    matches: 156
-    wins: 71
+    window_end: '2026-12-29'
+    matches: 165
+    wins: 76
     win_share: 0.46
     aggregate:
-      aspect_matches: 181
-      aspect_win_rate: 0.448
-      no_aspect_matches: 1756
+      aspect_matches: 193
+      aspect_win_rate: 0.456
+      no_aspect_matches: 1884
       no_aspect_win_rate: 0.516
     roles:
     - role: Solo
-      matches: 104
+      matches: 110
       share: 0.67
     - role: Jungle
-      matches: 36
-      share: 0.23
+      matches: 37
+      share: 0.22
     - role: Mid
-      matches: 11
+      matches: 12
       share: 0.07
     - role: Support
-      matches: 5
-      share: 0.03
+      matches: 6
+      share: 0.04
     base_role: Support
-    base_role_share: 0.03
+    base_role_share: 0.04
     role_shift:
       role: Solo
       share: 0.67
-      says: 'most Aspect of Prey players do not play Support: Solo 67%, Support 3%'
+      says: 'most Aspect of Prey players do not play Support: Solo 67%, Support 4%'
     items:
     - name: Freya's Tears
-      share: 0.51
+      share: 0.52
     - name: Shifter's Shield
-      share: 0.3
+      share: 0.32
     - name: Lifebinder
-      share: 0.29
-    - name: Genji's Guard
-      share: 0.24
+      share: 0.3
     - name: Prophetic Cloak
+      share: 0.25
+    - name: Genji's Guard
       share: 0.24
     - name: Eye of Erebus
       share: 0.19
     - name: Rod of Tahuti
-      share: 0.19
+      share: 0.18
     - name: Shield of the Phoenix
       share: 0.18
     starters:
     - name: Bluestone Brooch
-      share: 0.46
+      share: 0.47
     - name: Bluestone Pendant
       share: 0.22
     - name: Archmage's Gem
@@ -717,11 +717,11 @@ community_aspects:
     - name: Sundering Arc
       share: 0.39
     - name: Blink Rune
-      share: 0.22
+      share: 0.25
     - name: Purification Beads
-      share: 0.19
+      share: 0.18
     matches_by_window:
-      ob50: 156
+      ob50: 165
       ob49: 100
       ob48: 35
 ---

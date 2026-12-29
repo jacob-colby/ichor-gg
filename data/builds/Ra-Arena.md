@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.57
-    win_rate: 0.5244
-    matches: 1569
+    pick_rate: 0.58
+    win_rate: 0.5252
+    matches: 1715
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
-    win_rate: 0.53
-    matches: 1432
+    win_rate: 0.52
+    matches: 1538
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Book of Thoth
-    reason: Conquest community 59% win over 468 matches (vs 53% on this god), taking
+    reason: Conquest community 58% win over 503 matches (vs 53% on this god), taking
       the model's weakest slot from Book of Thoth
   borrowed_from: Conquest
   starter: *id001
@@ -1219,7 +1219,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: The Cosmic Horror
-    reason: Conquest community 59% win over 468 matches (vs 53% on this god), taking
+    reason: Conquest community 58% win over 503 matches (vs 53% on this god), taking
       the model's weakest slot from The Cosmic Horror
   borrowed_from: Conquest
   starter: *id001

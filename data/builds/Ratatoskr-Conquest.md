@@ -9,7 +9,7 @@ builds:
   aspect_win_rate: 0.53
   slot_order:
   - name: Briskberry Acorn
-    pick_rate: 0.6
+    pick_rate: 0.59
     win_rate: 0.51
     alternates:
     - name: Ashwhorl Acorn
@@ -17,14 +17,14 @@ builds:
       win_rate: 0.55
     - name: Thistlethorn Acorn
       pick_rate: 0.13
-      win_rate: 0.5
+      win_rate: 0.51
   - name: Thistlethorn Acorn
-    pick_rate: 0.43
+    pick_rate: 0.44
     win_rate: 0.53
     alternates:
     - name: Briskberry Acorn
-      pick_rate: 0.26
-      win_rate: 0.52
+      pick_rate: 0.27
+      win_rate: 0.53
     - name: Ashwhorl Acorn
       pick_rate: 0.08
       win_rate: 0.51
@@ -34,44 +34,44 @@ builds:
     alternates:
     - name: Thistlethorn Acorn
       pick_rate: 0.22
-      win_rate: 0.54
+      win_rate: 0.55
     - name: Briskberry Acorn
       pick_rate: 0.08
-      win_rate: 0.56
+      win_rate: 0.54
   - name: Heartseeker
     pick_rate: 0.16
     win_rate: 0.52
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.14
-      win_rate: 0.54
+      win_rate: 0.56
     - name: The Crusher
       pick_rate: 0.11
-      win_rate: 0.49
+      win_rate: 0.48
   - name: The Crusher
     pick_rate: 0.1
     win_rate: 0.55
     alternates:
     - name: Heartseeker
       pick_rate: 0.24
-      win_rate: 0.52
+      win_rate: 0.51
     - name: Titan's Bane
       pick_rate: 0.06
-      win_rate: 0.43
+      win_rate: 0.44
   - name: Skeggox
     pick_rate: 0.05
-    win_rate: 0.49
+    win_rate: 0.52
     alternates:
     - name: Heartseeker
       pick_rate: 0.07
-      win_rate: 0.62
+      win_rate: 0.61
     - name: Titan's Bane
       pick_rate: 0.05
       win_rate: 0.59
   community_starters:
   - name: Bumba's Hammer
-    pick_rate: 0.26
-    win_rate: 0.54
+    pick_rate: 0.27
+    win_rate: 0.53
   - name: Bluestone Brooch
     pick_rate: 0.24
     win_rate: 0.58
@@ -80,7 +80,7 @@ builds:
     win_rate: 0.5
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.48
+    pick_rate: 0.49
     win_rate: 0.5
   - name: Aegis of Acceleration
     pick_rate: 0.21
@@ -90,8 +90,8 @@ builds:
     win_rate: 0.53
   starter_sightings:
   - name: Bumba's Hammer
-    pick_rate: 0.26
-    win_rate: 0.54
+    pick_rate: 0.27
+    win_rate: 0.53
   - name: Bluestone Brooch
     pick_rate: 0.24
     win_rate: 0.58
@@ -100,31 +100,31 @@ builds:
     win_rate: 0.5
   - name: Bumba's Cudgel
     pick_rate: 0.12
-    win_rate: 0.36
+    win_rate: 0.37
   - name: Archmage's Gem
     pick_rate: 0.06
-    win_rate: 0.61
+    win_rate: 0.59
   - name: Hunter's Cowl
     pick_rate: 0.05
-    win_rate: 0.55
+    win_rate: 0.58
   - name: Conduit Gem
     pick_rate: 0.03
-    win_rate: 0.38
+    win_rate: 0.41
   - name: Pendulum of the Ages
     pick_rate: 0.03
     win_rate: 0.54
   - name: Leather Cowl
     pick_rate: 0.02
-    win_rate: 0.41
+    win_rate: 0.4
   - name: Sands Of Time
     pick_rate: 0.02
-    win_rate: 0.39
+    win_rate: 0.41
   - name: Sundering Axe
     pick_rate: 0.02
     win_rate: 0.52
   - name: Warrior's Axe
     pick_rate: 0.01
-    win_rate: 0.44
+    win_rate: 0.41
   - name: Blood-soaked Shroud
     pick_rate: 0.006
     win_rate: 0.6
@@ -132,12 +132,18 @@ builds:
     pick_rate: 0.004
     win_rate: 0.17
   - name: Bumba's Spear
-    pick_rate: 0.003
+    pick_rate: 0.002
     win_rate: 0.5
   - name: Heroism
     pick_rate: 0.002
     win_rate: 0.33
+  - name: Sharpshooter's Arrow
+    pick_rate: 0.002
+    win_rate: 0.67
   - name: Bumba's Golden Dagger
+    pick_rate: 0.001
+    win_rate: 0.0
+  - name: Death's Toll
     pick_rate: 0.001
     win_rate: 0.0
   - name: Magic Acorn
@@ -146,12 +152,12 @@ builds:
   - name: Purification Beads
     pick_rate: 0.001
     win_rate: 0.0
-  - name: Sharpshooter's Arrow
+  - name: Selflessness
     pick_rate: 0.001
-    win_rate: 0.5
+    win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.48
+    pick_rate: 0.49
     win_rate: 0.5
   - name: Aegis of Acceleration
     pick_rate: 0.21
@@ -169,26 +175,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/ratatoskr/
-  last_verified: '2026-12-28'
-  god_win_rate: 0.5119124275595621
-  god_matches_won: 795
-  god_matches_played: 1553
+  last_verified: '2026-12-29'
+  god_win_rate: 0.5126964933494559
+  god_matches_won: 848
+  god_matches_played: 1654
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-28'
-  god_matches_analyzed: 22790
+  god_window_end: '2026-12-29'
+  god_matches_analyzed: 23740
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.38
-    win_rate: 0.4832
-    matches: 590
+    pick_rate: 0.39
+    win_rate: 0.4808
+    matches: 645
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.48
+    pick_rate: 0.49
     win_rate: 0.5
-    matches: 745
+    matches: 810
     basis: community
 - source: suggested
   archetype: core
@@ -232,13 +238,13 @@ builds:
       total: 0.59
       efficiency: 0.73
       win: 0.51
-      pick: 0.6
+      pick: 0.59
       fit: 0.52
     Thistlethorn Acorn:
       total: 0.61
       efficiency: 0.7
       win: 0.53
-      pick: 0.59
+      pick: 0.6
       fit: 0.61
     Jotunn's Revenge:
       total: 0.64
@@ -268,15 +274,15 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.38
-    win_rate: 0.4832
-    matches: 590
+    pick_rate: 0.39
+    win_rate: 0.4808
+    matches: 645
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.48
+    pick_rate: 0.49
     win_rate: 0.5
-    matches: 745
+    matches: 810
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -320,13 +326,13 @@ builds:
       total: 0.56
       efficiency: 0.73
       win: 0.51
-      pick: 0.6
+      pick: 0.59
       fit: 0.29
     Thistlethorn Acorn:
       total: 0.58
       efficiency: 0.7
       win: 0.53
-      pick: 0.59
+      pick: 0.6
       fit: 0.43
     Jotunn's Revenge:
       total: 0.6
@@ -395,13 +401,13 @@ builds:
       total: 0.55
       efficiency: 0.73
       win: 0.51
-      pick: 0.6
+      pick: 0.59
       fit: 0.22
     Thistlethorn Acorn:
       total: 0.58
       efficiency: 0.7
       win: 0.53
-      pick: 0.59
+      pick: 0.6
       fit: 0.44
     Jotunn's Revenge:
       total: 0.61
@@ -473,13 +479,13 @@ builds:
       total: 0.62
       efficiency: 0.83
       win: 0.51
-      pick: 0.6
+      pick: 0.59
       fit: 0.44
     Thistlethorn Acorn:
       total: 0.62
       efficiency: 0.81
       win: 0.53
-      pick: 0.59
+      pick: 0.6
       fit: 0.48
     Jotunn's Revenge:
       total: 0.56
@@ -542,13 +548,13 @@ builds:
       total: 0.56
       efficiency: 0.73
       win: 0.51
-      pick: 0.6
+      pick: 0.59
       fit: 0.33
     Thistlethorn Acorn:
       total: 0.57
       efficiency: 0.7
       win: 0.53
-      pick: 0.59
+      pick: 0.6
       fit: 0.38
     Jotunn's Revenge:
       total: 0.64
@@ -624,13 +630,13 @@ builds:
       total: 0.54
       efficiency: 0.73
       win: 0.51
-      pick: 0.6
+      pick: 0.59
       fit: 0.17
     Thistlethorn Acorn:
       total: 0.57
       efficiency: 0.74
       win: 0.53
-      pick: 0.59
+      pick: 0.6
       fit: 0.31
     Jotunn's Revenge:
       total: 0.55
@@ -700,13 +706,13 @@ builds:
       total: 0.54
       efficiency: 0.73
       win: 0.51
-      pick: 0.6
+      pick: 0.59
       fit: 0.15
     Thistlethorn Acorn:
       total: 0.61
       efficiency: 0.7
       win: 0.53
-      pick: 0.59
+      pick: 0.6
       fit: 0.65
     Jotunn's Revenge:
       total: 0.62
@@ -826,32 +832,32 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-28'
-    matches: 403
-    wins: 214
-    win_share: 0.53
+    window_end: '2026-12-29'
+    matches: 434
+    wins: 233
+    win_share: 0.54
     aggregate:
-      aspect_matches: 468
-      aspect_win_rate: 0.534
-      no_aspect_matches: 1085
-      no_aspect_win_rate: 0.502
+      aspect_matches: 498
+      aspect_win_rate: 0.532
+      no_aspect_matches: 1156
+      no_aspect_win_rate: 0.504
     roles:
     - role: Solo
-      matches: 267
-      share: 0.66
+      matches: 289
+      share: 0.67
     - role: Support
-      matches: 109
+      matches: 118
       share: 0.27
     - role: Jungle
       matches: 27
-      share: 0.07
+      share: 0.06
     base_role: Jungle
-    base_role_share: 0.07
+    base_role_share: 0.06
     role_shift:
       role: Solo
-      share: 0.66
-      says: 'most Aspect of the Thickbark players do not play Jungle: Solo 66%, Jungle
-        7%'
+      share: 0.67
+      says: 'most Aspect of the Thickbark players do not play Jungle: Solo 67%, Jungle
+        6%'
     items:
     - name: Ashwhorl Acorn
       share: 0.98
@@ -864,11 +870,11 @@ community_aspects:
     - name: Shield of the Phoenix
       share: 0.42
     - name: Freya's Tears
-      share: 0.39
+      share: 0.4
     - name: Breastplate of Valor
-      share: 0.21
+      share: 0.2
     - name: Brawler’s Beat Stick
-      share: 0.19
+      share: 0.18
     starters:
     - name: Bluestone Brooch
       share: 0.54
@@ -878,9 +884,9 @@ community_aspects:
       share: 0.06
     - name: Bumba's Hammer
       share: 0.04
-    - name: Blood-soaked Shroud
-      share: 0.02
     - name: Bumba's Cudgel
+      share: 0.03
+    - name: Blood-soaked Shroud
       share: 0.02
     - name: Warrior's Axe
       share: 0.02
@@ -892,15 +898,17 @@ community_aspects:
       share: 0.0
     - name: Pendulum of the Ages
       share: 0.0
+    - name: War Banner
+      share: 0.0
     relics:
     - name: Sundering Arc
-      share: 0.46
+      share: 0.47
     - name: Phantom Shell
-      share: 0.25
+      share: 0.24
     - name: Purification Beads
       share: 0.15
     matches_by_window:
-      ob50: 403
+      ob50: 434
       ob49: 454
       ob48: 687
     unmapped_slugs:

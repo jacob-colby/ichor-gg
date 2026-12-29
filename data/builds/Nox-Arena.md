@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.3
-    win_rate: 0.5983
-    matches: 528
+    win_rate: 0.602
+    matches: 552
     basis: community
     borrowed_from: Conquest
   relic: &id002
-    name: Purification Beads
-    pick_rate: 0.32
-    win_rate: 0.49
-    matches: 563
+    name: Phantom Shell
+    pick_rate: 0.31
+    win_rate: 0.56
+    matches: 570
     basis: community
     borrowed_from: Conquest
 - source: suggested

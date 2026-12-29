@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.47
-    win_rate: 0.5828
-    matches: 497
+    pick_rate: 0.48
+    win_rate: 0.5808
+    matches: 534
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Blink Rune
-    pick_rate: 0.36
-    win_rate: 0.56
-    matches: 381
+    pick_rate: 0.37
+    win_rate: 0.58
+    matches: 412
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -545,7 +545,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Shield Splitter
-    reason: Conquest community 66% win over 116 matches (vs 54% on this god), taking
+    reason: Conquest community 65% win over 122 matches (vs 55% on this god), taking
       the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001

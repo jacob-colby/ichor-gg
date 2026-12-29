@@ -14,10 +14,10 @@ builds:
     alternates:
     - name: Eye of Erebus
       pick_rate: 0.17
-      win_rate: 0.6
+      win_rate: 0.59
     - name: Shifter's Shield
       pick_rate: 0.04
-      win_rate: 0.51
+      win_rate: 0.49
   - name: Dagger of Frenzy
     pick_rate: 0.38
     win_rate: 0.45
@@ -27,10 +27,10 @@ builds:
       win_rate: 0.58
     - name: Brawler’s Beat Stick
       pick_rate: 0.07
-      win_rate: 0.6
+      win_rate: 0.59
   - name: Dominance
-    pick_rate: 0.22
-    win_rate: 0.47
+    pick_rate: 0.23
+    win_rate: 0.46
     alternates:
     - name: Freya's Tears
       pick_rate: 0.11
@@ -43,91 +43,91 @@ builds:
     win_rate: 0.48
     alternates:
     - name: Dominance
-      pick_rate: 0.09
-      win_rate: 0.43
-    - name: Freya's Tears
       pick_rate: 0.08
-      win_rate: 0.57
+      win_rate: 0.43
+    - name: Demon Blade
+      pick_rate: 0.08
+      win_rate: 0.42
   - name: Demon Blade
     pick_rate: 0.06
     win_rate: 0.53
     alternates:
     - name: Deathbringer
       pick_rate: 0.1
-      win_rate: 0.49
+      win_rate: 0.48
     - name: Freya's Tears
-      pick_rate: 0.05
+      pick_rate: 0.04
       win_rate: 0.61
   - name: Skeggox
     pick_rate: 0.03
-    win_rate: 0.42
+    win_rate: 0.41
     alternates:
     - name: Deathbringer
       pick_rate: 0.04
-      win_rate: 0.57
+      win_rate: 0.55
     - name: Blinking Abyss
       pick_rate: 0.03
       win_rate: 0.47
   community_starters:
   - name: Sharpshooter's Arrow
     pick_rate: 0.27
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Bluestone Brooch
     pick_rate: 0.15
     win_rate: 0.62
   - name: Gilded Arrow
     pick_rate: 0.13
-    win_rate: 0.29
+    win_rate: 0.3
   community_relics:
   - name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Aegis of Acceleration
-    pick_rate: 0.25
+    pick_rate: 0.26
     win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.14
-    win_rate: 0.63
+    win_rate: 0.62
   starter_sightings:
   - name: Sharpshooter's Arrow
     pick_rate: 0.27
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Bluestone Brooch
     pick_rate: 0.15
     win_rate: 0.62
   - name: Gilded Arrow
     pick_rate: 0.13
-    win_rate: 0.29
+    win_rate: 0.3
   - name: Bluestone Pendant
     pick_rate: 0.11
     win_rate: 0.53
   - name: Hunter's Cowl
     pick_rate: 0.1
     win_rate: 0.58
+  - name: Leather Cowl
+    pick_rate: 0.06
+    win_rate: 0.39
   - name: Sundering Axe
     pick_rate: 0.06
-    win_rate: 0.58
-  - name: Leather Cowl
-    pick_rate: 0.05
-    win_rate: 0.37
+    win_rate: 0.56
   - name: Warrior's Axe
     pick_rate: 0.04
-    win_rate: 0.61
+    win_rate: 0.6
   - name: Death's Embrace
     pick_rate: 0.03
     win_rate: 0.55
   - name: Death's Toll
     pick_rate: 0.02
-    win_rate: 0.39
+    win_rate: 0.37
   - name: War Flag
-    pick_rate: 0.009
+    pick_rate: 0.008
     win_rate: 0.46
+  - name: Bumba's Hammer
+    pick_rate: 0.007
+    win_rate: 0.5
   - name: Archmage's Gem
     pick_rate: 0.006
-    win_rate: 0.19
-  - name: Bumba's Hammer
-    pick_rate: 0.006
-    win_rate: 0.47
+    win_rate: 0.17
   - name: War Banner
     pick_rate: 0.005
     win_rate: 0.79
@@ -136,13 +136,13 @@ builds:
     win_rate: 0.42
   - name: Conduit Gem
     pick_rate: 0.003
-    win_rate: 0.29
-  - name: Heroism
-    pick_rate: 0.003
-    win_rate: 0.86
+    win_rate: 0.33
   - name: Bumba's Cudgel
     pick_rate: 0.002
     win_rate: 0.33
+  - name: Heroism
+    pick_rate: 0.002
+    win_rate: 0.86
   - name: Pendulum of the Ages
     pick_rate: 0.002
     win_rate: 0.67
@@ -164,13 +164,13 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Aegis of Acceleration
-    pick_rate: 0.25
+    pick_rate: 0.26
     win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.14
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Phantom Shell
     pick_rate: 0.06
     win_rate: 0.52
@@ -179,28 +179,28 @@ builds:
     win_rate: 0.5
   - name: Agility Relic
     pick_rate: 0.03
-    win_rate: 0.55
+    win_rate: 0.56
   source_url: https://smitebrain.com/gods/heimdallr/
-  last_verified: '2026-12-28'
-  god_win_rate: 0.5077035950110051
-  god_matches_won: 1384
-  god_matches_played: 2726
+  last_verified: '2026-12-29'
+  god_win_rate: 0.5046471600688468
+  god_matches_won: 1466
+  god_matches_played: 2905
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-28'
-  god_matches_analyzed: 22790
+  god_window_end: '2026-12-29'
+  god_matches_analyzed: 23740
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.4
-    win_rate: 0.4453
-    matches: 1090
+    win_rate: 0.4418
+    matches: 1162
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.49
-    matches: 1254
+    win_rate: 0.48
+    matches: 1336
     basis: community
 - source: suggested
   archetype: core
@@ -255,8 +255,8 @@ builds:
     Dominance:
       total: 0.48
       efficiency: 0.47
-      win: 0.47
-      pick: 0.34
+      win: 0.46
+      pick: 0.36
       fit: 0.6
     Tekko-Kagi:
       total: 0.46
@@ -277,14 +277,14 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.4
-    win_rate: 0.4453
-    matches: 1090
+    win_rate: 0.4418
+    matches: 1162
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.49
-    matches: 1254
+    win_rate: 0.48
+    matches: 1336
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -343,10 +343,10 @@ builds:
       pick: 0.0
       fit: 0.42
     Dominance:
-      total: 0.47
+      total: 0.46
       efficiency: 0.47
-      win: 0.47
-      pick: 0.34
+      win: 0.46
+      pick: 0.36
       fit: 0.5
     The Reaper:
       total: 0.46
@@ -409,10 +409,10 @@ builds:
       pick: 0.0
       fit: 0.67
     Dominance:
-      total: 0.48
+      total: 0.47
       efficiency: 0.47
-      win: 0.47
-      pick: 0.34
+      win: 0.46
+      pick: 0.36
       fit: 0.55
     Demon Blade:
       total: 0.5
@@ -628,8 +628,8 @@ builds:
     Dominance:
       total: 0.47
       efficiency: 0.47
-      win: 0.47
-      pick: 0.34
+      win: 0.46
+      pick: 0.36
       fit: 0.52
     Silverbranch Bow:
       total: 0.46
@@ -658,8 +658,8 @@ builds:
   - Eye of Erebus
   - Demon Blade
   flex_slots:
-  - Eye of Erebus
   - Demon Blade
+  - Eye of Erebus
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -706,9 +706,9 @@ builds:
       pick: 0.0
       fit: 0.4
     Eye of Erebus:
-      total: 0.46
+      total: 0.45
       efficiency: 0.45
-      win: 0.6
+      win: 0.59
       pick: 0.17
       fit: 0.16
     Demon Blade:
@@ -776,8 +776,8 @@ builds:
     Dominance:
       total: 0.48
       efficiency: 0.47
-      win: 0.47
-      pick: 0.34
+      win: 0.46
+      pick: 0.36
       fit: 0.6
     Tekko-Kagi:
       total: 0.46
@@ -814,40 +814,40 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-28'
-    matches: 934
-    wins: 537
+    window_end: '2026-12-29'
+    matches: 995
+    wins: 566
     win_share: 0.57
     aggregate:
-      aspect_matches: 1183
-      aspect_win_rate: 0.571
-      no_aspect_matches: 1543
-      no_aspect_win_rate: 0.459
+      aspect_matches: 1257
+      aspect_win_rate: 0.567
+      no_aspect_matches: 1648
+      no_aspect_win_rate: 0.457
     roles:
     - role: Solo
-      matches: 675
-      share: 0.72
+      matches: 724
+      share: 0.73
     - role: Support
-      matches: 174
-      share: 0.19
+      matches: 180
+      share: 0.18
     - role: Jungle
-      matches: 57
+      matches: 59
       share: 0.06
     - role: Mid
-      matches: 21
+      matches: 23
       share: 0.02
     - role: Carry
-      matches: 7
+      matches: 9
       share: 0.01
     base_role: Carry
     base_role_share: 0.01
     role_shift:
       role: Solo
-      share: 0.72
-      says: 'most Aspect of Vigilance players do not play Carry: Solo 72%, Carry 1%'
+      share: 0.73
+      says: 'most Aspect of Vigilance players do not play Carry: Solo 73%, Carry 1%'
     items:
     - name: Freya's Tears
-      share: 0.69
+      share: 0.7
     - name: Shifter's Shield
       share: 0.67
     - name: Brawler’s Beat Stick
@@ -859,7 +859,7 @@ community_aspects:
     - name: Runeforged Hammer
       share: 0.23
     - name: Devourer's Gauntlet
-      share: 0.19
+      share: 0.18
     - name: Berserker's Shield
       share: 0.16
     starters:
@@ -873,9 +873,9 @@ community_aspects:
       share: 0.07
     - name: Warrior's Axe
       share: 0.05
-    - name: Death's Embrace
-      share: 0.03
     - name: Leather Cowl
+      share: 0.03
+    - name: Death's Embrace
       share: 0.03
     - name: Death's Toll
       share: 0.02
@@ -883,15 +883,15 @@ community_aspects:
       share: 0.02
     - name: War Banner
       share: 0.01
+    - name: Bumba's Hammer
+      share: 0.01
+    - name: Archmage's Gem
+      share: 0.01
     - name: Heroism
       share: 0.01
     - name: Selflessness
       share: 0.01
     - name: Sharpshooter's Arrow
-      share: 0.01
-    - name: Archmage's Gem
-      share: 0.01
-    - name: Bumba's Hammer
       share: 0.01
     - name: Conduit Gem
       share: 0.01
@@ -911,12 +911,12 @@ community_aspects:
       share: 0.0
     relics:
     - name: Sundering Arc
-      share: 0.3
+      share: 0.29
     - name: Purification Beads
       share: 0.27
     - name: Aegis of Acceleration
       share: 0.18
     matches_by_window:
-      ob50: 934
+      ob50: 995
       ob49: 1066
 ---
