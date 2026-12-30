@@ -1343,7 +1343,31 @@ unknown_win_per_god: true
 # The median is already the least-committal point available: it is the maximum
 # entropy estimate for an item drawn from this god's distribution, and it is
 # what makes "we did not measure this" mean neither good nor bad.
-unknown_win_shrink: 0.0
+#
+# TURNED ON 2026-12-26, Jacob's decision, on evidence this file could not see
+# before: 240 pro builds from SmiteSource Open 2026 (Nov 28-29, OB48), the one
+# check here that reads neither community rates nor the combat model. At 1.0
+# the lead build (`core`) holds 44.2% of the pros' finished items against
+# 35.0% at 0.0, and a random same-role god's core 30.9% against 25.7%, so the
+# lead over chance goes 9.3 -> 13.3 points; Kinetic Cuirass leaves 10 cores
+# and The Reaper 9 (scratch test, data a04b29e7). As shipped, with
+# `lead_noaspect_record` below and on the Dec 26 refresh (f44567cf): 46.0%
+# against 32.8%, chance 32.4% against 25.0%. About half of the raw gain is
+# the core looking more like any core in its role. The held-out gate reads
+# +0.23 and that is circular (above); the combat model reads the cores ~3%
+# weaker on damage, and it is the same simulation that overrated The Reaper
+# in the v2 test. Register section 4.36 has both arms. The `model` build never
+# reads `win`, so it and every verdict on it are untouched.
+unknown_win_shrink: 1.0
+
+# The lead build's win and pick rates come from the players on its own kit
+# (`recommend.kit_record`, `aspect_matches.with_noaspect_record`; Jacob,
+# 2026-12-26). Conquest base-kit builds only, for a god whose aspect is played
+# in a fifth of games or more and whose no-aspect games number 100 or more in
+# the match store's newest window: 29 gods on f44567cf. Read only by
+# `recommend.main` and `build_quality.main`; the frozen reference builds keep
+# the pooled record. Register section 4.36.
+lead_noaspect_record: true
 
 # ── Build coherence — measured, and shipped OFF ────────────────────────────
 # The one term that scores a BUILD rather than an item: an item's worth is

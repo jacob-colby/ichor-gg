@@ -4,8 +4,9 @@
                                                  #   and viewer/public/side_by_side.json
     python -m smite.side_by_side --god Medusa    # one god, to stdout
 
-`compare(god)` runs Ichor's `model` core (efficiency + fit, meta off — the
-build the model picks having never seen a win rate) and the community's
+`compare(god)` runs Ichor's lead build, the `core` archetype (efficiency and
+fit blended with the community's win and pick rates, the six the god page
+shows first; Jacob, 2026-12-27, register §4.36) and the community's
 CLEANED six (`community_six`) through `combat.py`, with every item passive
 `passive_sim` can model run inside a clock rather than priced. It returns
 every quantity the criterion names:
@@ -15,8 +16,8 @@ every quantity the criterion names:
   * effective health against physical and against magical damage
   * the same power figures at 2, 4 and 6 items
   * for every item only one side buys: the community's pick and win rate, what
-    its passive does in numbers, and why Ichor does not buy it, in the model's
-    own terms
+    its passive does in numbers, and why Ichor does not buy it, in the lead
+    build's own terms (its blended score, `total`)
   * a verdict under the rule in `verdict`, written down below
 
 IT IS A DIAGNOSTIC AND FEEDS NOTHING, for the reason `build_quality` gives
@@ -140,11 +141,23 @@ WINDOW = 10.0
 BREAKPOINTS = (2, 4, 6)
 BAND = 0.05
 SENSITIVITY_BANDS = (0.02, 0.05, 0.10)
-ARCHETYPE = "model"
+#: The build every verdict judges: the god page's lead build. Until
+#: 2026-12-27 it was `model`, the meta-free build, which the page then showed
+#: as Experimental below the lead, so every verdict spoke for a build readers
+#: did not see first (Jacob, "Switch the verdict"; register §4.36). On main
+#: `f44567cf` with #217's two fixes, the lead build reads 12 Ichor better and
+#: 15 community better in Conquest where `model` read 22 and 12. A build that
+#: reads the community's win and pick rates is now judged against the
+#: community's six, so agreement between the two is partly built in: read a
+#: "level" here with that in mind.
+ARCHETYPE = "core"
+#: The score the judged build ranks by (`scoring.score_god_items`): `total`
+#: for `core`, `quality` for `model`.
+RANK_KEY = {"core": "total", "model": "quality"}
 
 #: An aspect played in more than this share of the god's community games is
 #: the kit the community build was made for. "Mostly plays" — a majority.
-ASPECT_MAJORITY = 0.5
+ASPECT_MAJORITY = aspect_matches.ASPECT_MAJORITY
 #: Aspects whose kit change `combat.py` simulates. None today: the scrape
 #: carries aspect TEXT, and turning it into arithmetic is per-aspect work.
 SIMULATED_ASPECTS = frozenset()
@@ -153,11 +166,11 @@ ASPECT_NOT_SIMULATED = "aspect not simulated"
 #: is compared against its no-aspect players (`noaspect_record`). One game in
 #: five: Nox's 46% is the case that showed the pooled six is a blend, and below
 #: a fifth the pool is mostly no-aspect games already.
-NOASPECT_ASPECT_SHARE = 0.20
+NOASPECT_ASPECT_SHARE = aspect_matches.NOASPECT_ASPECT_SHARE
 #: Fewer no-aspect games in the role than this keeps the pooled record. The
 #: same floor the god page's item evidence counts as a record
 #: (`tierlist.MIN_MATCHES`).
-NOASPECT_MIN_MATCHES = 100
+NOASPECT_MIN_MATCHES = aspect_matches.NOASPECT_MIN_MATCHES
 #: The per-match store `compare` reads the no-aspect six from. None (the
 #: default, and every test and audit) keeps the pooled record everywhere;
 #: `main` sets `aspect_matches.STORE_ROOT`.
@@ -1541,56 +1554,10 @@ def noaspect_record(god, build_note, items_by_name, root):
     games (module docstring, WHICH COMMUNITY), or None, and `source`, which
     says which record the comparison reads and why, for the page.
 
-    `entry` has the shape of a build note's community entry, so
-    `community_six`, `community_rates` and `item_evidence` read it unchanged:
-    each of six slots is the most bought shop item at that position, with its
-    pick rate (over every game read) and win rate, and the next three as
-    alternates; `god_win_rate` and `god_matches_played` are those games'."""
-    kit = kit_for(build_note)
-    share = kit.get("pick_rate") or 0.0
-    pooled = {"kind": "pooled", "aspect": kit.get("aspect"), "aspect_pick_rate": kit.get("pick_rate")}
-    if kit["kit"] != "base":
-        return None, dict(pooled, reason="the aspect is the kit")
-    if not kit.get("aspect"):
-        return None, dict(pooled, reason="no aspect in the record")
-    if share < NOASPECT_ASPECT_SHARE:
-        return None, dict(pooled, reason=f"aspect under {NOASPECT_ASPECT_SHARE:.0%} of games")
-    if root is None:
-        return None, dict(pooled, reason="no match store read")
-    slug_ = aspect_matches.god_slug(god["name"])
-    windows = aspect_matches.ordered_windows(aspect_matches.load_meta(root))
-    games = aspect_matches.load_god(root, slug_).get(windows[0], []) if windows else []
-    games = [g for g in games if g.get("aspect") is None]
-    roles = {}
-    for g in games:
-        roles[g.get("role")] = roles.get(g.get("role"), 0) + 1
-    role = max(roles, key=lambda r: (roles[r], str(r))) if roles else None
-    games = [g for g in games if g.get("role") == role]
-    where = {"window": windows[0] if windows else None, "role": role, "matches": len(games)}
-    if len(games) < NOASPECT_MIN_MATCHES:
-        return None, dict(pooled, **where, reason=f"{len(games)} no-aspect games, under "
-                          f"{NOASPECT_MIN_MATCHES}")
-    by_slug = {aspect_matches.god_slug(aspect_matches._fold(n)): n for n in items_by_name}
-    n = len(games)
-    slots = []
-    for i in range(6):
-        bought, won = {}, {}
-        for g in games:
-            items = g.get("items") or []
-            name = by_slug.get(items[i]) if i < len(items) and items[i] else None
-            if name:
-                bought[name] = bought.get(name, 0) + 1
-                won[name] = won.get(name, 0) + (g.get("placement") == 1)
-        ranked = sorted(bought, key=lambda k: (-bought[k], k))[:4]
-        if not ranked:
-            continue
-        rate = lambda k: {"name": k, "pick_rate": round(bought[k] / n, 3),
-                          "win_rate": round(won[k] / bought[k], 3)}
-        slots.append(dict(rate(ranked[0]), alternates=[rate(k) for k in ranked[1:]]))
-    wins = sum(g.get("placement") == 1 for g in games)
-    entry = {"source": "community", "slot_order": slots, "god_win_rate": round(wins / n, 3),
-             "god_matches_played": n}
-    return entry, dict(pooled, **where, kind="no aspect", reason=None)
+    The rule lives in `aspect_matches.noaspect_record`, so the god page's lead
+    build (`recommend`, which may not import this module) reads the same
+    record the comparison does; this passes it the comparison's kit."""
+    return aspect_matches.noaspect_record(god["name"], kit_for(build_note), items_by_name, root)
 
 
 def community_six(god, build_note, items_by_name):
@@ -1731,9 +1698,12 @@ def team_anti_heal(cuts_by_role, team=5):
 # ── The model's reasons ───────────────────────────────────────────────────
 
 class ModelView:
-    """The shipped scoring for the meta-free `model` archetype: each item's
-    efficiency, fit and quality on this god, with the pricing flags ON as
-    `recommend.main` runs them."""
+    """The shipped scoring behind the judged build (`ARCHETYPE`): each item's
+    efficiency, fit, win, pick, quality and total on this god, with the pricing
+    flags ON as `recommend.main` runs them, ranked by the judged build's own
+    score (`RANK_KEY`). In Conquest the rows read the same record the shipped
+    build did (`recommend.kit_record`), so a base-kit god whose aspect is
+    popular is scored on its no-aspect players."""
 
     def __init__(self, items, weights, tags_map):
         self.items, self.weights, self.tags_map = items, weights, tags_map
@@ -1746,31 +1716,43 @@ class ModelView:
     def rows(self, god, build_note, mode="Conquest"):
         before = efficiency.apply_pricing_flags(self.weights)
         try:
+            build_note = recommend.kit_record(god, build_note, mode, None, self.weights,
+                                              {it["name"]: it for it in self.items})
             profile_ = scoring.resolve_profile(self.weights, mode, None)
             rows = scoring.score_god_items(god, self.items, build_note, self.eff,
                                            self.weights, self.tags_map, profile_)
         finally:
             efficiency.restore_pricing_flags(before)
-        ranked = sorted(rows, key=lambda r: (-r["quality"], r["item"]))
+        key = RANK_KEY[ARCHETYPE]
+        ranked = sorted(rows, key=lambda r: (-r[key], r["item"]))
         return {r["item"]: dict(r, rank=i + 1) for i, r in enumerate(ranked)}
 
 
 def model_reason(rows, name, ours):
-    """Why Ichor does or does not buy `name`, in the model's own terms."""
+    """Why Ichor does or does not buy `name`, in the judged build's own terms:
+    its rank and score (`RANK_KEY`), and what goes into that score. The key
+    stays `model` in the JSON, which the viewer reads."""
+    key = RANK_KEY[ARCHETYPE]
     r = rows.get(name)
-    cut = min((rows[n]["quality"] for n in ours if n in rows), default=None)
+    cut = min((rows[n][key] for n in ours if n in rows), default=None)
     if r is None:
         return {"scored": False,
-                "text": "not in the model's pool for this god (fails the damage-type filter "
+                "text": "not in Ichor's pool for this god (fails the damage-type filter "
                         "or cannot take a core slot)"}
     out = {"scored": True, "rank": r["rank"], "quality": r["quality"],
            "efficiency": r["efficiency"], "fit": r["fit"], "cut": cut}
-    gap = (cut - r["quality"]) if cut is not None else 0.0
-    out["text"] = (f"model rank #{r['rank']}, quality {r['quality']:.3f} "
-                   f"(efficiency {r['efficiency']:.2f}, fit {r['fit']:.2f})"
+    if key == "total":
+        out.update(total=r["total"], win=r["win"], pick=r["pick"])
+        parts = (f"efficiency {r['efficiency']:.2f}, fit {r['fit']:.2f}, "
+                 f"win {r['win']:.2f}, pick {r['pick']:.2f}")
+    else:
+        parts = f"efficiency {r['efficiency']:.2f}, fit {r['fit']:.2f}"
+    gap = (cut - r[key]) if cut is not None else 0.0
+    out["text"] = (f"rank #{r['rank']}, score {r[key]:.3f} ({parts})"
                    + (f"; the weakest item Ichor kept scores {cut:.3f}" if cut is not None else ""))
-    if r["rank"] <= 6 and name not in ours:
-        out["text"] += "; ranked inside the six but the assembler's caps/coherence left it out"
+    if (r["rank"] <= 6 or gap < 0) and name not in ours:
+        out["text"] += ("; ranked inside the six" if r["rank"] <= 6 else "; scores above it")
+        out["text"] += " but the assembler's caps/coherence left it out"
     elif gap > 0:
         out["text"] += f", {gap:.3f} short"
     return out
@@ -1867,12 +1849,8 @@ def kit_for(build_note):
     pick rate: `{kit, aspect, pick_rate, win_rate, simulated}`. `kit` is
     "base" or the aspect's name; `simulated` is False only when the aspect is
     the fair kit and `combat.py` cannot play it."""
-    entry = next((b for b in build_note.get("builds") or [] if b.get("source") == "community"), {})
-    aspect, rate = entry.get("aspect"), entry.get("aspect_pick_rate")
-    on_aspect = bool(aspect) and rate is not None and rate > ASPECT_MAJORITY
-    return {"kit": aspect if on_aspect else "base", "aspect": aspect,
-            "pick_rate": rate, "win_rate": entry.get("aspect_win_rate"),
-            "simulated": (not on_aspect) or aspect in SIMULATED_ASPECTS}
+    kit = aspect_matches.record_kit(build_note)
+    return dict(kit, simulated=kit["kit"] == "base" or kit["aspect"] in SIMULATED_ASPECTS)
 
 
 def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=None,
@@ -1893,7 +1871,7 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
     if len(community) < 6:
         return None, f"community record makes {len(community)} of 6"
     if len(ours) < 6 or any(n not in items_by_name for n in ours):
-        return None, "no full model build"
+        return None, f"no full {ARCHETYPE} build"
     ours = ours[:6]
     kit = kit_for(build_note)
     p_ours = profile(god, ours, items_by_name, targets)
@@ -1945,6 +1923,15 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
         "melee": is_melee(god), "level": LEVEL, "window": WINDOW,
         "ichor": p_ours, "community": p_theirs, "community_substitutions": subs,
         "community_source": source,
+        # The record the lead build read its rates from, when it is not the
+        # build note's pooled one (`noaspect_record`): the page's buy-order
+        # lines quote it, so they and this file's diffs give one number.
+        "community_record": ([{"name": s.get("name"), "pick_rate": s.get("pick_rate"),
+                                "win_rate": s.get("win_rate"),
+                                "alternates": [{"name": a.get("name"), "pick_rate": a.get("pick_rate"),
+                                                "win_rate": a.get("win_rate")}
+                                               for a in s.get("alternates") or []]}
+                               for s in rebuilt["slot_order"]] if rebuilt else None),
         "shared": [n for n in ours if n in community],
         "damage_axis": d, "survival_axis": s, "kit": kit,
         "breakpoint_axes": bp, "weighted_axes": weighted_axes(bp),
@@ -2250,7 +2237,7 @@ def god_lines(r):
         who = "Community only" if d["side"] == "community" else "Ichor only"
         L.append(f"- **{d['item']}** ({who}, {d['gold']:.0f}g) — {rates}. "
                  f"Passive [{d['passive']['status']}]: {d['passive']['summary']}{w}. "
-                 f"Model: {d['model']['text']}.")
+                 f"Ichor's score: {d['model']['text']}.")
         if d.get("best_swap"):
             bs = d["best_swap"]
             L.append(f"  - in Ichor's build for {bs['replaces']}: damage {_pct(bs['damage_axis'])}, "
@@ -2316,7 +2303,7 @@ def report_lines(rows, skipped, targets, data_patch, no_assists=None, sensitivit
     L = [f"# Ichor vs community, passives simulated — {MODE}", "",
          f"Data: {data_patch}. Level {LEVEL}, {WINDOW:.3g}s fight, {ENEMIES} enemies"
          + (f", an item every {MINUTES_PER_ITEM:.2f} min (from the mode's economy)" if borrowed else "")
-         + f". Ichor = the {MODE} `model` build (meta off); community = the cleaned six"
+         + f". Ichor = the {MODE} `{ARCHETYPE}` build (the god page's lead); community = the cleaned six"
          + (" **BORROWED FROM CONQUEST** — this mode has no community record of its own, so "
             "this is Ichor's mode build against what Conquest players build, not against what "
             f"{MODE} players build. Ichor's Conquest build is run beside it as a second reference"
@@ -2548,6 +2535,7 @@ def viewer_god(r):
             "reference": r.get("reference"),
             "god": r["god"], "role": r["role"], "melee": r["melee"], "kit": r["kit"],
             "community_source": r.get("community_source"),
+            "community_record": r.get("community_record"),
             "damage_axis": r["damage_axis"], "survival_axis": r["survival_axis"],
             "verdict": r["verdict"], "verdict_unwithheld": r["verdict_unwithheld"],
             "verdict_six_only": r["verdict_six_only"], "coverage": r["coverage"],
@@ -2702,11 +2690,14 @@ def main(argv=None):
     items, gods, weights, tags_map, builds = load_inputs()
     global MATCH_STORE
     saved, MATCH_STORE = MATCH_STORE, aspect_matches.STORE_ROOT
+    # The judged build's reasons are scored on the record it was built from.
+    saved_lead, recommend.NOASPECT_STORE = recommend.NOASPECT_STORE, aspect_matches.STORE_ROOT
     try:
         with use_mode(args.mode, weights, builds, {it["name"]: it for it in items}, gods):
             return _main_in_mode(args, items, gods, weights, tags_map, builds)
     finally:
         MATCH_STORE = saved
+        recommend.NOASPECT_STORE = saved_lead
 
 
 def report_path(mode):

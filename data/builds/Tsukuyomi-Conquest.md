@@ -194,7 +194,7 @@ builds:
   - Titan's Bane
   - Avatar's Parashu
   flex_slots:
-  - Heartseeker
+  - Tyrfing
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -229,9 +229,9 @@ builds:
       pick: 0.44
       fit: 0.26
     Tyrfing:
-      total: 0.54
+      total: 0.51
       efficiency: 0.54
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.73
     Heartseeker:
@@ -276,12 +276,12 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Transcendence
-  - Tyrfing
+  - Hydra's Lament
   - Heartseeker
   - Titan's Bane
   - Avatar's Parashu
   flex_slots:
-  - Tyrfing
+  - Hydra's Lament
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -314,12 +314,12 @@ builds:
       win: 0.53
       pick: 0.44
       fit: 0.28
-    Tyrfing:
-      total: 0.51
+    Hydra's Lament:
+      total: 0.5
       efficiency: 0.54
-      win: 0.53
-      pick: 0.0
-      fit: 0.52
+      win: 0.51
+      pick: 0.23
+      fit: 0.49
     Heartseeker:
       total: 0.51
       efficiency: 0.43
@@ -341,6 +341,7 @@ builds:
   community_ordered:
   - Jotunn's Revenge
   - Transcendence
+  - Hydra's Lament
   - Heartseeker
   - Titan's Bane
   - Avatar's Parashu
@@ -351,12 +352,12 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Transcendence
-  - Tyrfing
+  - Hydra's Lament
   - Heartseeker
   - Titan's Bane
   - Avatar's Parashu
   flex_slots:
-  - Tyrfing
+  - Hydra's Lament
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -390,12 +391,12 @@ builds:
       win: 0.53
       pick: 0.44
       fit: 0.16
-    Tyrfing:
-      total: 0.5
+    Hydra's Lament:
+      total: 0.49
       efficiency: 0.54
-      win: 0.53
-      pick: 0.0
-      fit: 0.48
+      win: 0.51
+      pick: 0.23
+      fit: 0.42
     Heartseeker:
       total: 0.51
       efficiency: 0.43
@@ -417,6 +418,7 @@ builds:
   community_ordered:
   - Jotunn's Revenge
   - Transcendence
+  - Hydra's Lament
   - Heartseeker
   - Titan's Bane
   - Avatar's Parashu
@@ -428,19 +430,19 @@ builds:
   - Berserker's Shield
   - Jotunn's Revenge
   - Kinetic Cuirass
-  - Shield Splitter
   - Shield of the Phoenix
+  - Avatar's Parashu
   - Amanita Charm
   flex_slots:
+  - Shield of the Phoenix
   - Kinetic Cuirass
-  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Freya's Tears — physical protection
     swap_item: Freya's Tears
@@ -456,9 +458,9 @@ builds:
     Hide, Glorious Pridwen, Spirit Robe.'
   slot_scores:
     Berserker's Shield:
-      total: 0.56
+      total: 0.53
       efficiency: 0.72
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.44
     Jotunn's Revenge:
@@ -468,45 +470,46 @@ builds:
       pick: 0.44
       fit: 0.31
     Kinetic Cuirass:
-      total: 0.53
+      total: 0.5
       efficiency: 0.61
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.51
-    Shield Splitter:
-      total: 0.53
-      efficiency: 0.65
-      win: 0.53
-      pick: 0.0
-      fit: 0.41
     Shield of the Phoenix:
-      total: 0.53
+      total: 0.51
       efficiency: 0.58
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.61
+    Avatar's Parashu:
+      total: 0.52
+      efficiency: 0.49
+      win: 0.66
+      pick: 0.18
+      fit: 0.28
     Amanita Charm:
-      total: 0.59
+      total: 0.56
       efficiency: 0.69
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.71
   community_ordered:
   - Jotunn's Revenge
+  - Avatar's Parashu
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: anti-tank
   slot_order:
   - Jotunn's Revenge
-  - Tekko-Kagi
+  - Transcendence
   - The Crusher
   - Heartseeker
   - Titan's Bane
   - Avatar's Parashu
   flex_slots:
-  - Tekko-Kagi
   - The Crusher
+  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -533,12 +536,12 @@ builds:
       win: 0.53
       pick: 0.44
       fit: 0.64
-    Tekko-Kagi:
-      total: 0.53
-      efficiency: 0.48
+    Transcendence:
+      total: 0.46
+      efficiency: 0.49
       win: 0.53
-      pick: 0.0
-      fit: 0.8
+      pick: 0.44
+      fit: 0.2
     The Crusher:
       total: 0.52
       efficiency: 0.49
@@ -565,6 +568,7 @@ builds:
       fit: 0.6
   community_ordered:
   - Jotunn's Revenge
+  - Transcendence
   - The Crusher
   - Heartseeker
   - Titan's Bane
@@ -581,7 +585,7 @@ builds:
   - Heartseeker
   - Avatar's Parashu
   flex_slots:
-  - Heartseeker
+  - Silverbranch Bow
   - Riptalon
   situational_swaps:
   - vs_tag: heavy_cc
@@ -610,21 +614,21 @@ builds:
       pick: 0.44
       fit: 0.32
     Tyrfing:
-      total: 0.53
+      total: 0.5
       efficiency: 0.54
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.69
     Riptalon:
-      total: 0.49
+      total: 0.46
       efficiency: 0.43
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.68
     Silverbranch Bow:
-      total: 0.5
+      total: 0.47
       efficiency: 0.5
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.59
     Heartseeker:
@@ -649,13 +653,13 @@ builds:
   archetype: cooldown
   slot_order:
   - Jotunn's Revenge
-  - Tyrfing
   - Hydra's Lament
   - Arondight
+  - Heartseeker
   - Titan's Bane
   - Avatar's Parashu
   flex_slots:
-  - Titan's Bane
+  - Heartseeker
   - Arondight
   situational_swaps:
   - vs_tag: heavy_cc
@@ -683,12 +687,6 @@ builds:
       win: 0.53
       pick: 0.44
       fit: 0.59
-    Tyrfing:
-      total: 0.49
-      efficiency: 0.54
-      win: 0.53
-      pick: 0.0
-      fit: 0.44
     Hydra's Lament:
       total: 0.51
       efficiency: 0.54
@@ -696,11 +694,17 @@ builds:
       pick: 0.23
       fit: 0.55
     Arondight:
-      total: 0.49
+      total: 0.46
       efficiency: 0.53
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.45
+    Heartseeker:
+      total: 0.48
+      efficiency: 0.43
+      win: 0.53
+      pick: 0.57
+      fit: 0.44
     Titan's Bane:
       total: 0.49
       efficiency: 0.49
@@ -716,6 +720,7 @@ builds:
   community_ordered:
   - Jotunn's Revenge
   - Hydra's Lament
+  - Heartseeker
   - Titan's Bane
   - Avatar's Parashu
   starter: *id001
@@ -727,15 +732,15 @@ builds:
   - Book of Thoth
   - Transcendence
   - Death Metal
-  - Spear of Desolation
   - Rod of Tahuti
+  - Avatar's Parashu
   flex_slots:
   - Book of Thoth
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -773,27 +778,28 @@ builds:
       pick: 0.44
       fit: 0.16
     Death Metal:
-      total: 0.55
+      total: 0.52
       efficiency: 0.65
-      win: 0.53
-      pick: 0.0
-      fit: 0.54
-    Spear of Desolation:
-      total: 0.53
-      efficiency: 0.59
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.54
     Rod of Tahuti:
-      total: 0.58
+      total: 0.56
       efficiency: 0.81
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.41
+    Avatar's Parashu:
+      total: 0.53
+      efficiency: 0.49
+      win: 0.66
+      pick: 0.18
+      fit: 0.33
   community_ordered:
   - Jotunn's Revenge
   - Book of Thoth
   - Transcendence
+  - Avatar's Parashu
   starter: *id001
   relic: *id002
 - source: suggested
@@ -849,15 +855,15 @@ builds:
       pick: 0.44
       fit: 0.22
     Death Metal:
-      total: 0.55
+      total: 0.53
       efficiency: 0.65
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.59
     Rod of Tahuti:
-      total: 0.58
+      total: 0.56
       efficiency: 0.81
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.41
     Avatar's Parashu:
@@ -906,9 +912,9 @@ builds:
     Odysseus'' Bow, Sun Beam Bow.'
   slot_scores:
     Lernaean Bow:
-      total: 0.5
+      total: 0.47
       efficiency: 0.48
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.63
     Jotunn's Revenge:
@@ -918,15 +924,15 @@ builds:
       pick: 0.44
       fit: 0.52
     Tyrfing:
-      total: 0.54
+      total: 0.51
       efficiency: 0.54
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.73
     Tekko-Kagi:
-      total: 0.52
+      total: 0.49
       efficiency: 0.48
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.74
     Heartseeker:
@@ -936,9 +942,9 @@ builds:
       pick: 0.57
       fit: 0.67
     Demon Blade:
-      total: 0.49
+      total: 0.46
       efficiency: 0.39
-      win: 0.53
+      win: 0.47
       pick: 0.0
       fit: 0.74
   community_ordered:

@@ -645,9 +645,10 @@ UNKNOWN_WIN_MIN_ITEMS = 3
 # the god's WORST one. 0.0 is the median; 1.0 is the floor at which an
 # unmeasured item can no longer outrank ANY measured one on `win`. Both
 # endpoints are the god's own measured numbers, so the INTERVAL invents nothing
-# -- but the position inside it is invented, and that is the finding. SHIPS AT
-# 0.0. The sweep, and why it stays there, are in `god_unknown_win_rate` and
-# docs/STATE.md section 4.26.
+# -- but the position inside it is invented, and that is the finding. 0.0 is
+# the default when the key is absent; `_weights.yaml` sets 1.0 since
+# 2026-12-26. The sweep is in `god_unknown_win_rate` and docs/STATE.md
+# section 4.26, the turn-on in section 4.36.
 UNKNOWN_WIN_SHRINK = 0.0
 
 
@@ -705,10 +706,24 @@ def god_unknown_win_rate(god_build, weights=None):
     the primary gate by construction, and 0.0pp there is not evidence of
     anything.
 
-    `unknown_win_shrink` IS THE REPAIR, IT IS MEASURED, AND IT SHIPS OFF. It
-    pulls the stand-in from the median toward the god's worst measured rate;
-    1.0 is the floor at which an unmeasured item can never outrank a measured
-    one. Two findings sank it.
+    `unknown_win_shrink` IS THE REPAIR, IT IS MEASURED, AND IT SHIPPED OFF
+    UNTIL 2026-12-26. It pulls the stand-in from the median toward the god's
+    worst measured rate; 1.0 is the floor at which an unmeasured item can never
+    outrank a measured one. Two findings sank it in September, and both still
+    stand as written below.
+
+    IT SHIPS ON AT 1.0 SINCE 2026-12-26 (Jacob's decision; docs/STATE.md
+    register §4.36), on a third instrument neither finding had: 240 pro builds
+    from SmiteSource Open 2026 (OB48), which reads no community rate and no
+    simulation. The share of the pros' finished items the god's Conquest
+    `core` holds, against the same share for a random same-role god's core:
+    32.8% vs 25.0% chance at 0.0, 46.0% vs 32.4% at 1.0 (with
+    `lead_noaspect_record` on, main `f44567cf`). The second finding is
+    reproduced rather than refuted: the combat model reads those cores about
+    3% weaker on damage than the `model` build at the median, survival level.
+    So this was chosen on the pro match over the simulation, knowingly, and
+    the first finding is why no setting between 0.0 and 1.0 was tried as a
+    compromise.
 
     FIRST, THERE IS NO NEUTRAL SETTING, AND THAT IS ARITHMETIC RATHER THAN
     TASTE. `total` is additive and the stand-in is ONE number, so it necessarily

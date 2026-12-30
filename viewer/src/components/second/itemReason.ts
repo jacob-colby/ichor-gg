@@ -22,6 +22,7 @@
  * Pure. Tested in itemReason.test.ts.
  */
 import type { CommunityBuildEntry, Item } from "../../types";
+import type { SideBySideData } from "../SideBySide";
 import { listWords, type Mode } from "./verdict";
 
 export interface ItemReason {
@@ -86,16 +87,11 @@ export function itemReason(name: string, ctx: ReasonContext): ItemReason {
   const value = ctx.item?.efficiency_tier === "undervalued" ? "worth more than it costs" : "";
   const c = ctx.community;
   if (c) {
-    const slot = c.slot_order.findIndex((s) => s.name === name);
+    const { rate, slot } = playerShare(name, c);
     if (slot >= 0 && slot < ORDINAL.length) {
       return { tone: "community",
-        text: `${where}${pct(c.slot_order[slot].pick_rate)} of ${ctx.god} players buy it ${ORDINAL[slot]}` };
+        text: `${where}${pct(rate)} of ${ctx.god} players buy it ${ORDINAL[slot]}` };
     }
-    const seen = [
-      ...(c.popular_items ?? []),
-      ...c.slot_order.flatMap((s) => s.alternates ?? []),
-    ].filter((p) => p.name === name);
-    const rate = seen.length ? Math.max(...seen.map((p) => p.pick_rate)) : 0;
     if (rate >= 0.01) {
       return { tone: "community", text: `${where}${pct(rate)} of ${ctx.god} players build it` };
     }
@@ -104,4 +100,30 @@ export function itemReason(name: string, ctx: ReasonContext): ItemReason {
   }
   if (value) return { tone: "plain", text: value[0].toUpperCase() + value.slice(1) };
   return { tone: "plain", text: "" };
+}
+
+/** The record the item lines quote. For a base-kit god whose aspect is
+ *  popular the comparison file carries the no-aspect players' record, which
+ *  the lead build and the comparison both read; the note's pooled record
+ *  describes other players and would contradict them. `useRecord` is false
+ *  for an aspect six on Ichor's side, which keeps the pooled record. */
+export function reasonRecord(community: CommunityBuildEntry | undefined, d: SideBySideData | null | undefined,
+  useRecord = true): CommunityBuildEntry | undefined {
+  const record = d?.community_record;
+  return community && record && useRecord
+    ? { ...community, slot_order: record, popular_items: [] } as CommunityBuildEntry
+    : community;
+}
+
+/** The share of players buying `name` in `entry`, as the item line reads it:
+ *  its slot's pick rate, else its best sighting among alternates and
+ *  popular items, else 0. One reading for the buy order and the comparison
+ *  details, so the two never quote different numbers. */
+export function playerShare(name: string, entry: CommunityBuildEntry | undefined): { rate: number; slot: number } {
+  if (!entry) return { rate: 0, slot: -1 };
+  const slot = entry.slot_order.findIndex((s) => s.name === name);
+  if (slot >= 0) return { rate: entry.slot_order[slot].pick_rate, slot };
+  const seen = [...(entry.popular_items ?? []), ...entry.slot_order.flatMap((s) => s.alternates ?? [])]
+    .filter((p) => p.name === name);
+  return { rate: seen.length ? Math.max(...seen.map((p) => p.pick_rate)) : 0, slot: -1 };
 }

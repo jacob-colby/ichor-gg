@@ -94,6 +94,20 @@ describe("God page — the answer", () => {
       "The community's six deals 7% more damage; survival is about even. Lotus Sickle isn't simulated yet, so the damage gap is partly unmeasured."));
   });
 
+  it("quotes the comparison's no-aspect record in the buy order when it has one", async () => {
+    // Dec 29: Nox's lines said "don't buy this" where the details said 17% buy it.
+    const record = [
+      { name: "Spear of Desolation", pick_rate: 0.4, win_rate: 0.5,
+        alternates: [{ name: "Lotus Sickle", pick_rate: 0.17, win_rate: 0.6 }] },
+    ];
+    serve(comparison({ community_source: { kind: "no aspect", aspect: "Aspect of Thermotherapy", aspect_pick_rate: 0.3,
+      window: "ob50", role: "Mid", matches: 400, reason: null }, community_record: record }));
+    render(<App />);
+    await screen.findByTestId("six");
+    await waitFor(() => expect(screen.getAllByTestId("item-row")[0]).toHaveTextContent("17% of Ra players build it"));
+    expect(screen.getAllByTestId("item-row")[1]).toHaveTextContent("40% of Ra players buy it first");
+  });
+
   it("lists Ichor's six in buy order with gold spent and a reason in words", async () => {
     render(<App />);
     await screen.findByTestId("six");
@@ -240,7 +254,7 @@ describe("God page — whose build", () => {
     render(<App />);
     await measured();
     fireEvent.click(within(screen.getByRole("group", { name: "Adjust the build" })).getByRole("button", { name: "Burst" }));
-    await waitFor(() => expect(screen.getByTestId("verdict-line")).toHaveTextContent(/measured for Ichor's main six/));
+    await waitFor(() => expect(screen.getByTestId("verdict-line")).toHaveTextContent(/measured for Ichor's six, not this one/));
     await pick("Community");
     // The head-to-head holds the community's six, so it is quoted here, not refused.
     expect(screen.getByTestId("verdict-line")).toHaveAttribute("data-kind", "measured");
@@ -356,7 +370,7 @@ describe("God page — controls", () => {
     expect(rows[5]).toHaveTextContent("In for Soul Gem");
     expect(rows.filter((r) => r.hasAttribute("data-adjusted"))).toHaveLength(1);
     // The comparison is for the main six only, and the sentence says so.
-    expect(screen.getByTestId("verdict-line")).toHaveTextContent(/measured for Ichor's main six/);
+    expect(screen.getByTestId("verdict-line")).toHaveTextContent(/measured for Ichor's six, not this one/);
     await waitFor(() => expect(window.location.hash).toContain("build=burst"));
   });
 
@@ -745,5 +759,50 @@ describe("God page — what the aspect's players buy", () => {
       const box = await screen.findByTestId("aspect-community");
       expect(box).toHaveTextContent("No record yet of what Aspect of Thermotherapy players buy.");
     });
+  });
+});
+
+describe("God page — the blend leads and is the build measured; Ichor's own build is Experimental", () => {
+  const LEAD = [...SIX.slice(0, 5), "Nimble Ring"];
+  const note = index.builds[0] as unknown as { builds: unknown[] };
+  let saved: unknown[];
+  beforeEach(() => {
+    saved = note.builds;
+    note.builds = [...saved, { source: "suggested", archetype: "core", slot_order: LEAD,
+      starter: { base: "Conduit Gem", upgrade: "Archmage's Gem" } }];
+    serve(comparison({ ichor: side(LEAD, ["Lotus Sickle"]) }));
+  });
+  afterEach(() => { note.builds = saved; });
+
+  it("leads with the blend, says so, and quotes the verdict on it", async () => {
+    render(<App />);
+    await screen.findByTestId("six");
+    expect(rowNames()).toEqual(LEAD);
+    const strip = screen.getByRole("group", { name: "Adjust the build" });
+    expect(within(strip).getByRole("button", { name: "Ichor's six" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByTestId("blend-line"))
+      .toHaveTextContent("Ichor's six blends gold value and kit fit with Ra players' win and pick rates.");
+    await waitFor(() => expect(screen.getByTestId("verdict-line")).toHaveTextContent(
+      "The community's six deals 7% more damage; survival is about even."));
+  });
+
+  it("offers Ichor's own build as Experimental, and keeps the verdict off it", async () => {
+    render(<App />);
+    const strip = await screen.findByRole("group", { name: "Adjust the build" });
+    fireEvent.click(within(strip).getByRole("button", { name: "Experimental" }));
+    await waitFor(() => expect(rowNames()).toEqual(SIX));
+    expect(screen.queryByTestId("blend-line")).not.toBeInTheDocument();
+    expect(screen.getByTestId("swap-line")).toHaveTextContent("The head-to-head measures Ichor's six, not this one.");
+    await waitFor(() => expect(screen.getByTestId("verdict-line"))
+      .toHaveTextContent("The head-to-head is measured for Ichor's six, not this one."));
+    await waitFor(() => expect(window.location.hash).toContain("build=model"));
+  });
+
+  it("speaks for the lead on the Community side", async () => {
+    serve(comparison({ ichor: side(LEAD, ["Lotus Sickle"]), weighted_axes: [1.0, 1.0] }));
+    render(<App />);
+    fireEvent.click(within(await screen.findByRole("group", { name: "Whose build" })).getByRole("button", { name: "Community" }));
+    await waitFor(() => expect(screen.getByTestId("verdict-line")).toHaveTextContent(
+      "Ichor's six and the community's are about even on damage and on survival."));
   });
 });
