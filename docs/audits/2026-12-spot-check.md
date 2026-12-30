@@ -189,7 +189,16 @@ speed (Dagger of Frenzy, Qin's Blade), still no Devourer's Gauntlet, now
 trade-off. Merlin: Doom Orb replaced Spear of the Magus, Obsidian Shard still
 sixth. The finding column above is as written for the builds he judged.
 
-**Five not yet judged:** Ne Zha, Sun Wukong, Cu Chulainn, Athena, Ymir.
+**Round 2 (2026-12-30).** The friend was sent the round-2 sheet (all ten
+gods, the sixes above). As Jacob passed it on, his overall answer was "the
+builds look way better". Asked whether he would still change Mercury, Hachiman
+or Merlin, Jacob recalled: "I think Mercury would need crit. I think that was
+probably the only thing though." **This is Jacob's account of the friend's view,
+not answers to the sheet's ten questions one by one,** so no god is marked
+passed here; no change other than Mercury's crit was named. Mercury's missing
+crit is open (cause under Mercury below). Ne Zha, Sun Wukong, Cu Chulainn,
+Athena and Ymir were judged for the first time in this round, covered only by
+the overall answer.
 
 # Per god
 
@@ -294,6 +303,27 @@ Picked by: kept from the 2026-12-23 draw; the rule now draws another god. Commun
 
 
 ## Mercury (Jungle)
+
+**Why Ichor's six has no crit (diagnosed 2026-12-30, read and local runs only,
+nothing changed).** The round-2 answer above names it. Three things combine.
+(1) The fit map's crit weight is a role constant, and Mercury's role, Jungle,
+carries only Strength and Penetration (`scoring` `role_stats`); his crit weight
+comes from the kit overlay alone and lands at 0.35 against Strength's 1.1.
+(2) `damage_value.ability_damage_components` drops Made You Look, his 1, which
+"can Critically Hit" and scales "80% Basic Attack Damage": `_SCALING` does not
+read the words Basic Attack Damage, so the ability has no scaling and is
+skipped by the damage value AND the Sim. (3) Nothing in the repo lets an
+ability crit; Critical Chance is priced on the basic attack only. The result is
+close: on the merged blend, Rage (71% of his players, slot 1) misses the core by
+0.014 and Deathbringer (60%, slot 3) by 0.003. The Sim already reads the
+community's crit six as 45% ahead on 10s sustained damage, which is why the
+verdict is community better. Local probe only: lifting his fit-map crit weight
+to about 0.5 brings Deathbringer into the core, about 0.7 brings Rage and
+Deathbringer. Reading Basic Attack Damage would add a component on exactly two
+gods (Mercury's Made You Look, Hachiman's Eagle Eye); letting stated crit
+abilities crit also reaches Fenrir, Ishtar, Ne Zha and Ratatoskr. Both sit in
+§4.34's territory and are model changes; a per-god crit constant is the hand
+table §4 refuses. Not fixed here.
 
 Picked by: kept from the 2026-12-23 draw; the rule now draws another god. God record: 1191/2094 won (56.9%). Kit: base.
 
