@@ -193,6 +193,22 @@ describe("Home patch + freshness", () => {
     expect(freshness).toHaveAttribute("title", "2026-07-23");
   });
 
+  it("says which source was kept from an earlier day", () => {
+    render(<Home data={baseData({
+      data_updated: "2026-12-19", data_patch: "Open Beta 49",
+      held_sources: [{ source: "stats", label: "Item and god stats", since: "2026-12-16", last_ok: "2026-12-10" }],
+    })} />);
+    const held = screen.getAllByTestId("home-held");
+    expect(held).toHaveLength(1);
+    expect(held[0].textContent).toMatch(/^Item and god stats last updated .+: newer data didn't pass its checks$/);
+    expect(held[0]).toHaveAttribute("title", "2026-12-16");
+  });
+
+  it("adds no held line when every source was taken", () => {
+    render(<Home data={baseData({ data_updated: "2026-12-19" })} />);
+    expect(screen.queryByTestId("home-held")).not.toBeInTheDocument();
+  });
+
   it("omits the freshness line when data_updated is missing", () => {
     render(<Home data={baseData()} />);
     expect(screen.queryByTestId("home-freshness")).not.toBeInTheDocument();

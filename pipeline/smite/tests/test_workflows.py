@@ -281,6 +281,20 @@ def test_new_entities_run_after_the_stats_gate_and_before_the_recompute():
     assert add < _index(runs, "smite.recommend --all")
 
 
+def test_the_held_sources_are_recorded_from_both_gates_before_the_index():
+    """The home page's "kept from" line reads `data/_source_status.json`, so
+    the job writes it after both gates that can hold a source back and before
+    the index is built; and it is committed with the rest of `data`."""
+    steps = _steps("refresh-data.yml")
+    runs = [s.get("run", "") for s in steps]
+    rec = _index(runs, "smite.source_status record")
+    assert _index(runs, "smite.stats_gate check") < rec < _index(runs, "smite.build_index")
+    assert _index(runs, "smite.aspect_matches refresh") < rec
+    env = str(steps[rec].get("env", {}))
+    assert "steps.stats_gate.outputs.rejected" in env
+    assert "steps.aspect_feed.outputs.rejected" in env
+    assert "git add data " in _run_text("refresh-data.yml")
+
 def test_the_daily_job_regenerates_the_current_figures_from_its_own_output():
     """After the recompute, because `doc_figures` reads the index and builds it
     writes; before the commit, because the commit must carry the figures. In
