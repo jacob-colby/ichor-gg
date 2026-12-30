@@ -5,39 +5,39 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Heroic Tutor
-  aspect_pick_rate: 0.07
-  aspect_win_rate: 0.52
+  aspect_pick_rate: 0.08
+  aspect_win_rate: 0.49
   slot_order:
   - name: Transcendence
     pick_rate: 0.58
-    win_rate: 0.5
+    win_rate: 0.49
     alternates:
     - name: Devourer's Gauntlet
-      pick_rate: 0.18
-      win_rate: 0.51
+      pick_rate: 0.17
+      win_rate: 0.5
     - name: Jotunn's Revenge
       pick_rate: 0.08
-      win_rate: 0.36
+      win_rate: 0.35
   - name: Jotunn's Revenge
     pick_rate: 0.49
     win_rate: 0.49
     alternates:
     - name: Transcendence
-      pick_rate: 0.12
-      win_rate: 0.4
+      pick_rate: 0.11
+      win_rate: 0.39
     - name: Dagger of Frenzy
       pick_rate: 0.07
-      win_rate: 0.55
+      win_rate: 0.54
   - name: The Crusher
     pick_rate: 0.23
     win_rate: 0.48
     alternates:
     - name: Heartseeker
-      pick_rate: 0.13
-      win_rate: 0.5
+      pick_rate: 0.12
+      win_rate: 0.49
     - name: Avatar's Parashu
       pick_rate: 0.1
-      win_rate: 0.55
+      win_rate: 0.58
   - name: Heartseeker
     pick_rate: 0.33
     win_rate: 0.5
@@ -47,139 +47,142 @@ builds:
       win_rate: 0.5
     - name: Titan's Bane
       pick_rate: 0.07
-      win_rate: 0.47
+      win_rate: 0.46
   - name: Titan's Bane
     pick_rate: 0.19
-    win_rate: 0.54
+    win_rate: 0.55
     alternates:
     - name: Heartseeker
       pick_rate: 0.09
-      win_rate: 0.5
+      win_rate: 0.51
     - name: The Crusher
       pick_rate: 0.05
-      win_rate: 0.58
+      win_rate: 0.56
   - name: Skeggox
     pick_rate: 0.06
     win_rate: 0.48
     alternates:
     - name: Avatar's Parashu
       pick_rate: 0.05
-      win_rate: 0.51
+      win_rate: 0.48
     - name: Titan's Bane
       pick_rate: 0.05
-      win_rate: 0.56
+      win_rate: 0.54
   community_starters:
   - name: Bluestone Brooch
     pick_rate: 0.34
-    win_rate: 0.5
+    win_rate: 0.49
   - name: Bluestone Pendant
     pick_rate: 0.18
-    win_rate: 0.41
+    win_rate: 0.39
   - name: Pendulum of the Ages
-    pick_rate: 0.1
-    win_rate: 0.54
+    pick_rate: 0.11
+    win_rate: 0.57
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.54
-    win_rate: 0.5
-  - name: Aegis of Acceleration
-    pick_rate: 0.42
+    pick_rate: 0.55
     win_rate: 0.49
-  - name: Phantom Shell
+  - name: Aegis of Acceleration
+    pick_rate: 0.41
+    win_rate: 0.48
+  - name: Agility Relic
     pick_rate: 0.02
-    win_rate: 0.33
+    win_rate: 0.5
   starter_sightings:
   - name: Bluestone Brooch
     pick_rate: 0.34
-    win_rate: 0.5
+    win_rate: 0.49
   - name: Bluestone Pendant
     pick_rate: 0.18
-    win_rate: 0.41
+    win_rate: 0.39
   - name: Pendulum of the Ages
-    pick_rate: 0.1
-    win_rate: 0.54
+    pick_rate: 0.11
+    win_rate: 0.57
   - name: Hunter's Cowl
     pick_rate: 0.08
-    win_rate: 0.6
+    win_rate: 0.61
   - name: Sharpshooter's Arrow
     pick_rate: 0.08
-    win_rate: 0.67
+    win_rate: 0.66
   - name: Sands Of Time
+    pick_rate: 0.05
+    win_rate: 0.37
+  - name: Gilded Arrow
     pick_rate: 0.04
-    win_rate: 0.34
+    win_rate: 0.37
   - name: Archmage's Gem
     pick_rate: 0.03
-    win_rate: 0.43
-  - name: Gilded Arrow
-    pick_rate: 0.03
-    win_rate: 0.41
+    win_rate: 0.42
   - name: Leather Cowl
     pick_rate: 0.03
-    win_rate: 0.44
+    win_rate: 0.42
   - name: Conduit Gem
     pick_rate: 0.02
-    win_rate: 0.23
+    win_rate: 0.21
   - name: Death's Embrace
     pick_rate: 0.02
-    win_rate: 0.65
+    win_rate: 0.66
   - name: Death's Toll
     pick_rate: 0.01
-    win_rate: 0.46
+    win_rate: 0.38
   - name: War Flag
     pick_rate: 0.008
     win_rate: 0.55
   - name: War Banner
-    pick_rate: 0.005
-    win_rate: 0.57
-  - name: Selflessness
-    pick_rate: 0.004
-    win_rate: 0.2
+    pick_rate: 0.006
+    win_rate: 0.5
   - name: Bumba's Hammer
     pick_rate: 0.003
     win_rate: 0.5
+  - name: Selflessness
+    pick_rate: 0.003
+    win_rate: 0.2
   - name: Sundering Axe
-    pick_rate: 0.002
-    win_rate: 0.33
+    pick_rate: 0.003
+    win_rate: 0.25
+  - name: Bumba's Spear
+    pick_rate: 0.001
+    win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.54
-    win_rate: 0.5
-  - name: Aegis of Acceleration
-    pick_rate: 0.42
+    pick_rate: 0.55
     win_rate: 0.49
+  - name: Aegis of Acceleration
+    pick_rate: 0.41
+    win_rate: 0.48
+  - name: Agility Relic
+    pick_rate: 0.02
+    win_rate: 0.5
   - name: Phantom Shell
     pick_rate: 0.02
-    win_rate: 0.33
-  - name: Agility Relic
-    pick_rate: 0.01
-    win_rate: 0.5
+    win_rate: 0.31
   - name: Sundering Arc
     pick_rate: 0.003
     win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.002
-    win_rate: 1.0
+    win_rate: 0.67
   source_url: https://smitebrain.com/gods/chiron/
-  last_verified: '2026-12-29'
-  god_win_rate: 0.49240121580547114
-  god_matches_won: 648
-  god_matches_played: 1316
+  last_verified: '2026-12-30'
+  god_win_rate: 0.48535564853556484
+  god_matches_won: 696
+  god_matches_played: 1434
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-29'
-  god_matches_analyzed: 23740
+  god_window_end: '2026-12-30'
+  god_matches_analyzed: 25599
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.52
-    win_rate: 0.4688
-    matches: 684
+    win_rate: 0.4554
+    matches: 746
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.54
-    win_rate: 0.5
-    matches: 711
+    pick_rate: 0.55
+    win_rate: 0.49
+    matches: 789
     basis: community
 - source: suggested
   archetype: core
@@ -191,7 +194,7 @@ builds:
   - Titan's Bane
   - Avatar's Parashu
   flex_slots:
-  - Avatar's Parashu
+  - Heartseeker
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -216,7 +219,7 @@ builds:
     Transcendence:
       total: 0.45
       efficiency: 0.49
-      win: 0.5
+      win: 0.49
       pick: 0.58
       fit: 0.17
     Jotunn's Revenge:
@@ -240,13 +243,13 @@ builds:
     Titan's Bane:
       total: 0.5
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.44
     Avatar's Parashu:
-      total: 0.48
+      total: 0.49
       efficiency: 0.49
-      win: 0.55
+      win: 0.58
       pick: 0.16
       fit: 0.34
   community_ordered:
@@ -259,14 +262,14 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.52
-    win_rate: 0.4688
-    matches: 684
+    win_rate: 0.4554
+    matches: 746
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.54
-    win_rate: 0.5
-    matches: 711
+    pick_rate: 0.55
+    win_rate: 0.49
+    matches: 789
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -274,16 +277,16 @@ builds:
   - Transcendence
   - Jotunn's Revenge
   - Tyrfing
-  - Hydra's Lament
   - Heartseeker
   - Titan's Bane
+  - Avatar's Parashu
   flex_slots:
-  - Hydra's Lament
+  - Tyrfing
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -303,7 +306,7 @@ builds:
     Transcendence:
       total: 0.46
       efficiency: 0.49
-      win: 0.5
+      win: 0.49
       pick: 0.58
       fit: 0.24
     Jotunn's Revenge:
@@ -318,12 +321,6 @@ builds:
       win: 0.48
       pick: 0.0
       fit: 0.48
-    Hydra's Lament:
-      total: 0.47
-      efficiency: 0.54
-      win: 0.48
-      pick: 0.0
-      fit: 0.42
     Heartseeker:
       total: 0.49
       efficiency: 0.43
@@ -331,16 +328,23 @@ builds:
       pick: 0.55
       fit: 0.55
     Titan's Bane:
-      total: 0.49
+      total: 0.5
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.39
+    Avatar's Parashu:
+      total: 0.48
+      efficiency: 0.49
+      win: 0.58
+      pick: 0.16
+      fit: 0.29
   community_ordered:
   - Transcendence
   - Jotunn's Revenge
   - Heartseeker
   - Titan's Bane
+  - Avatar's Parashu
   starter: *id001
   relic: *id002
 - source: suggested
@@ -348,17 +352,17 @@ builds:
   slot_order:
   - Rage
   - Jotunn's Revenge
-  - Tyrfing
   - Demon Blade
   - Titan's Bane
   - Deathbringer
+  - Avatar's Parashu
   flex_slots:
   - Demon Blade
   - Deathbringer
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -387,12 +391,6 @@ builds:
       win: 0.49
       pick: 0.67
       fit: 0.41
-    Tyrfing:
-      total: 0.48
-      efficiency: 0.54
-      win: 0.48
-      pick: 0.0
-      fit: 0.53
     Demon Blade:
       total: 0.45
       efficiency: 0.39
@@ -402,7 +400,7 @@ builds:
     Titan's Bane:
       total: 0.5
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.42
     Deathbringer:
@@ -411,9 +409,16 @@ builds:
       win: 0.48
       pick: 0.0
       fit: 0.42
+    Avatar's Parashu:
+      total: 0.49
+      efficiency: 0.49
+      win: 0.58
+      pick: 0.16
+      fit: 0.32
   community_ordered:
   - Jotunn's Revenge
   - Titan's Bane
+  - Avatar's Parashu
   starter: *id001
   relic: *id002
 - source: suggested
@@ -443,15 +448,15 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Tyrfing, The Reaper, Hydra''s Lament, Tekko-Kagi, Eye of the Storm, Silverbranch
-    Bow, Lernaean Bow, Arondight, Pendulum Blade, Dominance, Riptalon, Dagger of Frenzy,
-    Rage, Bloodforge, Toxic Blade, Qin''s Blade, Golden Blade, Demon Blade, Deathbringer,
+    Bow, Lernaean Bow, Arondight, Pendulum Blade, Dominance, Riptalon, Rage, Bloodforge,
+    Dagger of Frenzy, Toxic Blade, Qin''s Blade, Golden Blade, Demon Blade, Deathbringer,
     Damaru, Runeforged Hammer, Barbed Carver, Avenging Blade, Odysseus'' Bow, Musashi''s
     Dual Swords.'
   slot_scores:
     Transcendence:
       total: 0.44
       efficiency: 0.49
-      win: 0.5
+      win: 0.49
       pick: 0.58
       fit: 0.13
     Jotunn's Revenge:
@@ -475,13 +480,13 @@ builds:
     Titan's Bane:
       total: 0.5
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.43
     Avatar's Parashu:
-      total: 0.48
+      total: 0.49
       efficiency: 0.49
-      win: 0.55
+      win: 0.58
       pick: 0.16
       fit: 0.33
   community_ordered:
@@ -598,9 +603,9 @@ builds:
     Hammer, Screeching Gargoyle, Musashi''s Dual Swords.'
   slot_scores:
     Transcendence:
-      total: 0.45
+      total: 0.44
       efficiency: 0.49
-      win: 0.5
+      win: 0.49
       pick: 0.58
       fit: 0.14
     Jotunn's Revenge:
@@ -624,13 +629,13 @@ builds:
     Titan's Bane:
       total: 0.52
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.55
     Avatar's Parashu:
-      total: 0.49
+      total: 0.51
       efficiency: 0.49
-      win: 0.55
+      win: 0.58
       pick: 0.16
       fit: 0.45
   community_ordered:
@@ -644,19 +649,19 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Transcendence
   - Jotunn's Revenge
   - Tyrfing
-  - Dagger of Frenzy
+  - Tekko-Kagi
   - Silverbranch Bow
   - Titan's Bane
+  - Avatar's Parashu
   flex_slots:
-  - Dagger of Frenzy
-  - Transcendence
+  - Silverbranch Bow
+  - Tekko-Kagi
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -667,18 +672,12 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Tyrfing, Silverbranch Bow, The Reaper, Dagger of Frenzy, Tekko-Kagi,
-    Riptalon, Lernaean Bow, Hydra''s Lament, Qin''s Blade, Golden Blade, Dominance,
+    this god: Tyrfing, Silverbranch Bow, The Reaper, Tekko-Kagi, Riptalon, Dagger
+    of Frenzy, Lernaean Bow, Hydra''s Lament, Qin''s Blade, Golden Blade, Dominance,
     Toxic Blade, Eye of the Storm, Rage, Demon Blade, Bloodforge, Arondight, Pendulum
     Blade, Deathbringer, Berserker''s Shield, Barbed Carver, Runeforged Hammer, Sun
     Beam Bow, Odysseus'' Bow, Musashi''s Dual Swords.'
   slot_scores:
-    Transcendence:
-      total: 0.44
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.58
-      fit: 0.12
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.66
@@ -691,12 +690,12 @@ builds:
       win: 0.48
       pick: 0.0
       fit: 0.6
-    Dagger of Frenzy:
+    Tekko-Kagi:
       total: 0.46
-      efficiency: 0.43
-      win: 0.55
-      pick: 0.1
-      fit: 0.38
+      efficiency: 0.48
+      win: 0.48
+      pick: 0.0
+      fit: 0.49
     Silverbranch Bow:
       total: 0.47
       efficiency: 0.5
@@ -706,32 +705,37 @@ builds:
     Titan's Bane:
       total: 0.49
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.36
+    Avatar's Parashu:
+      total: 0.48
+      efficiency: 0.49
+      win: 0.58
+      pick: 0.16
+      fit: 0.26
   community_ordered:
-  - Transcendence
   - Jotunn's Revenge
-  - Dagger of Frenzy
   - Titan's Bane
+  - Avatar's Parashu
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: cooldown
   slot_order:
-  - Transcendence
   - Jotunn's Revenge
   - Tyrfing
   - Hydra's Lament
   - Arondight
   - Titan's Bane
+  - Avatar's Parashu
   flex_slots:
+  - Tyrfing
   - Arondight
-  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
@@ -748,12 +752,6 @@ builds:
     Toxic Blade, Demon Blade, Golden Blade, Breastplate of Valor, Totem of Death,
     Deathbringer, Chandra''s Grace, Barbed Carver, Screeching Gargoyle.'
   slot_scores:
-    Transcendence:
-      total: 0.44
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.58
-      fit: 0.08
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.66
@@ -781,13 +779,19 @@ builds:
     Titan's Bane:
       total: 0.48
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.31
+    Avatar's Parashu:
+      total: 0.47
+      efficiency: 0.49
+      win: 0.58
+      pick: 0.16
+      fit: 0.21
   community_ordered:
-  - Transcendence
   - Jotunn's Revenge
   - Titan's Bane
+  - Avatar's Parashu
   starter: *id001
   relic: *id002
 - source: suggested
@@ -863,6 +867,84 @@ builds:
   starter: *id001
   relic: *id002
 - source: suggested
+  archetype: hybrid
+  slot_order:
+  - Jotunn's Revenge
+  - Tyrfing
+  - Tekko-Kagi
+  - Riptalon
+  - Demon Blade
+  - Titan's Bane
+  flex_slots:
+  - Riptalon
+  - Titan's Bane
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Avatar's Parashu — CC-immunity / cleanse
+    swap_item: Avatar's Parashu
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: 'The model''s core, corrected where the community is clearly right (efficiency
+    + fit + win/pick). Underrated for this god: Tyrfing, Tekko-Kagi, Demon Blade,
+    Riptalon, Lernaean Bow, The Reaper, Dominance, Silverbranch Bow, Qin''s Blade,
+    Golden Blade, Hydra''s Lament, Toxic Blade, Rage, Pendulum Blade, Eye of the Storm,
+    Deathbringer, Arondight, Bloodforge, Barbed Carver, Musashi''s Dual Swords, Dagger
+    of Frenzy, Runeforged Hammer, Odysseus'' Bow, Berserker''s Shield, Avenging Blade.'
+  slot_scores:
+    Jotunn's Revenge:
+      total: 0.55
+      efficiency: 0.66
+      win: 0.49
+      pick: 0.67
+      fit: 0.44
+    Tyrfing:
+      total: 0.49
+      efficiency: 0.54
+      win: 0.48
+      pick: 0.0
+      fit: 0.57
+    Tekko-Kagi:
+      total: 0.47
+      efficiency: 0.48
+      win: 0.48
+      pick: 0.0
+      fit: 0.58
+    Riptalon:
+      total: 0.45
+      efficiency: 0.43
+      win: 0.48
+      pick: 0.0
+      fit: 0.56
+    Demon Blade:
+      total: 0.45
+      efficiency: 0.39
+      win: 0.48
+      pick: 0.0
+      fit: 0.64
+    Titan's Bane:
+      total: 0.5
+      efficiency: 0.49
+      win: 0.55
+      pick: 0.41
+      fit: 0.44
+  community_ordered:
+  - Jotunn's Revenge
+  - Titan's Bane
+  swaps:
+  - added: Titan's Bane
+    removed: Lernaean Bow
+    reason: community 55% win over 272 matches (vs 49% on this god), taking the model's
+      weakest slot from Lernaean Bow
+  starter: *id001
+  relic: *id002
+- source: suggested
   archetype: core
   slot_order:
   - Transcendence
@@ -872,7 +954,7 @@ builds:
   - Titan's Bane
   - Avatar's Parashu
   flex_slots:
-  - Avatar's Parashu
+  - The Reaper
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -895,9 +977,9 @@ builds:
     Blade, Sanguine Lash.'
   slot_scores:
     Transcendence:
-      total: 0.46
+      total: 0.45
       efficiency: 0.49
-      win: 0.5
+      win: 0.49
       pick: 0.58
       fit: 0.2
     Jotunn's Revenge:
@@ -919,15 +1001,15 @@ builds:
       pick: 0.55
       fit: 0.61
     Titan's Bane:
-      total: 0.51
+      total: 0.52
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.51
     Avatar's Parashu:
-      total: 0.49
+      total: 0.5
       efficiency: 0.49
-      win: 0.55
+      win: 0.58
       pick: 0.16
       fit: 0.41
   community_ordered:
@@ -949,7 +1031,7 @@ builds:
   - Titan's Bane
   - Avatar's Parashu
   flex_slots:
-  - Avatar's Parashu
+  - Hydra's Lament
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -971,9 +1053,9 @@ builds:
     Avenging Blade, Qin''s Blade, Musashi''s Dual Swords, Sanguine Lash.'
   slot_scores:
     Transcendence:
-      total: 0.47
+      total: 0.46
       efficiency: 0.49
-      win: 0.5
+      win: 0.49
       pick: 0.58
       fit: 0.27
     Jotunn's Revenge:
@@ -997,13 +1079,13 @@ builds:
     Titan's Bane:
       total: 0.5
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.43
     Avatar's Parashu:
-      total: 0.48
+      total: 0.49
       efficiency: 0.49
-      win: 0.55
+      win: 0.58
       pick: 0.16
       fit: 0.33
   community_ordered:
@@ -1020,17 +1102,17 @@ builds:
   slot_order:
   - Rage
   - Jotunn's Revenge
-  - Tyrfing
   - Demon Blade
   - Titan's Bane
   - Deathbringer
+  - Avatar's Parashu
   flex_slots:
   - Demon Blade
   - Deathbringer
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -1059,12 +1141,6 @@ builds:
       win: 0.49
       pick: 0.67
       fit: 0.41
-    Tyrfing:
-      total: 0.48
-      efficiency: 0.54
-      win: 0.48
-      pick: 0.0
-      fit: 0.53
     Demon Blade:
       total: 0.45
       efficiency: 0.39
@@ -1074,7 +1150,7 @@ builds:
     Titan's Bane:
       total: 0.5
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.42
     Deathbringer:
@@ -1083,9 +1159,16 @@ builds:
       win: 0.48
       pick: 0.0
       fit: 0.42
+    Avatar's Parashu:
+      total: 0.49
+      efficiency: 0.49
+      win: 0.58
+      pick: 0.16
+      fit: 0.32
   community_ordered:
   - Jotunn's Revenge
   - Titan's Bane
+  - Avatar's Parashu
   starter: *id001
   relic: *id002
   aspect: Aspect of the Heroic Tutor
@@ -1122,9 +1205,9 @@ builds:
     Sanguine Lash.'
   slot_scores:
     Transcendence:
-      total: 0.45
+      total: 0.44
       efficiency: 0.49
-      win: 0.5
+      win: 0.49
       pick: 0.58
       fit: 0.15
     Jotunn's Revenge:
@@ -1148,13 +1231,13 @@ builds:
     Titan's Bane:
       total: 0.51
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.48
     Avatar's Parashu:
-      total: 0.48
+      total: 0.5
       efficiency: 0.49
-      win: 0.55
+      win: 0.58
       pick: 0.16
       fit: 0.38
   community_ordered:
@@ -1275,7 +1358,7 @@ builds:
     Transcendence:
       total: 0.45
       efficiency: 0.49
-      win: 0.5
+      win: 0.49
       pick: 0.58
       fit: 0.17
     Jotunn's Revenge:
@@ -1299,13 +1382,13 @@ builds:
     Titan's Bane:
       total: 0.53
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.63
     Avatar's Parashu:
-      total: 0.5
+      total: 0.52
       efficiency: 0.49
-      win: 0.55
+      win: 0.58
       pick: 0.16
       fit: 0.53
   community_ordered:
@@ -1320,19 +1403,19 @@ builds:
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Transcendence
   - Jotunn's Revenge
   - Tyrfing
-  - Dagger of Frenzy
+  - Tekko-Kagi
   - Silverbranch Bow
   - Titan's Bane
+  - Avatar's Parashu
   flex_slots:
-  - Dagger of Frenzy
-  - Transcendence
+  - Silverbranch Bow
+  - Tekko-Kagi
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Shield Splitter — magical protection
     swap_item: Shield Splitter
@@ -1343,18 +1426,12 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Tyrfing, Silverbranch Bow, The Reaper, Dagger of Frenzy, Tekko-Kagi,
-    Riptalon, Lernaean Bow, Hydra''s Lament, Qin''s Blade, Golden Blade, Dominance,
+    this god: Tyrfing, Silverbranch Bow, The Reaper, Tekko-Kagi, Riptalon, Dagger
+    of Frenzy, Lernaean Bow, Hydra''s Lament, Qin''s Blade, Golden Blade, Dominance,
     Toxic Blade, Eye of the Storm, Rage, Demon Blade, Bloodforge, Arondight, Pendulum
     Blade, Deathbringer, Berserker''s Shield, Barbed Carver, Sun Beam Bow, Odysseus''
     Bow, Musashi''s Dual Swords, Sanguine Lash.'
   slot_scores:
-    Transcendence:
-      total: 0.44
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.58
-      fit: 0.12
     Jotunn's Revenge:
       total: 0.54
       efficiency: 0.66
@@ -1367,12 +1444,12 @@ builds:
       win: 0.48
       pick: 0.0
       fit: 0.6
-    Dagger of Frenzy:
+    Tekko-Kagi:
       total: 0.46
-      efficiency: 0.43
-      win: 0.55
-      pick: 0.1
-      fit: 0.38
+      efficiency: 0.48
+      win: 0.48
+      pick: 0.0
+      fit: 0.49
     Silverbranch Bow:
       total: 0.47
       efficiency: 0.5
@@ -1382,33 +1459,38 @@ builds:
     Titan's Bane:
       total: 0.49
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.36
+    Avatar's Parashu:
+      total: 0.48
+      efficiency: 0.49
+      win: 0.58
+      pick: 0.16
+      fit: 0.26
   community_ordered:
-  - Transcendence
   - Jotunn's Revenge
-  - Dagger of Frenzy
   - Titan's Bane
+  - Avatar's Parashu
   starter: *id001
   relic: *id002
   aspect: Aspect of the Heroic Tutor
 - source: suggested
   archetype: cooldown
   slot_order:
-  - Transcendence
   - Jotunn's Revenge
   - Hydra's Lament
   - Arondight
   - Heartseeker
   - Titan's Bane
+  - Avatar's Parashu
   flex_slots:
+  - Heartseeker
   - Arondight
-  - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
     swap: Genji's Guard — magical protection
     swap_item: Genji's Guard
@@ -1425,12 +1507,6 @@ builds:
     Deathbringer, Chandra''s Grace, Riptalon, Dominance, Qin''s Blade, Barbed Carver,
     Demon Blade, Screeching Gargoyle, Freya''s Tears, Gladiator''s Shield.'
   slot_scores:
-    Transcendence:
-      total: 0.44
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.58
-      fit: 0.1
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.66
@@ -1458,14 +1534,20 @@ builds:
     Titan's Bane:
       total: 0.49
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.35
+    Avatar's Parashu:
+      total: 0.48
+      efficiency: 0.49
+      win: 0.58
+      pick: 0.16
+      fit: 0.25
   community_ordered:
-  - Transcendence
   - Jotunn's Revenge
   - Heartseeker
   - Titan's Bane
+  - Avatar's Parashu
   starter: *id001
   relic: *id002
   aspect: Aspect of the Heroic Tutor
@@ -1532,9 +1614,9 @@ builds:
       pick: 0.55
       fit: 0.61
     Titan's Bane:
-      total: 0.51
+      total: 0.52
       efficiency: 0.49
-      win: 0.54
+      win: 0.55
       pick: 0.41
       fit: 0.51
   community_ordered:
@@ -1563,68 +1645,68 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-29'
-    matches: 82
-    wins: 45
-    win_share: 0.55
+    window_end: '2026-12-30'
+    matches: 90
+    wins: 47
+    win_share: 0.52
     aggregate:
-      aspect_matches: 97
-      aspect_win_rate: 0.515
-      no_aspect_matches: 1219
-      no_aspect_win_rate: 0.491
+      aspect_matches: 109
+      aspect_win_rate: 0.486
+      no_aspect_matches: 1325
+      no_aspect_win_rate: 0.485
     roles:
     - role: Carry
-      matches: 34
-      share: 0.41
+      matches: 39
+      share: 0.43
     - role: Support
-      matches: 26
-      share: 0.32
+      matches: 28
+      share: 0.31
     - role: Solo
-      matches: 22
-      share: 0.27
+      matches: 23
+      share: 0.26
     base_role: Carry
-    base_role_share: 0.41
+    base_role_share: 0.43
     role_shift: null
     items:
     - name: Qin's Blade
-      share: 0.5
+      share: 0.49
     - name: Berserker's Shield
-      share: 0.45
+      share: 0.44
     - name: Shogun's Ofuda
-      share: 0.41
+      share: 0.39
     - name: Odysseus' Bow
-      share: 0.29
+      share: 0.31
     - name: Tyrfing
-      share: 0.29
+      share: 0.3
     - name: Dominance
-      share: 0.28
+      share: 0.29
     - name: The Executioner
-      share: 0.28
+      share: 0.29
     - name: Freya's Tears
       share: 0.21
     starters:
     - name: Sharpshooter's Arrow
       share: 0.2
     - name: Death's Embrace
-      share: 0.18
+      share: 0.17
     - name: Hunter's Cowl
-      share: 0.13
+      share: 0.14
+    - name: Gilded Arrow
+      share: 0.09
     - name: War Banner
       share: 0.09
-    - name: Gilded Arrow
-      share: 0.07
     - name: War Flag
       share: 0.07
     - name: Bluestone Brooch
-      share: 0.05
-    - name: Leather Cowl
-      share: 0.05
-    - name: Bluestone Pendant
       share: 0.04
-    - name: Death's Toll
+    - name: Leather Cowl
       share: 0.04
     - name: Sundering Axe
       share: 0.04
+    - name: Bluestone Pendant
+      share: 0.03
+    - name: Death's Toll
+      share: 0.03
     - name: Selflessness
       share: 0.02
     - name: Archmage's Gem
@@ -1633,13 +1715,13 @@ community_aspects:
       share: 0.01
     relics:
     - name: Purification Beads
-      share: 0.37
+      share: 0.39
     - name: Aegis of Acceleration
-      share: 0.32
+      share: 0.29
     - name: Phantom Shell
-      share: 0.18
+      share: 0.19
     matches_by_window:
-      ob50: 82
+      ob50: 90
       ob49: 48
       ob48: 76
 ---

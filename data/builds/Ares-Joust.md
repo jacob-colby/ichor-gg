@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.48
-    win_rate: 0.5808
-    matches: 534
+    pick_rate: 0.49
+    win_rate: 0.5622
+    matches: 599
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Blink Rune
     pick_rate: 0.37
-    win_rate: 0.58
-    matches: 412
+    win_rate: 0.57
+    matches: 453
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -476,82 +476,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.63
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Gauntlet of Thebes
-  - Kinetic Cuirass
-  - Shell of Rebuke
-  - Freya's Tears
-  - Amanita Charm
-  - Erosion
-  flex_slots:
-  - Shell of Rebuke
-  - Gauntlet of Thebes
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
-  - vs_tag: magic_heavy
-    swap: Glorious Pridwen — magical protection
-    swap_item: Glorious Pridwen
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Gauntlet of Thebes:
-      total: 0.24
-      efficiency: 0.31
-      win: 0.5
-      pick: 0.0
-      fit: 0.17
-    Kinetic Cuirass:
-      total: 0.65
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.7
-    Shell of Rebuke:
-      total: 0.42
-      efficiency: 0.41
-      win: 0.5
-      pick: 0.0
-      fit: 0.43
-    Freya's Tears:
-      total: 0.58
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.56
-    Amanita Charm:
-      total: 0.79
-      efficiency: 0.69
-      win: 0.5
-      pick: 0.0
-      fit: 0.88
-    Erosion:
-      total: 0.57
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.63
-  swaps:
-  - added: Shell of Rebuke
-    removed: Draconic Scale
-    reason: Conquest community 65% win over 122 matches (vs 55% on this god), taking
-      the model's weakest slot from Draconic Scale
-  - added: Gauntlet of Thebes
-    removed: Shield Splitter
-    reason: Conquest community 60% win over 334 matches (vs 55% on this god), taking
-      the model's weakest slot from Shield Splitter
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

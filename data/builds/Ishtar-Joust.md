@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.61
-    win_rate: 0.5577
-    matches: 1063
+    win_rate: 0.5444
+    matches: 1166
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.57
-    win_rate: 0.56
-    matches: 993
+    pick_rate: 0.58
+    win_rate: 0.55
+    matches: 1108
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,11 +611,11 @@ builds:
   swaps:
   - added: Silverbranch Bow
     removed: Golden Blade
-    reason: Conquest community 63% win over 244 matches (vs 56% on this god), taking
+    reason: Conquest community 64% win over 268 matches (vs 55% on this god), taking
       the model's weakest slot from Golden Blade
   - added: Deathbringer
     removed: Lernaean Bow
-    reason: Conquest community 62% win over 348 matches (vs 56% on this god), taking
+    reason: Conquest community 62% win over 382 matches (vs 55% on this god), taking
       the model's weakest slot from Lernaean Bow
   borrowed_from: Conquest
   starter: *id001

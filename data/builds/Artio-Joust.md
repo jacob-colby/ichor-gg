@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.41
-    win_rate: 0.5495
-    matches: 714
+    win_rate: 0.5456
+    matches: 790
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.45
     win_rate: 0.54
-    matches: 783
+    matches: 867
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Rod of Asclepius
     removed: Brawler’s Beat Stick
-    reason: Conquest community 64% win over 139 matches (vs 54% on this god), taking
+    reason: Conquest community 63% win over 154 matches (vs 54% on this god), taking
       the model's weakest slot from Brawler’s Beat Stick
   borrowed_from: Conquest
   starter: *id001

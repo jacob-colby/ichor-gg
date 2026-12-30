@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.3
-    win_rate: 0.5097
-    matches: 339
+    win_rate: 0.5127
+    matches: 372
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.38
-    win_rate: 0.52
-    matches: 429
+    pick_rate: 0.39
+    win_rate: 0.51
+    matches: 484
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Lifebinder
     removed: Magi's Cloak
-    reason: Conquest community 58% win over 226 matches (vs 51% on this god), taking
+    reason: Conquest community 58% win over 248 matches (vs 51% on this god), taking
       the model's weakest slot from Magi's Cloak
   borrowed_from: Conquest
   starter: *id001

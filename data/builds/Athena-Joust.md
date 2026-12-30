@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.45
-    win_rate: 0.5516
-    matches: 963
+    pick_rate: 0.44
+    win_rate: 0.545
+    matches: 1045
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.47
     win_rate: 0.51
-    matches: 1005
+    matches: 1116
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Deathbringer
     removed: Draconic Scale
-    reason: Conquest community 65% win over 86 matches (vs 53% on this god), taking
+    reason: Conquest community 64% win over 95 matches (vs 53% on this god), taking
       the model's weakest slot from Draconic Scale
   borrowed_from: Conquest
   starter: *id001

@@ -5,56 +5,56 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Unyielding
-  aspect_pick_rate: 0.22
+  aspect_pick_rate: 0.23
   aspect_win_rate: 0.52
   slot_order:
   - name: Eye of Erebus
     pick_rate: 0.35
-    win_rate: 0.53
+    win_rate: 0.52
     alternates:
     - name: Devourer's Gauntlet
-      pick_rate: 0.2
-      win_rate: 0.52
+      pick_rate: 0.21
+      win_rate: 0.54
     - name: Shifter's Shield
       pick_rate: 0.08
-      win_rate: 0.54
+      win_rate: 0.51
   - name: Prophetic Cloak
-    pick_rate: 0.22
-    win_rate: 0.53
+    pick_rate: 0.21
+    win_rate: 0.52
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.14
-      win_rate: 0.56
+      win_rate: 0.55
     - name: Sun Beam Bow
-      pick_rate: 0.1
-      win_rate: 0.54
+      pick_rate: 0.11
+      win_rate: 0.57
   - name: Ethereal Staff
     pick_rate: 0.1
-    win_rate: 0.57
+    win_rate: 0.56
     alternates:
     - name: Freya's Tears
       pick_rate: 0.09
-      win_rate: 0.49
+      win_rate: 0.47
     - name: Shifter's Shield
-      pick_rate: 0.07
-      win_rate: 0.54
+      pick_rate: 0.06
+      win_rate: 0.56
   - name: Freya's Tears
-    pick_rate: 0.17
-    win_rate: 0.54
+    pick_rate: 0.16
+    win_rate: 0.53
     alternates:
     - name: Soul Reaver
       pick_rate: 0.06
-      win_rate: 0.64
+      win_rate: 0.58
     - name: Ethereal Staff
-      pick_rate: 0.05
+      pick_rate: 0.04
       win_rate: 0.5
   - name: Soul Reaver
-    pick_rate: 0.09
-    win_rate: 0.58
+    pick_rate: 0.08
+    win_rate: 0.56
     alternates:
     - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.63
+      win_rate: 0.61
     - name: Shell of Rebuke
       pick_rate: 0.04
       win_rate: 0.7
@@ -63,74 +63,77 @@ builds:
     win_rate: 0.42
     alternates:
     - name: Hussar's Wings
-      pick_rate: 0.03
-      win_rate: 0.71
+      pick_rate: 0.02
+      win_rate: 0.68
     - name: Soul Reaver
       pick_rate: 0.02
-      win_rate: 0.63
+      win_rate: 0.6
   community_starters:
   - name: Bluestone Brooch
     pick_rate: 0.4
-    win_rate: 0.62
+    win_rate: 0.61
   - name: Bluestone Pendant
-    pick_rate: 0.21
-    win_rate: 0.44
+    pick_rate: 0.22
+    win_rate: 0.42
   - name: Death's Embrace
     pick_rate: 0.12
-    win_rate: 0.51
+    win_rate: 0.52
   community_relics:
   - name: Aegis of Acceleration
     pick_rate: 0.38
-    win_rate: 0.57
+    win_rate: 0.56
   - name: Phantom Shell
     pick_rate: 0.29
-    win_rate: 0.5
+    win_rate: 0.49
   - name: Sundering Arc
     pick_rate: 0.24
     win_rate: 0.52
   starter_sightings:
   - name: Bluestone Brooch
     pick_rate: 0.4
-    win_rate: 0.62
+    win_rate: 0.61
   - name: Bluestone Pendant
-    pick_rate: 0.21
-    win_rate: 0.44
+    pick_rate: 0.22
+    win_rate: 0.42
   - name: Death's Embrace
     pick_rate: 0.12
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Death's Toll
     pick_rate: 0.07
     win_rate: 0.53
   - name: Sundering Axe
     pick_rate: 0.03
     win_rate: 0.68
-  - name: Heroism
-    pick_rate: 0.02
-    win_rate: 0.62
   - name: Sands Of Time
     pick_rate: 0.02
     win_rate: 0.63
   - name: Selflessness
     pick_rate: 0.02
     win_rate: 0.2
-  - name: Vampiric Shroud
-    pick_rate: 0.02
-    win_rate: 0.46
   - name: Warrior's Axe
     pick_rate: 0.02
-    win_rate: 0.25
+    win_rate: 0.26
+  - name: Heroism
+    pick_rate: 0.01
+    win_rate: 0.62
+  - name: Vampiric Shroud
+    pick_rate: 0.01
+    win_rate: 0.46
   - name: War Flag
     pick_rate: 0.01
     win_rate: 0.5
-  - name: Pendulum of the Ages
-    pick_rate: 0.009
-    win_rate: 0.71
-  - name: Hunter's Cowl
-    pick_rate: 0.007
-    win_rate: 0.67
   - name: Sharpshooter's Arrow
-    pick_rate: 0.007
+    pick_rate: 0.009
     win_rate: 0.5
+  - name: Hunter's Cowl
+    pick_rate: 0.008
+    win_rate: 0.71
+  - name: Pendulum of the Ages
+    pick_rate: 0.008
+    win_rate: 0.71
+  - name: Archmage's Gem
+    pick_rate: 0.006
+    win_rate: 0.4
   - name: Blood-soaked Shroud
     pick_rate: 0.006
     win_rate: 0.6
@@ -143,90 +146,87 @@ builds:
   - name: War Banner
     pick_rate: 0.006
     win_rate: 0.4
-  - name: Archmage's Gem
-    pick_rate: 0.005
-    win_rate: 0.5
   - name: Bumba's Hammer
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.25
   - name: Conduit Gem
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.25
   relic_sightings:
   - name: Aegis of Acceleration
     pick_rate: 0.38
-    win_rate: 0.57
+    win_rate: 0.56
   - name: Phantom Shell
     pick_rate: 0.29
-    win_rate: 0.5
+    win_rate: 0.49
   - name: Sundering Arc
     pick_rate: 0.24
     win_rate: 0.52
   - name: Blink Rune
     pick_rate: 0.04
-    win_rate: 0.69
+    win_rate: 0.7
+  - name: Purification Beads
+    pick_rate: 0.03
+    win_rate: 0.35
   - name: Agility Relic
     pick_rate: 0.02
-    win_rate: 0.33
-  - name: Purification Beads
-    pick_rate: 0.02
-    win_rate: 0.39
+    win_rate: 0.37
   source_url: https://smitebrain.com/gods/jormungandr/
-  last_verified: '2026-12-29'
-  god_win_rate: 0.5357142857142857
-  god_matches_won: 435
-  god_matches_played: 812
+  last_verified: '2026-12-30'
+  god_win_rate: 0.5296752519596865
+  god_matches_won: 473
+  god_matches_played: 893
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-29'
-  god_matches_analyzed: 23740
+  god_window_end: '2026-12-30'
+  god_matches_analyzed: 25599
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.61
-    win_rate: 0.558
-    matches: 495
+    pick_rate: 0.62
+    win_rate: 0.5426
+    matches: 554
     basis: community
   relic:
     name: Aegis of Acceleration
     pick_rate: 0.38
-    win_rate: 0.57
-    matches: 309
+    win_rate: 0.56
+    matches: 339
     basis: community
 - source: suggested
   archetype: core
   slot_order:
   - Berserker's Shield
-  - Prophetic Cloak
   - Ethereal Staff
+  - Hide of the Nemean Lion
   - Shifter's Shield
   - Freya's Tears
-  - Hide of the Nemean Lion
+  - Hussar's Wings
   flex_slots:
+  - Ethereal Staff
   - Berserker's Shield
-  - Prophetic Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Prophetic Cloak — magical protection
+    swap_item: Prophetic Cloak
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Amanita Charm — physical protection
+    swap_item: Amanita Charm
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
-    this god: Berserker''s Shield, Amanita Charm, Shield Splitter, Rod of Tahuti,
-    Kinetic Cuirass, Genji''s Guard, Jotunn''s Revenge, Gluttonous Grimoire, Soul
-    Gem, Tyrfing, Shield of the Phoenix, Breastplate of Valor, Runeforged Hammer,
-    Draconic Scale, Golden Blade, Oni Hunter''s Garb, Erosion, Nimble Ring, Hydra''s
-    Lament, Xibalban Effigy, Pharaoh''s Curse, Shogun''s Ofuda, Midgardian Mail, Bragi''s
-    Harp, Screeching Gargoyle, Stone of Binding, Lernaean Bow, Ragnarok''s Wake, Helm
-    of Darkness, Avenging Blade, Dominance, Gladiator''s Shield, Wyrmskin Hide, Void
-    Stone, Tekko-Kagi, Void Shield, Sanguine Lash, Hussar''s Wings.'
+    this god: Hussar''s Wings, Berserker''s Shield, Amanita Charm, Shield Splitter,
+    Rod of Tahuti, Kinetic Cuirass, Genji''s Guard, Jotunn''s Revenge, Gluttonous
+    Grimoire, Soul Gem, Tyrfing, Shield of the Phoenix, Breastplate of Valor, Runeforged
+    Hammer, Draconic Scale, Golden Blade, Oni Hunter''s Garb, Erosion, Nimble Ring,
+    Hydra''s Lament, Xibalban Effigy, Pharaoh''s Curse, Shogun''s Ofuda, Midgardian
+    Mail, Bragi''s Harp, Screeching Gargoyle, Stone of Binding, Lernaean Bow, Ragnarok''s
+    Wake, Helm of Darkness, Avenging Blade, Dominance, Gladiator''s Shield, Wyrmskin
+    Hide, Void Stone, Tekko-Kagi, Void Shield, Sanguine Lash.'
   slot_scores:
     Berserker's Shield:
       total: 0.48
@@ -234,67 +234,67 @@ builds:
       win: 0.37
       pick: 0.0
       fit: 0.44
-    Prophetic Cloak:
-      total: 0.48
-      efficiency: 0.45
-      win: 0.54
-      pick: 0.44
-      fit: 0.4
     Ethereal Staff:
       total: 0.49
       efficiency: 0.49
-      win: 0.6
-      pick: 0.24
+      win: 0.59
+      pick: 0.23
       fit: 0.27
-    Shifter's Shield:
-      total: 0.5
-      efficiency: 0.51
-      win: 0.55
-      pick: 0.27
-      fit: 0.44
-    Freya's Tears:
-      total: 0.53
-      efficiency: 0.61
-      win: 0.54
-      pick: 0.42
-      fit: 0.4
     Hide of the Nemean Lion:
-      total: 0.5
+      total: 0.52
       efficiency: 0.55
-      win: 0.58
+      win: 0.61
       pick: 0.11
       fit: 0.28
+    Shifter's Shield:
+      total: 0.49
+      efficiency: 0.51
+      win: 0.53
+      pick: 0.28
+      fit: 0.44
+    Freya's Tears:
+      total: 0.52
+      efficiency: 0.61
+      win: 0.52
+      pick: 0.41
+      fit: 0.4
+    Hussar's Wings:
+      total: 0.58
+      efficiency: 0.4
+      win: 0.81
+      pick: 0.1
+      fit: 0.44
   community_ordered:
-  - Prophetic Cloak
   - Ethereal Staff
+  - Hide of the Nemean Lion
   - Shifter's Shield
   - Freya's Tears
-  - Hide of the Nemean Lion
+  - Hussar's Wings
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.61
-    win_rate: 0.558
-    matches: 495
+    pick_rate: 0.62
+    win_rate: 0.5426
+    matches: 554
     basis: community
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.38
-    win_rate: 0.57
-    matches: 309
+    win_rate: 0.56
+    matches: 339
     basis: community
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Berserker's Shield
   - Ethereal Staff
-  - Shifter's Shield
   - Hide of the Nemean Lion
+  - Shifter's Shield
   - Freya's Tears
+  - Hussar's Wings
   - Amanita Charm
   flex_slots:
+  - Amanita Charm
   - Shifter's Shield
-  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -303,8 +303,8 @@ builds:
     swap: Prophetic Cloak — magical protection
     swap_item: Prophetic Cloak
   - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
+    swap: Berserker's Shield — physical protection
+    swap_item: Berserker's Shield
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -318,36 +318,36 @@ builds:
     Glorious Pridwen, Dominance, Sphere of Negation, Gladiator''s Shield, Wyrmskin
     Hide, Umbral Link, Spirit Robe.'
   slot_scores:
-    Berserker's Shield:
-      total: 0.49
-      efficiency: 0.72
-      win: 0.37
-      pick: 0.0
-      fit: 0.45
     Ethereal Staff:
       total: 0.54
       efficiency: 0.49
-      win: 0.6
-      pick: 0.24
+      win: 0.59
+      pick: 0.23
       fit: 0.6
-    Shifter's Shield:
-      total: 0.5
-      efficiency: 0.51
-      win: 0.55
-      pick: 0.27
-      fit: 0.42
     Hide of the Nemean Lion:
-      total: 0.5
+      total: 0.52
       efficiency: 0.55
-      win: 0.58
+      win: 0.61
       pick: 0.11
       fit: 0.29
+    Shifter's Shield:
+      total: 0.49
+      efficiency: 0.51
+      win: 0.53
+      pick: 0.28
+      fit: 0.42
     Freya's Tears:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
-      win: 0.54
-      pick: 0.42
+      win: 0.52
+      pick: 0.41
       fit: 0.34
+    Hussar's Wings:
+      total: 0.57
+      efficiency: 0.4
+      win: 0.81
+      pick: 0.1
+      fit: 0.42
     Amanita Charm:
       total: 0.52
       efficiency: 0.69
@@ -356,9 +356,10 @@ builds:
       fit: 0.72
   community_ordered:
   - Ethereal Staff
-  - Shifter's Shield
   - Hide of the Nemean Lion
+  - Shifter's Shield
   - Freya's Tears
+  - Hussar's Wings
   starter: *id001
   relic: *id002
 - source: suggested
@@ -366,13 +367,13 @@ builds:
   slot_order:
   - Ethereal Staff
   - Hide of the Nemean Lion
-  - Ancient Signet
   - Shifter's Shield
   - Freya's Tears
   - Rod of Tahuti
+  - Hussar's Wings
   flex_slots:
   - Ethereal Staff
-  - Ancient Signet
+  - Shifter's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -397,34 +398,28 @@ builds:
     Bragi''s Harp, Pendulum Blade, Riptalon, Oath-Sworn Spear.'
   slot_scores:
     Ethereal Staff:
-      total: 0.49
+      total: 0.48
       efficiency: 0.49
-      win: 0.6
-      pick: 0.24
+      win: 0.59
+      pick: 0.23
       fit: 0.23
     Hide of the Nemean Lion:
-      total: 0.49
+      total: 0.51
       efficiency: 0.55
-      win: 0.58
+      win: 0.61
       pick: 0.11
       fit: 0.22
-    Ancient Signet:
-      total: 0.48
-      efficiency: 0.56
-      win: 0.57
-      pick: 0.1
-      fit: 0.13
     Shifter's Shield:
-      total: 0.49
+      total: 0.48
       efficiency: 0.51
-      win: 0.55
-      pick: 0.27
+      win: 0.53
+      pick: 0.28
       fit: 0.34
     Freya's Tears:
-      total: 0.52
+      total: 0.51
       efficiency: 0.61
-      win: 0.54
-      pick: 0.42
+      win: 0.52
+      pick: 0.41
       fit: 0.31
     Rod of Tahuti:
       total: 0.49
@@ -432,12 +427,18 @@ builds:
       win: 0.37
       pick: 0.0
       fit: 0.28
+    Hussar's Wings:
+      total: 0.56
+      efficiency: 0.4
+      win: 0.81
+      pick: 0.1
+      fit: 0.34
   community_ordered:
   - Ethereal Staff
   - Hide of the Nemean Lion
-  - Ancient Signet
   - Shifter's Shield
   - Freya's Tears
+  - Hussar's Wings
   starter: *id001
   relic: *id002
 - source: suggested
@@ -446,9 +447,9 @@ builds:
   - Golden Blade
   - Berserker's Shield
   - Tyrfing
-  - Shifter's Shield
-  - Freya's Tears
   - Hide of the Nemean Lion
+  - Freya's Tears
+  - Hussar's Wings
   flex_slots:
   - Tyrfing
   - Golden Blade
@@ -457,11 +458,11 @@ builds:
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Prophetic Cloak — magical protection
-    swap_item: Prophetic Cloak
+    swap: Shifter's Shield — magical protection
+    swap_item: Shifter's Shield
   - vs_tag: physical_heavy
-    swap: Amanita Charm — physical protection
-    swap_item: Amanita Charm
+    swap: Prophetic Cloak — physical protection
+    swap_item: Prophetic Cloak
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -493,28 +494,28 @@ builds:
       win: 0.37
       pick: 0.0
       fit: 0.53
-    Shifter's Shield:
-      total: 0.49
-      efficiency: 0.51
-      win: 0.55
-      pick: 0.27
-      fit: 0.37
+    Hide of the Nemean Lion:
+      total: 0.51
+      efficiency: 0.55
+      win: 0.61
+      pick: 0.11
+      fit: 0.24
     Freya's Tears:
       total: 0.52
       efficiency: 0.61
-      win: 0.54
-      pick: 0.42
+      win: 0.52
+      pick: 0.41
       fit: 0.33
-    Hide of the Nemean Lion:
-      total: 0.49
-      efficiency: 0.55
-      win: 0.58
-      pick: 0.11
-      fit: 0.24
+    Hussar's Wings:
+      total: 0.57
+      efficiency: 0.4
+      win: 0.81
+      pick: 0.1
+      fit: 0.37
   community_ordered:
-  - Shifter's Shield
-  - Freya's Tears
   - Hide of the Nemean Lion
+  - Freya's Tears
+  - Hussar's Wings
   starter: *id001
   relic: *id002
 - source: suggested
@@ -524,18 +525,18 @@ builds:
   - Eye of Erebus
   - Ethereal Staff
   - Hide of the Nemean Lion
-  - Shifter's Shield
   - Freya's Tears
+  - Hussar's Wings
   flex_slots:
-  - Shifter's Shield
+  - Ethereal Staff
   - Eye of Erebus
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Shifter's Shield — magical protection
+    swap_item: Shifter's Shield
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -554,48 +555,48 @@ builds:
     Glorious Pridwen, Pendulum Blade.'
   slot_scores:
     Prophetic Cloak:
-      total: 0.5
+      total: 0.49
       efficiency: 0.45
-      win: 0.54
-      pick: 0.44
+      win: 0.53
+      pick: 0.43
       fit: 0.52
     Eye of Erebus:
-      total: 0.49
+      total: 0.48
       efficiency: 0.55
-      win: 0.54
+      win: 0.53
       pick: 0.49
       fit: 0.21
     Ethereal Staff:
       total: 0.49
       efficiency: 0.49
-      win: 0.6
-      pick: 0.24
+      win: 0.59
+      pick: 0.23
       fit: 0.28
     Hide of the Nemean Lion:
-      total: 0.49
+      total: 0.51
       efficiency: 0.55
-      win: 0.58
+      win: 0.61
       pick: 0.11
       fit: 0.23
-    Shifter's Shield:
-      total: 0.49
-      efficiency: 0.51
-      win: 0.55
-      pick: 0.27
-      fit: 0.36
     Freya's Tears:
-      total: 0.55
+      total: 0.54
       efficiency: 0.61
-      win: 0.54
-      pick: 0.42
+      win: 0.52
+      pick: 0.41
       fit: 0.52
+    Hussar's Wings:
+      total: 0.57
+      efficiency: 0.4
+      win: 0.81
+      pick: 0.1
+      fit: 0.36
   community_ordered:
   - Prophetic Cloak
   - Eye of Erebus
   - Ethereal Staff
   - Hide of the Nemean Lion
-  - Shifter's Shield
   - Freya's Tears
+  - Hussar's Wings
   starter: *id001
   relic: *id002
 - source: suggested
@@ -606,10 +607,10 @@ builds:
   - Ancient Signet
   - Shifter's Shield
   - Freya's Tears
-  - Rod of Tahuti
+  - Hussar's Wings
   flex_slots:
+  - Ethereal Staff
   - Ancient Signet
-  - Rod of Tahuti
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -637,45 +638,46 @@ builds:
     Ethereal Staff:
       total: 0.49
       efficiency: 0.49
-      win: 0.6
-      pick: 0.24
+      win: 0.59
+      pick: 0.23
       fit: 0.25
     Hide of the Nemean Lion:
-      total: 0.5
+      total: 0.51
       efficiency: 0.55
-      win: 0.58
+      win: 0.61
       pick: 0.11
       fit: 0.25
     Ancient Signet:
-      total: 0.48
+      total: 0.47
       efficiency: 0.56
-      win: 0.57
+      win: 0.56
       pick: 0.1
       fit: 0.14
     Shifter's Shield:
-      total: 0.5
+      total: 0.49
       efficiency: 0.51
-      win: 0.55
-      pick: 0.27
+      win: 0.53
+      pick: 0.28
       fit: 0.39
     Freya's Tears:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
-      win: 0.54
-      pick: 0.42
+      win: 0.52
+      pick: 0.41
       fit: 0.35
-    Rod of Tahuti:
-      total: 0.47
-      efficiency: 0.81
-      win: 0.37
-      pick: 0.0
-      fit: 0.18
+    Hussar's Wings:
+      total: 0.57
+      efficiency: 0.4
+      win: 0.81
+      pick: 0.1
+      fit: 0.39
   community_ordered:
   - Ethereal Staff
   - Hide of the Nemean Lion
   - Ancient Signet
   - Shifter's Shield
   - Freya's Tears
+  - Hussar's Wings
   starter: *id001
   relic: *id002
 - source: suggested
@@ -684,19 +686,19 @@ builds:
   - Ethereal Staff
   - Hide of the Nemean Lion
   - Ancient Signet
-  - Shifter's Shield
   - Freya's Tears
   - Rod of Tahuti
+  - Hussar's Wings
   flex_slots:
-  - Shifter's Shield
+  - Ancient Signet
   - Rod of Tahuti
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Prophetic Cloak — magical protection
-    swap_item: Prophetic Cloak
+    swap: Shifter's Shield — magical protection
+    swap_item: Shifter's Shield
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -716,32 +718,26 @@ builds:
     Ethereal Staff:
       total: 0.5
       efficiency: 0.49
-      win: 0.6
-      pick: 0.24
+      win: 0.59
+      pick: 0.23
       fit: 0.34
     Hide of the Nemean Lion:
-      total: 0.49
+      total: 0.51
       efficiency: 0.55
-      win: 0.58
+      win: 0.61
       pick: 0.11
       fit: 0.22
     Ancient Signet:
       total: 0.49
       efficiency: 0.56
-      win: 0.57
+      win: 0.56
       pick: 0.1
       fit: 0.25
-    Shifter's Shield:
-      total: 0.49
-      efficiency: 0.51
-      win: 0.55
-      pick: 0.27
-      fit: 0.34
     Freya's Tears:
-      total: 0.52
+      total: 0.51
       efficiency: 0.61
-      win: 0.54
-      pick: 0.42
+      win: 0.52
+      pick: 0.41
       fit: 0.31
     Rod of Tahuti:
       total: 0.49
@@ -749,12 +745,18 @@ builds:
       win: 0.37
       pick: 0.0
       fit: 0.27
+    Hussar's Wings:
+      total: 0.56
+      efficiency: 0.4
+      win: 0.81
+      pick: 0.1
+      fit: 0.34
   community_ordered:
   - Ethereal Staff
   - Hide of the Nemean Lion
   - Ancient Signet
-  - Shifter's Shield
   - Freya's Tears
+  - Hussar's Wings
   starter: *id001
   relic: *id002
 - source: suggested
@@ -817,10 +819,10 @@ builds:
       pick: 0.0
       fit: 0.46
     Freya's Tears:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
-      win: 0.54
-      pick: 0.42
+      win: 0.52
+      pick: 0.41
       fit: 0.4
     Amanita Charm:
       total: 0.47
@@ -850,61 +852,61 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-29'
-    matches: 146
-    wins: 78
-    win_share: 0.53
+    window_end: '2026-12-30'
+    matches: 164
+    wins: 89
+    win_share: 0.54
     aggregate:
-      aspect_matches: 180
-      aspect_win_rate: 0.522
-      no_aspect_matches: 632
-      no_aspect_win_rate: 0.54
+      aspect_matches: 202
+      aspect_win_rate: 0.525
+      no_aspect_matches: 691
+      no_aspect_win_rate: 0.531
     roles:
     - role: Solo
-      matches: 77
-      share: 0.53
+      matches: 92
+      share: 0.56
     - role: Support
-      matches: 58
-      share: 0.4
+      matches: 61
+      share: 0.37
     - role: Mid
       matches: 7
-      share: 0.05
+      share: 0.04
     - role: Jungle
       matches: 4
-      share: 0.03
+      share: 0.02
     base_role: Solo Support
-    base_role_share: 0.92
+    base_role_share: 0.93
     role_shift: null
     items:
     - name: Devourer's Gauntlet
-      share: 0.53
+      share: 0.55
     - name: Sun Beam Bow
-      share: 0.47
-    - name: Freya's Tears
-      share: 0.29
+      share: 0.51
     - name: Dominance
-      share: 0.25
-    - name: Silverbranch Bow
-      share: 0.25
-    - name: Genji's Guard
-      share: 0.23
+      share: 0.29
+    - name: Freya's Tears
+      share: 0.26
     - name: Musashi's Dual Swords
-      share: 0.23
-    - name: Stampede
+      share: 0.24
+    - name: Silverbranch Bow
+      share: 0.24
+    - name: Genji's Guard
       share: 0.21
+    - name: Avenging Blade
+      share: 0.18
     starters:
     - name: Death's Embrace
-      share: 0.48
+      share: 0.5
     - name: Death's Toll
-      share: 0.13
+      share: 0.14
     - name: Heroism
-      share: 0.08
-    - name: Bluestone Brooch
       share: 0.07
-    - name: Bluestone Pendant
+    - name: Bluestone Brooch
       share: 0.06
-    - name: Selflessness
+    - name: Bluestone Pendant
       share: 0.05
+    - name: Selflessness
+      share: 0.04
     - name: Sundering Axe
       share: 0.04
     - name: War Banner
@@ -917,13 +919,13 @@ community_aspects:
       share: 0.01
     relics:
     - name: Aegis of Acceleration
-      share: 0.51
+      share: 0.54
     - name: Phantom Shell
       share: 0.21
     - name: Blink Rune
-      share: 0.15
+      share: 0.13
     matches_by_window:
-      ob50: 146
+      ob50: 164
       ob49: 130
       ob48: 131
 ---

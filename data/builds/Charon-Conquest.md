@@ -5,62 +5,62 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Tollkeeper
-  aspect_pick_rate: 0.18
+  aspect_pick_rate: 0.17
   aspect_win_rate: 0.45
   slot_order:
   - name: Lifebinder
     pick_rate: 0.16
-    win_rate: 0.49
+    win_rate: 0.5
     alternates:
     - name: Chronos' Pendant
-      pick_rate: 0.13
-      win_rate: 0.48
+      pick_rate: 0.12
+      win_rate: 0.49
     - name: Gauntlet of Thebes
-      pick_rate: 0.1
-      win_rate: 0.51
+      pick_rate: 0.09
+      win_rate: 0.5
   - name: Prophetic Cloak
     pick_rate: 0.13
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Freya's Tears
       pick_rate: 0.11
-      win_rate: 0.44
+      win_rate: 0.43
     - name: Chronos' Pendant
       pick_rate: 0.09
-      win_rate: 0.58
+      win_rate: 0.56
   - name: Freya's Tears
     pick_rate: 0.18
-    win_rate: 0.49
+    win_rate: 0.47
     alternates:
+    - name: Genji's Guard
+      pick_rate: 0.07
+      win_rate: 0.5
     - name: Soul Reaver
       pick_rate: 0.06
-      win_rate: 0.62
-    - name: Genji's Guard
-      pick_rate: 0.06
-      win_rate: 0.48
+      win_rate: 0.61
   - name: Ethereal Staff
     pick_rate: 0.06
-    win_rate: 0.56
+    win_rate: 0.55
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.12
+      pick_rate: 0.11
       win_rate: 0.6
     - name: Shell of Rebuke
-      pick_rate: 0.05
-      win_rate: 0.4
+      pick_rate: 0.06
+      win_rate: 0.43
   - name: Rod of Tahuti
     pick_rate: 0.05
-    win_rate: 0.64
+    win_rate: 0.66
     alternates:
     - name: Freya's Tears
       pick_rate: 0.05
-      win_rate: 0.43
+      win_rate: 0.47
     - name: Ethereal Staff
       pick_rate: 0.04
-      win_rate: 0.56
+      win_rate: 0.53
   - name: Engraved Guard
     pick_rate: 0.03
-    win_rate: 0.57
+    win_rate: 0.54
     alternates:
     - name: Sage's Ring
       pick_rate: 0.02
@@ -73,31 +73,31 @@ builds:
     pick_rate: 0.41
     win_rate: 0.59
   - name: Bluestone Pendant
-    pick_rate: 0.32
-    win_rate: 0.38
+    pick_rate: 0.33
+    win_rate: 0.39
   - name: Heroism
     pick_rate: 0.06
-    win_rate: 0.51
+    win_rate: 0.52
   community_relics:
   - name: Phantom Shell
     pick_rate: 0.44
     win_rate: 0.46
   - name: Aegis of Acceleration
     pick_rate: 0.22
-    win_rate: 0.55
+    win_rate: 0.54
   - name: Purification Beads
     pick_rate: 0.18
-    win_rate: 0.46
+    win_rate: 0.47
   starter_sightings:
   - name: Bluestone Brooch
     pick_rate: 0.41
     win_rate: 0.59
   - name: Bluestone Pendant
-    pick_rate: 0.32
-    win_rate: 0.38
+    pick_rate: 0.33
+    win_rate: 0.39
   - name: Heroism
     pick_rate: 0.06
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Selflessness
     pick_rate: 0.05
     win_rate: 0.38
@@ -106,31 +106,31 @@ builds:
     win_rate: 0.47
   - name: Conduit Gem
     pick_rate: 0.03
-    win_rate: 0.42
+    win_rate: 0.4
   - name: Pendulum of the Ages
     pick_rate: 0.02
     win_rate: 0.36
   - name: Sands Of Time
-    pick_rate: 0.01
-    win_rate: 0.42
+    pick_rate: 0.02
+    win_rate: 0.43
   - name: War Flag
     pick_rate: 0.01
     win_rate: 0.55
+  - name: Warrior's Axe
+    pick_rate: 0.008
+    win_rate: 0.43
+  - name: Sundering Axe
+    pick_rate: 0.007
+    win_rate: 1.0
   - name: War Banner
     pick_rate: 0.007
     win_rate: 0.67
-  - name: Warrior's Axe
-    pick_rate: 0.007
-    win_rate: 0.5
-  - name: Sundering Axe
-    pick_rate: 0.006
-    win_rate: 1.0
+  - name: Gilded Arrow
+    pick_rate: 0.005
+    win_rate: 0.0
   - name: Vampiric Shroud
     pick_rate: 0.005
     win_rate: 0.25
-  - name: Gilded Arrow
-    pick_rate: 0.004
-    win_rate: 0.0
   - name: Blood-soaked Shroud
     pick_rate: 0.002
     win_rate: 0.0
@@ -146,10 +146,10 @@ builds:
     win_rate: 0.46
   - name: Aegis of Acceleration
     pick_rate: 0.22
-    win_rate: 0.55
+    win_rate: 0.54
   - name: Purification Beads
     pick_rate: 0.18
-    win_rate: 0.46
+    win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.14
     win_rate: 0.48
@@ -160,39 +160,39 @@ builds:
     pick_rate: 0.006
     win_rate: 0.4
   source_url: https://smitebrain.com/gods/charon/
-  last_verified: '2026-12-29'
-  god_win_rate: 0.4836759371221282
-  god_matches_won: 400
-  god_matches_played: 827
+  last_verified: '2026-12-30'
+  god_win_rate: 0.4836527621195039
+  god_matches_won: 429
+  god_matches_played: 887
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-29'
-  god_matches_analyzed: 23740
+  god_window_end: '2026-12-30'
+  god_matches_analyzed: 25599
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.73
-    win_rate: 0.4979
-    matches: 604
+    pick_rate: 0.74
+    win_rate: 0.5008
+    matches: 656
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.44
     win_rate: 0.46
-    matches: 364
+    matches: 390
     basis: community
 - source: suggested
   archetype: core
   slot_order:
   - Genji's Guard
+  - Chronos' Pendant
   - Prophetic Cloak
   - Freya's Tears
-  - Soul Reaver
   - Rod of Tahuti
   - Amanita Charm
   flex_slots:
-  - Soul Reaver
   - Amanita Charm
+  - Chronos' Pendant
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -216,33 +216,33 @@ builds:
     Glorious Pridwen.'
   slot_scores:
     Genji's Guard:
-      total: 0.52
+      total: 0.53
       efficiency: 0.69
-      win: 0.48
-      pick: 0.09
+      win: 0.5
+      pick: 0.11
       fit: 0.35
+    Chronos' Pendant:
+      total: 0.49
+      efficiency: 0.56
+      win: 0.56
+      pick: 0.12
+      fit: 0.2
     Prophetic Cloak:
       total: 0.49
       efficiency: 0.45
-      win: 0.54
+      win: 0.53
       pick: 0.18
       fit: 0.57
     Freya's Tears:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
-      win: 0.49
+      win: 0.47
       pick: 0.28
       fit: 0.57
-    Soul Reaver:
-      total: 0.49
-      efficiency: 0.46
-      win: 0.62
-      pick: 0.09
-      fit: 0.28
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.81
-      win: 0.64
+      win: 0.66
       pick: 0.11
       fit: 0.14
     Amanita Charm:
@@ -253,35 +253,35 @@ builds:
       fit: 0.64
   community_ordered:
   - Genji's Guard
+  - Chronos' Pendant
   - Prophetic Cloak
   - Freya's Tears
-  - Soul Reaver
   - Rod of Tahuti
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.73
-    win_rate: 0.4979
-    matches: 604
+    pick_rate: 0.74
+    win_rate: 0.5008
+    matches: 656
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.44
     win_rate: 0.46
-    matches: 364
+    matches: 390
     basis: community
 - source: suggested
   archetype: bruiser
   slot_order:
   - Genji's Guard
+  - Chronos' Pendant
   - Ethereal Staff
   - Freya's Tears
-  - Soul Reaver
   - Rod of Tahuti
   - Amanita Charm
   flex_slots:
-  - Genji's Guard
-  - Soul Reaver
+  - Freya's Tears
+  - Chronos' Pendant
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -304,33 +304,33 @@ builds:
     Negation, Void Shield, Umbral Link, Hussar''s Wings, Spirit Robe.'
   slot_scores:
     Genji's Guard:
-      total: 0.51
+      total: 0.52
       efficiency: 0.69
-      win: 0.48
-      pick: 0.09
+      win: 0.5
+      pick: 0.11
       fit: 0.32
-    Ethereal Staff:
-      total: 0.54
-      efficiency: 0.49
+    Chronos' Pendant:
+      total: 0.49
+      efficiency: 0.56
       win: 0.56
+      pick: 0.12
+      fit: 0.21
+    Ethereal Staff:
+      total: 0.53
+      efficiency: 0.49
+      win: 0.55
       pick: 0.1
       fit: 0.72
     Freya's Tears:
-      total: 0.52
+      total: 0.51
       efficiency: 0.61
-      win: 0.49
+      win: 0.47
       pick: 0.28
       fit: 0.51
-    Soul Reaver:
-      total: 0.49
-      efficiency: 0.46
-      win: 0.62
-      pick: 0.09
-      fit: 0.29
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.81
-      win: 0.64
+      win: 0.66
       pick: 0.11
       fit: 0.14
     Amanita Charm:
@@ -341,9 +341,9 @@ builds:
       fit: 0.92
   community_ordered:
   - Genji's Guard
+  - Chronos' Pendant
   - Ethereal Staff
   - Freya's Tears
-  - Soul Reaver
   - Rod of Tahuti
   starter: *id001
   relic: *id002
@@ -351,24 +351,24 @@ builds:
   archetype: anti-tank
   slot_order:
   - Genji's Guard
-  - Prophetic Cloak
+  - Chronos' Pendant
   - Ethereal Staff
   - Freya's Tears
   - Soul Reaver
   - Rod of Tahuti
   flex_slots:
+  - Chronos' Pendant
   - Ethereal Staff
-  - Prophetic Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Prophetic Cloak — magical protection
+    swap_item: Prophetic Cloak
   - vs_tag: physical_heavy
-    swap: Kinetic Cuirass — physical protection
-    swap_item: Kinetic Cuirass
+    swap: Amanita Charm — physical protection
+    swap_item: Amanita Charm
   - vs_tag: sustain
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
@@ -381,44 +381,44 @@ builds:
     Ragnarok''s Wake, Gladiator''s Shield, The World Stone, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
-      total: 0.5
+      total: 0.51
       efficiency: 0.69
-      win: 0.48
-      pick: 0.09
+      win: 0.5
+      pick: 0.11
       fit: 0.25
-    Prophetic Cloak:
-      total: 0.47
-      efficiency: 0.45
-      win: 0.54
-      pick: 0.18
-      fit: 0.41
+    Chronos' Pendant:
+      total: 0.48
+      efficiency: 0.56
+      win: 0.56
+      pick: 0.12
+      fit: 0.14
     Ethereal Staff:
       total: 0.47
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.1
       fit: 0.29
     Freya's Tears:
-      total: 0.51
+      total: 0.5
       efficiency: 0.61
-      win: 0.49
+      win: 0.47
       pick: 0.28
       fit: 0.41
     Soul Reaver:
       total: 0.48
       efficiency: 0.46
-      win: 0.62
+      win: 0.61
       pick: 0.09
       fit: 0.26
     Rod of Tahuti:
-      total: 0.63
+      total: 0.64
       efficiency: 0.81
-      win: 0.64
+      win: 0.66
       pick: 0.11
       fit: 0.38
   community_ordered:
   - Genji's Guard
-  - Prophetic Cloak
+  - Chronos' Pendant
   - Ethereal Staff
   - Freya's Tears
   - Soul Reaver
@@ -460,10 +460,10 @@ builds:
     Shield.'
   slot_scores:
     Genji's Guard:
-      total: 0.49
+      total: 0.5
       efficiency: 0.69
-      win: 0.48
-      pick: 0.09
+      win: 0.5
+      pick: 0.11
       fit: 0.2
     Nimble Ring:
       total: 0.4
@@ -478,15 +478,15 @@ builds:
       pick: 0.0
       fit: 0.44
     Freya's Tears:
-      total: 0.5
+      total: 0.49
       efficiency: 0.61
-      win: 0.49
+      win: 0.47
       pick: 0.28
       fit: 0.33
     Rod of Tahuti:
-      total: 0.59
+      total: 0.6
       efficiency: 0.81
-      win: 0.64
+      win: 0.66
       pick: 0.11
       fit: 0.08
     Eros' Bow:
@@ -511,8 +511,8 @@ builds:
   - Soul Reaver
   - Rod of Tahuti
   flex_slots:
+  - Prophetic Cloak
   - Soul Reaver
-  - Chronos' Pendant
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
@@ -536,39 +536,39 @@ builds:
     Pridwen, Void Stone.'
   slot_scores:
     Genji's Guard:
-      total: 0.53
+      total: 0.54
       efficiency: 0.69
-      win: 0.48
-      pick: 0.09
+      win: 0.5
+      pick: 0.11
       fit: 0.45
     Chronos' Pendant:
-      total: 0.48
+      total: 0.51
       efficiency: 0.56
-      win: 0.48
-      pick: 0.13
+      win: 0.56
+      pick: 0.12
       fit: 0.39
     Prophetic Cloak:
-      total: 0.5
+      total: 0.49
       efficiency: 0.45
-      win: 0.54
+      win: 0.53
       pick: 0.18
       fit: 0.6
     Freya's Tears:
-      total: 0.54
+      total: 0.53
       efficiency: 0.61
-      win: 0.49
+      win: 0.47
       pick: 0.28
       fit: 0.6
     Soul Reaver:
-      total: 0.49
+      total: 0.48
       efficiency: 0.46
-      win: 0.62
+      win: 0.61
       pick: 0.09
       fit: 0.29
     Rod of Tahuti:
       total: 0.6
       efficiency: 0.81
-      win: 0.64
+      win: 0.66
       pick: 0.11
       fit: 0.13
   community_ordered:
@@ -584,21 +584,21 @@ builds:
   archetype: strength
   slot_order:
   - Genji's Guard
-  - Prophetic Cloak
+  - Chronos' Pendant
   - Ethereal Staff
   - Freya's Tears
   - Soul Reaver
   - Rod of Tahuti
   flex_slots:
+  - Chronos' Pendant
   - Ethereal Staff
-  - Prophetic Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Prophetic Cloak — magical protection
+    swap_item: Prophetic Cloak
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -617,44 +617,44 @@ builds:
     Shield, Pendulum Blade, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
-      total: 0.5
+      total: 0.51
       efficiency: 0.69
-      win: 0.48
-      pick: 0.09
+      win: 0.5
+      pick: 0.11
       fit: 0.21
-    Prophetic Cloak:
-      total: 0.46
-      efficiency: 0.45
-      win: 0.54
-      pick: 0.18
-      fit: 0.35
-    Ethereal Staff:
+    Chronos' Pendant:
       total: 0.47
-      efficiency: 0.49
+      efficiency: 0.56
       win: 0.56
+      pick: 0.12
+      fit: 0.12
+    Ethereal Staff:
+      total: 0.46
+      efficiency: 0.49
+      win: 0.55
       pick: 0.1
       fit: 0.26
     Freya's Tears:
-      total: 0.5
+      total: 0.49
       efficiency: 0.61
-      win: 0.49
+      win: 0.47
       pick: 0.28
       fit: 0.35
     Soul Reaver:
       total: 0.48
       efficiency: 0.46
-      win: 0.62
+      win: 0.61
       pick: 0.09
       fit: 0.25
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.81
-      win: 0.64
+      win: 0.66
       pick: 0.11
       fit: 0.19
   community_ordered:
   - Genji's Guard
-  - Prophetic Cloak
+  - Chronos' Pendant
   - Ethereal Staff
   - Freya's Tears
   - Soul Reaver
@@ -665,24 +665,24 @@ builds:
   archetype: str-int
   slot_order:
   - Genji's Guard
-  - Prophetic Cloak
+  - Chronos' Pendant
   - Ethereal Staff
   - Freya's Tears
   - Soul Reaver
   - Rod of Tahuti
   flex_slots:
+  - Freya's Tears
   - Ethereal Staff
-  - Prophetic Cloak
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Prophetic Cloak — magical protection
+    swap_item: Prophetic Cloak
   - vs_tag: physical_heavy
-    swap: Shield Splitter — physical protection
-    swap_item: Shield Splitter
+    swap: Amanita Charm — physical protection
+    swap_item: Amanita Charm
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -698,44 +698,44 @@ builds:
     Avenging Blade, Bragi''s Harp, Wyrmskin Hide, Gladiator''s Shield, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
-      total: 0.5
+      total: 0.51
       efficiency: 0.69
-      win: 0.48
-      pick: 0.09
+      win: 0.5
+      pick: 0.11
       fit: 0.21
-    Prophetic Cloak:
-      total: 0.46
-      efficiency: 0.45
-      win: 0.54
-      pick: 0.18
-      fit: 0.35
+    Chronos' Pendant:
+      total: 0.49
+      efficiency: 0.56
+      win: 0.56
+      pick: 0.12
+      fit: 0.24
     Ethereal Staff:
       total: 0.48
       efficiency: 0.49
-      win: 0.56
+      win: 0.55
       pick: 0.1
       fit: 0.38
     Freya's Tears:
-      total: 0.5
+      total: 0.49
       efficiency: 0.61
-      win: 0.49
+      win: 0.47
       pick: 0.28
       fit: 0.35
     Soul Reaver:
       total: 0.5
       efficiency: 0.46
-      win: 0.62
+      win: 0.61
       pick: 0.09
       fit: 0.37
     Rod of Tahuti:
-      total: 0.62
+      total: 0.63
       efficiency: 0.81
-      win: 0.64
+      win: 0.66
       pick: 0.11
       fit: 0.31
   community_ordered:
   - Genji's Guard
-  - Prophetic Cloak
+  - Chronos' Pendant
   - Ethereal Staff
   - Freya's Tears
   - Soul Reaver
@@ -746,8 +746,8 @@ builds:
   archetype: model
   slot_order:
   - Kinetic Cuirass
-  - Draconic Scale
   - Freya's Tears
+  - Draconic Scale
   - Shifter's Shield
   - Amanita Charm
   - Erosion
@@ -782,18 +782,18 @@ builds:
       win: 0.33
       pick: 0.0
       fit: 0.74
+    Freya's Tears:
+      total: 0.52
+      efficiency: 0.61
+      win: 0.47
+      pick: 0.28
+      fit: 0.57
     Draconic Scale:
       total: 0.43
       efficiency: 0.53
       win: 0.33
       pick: 0.0
       fit: 0.64
-    Freya's Tears:
-      total: 0.53
-      efficiency: 0.61
-      win: 0.49
-      pick: 0.28
-      fit: 0.57
     Shifter's Shield:
       total: 0.42
       efficiency: 0.51
@@ -816,6 +816,86 @@ builds:
   - Freya's Tears
   starter: *id001
   relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Kinetic Cuirass
+  - Freya's Tears
+  - Draconic Scale
+  - Rod of Tahuti
+  - Amanita Charm
+  - Erosion
+  flex_slots:
+  - Erosion
+  - Rod of Tahuti
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Shifter's Shield — magical protection
+    swap_item: Shifter's Shield
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Stygian Anchor — anti-heal
+    swap_item: Stygian Anchor
+  rationale: 'The model''s core, corrected where the community is clearly right (efficiency
+    + fit + win/pick). Underrated for this god: Kinetic Cuirass, Amanita Charm, Draconic
+    Scale, Erosion, Shifter''s Shield, Gluttonous Grimoire, Shield of the Phoenix,
+    Gladiator''s Shield, Soul Gem, Stone of Binding, Genji''s Guard, Hussar''s Wings,
+    Helm of Darkness, Xibalban Effigy, Eye of Providence, Ragnarok''s Wake, Oni Hunter''s
+    Garb, Void Stone, Mantle Of Discord, Screeching Gargoyle, Breastplate of Valor,
+    Magi''s Cloak, Void Shield, Midgardian Mail, Phoenix Feather, Leviathan''s Hide,
+    Glorious Pridwen, Hide of the Nemean Lion.'
+  slot_scores:
+    Kinetic Cuirass:
+      total: 0.47
+      efficiency: 0.61
+      win: 0.33
+      pick: 0.0
+      fit: 0.74
+    Freya's Tears:
+      total: 0.52
+      efficiency: 0.61
+      win: 0.47
+      pick: 0.28
+      fit: 0.57
+    Draconic Scale:
+      total: 0.43
+      efficiency: 0.53
+      win: 0.33
+      pick: 0.0
+      fit: 0.64
+    Rod of Tahuti:
+      total: 0.61
+      efficiency: 0.81
+      win: 0.66
+      pick: 0.11
+      fit: 0.14
+    Amanita Charm:
+      total: 0.49
+      efficiency: 0.69
+      win: 0.33
+      pick: 0.0
+      fit: 0.64
+    Erosion:
+      total: 0.42
+      efficiency: 0.52
+      win: 0.33
+      pick: 0.0
+      fit: 0.64
+  community_ordered:
+  - Freya's Tears
+  - Rod of Tahuti
+  swaps:
+  - added: Rod of Tahuti
+    removed: Shifter's Shield
+    reason: community 66% win over 44 matches (vs 48% on this god), taking the model's
+      weakest slot from Shifter's Shield
+  starter: *id001
+  relic: *id002
 community_aspects:
   source: SmiteBrain per-match feed, obsidian+ (data/Analysis/aspect_matches)
   complete_from: '2026-11-17'
@@ -834,44 +914,44 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-29'
-    matches: 109
-    wins: 50
-    win_share: 0.46
+    window_end: '2026-12-30'
+    matches: 115
+    wins: 54
+    win_share: 0.47
     aggregate:
-      aspect_matches: 146
-      aspect_win_rate: 0.445
-      no_aspect_matches: 681
-      no_aspect_win_rate: 0.492
+      aspect_matches: 155
+      aspect_win_rate: 0.452
+      no_aspect_matches: 732
+      no_aspect_win_rate: 0.49
     roles:
     - role: Mid
-      matches: 73
-      share: 0.67
+      matches: 76
+      share: 0.66
     - role: Solo
-      matches: 28
-      share: 0.26
+      matches: 31
+      share: 0.27
     - role: Support
       matches: 6
-      share: 0.06
+      share: 0.05
     - role: Jungle
       matches: 2
       share: 0.02
     base_role: Support
-    base_role_share: 0.06
+    base_role_share: 0.05
     role_shift:
       role: Mid
-      share: 0.67
-      says: 'most Aspect of the Tollkeeper players do not play Support: Mid 67%, Support
-        6%'
+      share: 0.66
+      says: 'most Aspect of the Tollkeeper players do not play Support: Mid 66%, Support
+        5%'
     items:
     - name: The Cosmic Horror
-      share: 0.6
+      share: 0.59
     - name: Totem of Death
-      share: 0.53
+      share: 0.52
     - name: Rod of Tahuti
-      share: 0.47
+      share: 0.46
     - name: Chronos' Pendant
-      share: 0.41
+      share: 0.4
     - name: Omen Drum
       share: 0.4
     - name: Damaru
@@ -879,20 +959,20 @@ community_aspects:
     - name: Soul Reaver
       share: 0.36
     - name: Spear of Desolation
-      share: 0.22
+      share: 0.23
     starters:
     - name: Bluestone Brooch
       share: 0.5
     - name: Bluestone Pendant
-      share: 0.15
+      share: 0.16
     - name: Archmage's Gem
-      share: 0.14
+      share: 0.13
     - name: Pendulum of the Ages
-      share: 0.06
+      share: 0.07
     - name: Conduit Gem
-      share: 0.06
+      share: 0.05
     - name: Sands Of Time
-      share: 0.04
+      share: 0.03
     - name: Vampiric Shroud
       share: 0.03
     - name: Blood-soaked Shroud
@@ -903,13 +983,13 @@ community_aspects:
       share: 0.01
     relics:
     - name: Aegis of Acceleration
-      share: 0.46
+      share: 0.45
     - name: Purification Beads
       share: 0.39
     - name: Phantom Shell
       share: 0.08
     matches_by_window:
-      ob50: 109
+      ob50: 115
       ob49: 157
       ob48: 116
 ---
