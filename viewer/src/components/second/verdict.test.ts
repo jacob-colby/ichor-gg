@@ -22,7 +22,7 @@ function file(over: Partial<SideBySideData> = {}, unsim: string[] = []): SideByS
 }
 
 const input = (d: SideBySideData | null, over: Partial<VerdictInput> = {}): VerdictInput =>
-  ({ d, god: "Ra", mode: "conquest", archetype: "model", shownSix: SIX, ...over });
+  ({ d, god: "Ra", mode: "conquest", archetype: "core", shownSix: SIX, ...over });
 
 describe("verdictSentence", () => {
   it("says Ra's real result in player words, with the unsimulated item named", () => {

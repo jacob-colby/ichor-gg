@@ -163,15 +163,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
+  - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
-  - The Cosmic Horror
-  - Spear of the Magus
   - Rod of Tahuti
-  - Lotus Sickle
+  - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - Spear of the Magus
-  - Lotus Sickle
+  - Obsidian Shard
+  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -192,36 +192,36 @@ builds:
     Divine Ruin, Ethereal Staff, Death Metal, Helm of Radiance, Staff of Myrddin,
     Bracer of The Abyss, Rod of Asclepius, Typhon’s Heart, Bragi''s Harp.'
   slot_scores:
+    Book of Thoth:
+      total: 0.48
+      efficiency: 0.49
+      win: 0.53
+      pick: 0.19
+      fit: 0.41
+    Ancient Signet:
+      total: 0.55
+      efficiency: 0.56
+      win: 0.58
+      pick: 0.26
+      fit: 0.51
     Spear of Desolation:
       total: 0.64
       efficiency: 0.59
       win: 0.58
       pick: 0.52
       fit: 1.0
-    The Cosmic Horror:
-      total: 0.57
-      efficiency: 0.52
-      win: 0.53
-      pick: 0.0
-      fit: 1.0
-    Spear of the Magus:
-      total: 0.55
-      efficiency: 0.56
-      win: 0.53
-      pick: 0.0
-      fit: 0.77
     Rod of Tahuti:
       total: 0.67
       efficiency: 0.81
       win: 0.56
       pick: 0.39
       fit: 0.77
-    Lotus Sickle:
-      total: 0.55
-      efficiency: 0.56
-      win: 0.53
-      pick: 0.0
-      fit: 0.74
+    Obsidian Shard:
+      total: 0.53
+      efficiency: 0.54
+      win: 0.44
+      pick: 0.3
+      fit: 0.87
     Soul Gem:
       total: 0.58
       efficiency: 0.53
@@ -229,8 +229,11 @@ builds:
       pick: 0.2
       fit: 1.0
   community_ordered:
+  - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
+  - Obsidian Shard
   - Soul Gem
   starter: &id001
     base: Conduit Gem
@@ -252,10 +255,10 @@ builds:
   - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
-  - Lotus Sickle
+  - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - Lotus Sickle
+  - Obsidian Shard
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -301,12 +304,12 @@ builds:
       win: 0.56
       pick: 0.39
       fit: 0.57
-    Lotus Sickle:
-      total: 0.53
-      efficiency: 0.56
-      win: 0.53
-      pick: 0.0
-      fit: 0.63
+    Obsidian Shard:
+      total: 0.49
+      efficiency: 0.54
+      win: 0.44
+      pick: 0.3
+      fit: 0.57
     Soul Gem:
       total: 0.54
       efficiency: 0.53
@@ -318,6 +321,7 @@ builds:
   - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
+  - Obsidian Shard
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -328,10 +332,10 @@ builds:
   - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
-  - The Cosmic Horror
+  - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - Ancient Signet
+  - Obsidian Shard
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -377,12 +381,12 @@ builds:
       win: 0.56
       pick: 0.39
       fit: 0.56
-    The Cosmic Horror:
-      total: 0.54
-      efficiency: 0.52
-      win: 0.53
-      pick: 0.0
-      fit: 0.78
+    Obsidian Shard:
+      total: 0.5
+      efficiency: 0.54
+      win: 0.44
+      pick: 0.3
+      fit: 0.66
     Soul Gem:
       total: 0.57
       efficiency: 0.53
@@ -394,28 +398,29 @@ builds:
   - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
+  - Obsidian Shard
   - Soul Gem
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: bruiser
   slot_order:
-  - Genji's Guard
-  - Kinetic Cuirass
+  - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
   - Amanita Charm
   - Soul Gem
   flex_slots:
-  - Kinetic Cuirass
-  - Genji's Guard
+  - Amanita Charm
+  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -430,18 +435,18 @@ builds:
     Shifter''s Shield, Helm of Darkness, Regrowth Striders, Glorious Pridwen, Gladiator''s
     Shield, Bancroft''s Talon, Spirit Robe.'
   slot_scores:
-    Genji's Guard:
+    Book of Thoth:
+      total: 0.45
+      efficiency: 0.49
+      win: 0.53
+      pick: 0.19
+      fit: 0.2
+    Ancient Signet:
       total: 0.52
-      efficiency: 0.69
-      win: 0.53
-      pick: 0.0
-      fit: 0.27
-    Kinetic Cuirass:
-      total: 0.54
-      efficiency: 0.61
-      win: 0.53
-      pick: 0.0
-      fit: 0.6
+      efficiency: 0.56
+      win: 0.58
+      pick: 0.26
+      fit: 0.3
     Spear of Desolation:
       total: 0.57
       efficiency: 0.59
@@ -455,9 +460,9 @@ builds:
       pick: 0.39
       fit: 0.38
     Amanita Charm:
-      total: 0.6
+      total: 0.5
       efficiency: 0.69
-      win: 0.53
+      win: 0.31
       pick: 0.0
       fit: 0.8
     Soul Gem:
@@ -467,6 +472,8 @@ builds:
       pick: 0.2
       fit: 0.9
   community_ordered:
+  - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
@@ -475,19 +482,19 @@ builds:
 - source: suggested
   archetype: anti-tank
   slot_order:
+  - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
-  - The Cosmic Horror
-  - Spear of the Magus
   - Rod of Tahuti
-  - Dreamer's Idol
+  - Obsidian Shard
   - Soul Gem
   flex_slots:
-  - Spear of the Magus
-  - Dreamer's Idol
+  - Ancient Signet
+  - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Screeching Gargoyle — magical protection
     swap_item: Screeching Gargoyle
@@ -504,36 +511,36 @@ builds:
     Talon, Divine Ruin, Screeching Gargoyle, Ethereal Staff, Death Metal, Helm of
     Radiance, Bracer of The Abyss, Rod of Asclepius, Typhon’s Heart, Staff of Myrddin.'
   slot_scores:
+    Book of Thoth:
+      total: 0.46
+      efficiency: 0.49
+      win: 0.53
+      pick: 0.19
+      fit: 0.29
+    Ancient Signet:
+      total: 0.53
+      efficiency: 0.56
+      win: 0.58
+      pick: 0.26
+      fit: 0.39
     Spear of Desolation:
       total: 0.64
       efficiency: 0.59
       win: 0.58
       pick: 0.52
       fit: 1.0
-    The Cosmic Horror:
-      total: 0.57
-      efficiency: 0.52
-      win: 0.53
-      pick: 0.0
-      fit: 1.0
-    Spear of the Magus:
-      total: 0.56
-      efficiency: 0.56
-      win: 0.53
-      pick: 0.0
-      fit: 0.84
     Rod of Tahuti:
       total: 0.68
       efficiency: 0.81
       win: 0.56
       pick: 0.39
       fit: 0.84
-    Dreamer's Idol:
-      total: 0.55
+    Obsidian Shard:
+      total: 0.54
       efficiency: 0.54
-      win: 0.53
-      pick: 0.0
-      fit: 0.84
+      win: 0.44
+      pick: 0.3
+      fit: 0.94
     Soul Gem:
       total: 0.58
       efficiency: 0.53
@@ -541,8 +548,11 @@ builds:
       pick: 0.2
       fit: 1.0
   community_ordered:
+  - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
+  - Obsidian Shard
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -579,15 +589,15 @@ builds:
     Jade Scepter, Divine Ruin, Ethereal Staff, Triton''s Conch.'
   slot_scores:
     Bracer of The Abyss:
-      total: 0.48
+      total: 0.38
       efficiency: 0.53
-      win: 0.53
+      win: 0.31
       pick: 0.0
       fit: 0.4
     Nimble Ring:
-      total: 0.51
+      total: 0.41
       efficiency: 0.58
-      win: 0.53
+      win: 0.31
       pick: 0.0
       fit: 0.48
     Spear of Desolation:
@@ -597,9 +607,9 @@ builds:
       pick: 0.52
       fit: 0.41
     Bragi's Harp:
-      total: 0.5
+      total: 0.4
       efficiency: 0.48
-      win: 0.53
+      win: 0.31
       pick: 0.0
       fit: 0.62
     Rod of Tahuti:
@@ -624,13 +634,13 @@ builds:
   archetype: cooldown
   slot_order:
   - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
-  - The Cosmic Horror
   - Rod of Tahuti
-  - Lotus Sickle
+  - The Cosmic Horror
   - Soul Gem
   flex_slots:
-  - Lotus Sickle
+  - The Cosmic Horror
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -659,17 +669,17 @@ builds:
       win: 0.53
       pick: 0.19
       fit: 0.14
+    Ancient Signet:
+      total: 0.51
+      efficiency: 0.56
+      win: 0.58
+      pick: 0.26
+      fit: 0.24
     Spear of Desolation:
       total: 0.62
       efficiency: 0.59
       win: 0.58
       pick: 0.52
-      fit: 0.86
-    The Cosmic Horror:
-      total: 0.55
-      efficiency: 0.52
-      win: 0.53
-      pick: 0.0
       fit: 0.86
     Rod of Tahuti:
       total: 0.61
@@ -677,12 +687,12 @@ builds:
       win: 0.56
       pick: 0.39
       fit: 0.37
-    Lotus Sickle:
-      total: 0.55
-      efficiency: 0.56
-      win: 0.53
+    The Cosmic Horror:
+      total: 0.45
+      efficiency: 0.52
+      win: 0.31
       pick: 0.0
-      fit: 0.73
+      fit: 0.86
     Soul Gem:
       total: 0.58
       efficiency: 0.53
@@ -691,6 +701,7 @@ builds:
       fit: 0.96
   community_ordered:
   - Book of Thoth
+  - Ancient Signet
   - Spear of Desolation
   - Rod of Tahuti
   - Soul Gem
@@ -735,15 +746,15 @@ builds:
       pick: 0.52
       fit: 1.0
     The Cosmic Horror:
-      total: 0.57
+      total: 0.47
       efficiency: 0.52
-      win: 0.53
+      win: 0.31
       pick: 0.0
       fit: 1.0
     Spear of the Magus:
-      total: 0.55
+      total: 0.45
       efficiency: 0.56
-      win: 0.53
+      win: 0.31
       pick: 0.0
       fit: 0.77
     Rod of Tahuti:

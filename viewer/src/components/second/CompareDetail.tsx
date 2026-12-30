@@ -13,6 +13,7 @@ import type { ItemEvidence, SideBySideData } from "../SideBySide";
 import type { CommunityBuildEntry } from "../../types";
 import type { ComparisonMeta } from "./useComparison";
 import { Art } from "./art";
+import { playerShare, reasonRecord } from "./itemReason";
 
 type Metric = "burst_squishy" | "burst_tank" | "sustained_squishy" | "sustained_tank" | "ehp_physical" | "ehp_magical";
 
@@ -54,10 +55,6 @@ export function CompareDetail({ d, meta, god, community }: {
 }) {
   const band = meta?.band ?? 0.05;
   const tone = (r: number) => (r > 1 + band ? "text-positive" : r < 1 - band ? "text-negative" : "text-muted");
-  const share = (name: string) => {
-    const all = [...(community?.slot_order ?? []), ...(community?.popular_items ?? [])].filter((p) => p.name === name);
-    return all.length ? Math.max(...all.map((p) => p.pick_rate)) : null;
-  };
   const gaps = [...d.ichor.passives, ...d.community.passives]
     .filter((p) => p.status === "not simulated" || p.status === "partial");
   const uniqueGaps = gaps.filter((p, i) => gaps.findIndex((q) => q.item === p.item) === i);
@@ -103,7 +100,9 @@ export function CompareDetail({ d, meta, god, community }: {
           <h3 className="font-cond text-[22px] font-extrabold text-ink">Where the two sixes differ</h3>
           <ul className="mt-2 divide-y divide-line">
             {d.diffs.map((x) => {
-              const s = x.community.pick_rate || share(x.item);
+              // The buy order's own reading of the same record (`itemReason`),
+              // so the two places never quote different numbers.
+              const s = playerShare(x.item, reasonRecord(community, d)).rate;
               return (
                 <li key={`${x.side}-${x.item}`} className="grid grid-cols-[40px_minmax(0,1fr)] gap-3 py-3">
                   <Art name={x.item} kind="item" className="h-10 w-10 rounded-[8px]" />

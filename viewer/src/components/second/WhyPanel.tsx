@@ -8,6 +8,7 @@ import type { SideBySideData } from "../SideBySide";
 import type { ComparisonMeta } from "./useComparison";
 import { answerWords } from "./itemReason";
 import { listWords, MODE_NAME, type Mode } from "./verdict";
+import { EXPERIMENTAL_LABEL } from "../../lib/focus";
 
 const THREAT_WORDS: { key: ThreatKey; label: string }[] = [
   { key: "healers", label: "Healing" },
@@ -19,10 +20,13 @@ const THREAT_WORDS: { key: ThreatKey; label: string }[] = [
   { key: "walls", label: "Walls" },
 ];
 
-export function WhyPanel({ god, mode, isModel, buildLabel, changes, culprits, enemiesKnown, comparison, meta, kitLine }: {
+export function WhyPanel({ god, mode, isModel, experimentalDiffers = false, buildLabel, changes, culprits, enemiesKnown, comparison, meta, kitLine }: {
   god: string;
   mode: Mode;
   isModel: boolean;
+  /** The main six is also the build the comparison measures. */
+  /** The Experimental (model) six differs from the main six. */
+  experimentalDiffers?: boolean;
   buildLabel: string;
   changes: CoreChange[];
   culprits: Record<ThreatKey, string[]>;
@@ -61,8 +65,14 @@ export function WhyPanel({ god, mode, isModel, buildLabel, changes, culprits, en
         <h3 className="font-cond text-[20px] font-extrabold text-ink">How the six is chosen</h3>
         <p className="mt-1">
           {isModel
-            ? `Ichor's main six is the model's own answer: each item's stats priced in gold against what it costs, weighed by how well they fit ${god}'s kit — not copied from what's popular.`
-            : `The ${buildLabel} build leans the same pricing toward one job. Ichor's main six is the one the comparison measures.`}
+            ? mode === "conquest" && experimentalDiffers
+              ? `Ichor's main six prices each item's stats in gold against what it costs, weighs how well they fit ${god}'s kit, and blends in ${god} players' win and pick rates. It's the one the comparison measures. The Experimental build is the same pricing with no win or pick rate in it.`
+              : `Ichor's main six is the model's own answer: each item's stats priced in gold against what it costs, weighed by how well they fit ${god}'s kit.`
+            : buildLabel === EXPERIMENTAL_LABEL
+              ? `The Experimental build is the model's own answer: each item's stats priced in gold against what it costs, weighed by how well they fit ${god}'s kit, with no win or pick rate in it. The comparison measures Ichor's main six, not this one.`
+              : buildLabel === "Hybrid"
+                ? `The Hybrid build keeps the Experimental build's strongest picks and lets a strong player record take a weaker slot. The comparison measures Ichor's main six.`
+                : `The ${buildLabel} build leans Ichor's main six toward one job. The comparison measures Ichor's main six.`}
           {mode !== "conquest" && ` ${MODE_NAME[mode]} has no win data, so nothing here is ranked on results.`}
         </p>
       </section>

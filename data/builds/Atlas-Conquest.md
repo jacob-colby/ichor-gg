@@ -198,20 +198,20 @@ builds:
   slot_order:
   - Genji's Guard
   - Kinetic Cuirass
+  - Prophetic Cloak
   - Freya's Tears
-  - Draconic Scale
+  - Spectral Armor
   - Amanita Charm
-  - Erosion
   flex_slots:
-  - Draconic Scale
-  - Erosion
+  - Kinetic Cuirass
+  - Prophetic Cloak
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Eye of Providence — magical protection
-    swap_item: Eye of Providence
+    swap: Spirit Robe — magical protection
+    swap_item: Spirit Robe
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -233,38 +233,40 @@ builds:
       pick: 0.16
       fit: 0.35
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.48
       efficiency: 0.61
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.74
+    Prophetic Cloak:
+      total: 0.48
+      efficiency: 0.45
+      win: 0.51
+      pick: 0.18
+      fit: 0.57
     Freya's Tears:
       total: 0.55
       efficiency: 0.61
       win: 0.52
       pick: 0.26
       fit: 0.57
-    Draconic Scale:
-      total: 0.51
-      efficiency: 0.53
-      win: 0.51
-      pick: 0.0
-      fit: 0.64
+    Spectral Armor:
+      total: 0.49
+      efficiency: 0.51
+      win: 0.54
+      pick: 0.06
+      fit: 0.41
     Amanita Charm:
-      total: 0.57
+      total: 0.5
       efficiency: 0.69
-      win: 0.51
-      pick: 0.0
-      fit: 0.64
-    Erosion:
-      total: 0.51
-      efficiency: 0.52
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.64
   community_ordered:
   - Genji's Guard
+  - Prophetic Cloak
   - Freya's Tears
+  - Spectral Armor
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
@@ -282,34 +284,34 @@ builds:
   archetype: bruiser
   slot_order:
   - Genji's Guard
-  - Kinetic Cuirass
   - Shield of the Phoenix
   - Freya's Tears
-  - Draconic Scale
+  - Spectral Armor
+  - Stampede
   - Amanita Charm
   flex_slots:
-  - Draconic Scale
-  - Genji's Guard
+  - Spectral Armor
+  - Stampede
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
-    swap: Erosion — physical protection
-    swap_item: Erosion
+    swap: Spirit Robe — physical protection
+    swap_item: Spirit Robe
   - vs_tag: sustain
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Shield of the Phoenix, Soul Gem, Kinetic Cuirass, Phoenix
-    Feather, Gluttonous Grimoire, Blood-Bound Book, Ethereal Staff, Draconic Scale,
-    Yogi''s Necklace, Erosion, Shifter''s Shield, Oni Hunter''s Garb, Chandra''s Grace,
-    Soul Locket, Lifebinder, Bancroft''s Talon, Rod of Asclepius, Glorious Pridwen,
-    Gladiator''s Shield, Ragnarok''s Wake, Regrowth Striders, Spirit Robe, Void Stone,
-    Sphere of Negation, Void Shield, Umbral Link, Hussar''s Wings.'
+    this god: Amanita Charm, Shield of the Phoenix, Soul Gem, Kinetic Cuirass, Spirit
+    Robe, Phoenix Feather, Gluttonous Grimoire, Blood-Bound Book, Ethereal Staff,
+    Draconic Scale, Yogi''s Necklace, Erosion, Shifter''s Shield, Oni Hunter''s Garb,
+    Chandra''s Grace, Soul Locket, Lifebinder, Bancroft''s Talon, Rod of Asclepius,
+    Glorious Pridwen, Gladiator''s Shield, Ragnarok''s Wake, Regrowth Striders, Void
+    Stone, Sphere of Negation, Void Shield, Umbral Link, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
       total: 0.51
@@ -317,16 +319,10 @@ builds:
       win: 0.46
       pick: 0.16
       fit: 0.32
-    Kinetic Cuirass:
-      total: 0.55
-      efficiency: 0.61
-      win: 0.51
-      pick: 0.0
-      fit: 0.72
     Shield of the Phoenix:
-      total: 0.56
+      total: 0.49
       efficiency: 0.58
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.85
     Freya's Tears:
@@ -335,45 +331,53 @@ builds:
       win: 0.52
       pick: 0.26
       fit: 0.51
-    Draconic Scale:
-      total: 0.51
-      efficiency: 0.53
+    Spectral Armor:
+      total: 0.49
+      efficiency: 0.51
+      win: 0.54
+      pick: 0.06
+      fit: 0.43
+    Stampede:
+      total: 0.48
+      efficiency: 0.52
       win: 0.51
-      pick: 0.0
-      fit: 0.62
+      pick: 0.16
+      fit: 0.43
     Amanita Charm:
-      total: 0.61
+      total: 0.54
       efficiency: 0.69
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.92
   community_ordered:
   - Genji's Guard
   - Freya's Tears
+  - Spectral Armor
+  - Stampede
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: anti-tank
   slot_order:
-  - Screeching Gargoyle
-  - Stone of Binding
+  - Genji's Guard
   - Kinetic Cuirass
   - Freya's Tears
-  - Spear of Desolation
+  - Spectral Armor
+  - Stampede
   - Amanita Charm
   flex_slots:
-  - Stone of Binding
-  - Spear of Desolation
+  - Stampede
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Void Stone — magical protection
-    swap_item: Void Stone
+    swap: Prophetic Cloak — magical protection
+    swap_item: Prophetic Cloak
   - vs_tag: physical_heavy
-    swap: Void Shield — physical protection
-    swap_item: Void Shield
+    swap: Stone of Binding — physical protection
+    swap_item: Stone of Binding
   - vs_tag: sustain
     swap: Stygian Anchor — anti-heal
     swap_item: Stygian Anchor
@@ -385,22 +389,16 @@ builds:
     Dreamer''s Idol, Shifter''s Shield, Xibalban Effigy, Doom Orb, Helm of Darkness,
     Ragnarok''s Wake, Gladiator''s Shield, The World Stone, Hussar''s Wings.'
   slot_scores:
-    Screeching Gargoyle:
-      total: 0.51
-      efficiency: 0.53
-      win: 0.51
-      pick: 0.0
-      fit: 0.65
-    Stone of Binding:
-      total: 0.51
-      efficiency: 0.49
-      win: 0.51
-      pick: 0.0
-      fit: 0.72
+    Genji's Guard:
+      total: 0.5
+      efficiency: 0.69
+      win: 0.46
+      pick: 0.16
+      fit: 0.25
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.46
       efficiency: 0.61
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.55
     Freya's Tears:
@@ -409,31 +407,40 @@ builds:
       win: 0.52
       pick: 0.26
       fit: 0.41
-    Spear of Desolation:
-      total: 0.51
-      efficiency: 0.59
+    Spectral Armor:
+      total: 0.47
+      efficiency: 0.51
+      win: 0.54
+      pick: 0.06
+      fit: 0.29
+    Stampede:
+      total: 0.46
+      efficiency: 0.52
       win: 0.51
-      pick: 0.0
-      fit: 0.47
+      pick: 0.16
+      fit: 0.29
     Amanita Charm:
-      total: 0.54
+      total: 0.47
       efficiency: 0.69
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.45
   community_ordered:
+  - Genji's Guard
   - Freya's Tears
+  - Spectral Armor
+  - Stampede
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: attack-speed
   slot_order:
-  - Kinetic Cuirass
+  - Genji's Guard
   - Nimble Ring
   - Bragi's Harp
   - Freya's Tears
   - Eros' Bow
-  - Amanita Charm
+  - Spectral Armor
   flex_slots:
   - Bragi's Harp
   - Eros' Bow
@@ -442,11 +449,11 @@ builds:
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Kinetic Cuirass — physical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -458,22 +465,22 @@ builds:
     Leviathan''s Hide, Hide of the Nemean Lion, Stone of Binding, Ragnarok''s Wake,
     Mantle Of Discord, Helm of Darkness, Gladiator''s Shield, Void Stone, Void Shield.'
   slot_scores:
-    Kinetic Cuirass:
-      total: 0.51
-      efficiency: 0.61
-      win: 0.51
-      pick: 0.0
-      fit: 0.46
+    Genji's Guard:
+      total: 0.49
+      efficiency: 0.69
+      win: 0.46
+      pick: 0.16
+      fit: 0.2
     Nimble Ring:
-      total: 0.48
+      total: 0.41
       efficiency: 0.58
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.31
     Bragi's Harp:
-      total: 0.46
+      total: 0.4
       efficiency: 0.48
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.44
     Freya's Tears:
@@ -483,40 +490,42 @@ builds:
       pick: 0.26
       fit: 0.33
     Eros' Bow:
-      total: 0.46
+      total: 0.39
       efficiency: 0.51
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.34
-    Amanita Charm:
-      total: 0.53
-      efficiency: 0.69
-      win: 0.51
-      pick: 0.0
-      fit: 0.36
+    Spectral Armor:
+      total: 0.46
+      efficiency: 0.51
+      win: 0.54
+      pick: 0.06
+      fit: 0.23
   community_ordered:
+  - Genji's Guard
   - Freya's Tears
+  - Spectral Armor
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: cooldown
   slot_order:
   - Genji's Guard
-  - Breastplate of Valor
-  - Kinetic Cuirass
+  - Prophetic Cloak
   - Freya's Tears
-  - Lotus Sickle
-  - Soul Gem
+  - Spectral Armor
+  - Stampede
+  - Amanita Charm
   flex_slots:
-  - Breastplate of Valor
-  - Lotus Sickle
+  - Spectral Armor
+  - Stampede
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
+    swap: Mantle Of Discord — CC-immunity / cleanse
+    swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -538,63 +547,66 @@ builds:
       win: 0.46
       pick: 0.16
       fit: 0.45
-    Breastplate of Valor:
-      total: 0.52
-      efficiency: 0.63
+    Prophetic Cloak:
+      total: 0.48
+      efficiency: 0.45
       win: 0.51
-      pick: 0.0
-      fit: 0.45
-    Kinetic Cuirass:
-      total: 0.52
-      efficiency: 0.61
-      win: 0.51
-      pick: 0.0
-      fit: 0.52
+      pick: 0.18
+      fit: 0.6
     Freya's Tears:
       total: 0.55
       efficiency: 0.61
       win: 0.52
       pick: 0.26
       fit: 0.6
-    Lotus Sickle:
-      total: 0.5
-      efficiency: 0.56
+    Spectral Armor:
+      total: 0.47
+      efficiency: 0.51
+      win: 0.54
+      pick: 0.06
+      fit: 0.27
+    Stampede:
+      total: 0.46
+      efficiency: 0.52
       win: 0.51
+      pick: 0.16
+      fit: 0.27
+    Amanita Charm:
+      total: 0.47
+      efficiency: 0.69
+      win: 0.36
       pick: 0.0
-      fit: 0.49
-    Soul Gem:
-      total: 0.52
-      efficiency: 0.59
-      win: 0.51
-      pick: 0.0
-      fit: 0.59
+      fit: 0.42
   community_ordered:
   - Genji's Guard
+  - Prophetic Cloak
   - Freya's Tears
+  - Spectral Armor
+  - Stampede
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: strength
   slot_order:
+  - Genji's Guard
   - Berserker's Shield
-  - Jotunn's Revenge
-  - Kinetic Cuirass
   - Shield Splitter
   - Freya's Tears
+  - Spectral Armor
   - Amanita Charm
   flex_slots:
-  - Kinetic Cuirass
-  - Freya's Tears
+  - Amanita Charm
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Prophetic Cloak — physical protection
+    swap_item: Prophetic Cloak
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -609,28 +621,22 @@ builds:
     Wyrmskin Hide, Silverbranch Bow, Ragnarok''s Wake, Dominance, Gladiator''s Shield,
     Pendulum Blade, Sanguine Lash.'
   slot_scores:
+    Genji's Guard:
+      total: 0.49
+      efficiency: 0.69
+      win: 0.46
+      pick: 0.16
+      fit: 0.21
     Berserker's Shield:
-      total: 0.53
+      total: 0.47
       efficiency: 0.72
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.33
-    Jotunn's Revenge:
-      total: 0.52
-      efficiency: 0.66
-      win: 0.51
-      pick: 0.0
-      fit: 0.42
-    Kinetic Cuirass:
-      total: 0.51
-      efficiency: 0.61
-      win: 0.51
-      pick: 0.0
-      fit: 0.49
     Shield Splitter:
-      total: 0.53
+      total: 0.46
       efficiency: 0.65
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.48
     Freya's Tears:
@@ -639,38 +645,46 @@ builds:
       win: 0.52
       pick: 0.26
       fit: 0.35
+    Spectral Armor:
+      total: 0.46
+      efficiency: 0.51
+      win: 0.54
+      pick: 0.06
+      fit: 0.25
     Amanita Charm:
-      total: 0.53
+      total: 0.46
       efficiency: 0.69
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.39
   community_ordered:
+  - Genji's Guard
   - Freya's Tears
+  - Spectral Armor
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: str-int
   slot_order:
-  - Berserker's Shield
-  - Jotunn's Revenge
-  - Kinetic Cuirass
+  - Genji's Guard
   - Shield Splitter
   - Freya's Tears
+  - Spectral Armor
+  - Stampede
   - Amanita Charm
   flex_slots:
-  - Freya's Tears
-  - Berserker's Shield
+  - Stampede
+  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Genji's Guard — magical protection
-    swap_item: Genji's Guard
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
-    swap: Breastplate of Valor — physical protection
-    swap_item: Breastplate of Valor
+    swap: Prophetic Cloak — physical protection
+    swap_item: Prophetic Cloak
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -685,28 +699,16 @@ builds:
     Heartseeker, Ethereal Staff, Ragnarok''s Wake, Avenging Blade, Bragi''s Harp,
     Wyrmskin Hide, Gladiator''s Shield, Sanguine Lash.'
   slot_scores:
-    Berserker's Shield:
-      total: 0.5
-      efficiency: 0.66
-      win: 0.51
-      pick: 0.0
-      fit: 0.25
-    Jotunn's Revenge:
-      total: 0.52
-      efficiency: 0.66
-      win: 0.51
-      pick: 0.0
-      fit: 0.38
-    Kinetic Cuirass:
-      total: 0.52
-      efficiency: 0.61
-      win: 0.51
-      pick: 0.0
-      fit: 0.49
+    Genji's Guard:
+      total: 0.49
+      efficiency: 0.69
+      win: 0.46
+      pick: 0.16
+      fit: 0.21
     Shield Splitter:
-      total: 0.52
+      total: 0.46
       efficiency: 0.65
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.44
     Freya's Tears:
@@ -715,14 +717,29 @@ builds:
       win: 0.52
       pick: 0.26
       fit: 0.35
-    Amanita Charm:
-      total: 0.53
-      efficiency: 0.69
+    Spectral Armor:
+      total: 0.46
+      efficiency: 0.51
+      win: 0.54
+      pick: 0.06
+      fit: 0.25
+    Stampede:
+      total: 0.46
+      efficiency: 0.52
       win: 0.51
+      pick: 0.16
+      fit: 0.25
+    Amanita Charm:
+      total: 0.46
+      efficiency: 0.69
+      win: 0.36
       pick: 0.0
       fit: 0.39
   community_ordered:
+  - Genji's Guard
   - Freya's Tears
+  - Spectral Armor
+  - Stampede
   starter: *id001
   relic: *id002
 - source: suggested
@@ -760,15 +777,15 @@ builds:
     the Nemean Lion.'
   slot_scores:
     Kinetic Cuirass:
-      total: 0.55
+      total: 0.48
       efficiency: 0.61
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.74
     Draconic Scale:
-      total: 0.51
+      total: 0.44
       efficiency: 0.53
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.64
     Freya's Tears:
@@ -778,21 +795,21 @@ builds:
       pick: 0.26
       fit: 0.57
     Shifter's Shield:
-      total: 0.5
+      total: 0.44
       efficiency: 0.51
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.64
     Amanita Charm:
-      total: 0.57
+      total: 0.5
       efficiency: 0.69
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.64
     Erosion:
-      total: 0.51
+      total: 0.44
       efficiency: 0.52
-      win: 0.51
+      win: 0.36
       pick: 0.0
       fit: 0.64
   community_ordered:

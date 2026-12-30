@@ -184,15 +184,15 @@ builds:
 - source: suggested
   archetype: core
   slot_order:
-  - Lernaean Bow
+  - Odysseus' Bow
   - Jotunn's Revenge
   - Tyrfing
-  - Dominance
-  - Eye of the Storm
+  - Qin's Blade
   - Tekko-Kagi
+  - Silverbranch Bow
   flex_slots:
-  - Eye of the Storm
-  - Dominance
+  - Odysseus' Bow
+  - Silverbranch Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -213,44 +213,48 @@ builds:
     Deathbringer, Riptalon, Runeforged Hammer, Shield Splitter, Transcendence, Bloodforge,
     Dagger of Frenzy, Avenging Blade, Musashi''s Dual Swords.'
   slot_scores:
-    Lernaean Bow:
-      total: 0.5
-      efficiency: 0.48
-      win: 0.52
-      pick: 0.0
-      fit: 0.63
+    Odysseus' Bow:
+      total: 0.44
+      efficiency: 0.39
+      win: 0.53
+      pick: 0.21
+      fit: 0.37
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.53
       efficiency: 0.66
-      win: 0.52
-      pick: 0.0
+      win: 0.48
+      pick: 0.06
       fit: 0.52
     Tyrfing:
-      total: 0.56
+      total: 0.57
       efficiency: 0.54
-      win: 0.54
-      pick: 0.44
+      win: 0.56
+      pick: 0.47
       fit: 0.72
-    Dominance:
-      total: 0.49
-      efficiency: 0.47
-      win: 0.52
-      pick: 0.0
-      fit: 0.63
-    Eye of the Storm:
-      total: 0.49
-      efficiency: 0.54
-      win: 0.52
-      pick: 0.0
-      fit: 0.47
+    Qin's Blade:
+      total: 0.47
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.2
+      fit: 0.56
     Tekko-Kagi:
-      total: 0.51
+      total: 0.44
       efficiency: 0.48
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.74
+    Silverbranch Bow:
+      total: 0.44
+      efficiency: 0.5
+      win: 0.37
+      pick: 0.25
+      fit: 0.57
   community_ordered:
+  - Odysseus' Bow
+  - Jotunn's Revenge
   - Tyrfing
+  - Qin's Blade
+  - Silverbranch Bow
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
@@ -267,14 +271,14 @@ builds:
 - source: suggested
   archetype: mana-stack
   slot_order:
+  - Odysseus' Bow
   - Jotunn's Revenge
-  - Transcendence
   - Tyrfing
+  - Transcendence
   - Hydra's Lament
-  - Dominance
-  - Heartseeker
+  - Qin's Blade
   flex_slots:
-  - Dominance
+  - Odysseus' Bow
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -296,65 +300,68 @@ builds:
     Runeforged Hammer, Shield Splitter, Toxic Blade, Genji''s Guard, Bloodforge, Avenging
     Blade, Riptalon, Musashi''s Dual Swords, Barbed Carver.'
   slot_scores:
+    Odysseus' Bow:
+      total: 0.42
+      efficiency: 0.39
+      win: 0.53
+      pick: 0.21
+      fit: 0.25
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.53
       efficiency: 0.66
-      win: 0.52
-      pick: 0.0
+      win: 0.48
+      pick: 0.06
       fit: 0.52
+    Tyrfing:
+      total: 0.54
+      efficiency: 0.54
+      win: 0.56
+      pick: 0.47
+      fit: 0.51
     Transcendence:
-      total: 0.45
+      total: 0.38
       efficiency: 0.49
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.28
-    Tyrfing:
-      total: 0.53
-      efficiency: 0.54
-      win: 0.54
-      pick: 0.44
-      fit: 0.51
     Hydra's Lament:
-      total: 0.5
+      total: 0.43
       efficiency: 0.54
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.49
-    Dominance:
-      total: 0.48
-      efficiency: 0.47
-      win: 0.52
-      pick: 0.0
-      fit: 0.53
-    Heartseeker:
-      total: 0.48
-      efficiency: 0.43
-      win: 0.52
-      pick: 0.0
-      fit: 0.62
+    Qin's Blade:
+      total: 0.44
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.2
+      fit: 0.4
   community_ordered:
+  - Odysseus' Bow
+  - Jotunn's Revenge
   - Tyrfing
+  - Qin's Blade
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: bruiser
   slot_order:
   - Berserker's Shield
+  - Jotunn's Revenge
   - Kinetic Cuirass
-  - Shield Splitter
   - Tyrfing
   - Shield of the Phoenix
   - Amanita Charm
   flex_slots:
+  - Shield of the Phoenix
   - Kinetic Cuirass
-  - Shield Splitter
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
   - vs_tag: physical_heavy
     swap: Freya's Tears — physical protection
     swap_item: Freya's Tears
@@ -362,65 +369,66 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Lifesteal bruiser skew (efficiency + fit + win/pick). Underrated for
-    this god: Amanita Charm, Berserker''s Shield, Shield of the Phoenix, Kinetic Cuirass,
-    Shield Splitter, Phoenix Feather, Jotunn''s Revenge, Yogi''s Necklace, The Reaper,
-    Runeforged Hammer, Golden Blade, Freya''s Tears, Draconic Scale, Erosion, Chandra''s
-    Grace, Pharaoh''s Curse, Shogun''s Ofuda, Shifter''s Shield, Toxic Blade, Bloodforge,
-    Tekko-Kagi, Lernaean Bow, Avenging Blade, Regrowth Striders, Riptalon, Heartseeker,
-    Wyrmskin Hide, Glorious Pridwen, Spirit Robe.'
+    this god: Amanita Charm, Jotunn''s Revenge, Berserker''s Shield, Shield of the
+    Phoenix, Kinetic Cuirass, Shield Splitter, Phoenix Feather, Yogi''s Necklace,
+    The Reaper, Runeforged Hammer, Golden Blade, Freya''s Tears, Draconic Scale, Erosion,
+    Chandra''s Grace, Pharaoh''s Curse, Shogun''s Ofuda, Shifter''s Shield, Toxic
+    Blade, Bloodforge, Tekko-Kagi, Lernaean Bow, Avenging Blade, Regrowth Striders,
+    Riptalon, Heartseeker, Wyrmskin Hide, Glorious Pridwen, Spirit Robe.'
   slot_scores:
     Berserker's Shield:
-      total: 0.55
+      total: 0.48
       efficiency: 0.72
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.44
+    Jotunn's Revenge:
+      total: 0.5
+      efficiency: 0.66
+      win: 0.48
+      pick: 0.06
+      fit: 0.31
     Kinetic Cuirass:
-      total: 0.52
+      total: 0.45
       efficiency: 0.61
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.51
-    Shield Splitter:
-      total: 0.52
-      efficiency: 0.65
-      win: 0.52
-      pick: 0.0
-      fit: 0.41
     Tyrfing:
-      total: 0.52
+      total: 0.53
       efficiency: 0.54
-      win: 0.54
-      pick: 0.44
+      win: 0.56
+      pick: 0.47
       fit: 0.47
     Shield of the Phoenix:
-      total: 0.53
+      total: 0.46
       efficiency: 0.58
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.61
     Amanita Charm:
-      total: 0.58
+      total: 0.51
       efficiency: 0.69
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.71
   community_ordered:
+  - Jotunn's Revenge
   - Tyrfing
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: anti-tank
   slot_order:
+  - The Executioner
   - Jotunn's Revenge
   - Tyrfing
-  - Eye of the Storm
+  - Qin's Blade
   - Tekko-Kagi
-  - The Crusher
-  - Titan's Bane
+  - Silverbranch Bow
   flex_slots:
-  - The Crusher
-  - Titan's Bane
+  - Tekko-Kagi
+  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -435,65 +443,69 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
-    for this god: Jotunn''s Revenge, Tekko-Kagi, Eye of the Storm, The Crusher, Titan''s
-    Bane, Heartseeker, The Reaper, Avatar''s Parashu, Toxic Blade, Pendulum Blade,
-    Lernaean Bow, Hydra''s Lament, Dominance, Avenging Blade, Riptalon, Golden Blade,
-    Rage, Demon Blade, Arondight, The Executioner, Deathbringer, Oath-Sworn Spear,
-    Runeforged Hammer, Shield Splitter, Dagger of Frenzy, Screeching Gargoyle, Musashi''s
-    Dual Swords.'
+    for this god: Jotunn''s Revenge, The Executioner, Tekko-Kagi, Eye of the Storm,
+    The Crusher, Titan''s Bane, Heartseeker, The Reaper, Avatar''s Parashu, Toxic
+    Blade, Pendulum Blade, Lernaean Bow, Hydra''s Lament, Dominance, Avenging Blade,
+    Riptalon, Golden Blade, Rage, Demon Blade, Arondight, Deathbringer, Oath-Sworn
+    Spear, Runeforged Hammer, Shield Splitter, Dagger of Frenzy, Screeching Gargoyle,
+    Musashi''s Dual Swords.'
   slot_scores:
+    The Executioner:
+      total: 0.47
+      efficiency: 0.31
+      win: 0.59
+      pick: 0.14
+      fit: 0.6
     Jotunn's Revenge:
-      total: 0.56
+      total: 0.54
       efficiency: 0.66
-      win: 0.52
-      pick: 0.0
+      win: 0.48
+      pick: 0.06
       fit: 0.64
     Tyrfing:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
-      win: 0.54
-      pick: 0.44
+      win: 0.56
+      pick: 0.47
       fit: 0.57
-    Eye of the Storm:
-      total: 0.51
-      efficiency: 0.54
-      win: 0.52
-      pick: 0.0
-      fit: 0.6
+    Qin's Blade:
+      total: 0.45
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.2
+      fit: 0.47
     Tekko-Kagi:
-      total: 0.52
+      total: 0.45
       efficiency: 0.48
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.8
-    The Crusher:
-      total: 0.51
-      efficiency: 0.49
-      win: 0.52
-      pick: 0.0
-      fit: 0.7
-    Titan's Bane:
-      total: 0.51
-      efficiency: 0.49
-      win: 0.52
-      pick: 0.0
-      fit: 0.7
+    Silverbranch Bow:
+      total: 0.45
+      efficiency: 0.5
+      win: 0.37
+      pick: 0.25
+      fit: 0.67
   community_ordered:
+  - The Executioner
+  - Jotunn's Revenge
   - Tyrfing
+  - Qin's Blade
+  - Silverbranch Bow
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: attack-speed
   slot_order:
+  - Odysseus' Bow
   - Jotunn's Revenge
   - Tyrfing
+  - Hastened Fatalis
   - Qin's Blade
-  - The Reaper
-  - Tekko-Kagi
-  - Riptalon
+  - Silverbranch Bow
   flex_slots:
-  - Qin's Blade
-  - The Reaper
+  - Silverbranch Bow
+  - Odysseus' Bow
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -514,59 +526,63 @@ builds:
     Parashu, Arondight, Berserker''s Shield, Pendulum Blade, Deathbringer, Barbed
     Carver, Sun Beam Bow, Runeforged Hammer.'
   slot_scores:
+    Odysseus' Bow:
+      total: 0.44
+      efficiency: 0.39
+      win: 0.53
+      pick: 0.21
+      fit: 0.37
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.52
-      pick: 0.0
+      win: 0.48
+      pick: 0.06
       fit: 0.32
     Tyrfing:
-      total: 0.56
+      total: 0.57
       efficiency: 0.54
-      win: 0.54
-      pick: 0.44
+      win: 0.56
+      pick: 0.47
       fit: 0.69
+    Hastened Fatalis:
+      total: 0.45
+      efficiency: 0.28
+      win: 0.6
+      pick: 0.3
+      fit: 0.45
     Qin's Blade:
       total: 0.48
       efficiency: 0.42
-      win: 0.51
-      pick: 0.17
+      win: 0.5
+      pick: 0.2
       fit: 0.65
-    The Reaper:
-      total: 0.48
-      efficiency: 0.55
-      win: 0.52
-      pick: 0.0
-      fit: 0.38
-    Tekko-Kagi:
-      total: 0.48
-      efficiency: 0.48
-      win: 0.52
-      pick: 0.0
-      fit: 0.56
-    Riptalon:
-      total: 0.48
-      efficiency: 0.43
-      win: 0.52
-      pick: 0.0
-      fit: 0.68
+    Silverbranch Bow:
+      total: 0.44
+      efficiency: 0.5
+      win: 0.37
+      pick: 0.25
+      fit: 0.59
   community_ordered:
+  - Odysseus' Bow
+  - Jotunn's Revenge
   - Tyrfing
+  - Hastened Fatalis
   - Qin's Blade
+  - Silverbranch Bow
   starter: *id001
   relic: *id002
 - source: suggested
   archetype: cooldown
   slot_order:
+  - Odysseus' Bow
   - Jotunn's Revenge
   - Tyrfing
   - Hydra's Lament
-  - Damaru
   - Arondight
-  - Pendulum Blade
+  - Qin's Blade
   flex_slots:
-  - Pendulum Blade
-  - Damaru
+  - Odysseus' Bow
+  - Arondight
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -588,44 +604,47 @@ builds:
     Blade, Chandra''s Grace, Demon Blade, Screeching Gargoyle, Riptalon, Freya''s
     Tears, Shield of the Phoenix, Gladiator''s Shield.'
   slot_scores:
+    Odysseus' Bow:
+      total: 0.43
+      efficiency: 0.39
+      win: 0.53
+      pick: 0.21
+      fit: 0.27
     Jotunn's Revenge:
-      total: 0.55
+      total: 0.54
       efficiency: 0.66
-      win: 0.52
-      pick: 0.0
+      win: 0.48
+      pick: 0.06
       fit: 0.59
     Tyrfing:
-      total: 0.52
+      total: 0.53
       efficiency: 0.54
-      win: 0.54
-      pick: 0.44
+      win: 0.56
+      pick: 0.47
       fit: 0.44
     Hydra's Lament:
-      total: 0.5
+      total: 0.44
       efficiency: 0.54
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.55
-    Damaru:
-      total: 0.46
-      efficiency: 0.51
-      win: 0.52
-      pick: 0.0
-      fit: 0.34
     Arondight:
-      total: 0.48
+      total: 0.42
       efficiency: 0.53
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.45
-    Pendulum Blade:
-      total: 0.48
-      efficiency: 0.45
-      win: 0.52
-      pick: 0.0
-      fit: 0.59
+    Qin's Blade:
+      total: 0.45
+      efficiency: 0.42
+      win: 0.5
+      pick: 0.2
+      fit: 0.43
   community_ordered:
+  - Odysseus' Bow
+  - Jotunn's Revenge
   - Tyrfing
+  - Qin's Blade
   starter: *id001
   relic: *id002
 - source: suggested
@@ -661,42 +680,43 @@ builds:
     Hammer, Dagger of Frenzy, Avenging Blade, Shield Splitter, Transcendence, Bloodforge.'
   slot_scores:
     Lernaean Bow:
-      total: 0.5
+      total: 0.43
       efficiency: 0.48
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.63
     Jotunn's Revenge:
-      total: 0.54
+      total: 0.53
       efficiency: 0.66
-      win: 0.52
-      pick: 0.0
+      win: 0.48
+      pick: 0.06
       fit: 0.52
     Tyrfing:
-      total: 0.56
+      total: 0.57
       efficiency: 0.54
-      win: 0.54
-      pick: 0.44
+      win: 0.56
+      pick: 0.47
       fit: 0.72
     Tekko-Kagi:
-      total: 0.51
+      total: 0.44
       efficiency: 0.48
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.74
     Demon Blade:
-      total: 0.48
+      total: 0.41
       efficiency: 0.39
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.74
     Heartseeker:
-      total: 0.48
+      total: 0.42
       efficiency: 0.43
-      win: 0.52
+      win: 0.37
       pick: 0.0
       fit: 0.67
   community_ordered:
+  - Jotunn's Revenge
   - Tyrfing
   starter: *id001
   relic: *id002
