@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.53
-    win_rate: 0.4549
-    matches: 551
+    pick_rate: 0.52
+    win_rate: 0.4688
+    matches: 684
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.55
-    win_rate: 0.51
-    matches: 571
+    pick_rate: 0.54
+    win_rate: 0.5
+    matches: 711
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,78 +608,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.81
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Toxic Blade
-  - Jotunn's Revenge
-  - Tyrfing
-  - The Reaper
-  - Riptalon
-  - Titan's Bane
-  flex_slots:
-  - Jotunn's Revenge
-  - Titan's Bane
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Toxic Blade:
-      total: 0.56
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.68
-    Jotunn's Revenge:
-      total: 0.55
-      efficiency: 0.66
-      win: 0.5
-      pick: 0.0
-      fit: 0.44
-    Tyrfing:
-      total: 0.56
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.57
-    The Reaper:
-      total: 0.62
-      efficiency: 0.55
-      win: 0.5
-      pick: 0.0
-      fit: 0.68
-    Riptalon:
-      total: 0.62
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.81
-    Titan's Bane:
-      total: 0.46
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.44
-  swaps:
-  - added: Titan's Bane
-    removed: Lernaean Bow
-    reason: Conquest community 57% win over 197 matches (vs 49% on this god), taking
-      the model's weakest slot from Lernaean Bow
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 - source: suggested
@@ -1282,79 +1210,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.61
-  starter: *id001
-  relic: *id002
-  aspect: Aspect of the Heroic Tutor
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Jotunn's Revenge
-  - The Reaper
-  - Riptalon
-  - Titan's Bane
-  - Heartseeker
-  - Avatar's Parashu
-  flex_slots:
-  - Heartseeker
-  - Titan's Bane
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Resolute Mantle — CC-immunity / cleanse
-    swap_item: Resolute Mantle
-  - vs_tag: magic_heavy
-    swap: Sanguine Lash — magical protection
-    swap_item: Sanguine Lash
-  - vs_tag: physical_heavy
-    swap: Amanita Charm — physical protection
-    swap_item: Amanita Charm
-  - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Jotunn's Revenge:
-      total: 0.6
-      efficiency: 0.66
-      win: 0.5
-      pick: 0.0
-      fit: 0.53
-    The Reaper:
-      total: 0.66
-      efficiency: 0.55
-      win: 0.5
-      pick: 0.0
-      fit: 0.78
-    Riptalon:
-      total: 0.57
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.72
-    Titan's Bane:
-      total: 0.5
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.51
-    Heartseeker:
-      total: 0.52
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.61
-    Avatar's Parashu:
-      total: 0.55
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.61
-  swaps:
-  - added: Titan's Bane
-    removed: Transcendence
-    reason: Conquest community 57% win over 197 matches (vs 49% on this god), taking
-      the model's weakest slot from Transcendence
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
   aspect: Aspect of the Heroic Tutor

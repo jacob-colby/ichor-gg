@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.37
-    win_rate: 0.567
-    matches: 426
+    pick_rate: 0.38
+    win_rate: 0.5621
+    matches: 521
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.37
+    pick_rate: 0.36
     win_rate: 0.49
-    matches: 426
+    matches: 494
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Shogun's Ofuda
     removed: Shield Splitter
-    reason: Conquest community 62% win over 104 matches (vs 52% on this god), taking
+    reason: Conquest community 62% win over 123 matches (vs 51% on this god), taking
       the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001

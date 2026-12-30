@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.56
-    win_rate: 0.5361
-    matches: 1312
+    pick_rate: 0.58
+    win_rate: 0.5252
+    matches: 1715
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.51
-    win_rate: 0.53
-    matches: 1195
+    pick_rate: 0.52
+    win_rate: 0.52
+    matches: 1538
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -547,19 +547,19 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
-  - Nimble Ring
   - Spear of Desolation
   - The Cosmic Horror
   - Obsidian Shard
   - Rod of Tahuti
-  - Dreamer's Idol
+  - Lotus Sickle
+  - Soul Gem
   flex_slots:
+  - Lotus Sickle
   - Obsidian Shard
-  - Nimble Ring
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Talisman of Purification — CC-immunity / cleanse
-    swap_item: Talisman of Purification
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
     swap: Sphere of Negation — magical protection
     swap_item: Sphere of Negation
@@ -572,12 +572,6 @@ builds:
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
-    Nimble Ring:
-      total: 0.38
-      efficiency: 0.36
-      win: 0.5
-      pick: 0.0
-      fit: 0.41
     Spear of Desolation:
       total: 0.79
       efficiency: 0.59
@@ -602,21 +596,23 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.72
-    Dreamer's Idol:
-      total: 0.73
-      efficiency: 0.54
+    Lotus Sickle:
+      total: 0.68
+      efficiency: 0.56
       win: 0.5
       pick: 0.0
-      fit: 0.92
+      fit: 0.79
+    Soul Gem:
+      total: 0.77
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 1.0
   swaps:
   - added: Obsidian Shard
     removed: Book of Thoth
-    reason: Conquest community 60% win over 398 matches (vs 54% on this god), taking
+    reason: Conquest community 58% win over 503 matches (vs 53% on this god), taking
       the model's weakest slot from Book of Thoth
-  - added: Nimble Ring
-    removed: Lotus Sickle
-    reason: Conquest community 59% win over 562 matches (vs 54% on this god), taking
-      the model's weakest slot from Lotus Sickle
   borrowed_from: Conquest
   starter: *id001
   relic: *id002
@@ -1159,15 +1155,15 @@ builds:
 - source: suggested
   archetype: hybrid
   slot_order:
-  - Nimble Ring
   - Void Stone
   - Spear of Desolation
   - Obsidian Shard
+  - Rod of Tahuti
   - Lotus Sickle
-  - Doublet of Binding
+  - Soul Gem
   flex_slots:
+  - Rod of Tahuti
   - Obsidian Shard
-  - Nimble Ring
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -1184,12 +1180,6 @@ builds:
   rationale: The model's core, corrected where the community is clearly right (efficiency
     + fit). Arena — math + mode profile (no meta win/pick data).
   slot_scores:
-    Nimble Ring:
-      total: 0.24
-      efficiency: 0.36
-      win: 0.5
-      pick: 0.0
-      fit: 0.13
     Void Stone:
       total: 0.61
       efficiency: 0.47
@@ -1208,27 +1198,29 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.49
+    Rod of Tahuti:
+      total: 0.6
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.39
     Lotus Sickle:
       total: 0.68
       efficiency: 0.56
       win: 0.5
       pick: 0.0
       fit: 0.79
-    Doublet of Binding:
-      total: 0.58
-      efficiency: 0.5
+    Soul Gem:
+      total: 0.77
+      efficiency: 0.53
       win: 0.5
       pick: 0.0
-      fit: 0.65
+      fit: 1.0
   swaps:
   - added: Obsidian Shard
     removed: The Cosmic Horror
-    reason: Conquest community 60% win over 398 matches (vs 54% on this god), taking
+    reason: Conquest community 58% win over 503 matches (vs 53% on this god), taking
       the model's weakest slot from The Cosmic Horror
-  - added: Nimble Ring
-    removed: Rod of Tahuti
-    reason: Conquest community 59% win over 562 matches (vs 54% on this god), taking
-      the model's weakest slot from Rod of Tahuti
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

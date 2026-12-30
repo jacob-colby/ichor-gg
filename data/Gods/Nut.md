@@ -92,6 +92,7 @@ abilities:
   - 'Outer Damage: 3 | 6 | 9 | 12 | 15'
   - 'Outer Damage Scaling: 20% Intelligence + 15% Strength'
   - 'Protections Reduced: 15%'
+  - 'Debuff Duration: 1 second'
   - 'Max Stacks: 16'
   - 'Range: 8.8 meters'
   - 'Radius: 0.96 meters'
@@ -107,6 +108,7 @@ abilities:
   - magical
   - magical
   - magical
+  - debuff
   - debuff
   - mechanic
   - mechanic
@@ -246,7 +248,7 @@ aspects:
     of itself to allies on god hit. Crashing Comet Stuns and Slows. Warp grants CC
     immunity to self and 1 nearby ally. -12.5% Basic Attack Damage.
 source_url: https://wiki.smite2.com/w/Nut
-last_verified: '2026-11-03'
+last_verified: '2026-12-27'
 ---
 <!-- WIKI:START -->
 - Nut Basic Attack

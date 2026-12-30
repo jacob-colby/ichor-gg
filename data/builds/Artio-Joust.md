@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.562
-    matches: 535
+    pick_rate: 0.41
+    win_rate: 0.5495
+    matches: 714
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.44
-    win_rate: 0.55
-    matches: 588
+    pick_rate: 0.45
+    win_rate: 0.54
+    matches: 783
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,6 +542,78 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.53
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Kinetic Cuirass
+  - Shield Splitter
+  - Freya's Tears
+  - Draconic Scale
+  - Rod of Asclepius
+  - Erosion
+  flex_slots:
+  - Draconic Scale
+  - Rod of Asclepius
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Brawler’s Beat Stick — anti-heal
+    swap_item: Brawler’s Beat Stick
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Kinetic Cuirass:
+      total: 0.6
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.6
+    Shield Splitter:
+      total: 0.6
+      efficiency: 0.65
+      win: 0.5
+      pick: 0.0
+      fit: 0.55
+    Freya's Tears:
+      total: 0.53
+      efficiency: 0.61
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
+    Draconic Scale:
+      total: 0.51
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.5
+    Rod of Asclepius:
+      total: 0.47
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.48
+    Erosion:
+      total: 0.52
+      efficiency: 0.52
+      win: 0.5
+      pick: 0.0
+      fit: 0.53
+  swaps:
+  - added: Rod of Asclepius
+    removed: Brawler’s Beat Stick
+    reason: Conquest community 64% win over 139 matches (vs 54% on this god), taking
+      the model's weakest slot from Brawler’s Beat Stick
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

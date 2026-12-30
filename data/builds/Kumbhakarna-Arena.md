@@ -72,14 +72,14 @@ builds:
     upgrade: Heroism
     pick_rate: 0.58
     win_rate: 0.4971
-    matches: 1175
+    matches: 1430
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.51
+    pick_rate: 0.5
     win_rate: 0.47
-    matches: 1033
+    matches: 1232
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Genji's Guard
     removed: Erosion
-    reason: Conquest community 55% win over 365 matches (vs 49% on this god), taking
+    reason: Conquest community 54% win over 444 matches (vs 49% on this god), taking
       the model's weakest slot from Erosion
   borrowed_from: Conquest
   starter: *id001

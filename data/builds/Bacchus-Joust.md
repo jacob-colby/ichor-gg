@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.37
-    win_rate: 0.567
-    matches: 426
+    pick_rate: 0.38
+    win_rate: 0.5621
+    matches: 521
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.37
+    pick_rate: 0.36
     win_rate: 0.49
-    matches: 426
+    matches: 494
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -548,21 +548,21 @@ builds:
   archetype: hybrid
   slot_order:
   - Kinetic Cuirass
-  - Shield Splitter
+  - Devourer's Gauntlet
   - Freya's Tears
-  - Amanita Charm
+  - Shifter's Shield
   - Erosion
   - Shogun's Ofuda
   flex_slots:
-  - Shield Splitter
   - Shogun's Ofuda
+  - Devourer's Gauntlet
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
     swap_item: Hussar's Wings
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -578,24 +578,24 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.71
-    Shield Splitter:
-      total: 0.57
-      efficiency: 0.65
+    Devourer's Gauntlet:
+      total: 0.41
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
-      fit: 0.49
+      fit: 0.41
     Freya's Tears:
       total: 0.58
       efficiency: 0.61
       win: 0.5
       pick: 0.0
       fit: 0.55
-    Amanita Charm:
-      total: 0.79
-      efficiency: 0.69
+    Shifter's Shield:
+      total: 0.56
+      efficiency: 0.51
       win: 0.5
       pick: 0.0
-      fit: 0.89
+      fit: 0.61
     Erosion:
       total: 0.58
       efficiency: 0.52
@@ -611,8 +611,12 @@ builds:
   swaps:
   - added: Shogun's Ofuda
     removed: Draconic Scale
-    reason: Conquest community 62% win over 104 matches (vs 52% on this god), taking
+    reason: Conquest community 62% win over 123 matches (vs 51% on this god), taking
       the model's weakest slot from Draconic Scale
+  - added: Devourer's Gauntlet
+    removed: Shield Splitter
+    reason: Conquest community 56% win over 453 matches (vs 51% on this god), taking
+      the model's weakest slot from Shield Splitter
   borrowed_from: Conquest
   starter: *id001
   relic: *id002
