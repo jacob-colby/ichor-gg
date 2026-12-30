@@ -702,6 +702,13 @@ def _build_index(repo_root: Path, weights: dict) -> dict:
     data_patch = _load_data_patch(data_root)
     if data_patch:
         index["data_patch"] = data_patch
+    # A source the daily job kept from an earlier day (a rejected stats
+    # refresh, a refused aspect feed), so the home page says so rather than
+    # "Updated today" alone. Omitted when every source was taken.
+    from smite import source_status
+    held = source_status.held_sources(source_status.load(data_root / "_source_status.json"))
+    if held:
+        index["held_sources"] = held
     return index
 
 

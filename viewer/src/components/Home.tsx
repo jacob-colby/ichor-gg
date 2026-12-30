@@ -17,7 +17,7 @@
  * FORM: Lane Board, position 3 of the ordered list, seed key c96ae713.
  */
 import { useMemo, useState } from "react";
-import type { God, IndexData, ItemTierEntry, PatchPeriod, TierListData } from "../types";
+import type { God, HeldSource, IndexData, ItemTierEntry, PatchPeriod, TierListData } from "../types";
 import { toHash, navigate } from "../lib/useHashRoute";
 import { usePins } from "../lib/pins";
 import { iconSlug } from "../lib/builds";
@@ -623,12 +623,23 @@ function LatestPatch({ periods }: { periods: PatchPeriod[] | undefined }) {
 /** Relative freshness with the absolute date on hover, plus the current game
  * patch label when the index carries one. Omitted entirely when the index
  * predates `data_updated`. */
-function Freshness({ dataUpdated, dataPatch }: { dataUpdated?: string; dataPatch?: string }) {
+/** "Updated today" is true of the community numbers even on a night a gate
+ *  kept yesterday's stats or aspect records, so each held source gets its own
+ *  line saying where it stopped (`smite/source_status.py`). */
+function Freshness({ dataUpdated, dataPatch, held }:
+  { dataUpdated?: string; dataPatch?: string; held?: HeldSource[] }) {
   if (!dataUpdated) return null;
   return (
-    <p data-testid="home-freshness" title={dataUpdated} className="border-t border-line pt-4 text-label text-faint">
-      Updated {relativeDate(dataUpdated)}{dataPatch ? ` · ${dataPatch}` : ""}
-    </p>
+    <div className="border-t border-line pt-4 text-label text-faint">
+      <p data-testid="home-freshness" title={dataUpdated}>
+        Updated {relativeDate(dataUpdated)}{dataPatch ? ` · ${dataPatch}` : ""}
+      </p>
+      {(held ?? []).map((h) => (
+        <p key={h.source} data-testid="home-held" title={h.since}>
+          {h.label} {h.last_ok ? `last updated ${relativeDate(h.last_ok)}` : "not updated yet"}: newer data didn't pass its checks
+        </p>
+      ))}
+    </div>
   );
 }
 
@@ -645,7 +656,7 @@ export function Home({ data }: { data: IndexData }) {
       <div className="mt-6 flex flex-col gap-6">
         <PinnedSection gods={data.gods} />
         <LatestPatch periods={data.patch_notes} />
-        <Freshness dataUpdated={data.data_updated} dataPatch={data.data_patch} />
+        <Freshness dataUpdated={data.data_updated} dataPatch={data.data_patch} held={data.held_sources} />
       </div>
     </div>
   );

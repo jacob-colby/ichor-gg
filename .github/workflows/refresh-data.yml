@@ -182,6 +182,22 @@ jobs:
         working-directory: pipeline
         run: python -m smite.new_entities
 
+      # Which source today's update was HELD for, read off the two gates that
+      # keep yesterday's data while the rest of the day lands: a rejected
+      # stats refresh and a refused aspect feed. Before the index, which copies
+      # the held ones onto the home page; it reads the gates' outputs and
+      # decides nothing. See smite/source_status.py.
+      - name: Record which sources were held
+        working-directory: pipeline
+        env:
+          STATS_REJECTED: ${{ steps.stats_gate.outputs.rejected }}
+          ASPECT_REJECTED: ${{ steps.aspect_feed.outputs.rejected }}
+        run: |
+          args=()
+          if [ "$STATS_REJECTED" = "true" ]; then args+=(--held stats); fi
+          if [ "$ASPECT_REJECTED" = "true" ]; then args+=(--held aspect_feed); fi
+          python -m smite.source_status record "${args[@]}"
+
       # Patch notes are a diff between two item-stat snapshots, and until this
       # step existed nothing on any schedule wrote one: `write_snapshot` was
       # called from `refresh_and_deploy` alone, which is a manual patch-day

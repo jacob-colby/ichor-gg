@@ -521,6 +521,10 @@ export interface IndexData {
   /** Current game patch label (e.g. "Open Beta 39"), Task R1. Absent on an
    * older index. */
   data_patch?: string;
+  /** Sources the daily job kept from an earlier day because the new data
+   *  failed its checks (`smite/source_status.py`). Absent when every source
+   *  was taken, and on an older index. */
+  held_sources?: HeldSource[];
   /** Where the community comparison came from. Absent on an index built
    *  before the god-index scrape existed. */
   community_source?: CommunitySource;
@@ -544,4 +548,13 @@ export interface IndexData {
    *  record. Absent on an older index; the most-picked list then marks
    *  nothing rather than guessing. */
   community_transfer?: Record<string, CommunityTransfer>;
+}
+
+export interface HeldSource {
+  source: string;
+  label: string;
+  /** ISO date the hold started. */
+  since?: string;
+  /** ISO date this source was last taken. */
+  last_ok?: string;
 }
