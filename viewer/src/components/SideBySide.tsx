@@ -55,6 +55,11 @@ export interface SideBySideData {
   /** Which community record the six came from (`side_by_side.noaspect_record`).
    *  Absent before 2026-12-25: the pooled record. */
   community_source?: CommunitySource | null;
+  /** The record behind that six when it is not the build note's pooled one:
+   *  the base kit's no-aspect players. The god page's buy-order lines quote
+   *  it, so they and `diffs` give one number. Absent before 2026-12-30. */
+  community_record?: { name: string; pick_rate: number; win_rate: number | null;
+    alternates?: { name: string; pick_rate: number; win_rate: number | null }[] }[] | null;
   /** Share of each build's gold the combat clock models fully, and whether
    *  the verdict cleared the coverage rule. Absent before 2026-11-02's
    *  fairness pass. */

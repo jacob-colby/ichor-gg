@@ -94,6 +94,20 @@ describe("God page — the answer", () => {
       "The community's six deals 7% more damage; survival is about even. Lotus Sickle isn't simulated yet, so the damage gap is partly unmeasured."));
   });
 
+  it("quotes the comparison's no-aspect record in the buy order when it has one", async () => {
+    // Dec 29: Nox's lines said "don't buy this" where the details said 17% buy it.
+    const record = [
+      { name: "Spear of Desolation", pick_rate: 0.4, win_rate: 0.5,
+        alternates: [{ name: "Lotus Sickle", pick_rate: 0.17, win_rate: 0.6 }] },
+    ];
+    serve(comparison({ community_source: { kind: "no aspect", aspect: "Aspect of Thermotherapy", aspect_pick_rate: 0.3,
+      window: "ob50", role: "Mid", matches: 400, reason: null }, community_record: record }));
+    render(<App />);
+    await screen.findByTestId("six");
+    await waitFor(() => expect(screen.getAllByTestId("item-row")[0]).toHaveTextContent("17% of Ra players build it"));
+    expect(screen.getAllByTestId("item-row")[1]).toHaveTextContent("40% of Ra players buy it first");
+  });
+
   it("lists Ichor's six in buy order with gold spent and a reason in words", async () => {
     render(<App />);
     await screen.findByTestId("six");

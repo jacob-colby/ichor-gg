@@ -1923,6 +1923,15 @@ def compare(god, build_note, items_by_name, targets, model_rows=None, mode_note=
         "melee": is_melee(god), "level": LEVEL, "window": WINDOW,
         "ichor": p_ours, "community": p_theirs, "community_substitutions": subs,
         "community_source": source,
+        # The record the lead build read its rates from, when it is not the
+        # build note's pooled one (`noaspect_record`): the page's buy-order
+        # lines quote it, so they and this file's diffs give one number.
+        "community_record": ([{"name": s.get("name"), "pick_rate": s.get("pick_rate"),
+                                "win_rate": s.get("win_rate"),
+                                "alternates": [{"name": a.get("name"), "pick_rate": a.get("pick_rate"),
+                                                "win_rate": a.get("win_rate")}
+                                               for a in s.get("alternates") or []]}
+                               for s in rebuilt["slot_order"]] if rebuilt else None),
         "shared": [n for n in ours if n in community],
         "damage_axis": d, "survival_axis": s, "kit": kit,
         "breakpoint_axes": bp, "weighted_axes": weighted_axes(bp),
@@ -2526,6 +2535,7 @@ def viewer_god(r):
             "reference": r.get("reference"),
             "god": r["god"], "role": r["role"], "melee": r["melee"], "kit": r["kit"],
             "community_source": r.get("community_source"),
+            "community_record": r.get("community_record"),
             "damage_axis": r["damage_axis"], "survival_axis": r["survival_axis"],
             "verdict": r["verdict"], "verdict_unwithheld": r["verdict_unwithheld"],
             "verdict_six_only": r["verdict_six_only"], "coverage": r["coverage"],

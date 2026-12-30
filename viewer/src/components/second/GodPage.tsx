@@ -43,7 +43,7 @@ import { starterShare } from "../../lib/starters";
 import { godLane, laneTextClass } from "../../lib/roleAccent";
 import { useComparison } from "./useComparison";
 import { verdictSentence, MODE_NAME } from "./verdict";
-import { itemReason } from "./itemReason";
+import { itemReason, reasonRecord } from "./itemReason";
 import { Art, ChevronGlyph } from "./art";
 import { ModeSwitch } from "./ModeSwitch";
 import { WhoseSwitch } from "./WhoseSwitch";
@@ -206,13 +206,18 @@ export function GodPage({ god, data, onView }: {
     ? transferFlags(six, modeLabel, data.community_transfer?.[modeLabel], r.itemsByName) : [];
   let running = 0;
   let unknownCost = false;
+  // The line under each item quotes the same players the lead build and the
+  // comparison read: for a base-kit god whose aspect is popular that is the
+  // no-aspect record in the comparison file, not the note's pooled one.
+  // An aspect six on Ichor's side keeps the pooled record.
+  const reasonCommunity = reasonRecord(community, cmp.data, onCommunity || !aspectOnBuild);
   const rows = six.map((name, i) => {
     const item = r.itemsByName[name];
     if (item?.cost == null) unknownCost = true;
     running += item?.cost ?? 0;
     const swap = onCommunity ? undefined : swaps.get(name);
     const mark = swap ? undefined : markedFor.get(name);
-    const base = itemReason(name, { god: god.name, mode, community, item, swap });
+    const base = itemReason(name, { god: god.name, mode, community: reasonCommunity, item, swap });
     const reason = mark
       ? { tone: "adjust" as const, text: [mark.removed ? `In for ${mark.removed}` : "Added", base.text].filter(Boolean).join(" · ") }
       : base;
