@@ -1,11 +1,19 @@
-# Done criterion 3: the 10-god spot check (rebuilt 2026-12-25, OB50)
+# Done criterion 3: the 10-god spot check (rebuilt 2026-12-30, OB50)
 
 A packet for Jacob's sitting: ten Conquest gods, two per role, each with the
 side-by-side verdict and the numbers behind it. **Diagnosis only.** Nothing here
 changes a model, a weight, a verdict, `COVERAGE_MIN` or `COVERAGE_GAP`.
 
-This replaces the 2026-11-14, 2026-12-14, 2026-12-21 and 2026-12-23 packets (all
-in this file's git history). **The 2026-12-25 rebuild** is for #213, which
+This replaces the 2026-11-14, 2026-12-14, 2026-12-21, 2026-12-23 and 2026-12-25
+packets (all in this file's git history). **The 2026-12-30 rebuild** is for
+#217, merged that day: every god page now leads with the blended `core` build,
+the head-to-head judges that build (it judged `model` before), the lead build
+reads a base-kit god's no-aspect players, and an item with no community record
+loses to one with a record (`unknown_win_shrink` 1.0, STATE.md register
+§4.36). It is also on three more days of OB50 data (Dec 27 to 29). All ten
+Ichor sixes changed since 2026-12-25: each section below shows today's six, and
+"A reviewer's answers" says what moved for the five he judged. **The
+2026-12-25 rebuild** is for #213, which
 compares a base-kit god whose aspect is common against its no-aspect players
 in their main role, not against SmiteBrain's pooled record. Four of the ten
 now read that record (Hachiman, Ne Zha, Nox, Athena); Nox and Athena change
@@ -27,12 +35,12 @@ This is a dated, point-in-time file. It goes stale on the next
 
 ## Inputs and the commands every number came from
 
-Run from `pipeline/` on `75cbabe1` (this branch with main `adcb6716` merged in: the 2026-12-24 refresh, #213 and #214), Linux:
+Run from `pipeline/` on `e4a8f4a7` (this branch with main `16acbb6d` merged in: the Dec 29 refresh, #217 and #222), Linux:
 
 | Command | What it gave |
 |---|---|
-| `python -m smite.calibrate --control` | input fingerprint **`ef62a91c1083`**, random-core baseline 6.0%, eff 0.70 : fit 0.30 gives 38.4% (6.4x chance), eff 0.45 : fit 0.55 gives 37.9% (6.3x). (`_calibration.md` is stamped `047109f54fd7`, a different dataset, not used.) |
-| `python -m smite.side_by_side --out <scratch>/sbs.md --json <scratch>/sbs` | every verdict, damage/EHP figure, breakpoint, coverage share, stated zero, diff, model reason and best swap below, and the role counts. Written to scratch, not to `viewer/public/`. |
+| `python -m smite.calibrate --control` | input fingerprint **`50e9d3b323b5`**, random-core baseline 6.0%, eff 0.70 : fit 0.30 gives 39.3% (6.6x chance), eff 0.45 : fit 0.55 gives 38.0% (6.4x). (`_calibration.md` is stamped `047109f54fd7`, a different dataset, not used.) |
+| `python -m smite.side_by_side --out <scratch>/sbs.md --json <scratch>/sbs` | every verdict, damage/EHP figure, breakpoint, coverage share, stated zero, diff, Ichor's reason and best swap below, and the role counts. Written to scratch, not to `viewer/public/`. |
 | `FIXED="Hachiman,Ullr,Ne Zha,Mercury,Nox,Merlin,Sun Wukong,Cu Chulainn,Athena,Ymir" PYTHONPATH=. PYTHONIOENCODING=utf-8 python ../docs/audits/2026-12-spot-check_extract.py <scratch>/sbs` | the selection (rule below) and the per-god sections in this file. It adds the god's own record from `data/builds/<God>-Conquest.md` (`god_matches_played`, `god_matches_won`, `god_win_rate`) and `tierlist.wilson_lower_bound` (z 1.96, `MIN_MATCHES` 30). |
 
 **The scratch run against the committed viewer files:** all 98 Conquest per-god
@@ -62,9 +70,10 @@ pages show the numbers below.
   Where a god's section says "Community record: no-aspect ... games", the
   pick and win rates, the estimate and the god's own win rate are all over
   those stored games (#213), not over the pooled record.
-- **Ichor's reason** is the `model` archetype's own score for that god: rank,
-  quality = even blend (since #195) of efficiency (gold value of the stats) and fit (role/kit
-  weight), and the score of the weakest item Ichor kept. **Best swap**: the
+- **Ichor's reason** is the lead (`core`) build's own score for that god
+  (since #217): rank, and the blended score of efficiency (gold value of the
+  stats), fit (role/kit weight), win and pick rate, with the score of the
+  weakest item Ichor kept. Before #217 it was the `model` build's quality. **Best swap**: the
   damage / survival axes if that community item replaced the named Ichor item.
 
 ## The selection rule
@@ -86,19 +95,18 @@ ones (Jacob's ask, 2026-12-14):
 6. Check the quotas after drawing. If either is short, say so here rather than
    swap gods by hand.
 
-**Readable counts this run: 82 of 98**, Carry 20, Jungle 18, Mid 19, Solo 17,
-Support 8. Every role has at least two.
+**Readable counts this run: 83 of 98**, Carry 20, Jungle 18, Mid 19, Solo 17,
+Support 9. Every role has at least two.
 
 **Kept, not redrawn.** Run unchanged on today's data, the rule would draw
-Loki for Mercury (Loki now reads community better and is more played), Ra for
-Nox (Nox now reads trade-off), Nu Wa for Merlin (Nu Wa reads community better
-since #214 and is more played) and Kumbhakarna for Athena (Athena now reads
-trade-off). The packet keeps the 2026-12-23 ten so the reviewer's answers stay
-beside the gods he looked at; the per-god sections say "kept from the
-2026-12-23 draw" where the rule now draws someone else.
+Xbalanque, Apollo, Maman Brigitte, Nemesis, Morgan Le Fay, Nu Wa, Sun Wukong,
+Nike, Ganesha and Ares: only Sun Wukong is in the kept ten. The packet keeps
+the 2026-12-23 ten so the reviewer's answers stay beside the gods he looked at,
+and the round-2 sheet for him asks about these ten; the per-god sections say
+"kept from the 2026-12-23 draw" where the rule now draws someone else.
 
 **Quotas on the kept ten: met.** Community better 3 (Ullr, Mercury, Merlin).
-Damage-only 6 (Hachiman, Ullr, Mercury, Nox, Athena, Ymir).
+Damage-only 3 (Mercury, Athena, Ymir).
 
 **Rule hits worth stating up front (2026-12-23 draw):**
 
@@ -115,40 +123,42 @@ Damage-only 6 (Hachiman, Ullr, Mercury, Nox, Athena, Ymir).
 
 | Role | God | Slot | Matches | Verdict | Damage-only | Weighted damage / survival | Six-item damage / survival |
 |---|---|---|---:|---|---|---|---|
-| Carry | Hachiman | A | 831 no-aspect | Ichor better | yes (Tekko-Kagi) | 1.070 / 0.983 | 0.996 / 1.002 |
-| Carry | Ullr | B | 1,232 | community better | yes (Tekko-Kagi) | 0.924 / 1.000 | 0.758 / 1.000 |
-| Jungle | Ne Zha | A | 516 no-aspect | Ichor better | no | 1.126 / 0.999 | 1.221 / 1.000 |
-| Jungle | Mercury | B (kept) | 1,425 | community better | yes (Musashi's Dual Swords) | 0.859 / 1.000 | 0.750 / 1.000 |
-| Mid | Nox | A (kept) | 287 no-aspect | trade-off | yes (Helm of Darkness) | 0.704 / 1.900 | 0.688 / 2.156 |
-| Mid | Merlin | B (kept) | 1,465 | community better | no | 0.998 / 0.900 | 0.984 / 1.000 |
-| Solo | Sun Wukong | A | 1,633 | Ichor better | no | 1.476 / 1.011 | 1.561 / 1.107 |
-| Solo | Cu Chulainn | B (fallback) | 1,484 | trade-off | no | 1.210 / 0.876 | 1.383 / 0.870 |
-| Support | Athena | A (kept) | 592 no-aspect | trade-off | yes (Erosion, Stampede) | 1.369 / 0.843 | 1.245 / 0.831 |
-| Support | Ymir | B (fallback) | 1,572 | trade-off | yes (Erosion, Hussar's Wings) | 0.816 / 1.155 | 0.753 / 1.040 |
+| Carry | Hachiman | A (kept) | 1,558 no-aspect | trade-off | no | 1.090 / 0.923 | 0.988 / 0.911 |
+| Carry | Ullr | B (kept) | 1,814 | community better | no | 0.896 / 1.000 | 0.845 / 1.000 |
+| Jungle | Ne Zha | A (kept) | 897 no-aspect | Ichor better | no | 1.168 / 0.999 | 1.209 / 1.000 |
+| Jungle | Mercury | B (kept) | 2,094 | community better | yes (Musashi's Dual Swords) | 0.868 / 1.000 | 0.799 / 1.000 |
+| Mid | Nox | A (kept) | 592 no-aspect | level | no | 1.040 / 1.020 | 1.093 / 1.061 |
+| Mid | Merlin | B (kept) | 2,090 | community better | no | 0.969 / 0.902 | 0.948 / 1.000 |
+| Solo | Sun Wukong | A | 2,350 | Ichor better | no | 1.194 / 1.227 | 1.083 / 1.460 |
+| Solo | Cu Chulainn | B (kept) | 1,985 | Ichor better | no | 1.080 / 0.980 | 1.114 / 1.060 |
+| Support | Athena | A (kept) | 1,033 no-aspect | trade-off | yes (Stampede) | 1.228 / 0.819 | 1.189 / 0.809 |
+| Support | Ymir | B (kept) | 2,204 | trade-off | yes (Hussar's Wings) | 0.830 / 1.067 | 0.743 / 1.055 |
 
 "No-aspect" matches are the stored OB50 no-aspect games in the god's main role
 (#213); the others are the god's pooled community matches.
 
-Tally: Ichor better 3, community better 3, trade-off 4 (on 2-23: Ichor better 5,
+Tally: Ichor better 3, community better 3, trade-off 3, level 1 (on 12-25:
+Ichor better 3, community better 3, trade-off 4; on 12-23: Ichor better 5,
 community better 3, trade-off 2). The pages are linked
 from the pull request.
 
 ### What stands out across the ten (for the sitting, not a finding)
 
-- **Four of the ten now compare against no-aspect players** (#213): Hachiman,
-  Ne Zha, Nox and Athena. Nox and Athena change verdict; Hachiman and Ne Zha
-  do not.
-- **Pairs share a six.** Sun Wukong and Cu Chulainn still get the identical six
-  and read differently, so that verdict comes from the kit, not the items. Ne
-  Zha and Mercury share five, and read opposite ways.
-- **Nox now reads trade-off**: against her no-aspect Mid players' mage six,
-  Ichor's six (Kinetic Cuirass and Freya's Tears beside Spear of Desolation,
-  Rod of Tahuti and Gluttonous Grimoire) has 30% less damage and 90% more
-  survival. Ichor's own six is unchanged; that half of the defect is v2.
-- **Mercury is community better on six items alone too** (0.750 damage).
-- **Close calls:** Merlin reads level on six items alone; Ymir reads community
-  better on six items alone and trade-off weighted.
-- **Erosion is still counted as zero** on both Support gods.
+- **The verdict now judges the six the page leads with** (#217). That build
+  reads the community's win and pick rates, so a "level" against the
+  community's six is partly built in.
+- **Nox reads level**: her lead six is a full mage build (Book of Thoth,
+  Ancient Signet, Spear of Desolation, Rod of Tahuti, Obsidian Shard, Soul
+  Gem) against her no-aspect Mid players, 9% more damage and 6% more survival
+  at six items.
+- **Hachiman moves from Ichor better to trade-off**, Cu Chulainn from
+  trade-off to Ichor better.
+- **Sun Wukong and Cu Chulainn no longer share a six**: Genji's Guard leads
+  Cu Chulainn's, Berserker's Shield Sun Wukong's.
+- **Mercury is still community better on six items alone** (0.799 damage) and
+  still has no crit item.
+- **Erosion is out of both Support sixes**; Stampede and Hussar's Wings are the
+  damage-only items.
 
 ## A reviewer's answers (2026-12-24)
 
@@ -170,412 +180,378 @@ their rows say so.
 | Hachiman | "taps too much into power rather than attack dmg/speed. but this one is actually not bad, would really benefit from devs gauntlet in current meta" | Ichor's | **Partly, and changed by #214.** Ichor's six is now Lernaean Bow, Tyrfing, Tekko-Kagi, Riptalon, Silverbranch Bow, Demon Blade: The Reaper is gone, so it no longer leans on survival. It reads Ichor better on damage (7% more weighted, level on survival) with less crit than the community's. Devourer's Gauntlet is still the no-aspect Carry players' first item at 88%, and Ichor's six still has none. |
 | Merlin | "solid but incorporates pen too late into the build imo" | Ichor's | **Partly.** Ichor buys Obsidian Shard sixth where the community buys it fourth, and is 13% behind on burst against the tank at six. But Ichor carries more penetration overall (Spear of the Magus third), and Merlin's verdict comes from survival at 2 and 4 items (Soul Gem second in the community build), not from penetration. A build-order point the community-better reasons do not make. New in that it is about order. |
 
+**Since #217 (2026-12-30)** all five judged builds changed, and the friend has a
+round-2 sheet with the new sixes. Mercury: Hydra's Lament, Dominance and
+Avatar's Parashu are in, still no crit item. Nox: the tank items are gone, a full
+mage six, now level against her no-aspect players. Ullr: Transcendence and
+Hydra's Lament lead, the attack speed items are gone. Hachiman: more attack
+speed (Dagger of Frenzy, Qin's Blade), still no Devourer's Gauntlet, now
+trade-off. Merlin: Doom Orb replaced Spear of the Magus, Obsidian Shard still
+sixth. The finding column above is as written for the builds he judged.
+
 **Five not yet judged:** Ne Zha, Sun Wukong, Cu Chulainn, Athena, Ymir.
 
 # Per god
 
 ## Hachiman (Carry)
 
-Picked by: most-played 'Ichor better'. Community record: no-aspect Carry games in OB50, 435/831 won (52.3%). Kit: base.
+Picked by: kept from the 2026-12-23 draw; the rule now draws another god. Community record: no-aspect Carry games in OB50, 781/1558 won (50.1%). Kit: base.
 
-**Verdict: Ichor better.** Damage axis 0.996, survival axis 1.002 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.070 / 0.983). Without the coverage rule: Ichor better; six items only: level. Simulated share Ichor 83%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: trade-off.** Damage axis 0.988, survival axis 0.911 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.090 / 0.923). Without the coverage rule: trade-off; six items only: community better. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
-**Damage-only verdict.** Counted as zero, outside what the comparison measures: Tekko-Kagi (movement).
-
-- Ichor: Lernaean Bow, Tyrfing, Tekko-Kagi, Riptalon, Silverbranch Bow, Demon Blade (15,700 g)
+- Ichor: Tyrfing, Dagger of Frenzy, Dominance, Qin's Blade, Demon Blade, Silverbranch Bow (15,550 g)
 - Community: Devourer's Gauntlet, Dagger of Frenzy, Dominance, Deathbringer, Demon Blade, Silverbranch Bow (15,950 g)
-- Shared: Silverbranch Bow, Demon Blade
+- Shared: Dagger of Frenzy, Dominance, Demon Blade, Silverbranch Bow
 - Community slot 5: Deathbringer (duplicate) → Demon Blade
 - Community slot 6: Manchu Bow (unfinished) → Silverbranch Bow
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 1,334 | 1,276 | 1.045 |
-| Burst vs tank | 826 | 792 | 1.043 |
-| 10s sustained vs squishy | 11,102 | 11,180 | 0.993 |
-| 10s sustained vs tank | 6,920 | 7,615 | 0.909 |
-| Effective health vs physical | 4,196 | 4,202 | 0.998 |
-| Effective health vs magical | 3,681 | 3,661 | 1.005 |
+| Burst vs squishy | 1,072 | 1,276 | 0.840 |
+| Burst vs tank | 715 | 814 | 0.878 |
+| 10s sustained vs squishy | 12,440 | 11,187 | 1.112 |
+| 10s sustained vs tank | 9,083 | 7,814 | 1.162 |
+| Effective health vs physical | 3,789 | 4,188 | 0.905 |
+| Effective health vs magical | 3,353 | 3,655 | 0.917 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 1.202 | 0.946 | 3,335 | 2,560 |
-| 4 items | 1.022 | 1.002 | 5,529 | 5,583 |
-| 6 items | 0.996 | 1.002 | 11,102 | 11,180 |
+| 2 items | 1.206 | 0.947 | 3,988 | 2,567 |
+| 4 items | 1.087 | 0.911 | 6,828 | 5,591 |
+| 6 items | 0.988 | 0.911 | 12,440 | 11,187 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Devourer's Gauntlet | community | 88% | 730 | 53% vs 52% (+0.3 pt) | 0.490 | model rank #31, quality 0.357 (efficiency 0.40, fit 0.31); the weakest item Ichor kept scores 0.522, 0.166 short | for Riptalon: 1.050 / 0.998 |
-| Dagger of Frenzy | community | 77% | 637 | 52% vs 52% (-0.3 pt) | 0.481 | model rank #23, quality 0.407 (efficiency 0.43, fit 0.38); the weakest item Ichor kept scores 0.522, 0.115 short | for Riptalon: 1.067 / 0.907 |
-| Dominance | community | 51% | 424 | 50% vs 52% (-2.3 pt) | 0.453 | model rank #9, quality 0.514 (efficiency 0.47, fit 0.56); the weakest item Ichor kept scores 0.522, 0.008 short | for Riptalon: 1.059 / 0.907 |
-| Deathbringer | community | 26% | 212 | 47% vs 52% (-5.6 pt) | 0.401 | model rank #17, quality 0.453 (efficiency 0.45, fit 0.45); the weakest item Ichor kept scores 0.522, 0.069 short | for Riptalon: 1.106 / 0.907 |
-| Lernaean Bow | ichor | — | — | not in community record | — | model rank #6, quality 0.522 (efficiency 0.48, fit 0.56); the weakest item Ichor kept scores 0.522 | — |
-| Tyrfing | ichor | 6% | 54 | 52% vs 52% (-0.4 pt) | 0.389 | model rank #1, quality 0.614 (efficiency 0.54, fit 0.69); the weakest item Ichor kept scores 0.522 | — |
-| Tekko-Kagi | ichor | — | — | not in community record | — | model rank #2, quality 0.558 (efficiency 0.48, fit 0.64); the weakest item Ichor kept scores 0.522 | — |
-| Riptalon | ichor | — | — | not in community record | — | model rank #4, quality 0.550 (efficiency 0.43, fit 0.67); the weakest item Ichor kept scores 0.522 | — |
+| Devourer's Gauntlet | community | 88% | 1363 | 51% vs 50% (+0.8 pt) | 0.483 | rank #7, score 0.460 (efficiency 0.40, fit 0.31, win 0.51, pick 0.88); the weakest item Ichor kept scores 0.478, 0.018 short | for Qin's Blade: 1.001 / 1.098 |
+| Deathbringer | community | 25% | 390 | 47% vs 50% (-3.1 pt) | 0.420 | rank #8, score 0.459 (efficiency 0.45, fit 0.45, win 0.47, pick 0.42); the weakest item Ichor kept scores 0.478, 0.019 short | for Qin's Blade: 1.015 / 1.000 |
+| Tyrfing | ichor | 7% | 111 | 47% vs 50% (-2.8 pt) | 0.387 | rank #2, score 0.510 (efficiency 0.54, fit 0.69, win 0.47, pick 0.10); the weakest item Ichor kept scores 0.478 | — |
+| Qin's Blade | ichor | 8% | 122 | 52% vs 50% (+2.0 pt) | 0.437 | rank #6, score 0.478 (efficiency 0.42, fit 0.58, win 0.52, pick 0.17); the weakest item Ichor kept scores 0.478 | — |
 
 
 ## Ullr (Carry)
 
-Picked by: most-played 'community better'. God record: 631/1232 won (51.2%). Kit: base.
+Picked by: kept from the 2026-12-23 draw; the rule now draws another god. God record: 932/1814 won (51.4%). Kit: base.
 
-**Verdict: community better.** Damage axis 0.758, survival axis 1.000 (Ichor ÷ community, 6 items; weighted over 2/4/6: 0.924 / 1.000). Without the coverage rule: community better; six items only: community better. Simulated share Ichor 83%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: community better.** Damage axis 0.845, survival axis 1.000 (Ichor ÷ community, 6 items; weighted over 2/4/6: 0.896 / 1.000). Without the coverage rule: community better; six items only: community better. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
-**Damage-only verdict.** Counted as zero, outside what the comparison measures: Tekko-Kagi (movement).
-
-- Ichor: Lernaean Bow, Jotunn's Revenge, Tyrfing, Dominance, Tekko-Kagi, Demon Blade (15,300 g)
+- Ichor: Transcendence, Hydra's Lament, Jotunn's Revenge, Tyrfing, Heartseeker, Titan's Bane (15,500 g)
 - Community: Transcendence, Hydra's Lament, Jotunn's Revenge, Heartseeker, Titan's Bane, The Crusher (15,850 g)
-- Shared: Jotunn's Revenge
+- Shared: Transcendence, Hydra's Lament, Jotunn's Revenge, Heartseeker, Titan's Bane
 - Community slot 6: Blinking Abyss (unscoreable) → The Crusher
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 1,488 | 2,693 | 0.552 |
-| Burst vs tank | 871 | 1,811 | 0.481 |
-| 10s sustained vs squishy | 10,071 | 8,693 | 1.158 |
-| 10s sustained vs tank | 6,091 | 5,673 | 1.074 |
+| Burst vs squishy | 1,993 | 2,693 | 0.740 |
+| Burst vs tank | 1,420 | 1,846 | 0.769 |
+| 10s sustained vs squishy | 8,132 | 8,701 | 0.935 |
+| 10s sustained vs tank | 5,551 | 5,801 | 0.957 |
 | Effective health vs physical | 4,148 | 4,148 | 1.000 |
 | Effective health vs magical | 3,644 | 3,644 | 1.000 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 1.148 | 1.000 | 2,745 | 1,994 |
-| 4 items | 0.907 | 1.000 | 5,749 | 5,027 |
-| 6 items | 0.758 | 1.000 | 10,071 | 8,693 |
+| 2 items | 1.000 | 1.000 | 2,002 | 2,002 |
+| 4 items | 0.851 | 1.000 | 5,132 | 5,034 |
+| 6 items | 0.845 | 1.000 | 8,132 | 8,701 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Transcendence | community | 90% | 1109 | 51% vs 51% (-0.2 pt) | 0.481 | model rank #34, quality 0.330 (efficiency 0.49, fit 0.17); the weakest item Ichor kept scores 0.491, 0.161 short | for Dominance: 1.038 / 1.000 |
-| Hydra's Lament | community | 66% | 813 | 52% vs 51% (+0.8 pt) | 0.486 | model rank #13, quality 0.457 (efficiency 0.54, fit 0.37); the weakest item Ichor kept scores 0.491, 0.034 short | for Dominance: 0.969 / 1.000 |
-| Heartseeker | community | 58% | 715 | 54% vs 51% (+2.8 pt) | 0.503 | model rank #9, quality 0.477 (efficiency 0.43, fit 0.52); the weakest item Ichor kept scores 0.491, 0.014 short | for Dominance: 1.124 / 1.000 |
-| Titan's Bane | community | 26% | 320 | 53% vs 51% (+1.8 pt) | 0.477 | model rank #15, quality 0.453 (efficiency 0.49, fit 0.42); the weakest item Ichor kept scores 0.491, 0.038 short | for Dominance: 1.059 / 1.000 |
-| The Crusher | community | 11% | 136 | 44% vs 51% (-7.2 pt) | 0.360 | model rank #14, quality 0.455 (efficiency 0.49, fit 0.42); the weakest item Ichor kept scores 0.491, 0.036 short | for Dominance: 1.116 / 1.000 |
-| Lernaean Bow | ichor | — | — | not in community record | — | model rank #5, quality 0.499 (efficiency 0.48, fit 0.51); the weakest item Ichor kept scores 0.491 | — |
-| Tyrfing | ichor | — | — | not in community record | — | model rank #1, quality 0.558 (efficiency 0.54, fit 0.58); the weakest item Ichor kept scores 0.491 | — |
-| Dominance | ichor | — | — | not in community record | — | model rank #6, quality 0.491 (efficiency 0.47, fit 0.51); the weakest item Ichor kept scores 0.491 | — |
-| Tekko-Kagi | ichor | — | — | not in community record | — | model rank #4, quality 0.521 (efficiency 0.48, fit 0.56); the weakest item Ichor kept scores 0.491 | — |
-| Demon Blade | ichor | — | — | not in community record | — | model rank #3, quality 0.525 (efficiency 0.39, fit 0.66); the weakest item Ichor kept scores 0.491 | — |
+| The Crusher | community | 11% | 200 | 47% vs 51% (-4.4 pt) | 0.402 | rank #7, score 0.455 (efficiency 0.49, fit 0.42, win 0.47, pick 0.18); the weakest item Ichor kept scores 0.460, 0.005 short | for Tyrfing: 1.184 / 1.000 |
+| Tyrfing | ichor | — | — | not in community record | — | rank #6, score 0.460 (efficiency 0.54, fit 0.58, win 0.41, pick 0.00); the weakest item Ichor kept scores 0.460 | — |
 
 
 ## Ne Zha (Jungle)
 
-Picked by: most-played 'Ichor better'. Community record: no-aspect Jungle games in OB50, 269/516 won (52.1%). Kit: base.
+Picked by: kept from the 2026-12-23 draw; the rule now draws another god. Community record: no-aspect Jungle games in OB50, 460/897 won (51.3%). Kit: base.
 
-**Verdict: Ichor better.** Damage axis 1.221, survival axis 1.000 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.126 / 0.999). Without the coverage rule: Ichor better; six items only: Ichor better. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: Ichor better.** Damage axis 1.209, survival axis 1.000 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.168 / 0.999). Without the coverage rule: Ichor better; six items only: Ichor better. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
-- Ichor: Jotunn's Revenge, Eye of the Storm, Pendulum Blade, The Crusher, Titan's Bane, Heartseeker (16,350 g)
+- Ichor: Lernaean Bow, Rage, Jotunn's Revenge, Hydra's Lament, Titan's Bane, Heartseeker (15,550 g)
 - Community: Jotunn's Revenge, Hydra's Lament, Deathbringer, Titan's Bane, Heartseeker, Rage (15,950 g)
-- Shared: Jotunn's Revenge, Titan's Bane, Heartseeker
+- Shared: Rage, Jotunn's Revenge, Hydra's Lament, Titan's Bane, Heartseeker
 - Community slot 4: Deathbringer (duplicate) → Heartseeker
-- Community slot 6: Blinking Abyss (unscoreable) → Rage
+- Community slot 6: Titan's Bane (duplicate) → Rage
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 2,217 | 1,660 | 1.336 |
-| Burst vs tank | 1,531 | 1,166 | 1.313 |
-| 10s sustained vs squishy | 8,687 | 7,763 | 1.119 |
-| 10s sustained vs tank | 5,771 | 5,091 | 1.134 |
+| Burst vs squishy | 2,068 | 1,660 | 1.246 |
+| Burst vs tank | 1,456 | 1,187 | 1.227 |
+| 10s sustained vs squishy | 9,103 | 7,771 | 1.171 |
+| 10s sustained vs tank | 6,219 | 5,207 | 1.194 |
 | Effective health vs physical | 4,268 | 4,268 | 1.000 |
-| Effective health vs magical | 3,768 | 3,768 | 1.000 |
+| Effective health vs magical | 3,767 | 3,767 | 1.000 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 1.068 | 0.998 | 2,880 | 2,675 |
-| 4 items | 1.094 | 1.000 | 5,243 | 4,772 |
-| 6 items | 1.221 | 1.000 | 8,687 | 7,763 |
+| 2 items | 1.148 | 0.998 | 3,031 | 2,683 |
+| 4 items | 1.148 | 1.000 | 5,708 | 4,779 |
+| 6 items | 1.209 | 1.000 | 9,103 | 7,771 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Hydra's Lament | community | 25% | 131 | 54% vs 52% (+2.1 pt) | 0.457 | model rank #7, quality 0.654 (efficiency 0.54, fit 0.77); the weakest item Ichor kept scores 0.660, 0.006 short | for Pendulum Blade: 0.960 / 1.000 |
-| Deathbringer | community | 42% | 214 | 58% vs 52% (+5.8 pt) | 0.512 | model rank #29, quality 0.398 (efficiency 0.35, fit 0.44); the weakest item Ichor kept scores 0.660, 0.262 short | for Pendulum Blade: 0.982 / 0.998 |
-| Rage | community | 33% | 170 | 52% vs 52% (-0.3 pt) | 0.443 | model rank #23, quality 0.438 (efficiency 0.43, fit 0.44); the weakest item Ichor kept scores 0.660, 0.222 short | for Pendulum Blade: 0.984 / 0.998 |
-| Eye of the Storm | ichor | — | — | not in community record | — | model rank #6, quality 0.660 (efficiency 0.54, fit 0.78); the weakest item Ichor kept scores 0.660 | — |
-| Pendulum Blade | ichor | — | — | not in community record | — | model rank #2, quality 0.723 (efficiency 0.45, fit 1.00); the weakest item Ichor kept scores 0.660 | — |
-| The Crusher | ichor | — | — | not in community record | — | model rank #4, quality 0.683 (efficiency 0.49, fit 0.88); the weakest item Ichor kept scores 0.660 | — |
+| Deathbringer | community | 40% | 363 | 56% vs 51% (+4.3 pt) | 0.505 | rank #7, score 0.472 (efficiency 0.35, fit 0.44, win 0.56, pick 0.63); the weakest item Ichor kept scores 0.473, 0.001 short | for Lernaean Bow: 0.906 / 1.000 |
+| Lernaean Bow | ichor | 10% | 88 | 59% vs 51% (+7.8 pt) | 0.486 | rank #5, score 0.490 (efficiency 0.39, fit 0.54, win 0.59, pick 0.13); the weakest item Ichor kept scores 0.473 | — |
 
 
 ## Mercury (Jungle)
 
-Picked by: kept from the 2026-12-23 draw; the rule now draws another god. God record: 821/1425 won (57.6%). Kit: base.
+Picked by: kept from the 2026-12-23 draw; the rule now draws another god. God record: 1191/2094 won (56.9%). Kit: base.
 
-**Verdict: community better.** Damage axis 0.750, survival axis 1.000 (Ichor ÷ community, 6 items; weighted over 2/4/6: 0.859 / 1.000). Without the coverage rule: community better; six items only: community better. Simulated share Ichor 100%, community 85%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: community better.** Damage axis 0.799, survival axis 1.000 (Ichor ÷ community, 6 items; weighted over 2/4/6: 0.868 / 1.000). Without the coverage rule: community better; six items only: community better. Simulated share Ichor 100%, community 85%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
 **Damage-only verdict.** Counted as zero, outside what the comparison measures: Musashi's Dual Swords (movement).
 
-- Ichor: Jotunn's Revenge, Tyrfing, Pendulum Blade, The Crusher, Titan's Bane, Heartseeker (16,150 g)
+- Ichor: Jotunn's Revenge, Tyrfing, Hydra's Lament, Dominance, Titan's Bane, Avatar's Parashu (16,400 g)
 - Community: Rage, Dagger of Frenzy, Deathbringer, Musashi's Dual Swords, Titan's Bane, Avatar's Parashu (16,900 g)
-- Shared: Titan's Bane
-- Community slot 6: Skeggox (unfinished) → Avatar's Parashu
+- Shared: Titan's Bane, Avatar's Parashu
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 1,252 | 1,245 | 1.006 |
-| Burst vs tank | 880 | 819 | 1.074 |
-| 10s sustained vs squishy | 6,180 | 11,411 | 0.542 |
-| 10s sustained vs tank | 4,181 | 7,748 | 0.540 |
+| Burst vs squishy | 1,133 | 1,245 | 0.910 |
+| Burst vs tank | 779 | 839 | 0.928 |
+| 10s sustained vs squishy | 7,850 | 11,419 | 0.687 |
+| 10s sustained vs tank | 5,572 | 7,941 | 0.702 |
 | Effective health vs physical | 4,117 | 4,117 | 1.000 |
 | Effective health vs magical | 3,752 | 3,752 | 1.000 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 1.003 | 1.000 | 2,603 | 2,529 |
-| 4 items | 0.842 | 1.000 | 4,062 | 6,187 |
-| 6 items | 0.750 | 1.000 | 6,180 | 11,411 |
+| 2 items | 1.004 | 1.000 | 2,611 | 2,537 |
+| 4 items | 0.815 | 1.000 | 4,274 | 6,194 |
+| 6 items | 0.799 | 1.000 | 7,850 | 11,419 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Rage | community | 70% | 997 | 57% vs 58% (-0.6 pt) | 0.539 | model rank #18, quality 0.471 (efficiency 0.49, fit 0.45); the weakest item Ichor kept scores 0.623, 0.152 short | for Jotunn's Revenge: 1.072 / 1.000 |
-| Dagger of Frenzy | community | 60% | 855 | 58% vs 58% (+0.4 pt) | 0.547 | model rank #34, quality 0.343 (efficiency 0.43, fit 0.26); the weakest item Ichor kept scores 0.623, 0.280 short | for Jotunn's Revenge: 1.120 / 1.000 |
-| Deathbringer | community | 59% | 841 | 60% vs 58% (+2.4 pt) | 0.567 | model rank #22, quality 0.452 (efficiency 0.45, fit 0.45); the weakest item Ichor kept scores 0.623, 0.172 short | for Jotunn's Revenge: 1.065 / 1.000 |
-| Musashi's Dual Swords | community | 15% | 214 | 59% vs 58% (+1.4 pt) | 0.522 | model rank #29, quality 0.409 (efficiency 0.37, fit 0.45); the weakest item Ichor kept scores 0.623, 0.214 short | for Jotunn's Revenge: 1.030 / 1.000 |
-| Avatar's Parashu | community | 7% | 100 | 66% vs 58% (+8.4 pt) | 0.563 | model rank #11, quality 0.574 (efficiency 0.49, fit 0.66); the weakest item Ichor kept scores 0.623, 0.049 short | for Pendulum Blade: 1.287 / 1.000 |
-| Jotunn's Revenge | ichor | — | — | not in community record | — | model rank #1, quality 0.751 (efficiency 0.66, fit 0.84); the weakest item Ichor kept scores 0.623 | — |
-| Tyrfing | ichor | — | — | not in community record | — | model rank #4, quality 0.637 (efficiency 0.54, fit 0.73); the weakest item Ichor kept scores 0.623 | — |
-| Pendulum Blade | ichor | — | — | not in community record | — | model rank #3, quality 0.643 (efficiency 0.45, fit 0.84); the weakest item Ichor kept scores 0.623 | — |
-| The Crusher | ichor | — | — | not in community record | — | model rank #5, quality 0.625 (efficiency 0.49, fit 0.76); the weakest item Ichor kept scores 0.623 | — |
-| Heartseeker | ichor | — | — | not in community record | — | model rank #2, quality 0.647 (efficiency 0.43, fit 0.86); the weakest item Ichor kept scores 0.623 | — |
+| Rage | community | 71% | 1487 | 56% vs 57% (-0.9 pt) | 0.535 | rank #13, score 0.527 (efficiency 0.49, fit 0.45, win 0.56, pick 0.71); the weakest item Ichor kept scores 0.541, 0.014 short | for Jotunn's Revenge: 1.102 / 1.000 |
+| Dagger of Frenzy | community | 62% | 1298 | 57% vs 57% (+0.1 pt) | 0.543 | rank #19, score 0.488 (efficiency 0.43, fit 0.26, win 0.57, pick 0.85); the weakest item Ichor kept scores 0.541, 0.054 short | for Jotunn's Revenge: 1.123 / 1.000 |
+| Deathbringer | community | 60% | 1256 | 59% vs 57% (+2.1 pt) | 0.563 | rank #8, score 0.538 (efficiency 0.45, fit 0.45, win 0.59, pick 0.93); the weakest item Ichor kept scores 0.541, 0.003 short | for Jotunn's Revenge: 1.080 / 1.000 |
+| Musashi's Dual Swords | community | 15% | 314 | 61% vs 57% (+4.1 pt) | 0.557 | rank #22, score 0.483 (efficiency 0.37, fit 0.45, win 0.61, pick 0.25); the weakest item Ichor kept scores 0.541, 0.058 short | for Jotunn's Revenge: 1.045 / 1.000 |
+| Jotunn's Revenge | ichor | — | — | not in community record | — | rank #1, score 0.610 (efficiency 0.66, fit 0.84, win 0.56, pick 0.00); the weakest item Ichor kept scores 0.541 | — |
+| Tyrfing | ichor | — | — | not in community record | — | rank #4, score 0.551 (efficiency 0.54, fit 0.73, win 0.56, pick 0.00); the weakest item Ichor kept scores 0.541 | — |
+| Hydra's Lament | ichor | 4% | 84 | 69% vs 57% (+12.1 pt) | 0.585 | rank #2, score 0.601 (efficiency 0.54, fit 0.65, win 0.69, pick 0.04); the weakest item Ichor kept scores 0.541 | — |
+| Dominance | ichor | 12% | 251 | 63% vs 57% (+6.1 pt) | 0.568 | rank #6, score 0.541 (efficiency 0.47, fit 0.56, win 0.63, pick 0.20); the weakest item Ichor kept scores 0.541 | — |
 
 
 ## Nox (Mid)
 
-Picked by: kept from the 2026-12-23 draw; the rule now draws another god. Community record: no-aspect Mid games in OB50, 142/287 won (49.5%). Kit: base.
+Picked by: kept from the 2026-12-23 draw; the rule now draws another god. Community record: no-aspect Mid games in OB50, 293/592 won (49.5%). Kit: base.
 
-**Verdict: trade-off.** Damage axis 0.688, survival axis 2.156 (Ichor ÷ community, 6 items; weighted over 2/4/6: 0.704 / 1.900). Without the coverage rule: trade-off; six items only: trade-off. Simulated share Ichor 83%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: level.** Damage axis 1.093, survival axis 1.061 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.040 / 1.020). Without the coverage rule: level; six items only: Ichor better. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
-**Damage-only verdict.** Counted as zero, outside what the comparison measures: Helm of Darkness (movement).
-
-- Ichor: Kinetic Cuirass, Freya's Tears, Gluttonous Grimoire, Spear of Desolation, Rod of Tahuti, Helm of Darkness (15,950 g)
-- Community: Spear of Desolation, Rod of Tahuti, Obsidian Shard, Chronos' Pendant, Spear of the Magus, Book of Thoth (15,950 g)
-- Shared: Spear of Desolation, Rod of Tahuti
-- Community slot 2: Spear of Desolation (duplicate) → Chronos' Pendant
-- Community slot 4: Rod of Tahuti (duplicate) → Spear of the Magus
+- Ichor: Book of Thoth, Ancient Signet, Spear of Desolation, Rod of Tahuti, Obsidian Shard, Soul Gem (15,950 g)
+- Community: Spear of Desolation, Chronos' Pendant, Rod of Tahuti, Obsidian Shard, Soul Reaver, Book of Thoth (16,200 g)
+- Shared: Book of Thoth, Spear of Desolation, Rod of Tahuti, Obsidian Shard
+- Community slot 4: Rod of Tahuti (duplicate) → Soul Reaver
 - Community slot 6: Evil Eye (unfinished) → Book of Thoth
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 1,549 | 2,194 | 0.706 |
-| Burst vs tank | 898 | 1,396 | 0.644 |
-| 10s sustained vs squishy | 4,217 | 5,565 | 0.758 |
-| 10s sustained vs tank | 2,318 | 3,572 | 0.649 |
-| Effective health vs physical | 7,988 | 3,789 | 2.108 |
-| Effective health vs magical | 7,494 | 3,399 | 2.205 |
+| Burst vs squishy | 2,835 | 2,349 | 1.207 |
+| Burst vs tank | 1,678 | 1,740 | 0.964 |
+| 10s sustained vs squishy | 6,405 | 5,447 | 1.176 |
+| 10s sustained vs tank | 3,817 | 3,664 | 1.042 |
+| Effective health vs physical | 4,033 | 3,789 | 1.064 |
+| Effective health vs magical | 3,595 | 3,399 | 1.058 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 0.723 | 1.653 | 1,763 | 2,187 |
-| 4 items | 0.703 | 1.925 | 3,144 | 4,068 |
-| 6 items | 0.688 | 2.156 | 4,217 | 5,565 |
+| 2 items | 0.969 | 1.000 | 1,984 | 2,565 |
+| 4 items | 1.062 | 1.000 | 4,621 | 4,075 |
+| 6 items | 1.093 | 1.061 | 6,405 | 5,447 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Obsidian Shard | community | 22% | 64 | 45% vs 50% (-4.2 pt) | 0.337 | model rank #13, quality 0.489 (efficiency 0.54, fit 0.44); the weakest item Ichor kept scores 0.513, 0.024 short | for Freya's Tears: 1.214 / 0.793 |
-| Chronos' Pendant | community | 23% | 65 | 38% vs 50% (-11.0 pt) | 0.276 | model rank #41, quality 0.427 (efficiency 0.56, fit 0.29); the weakest item Ichor kept scores 0.513, 0.085 short | for Freya's Tears: 1.115 / 0.793 |
-| Spear of the Magus | community | 8% | 23 | 35% vs 50% (-14.7 pt) | — (n<30) | model rank #21, quality 0.450 (efficiency 0.56, fit 0.34); the weakest item Ichor kept scores 0.513, 0.063 short | for Freya's Tears: 1.220 / 0.793 |
-| Book of Thoth | community | 26% | 74 | 43% vs 50% (-6.3 pt) | 0.326 | model rank #72, quality 0.343 (efficiency 0.49, fit 0.19); the weakest item Ichor kept scores 0.513, 0.170 short | for Freya's Tears: 1.174 / 0.793 |
-| Kinetic Cuirass | ichor | — | — | not in community record | — | model rank #3, quality 0.591 (efficiency 0.61, fit 0.58); the weakest item Ichor kept scores 0.513 | — |
-| Freya's Tears | ichor | — | — | not in community record | — | model rank #6, quality 0.517 (efficiency 0.61, fit 0.43); the weakest item Ichor kept scores 0.513 | — |
-| Gluttonous Grimoire | ichor | — | — | not in community record | — | model rank #1, quality 0.633 (efficiency 0.59, fit 0.67); the weakest item Ichor kept scores 0.513 | — |
-| Helm of Darkness | ichor | — | — | not in community record | — | model rank #8, quality 0.513 (efficiency 0.50, fit 0.52); the weakest item Ichor kept scores 0.513 | — |
+| Chronos' Pendant | community | 26% | 152 | 43% vs 50% (-6.7 pt) | 0.352 | rank #10, score 0.451 (efficiency 0.56, fit 0.29, win 0.43, pick 0.35); the weakest item Ichor kept scores 0.408; scores above it but the assembler's caps/coherence left it out | for Soul Gem: 0.921 / 0.943 |
+| Soul Reaver | community | 9% | 52 | 50% vs 50% (+0.5 pt) | 0.369 | rank #6, score 0.481 (efficiency 0.46, fit 0.39, win 0.56, pick 0.19); the weakest item Ichor kept scores 0.408; ranked inside the six but the assembler's caps/coherence left it out | for Soul Gem: 1.111 / 0.943 |
+| Ancient Signet | ichor | 17% | 100 | 62% vs 50% (+12.5 pt) | 0.522 | rank #3, score 0.528 (efficiency 0.56, fit 0.29, win 0.62, pick 0.17); the weakest item Ichor kept scores 0.408 | — |
+| Soul Gem | ichor | 8% | 50 | 66% vs 50% (+16.5 pt) | 0.522 | rank #1, score 0.604 (efficiency 0.59, fit 0.62, win 0.66, pick 0.13); the weakest item Ichor kept scores 0.408 | — |
 
 
 ## Merlin (Mid)
 
-Picked by: kept from the 2026-12-23 draw; the rule now draws another god. God record: 715/1465 won (48.8%). Kit: base.
+Picked by: kept from the 2026-12-23 draw; the rule now draws another god. God record: 1017/2090 won (48.7%). Kit: base.
 
-**Verdict: community better.** Damage axis 0.984, survival axis 1.000 (Ichor ÷ community, 6 items; weighted over 2/4/6: 0.998 / 0.900). Without the coverage rule: community better; six items only: level. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: community better.** Damage axis 0.948, survival axis 1.000 (Ichor ÷ community, 6 items; weighted over 2/4/6: 0.969 / 0.902). Without the coverage rule: community better; six items only: community better. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
-- Ichor: Spear of Desolation, The Cosmic Horror, Spear of the Magus, Rod of Tahuti, Soul Gem, Obsidian Shard (16,400 g)
+- Ichor: Spear of Desolation, The Cosmic Horror, Doom Orb, Rod of Tahuti, Soul Gem, Obsidian Shard (16,400 g)
 - Community: Spear of Desolation, Soul Gem, Rod of Tahuti, Obsidian Shard, Soul Reaver, Book of Thoth (16,300 g)
 - Shared: Spear of Desolation, Rod of Tahuti, Soul Gem, Obsidian Shard
 - Community slot 6: Evil Eye (unfinished) → Book of Thoth
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 3,356 | 3,280 | 1.023 |
-| Burst vs tank | 2,051 | 2,627 | 0.781 |
-| 10s sustained vs squishy | 8,836 | 7,702 | 1.147 |
-| 10s sustained vs tank | 5,612 | 5,493 | 1.022 |
-| Effective health vs physical | 4,688 | 4,688 | 1.000 |
-| Effective health vs magical | 3,809 | 3,809 | 1.000 |
+| Burst vs squishy | 3,266 | 3,280 | 0.996 |
+| Burst vs tank | 1,856 | 2,533 | 0.733 |
+| 10s sustained vs squishy | 8,901 | 7,710 | 1.154 |
+| 10s sustained vs tank | 5,167 | 5,400 | 0.957 |
+| Effective health vs physical | 4,664 | 4,664 | 1.000 |
+| Effective health vs magical | 3,800 | 3,800 | 1.000 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 1.020 | 0.853 | 3,539 | 3,426 |
-| 4 items | 0.991 | 0.853 | 5,972 | 5,756 |
-| 6 items | 0.984 | 1.000 | 8,836 | 7,702 |
+| 2 items | 1.020 | 0.856 | 3,546 | 3,432 |
+| 4 items | 0.942 | 0.856 | 5,973 | 5,764 |
+| 6 items | 0.948 | 1.000 | 8,901 | 7,710 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Soul Reaver | community | 10% | 146 | 55% vs 49% (+6.2 pt) | 0.467 | model rank #14, quality 0.540 (efficiency 0.46, fit 0.62); the weakest item Ichor kept scores 0.675, 0.134 short | for The Cosmic Horror: 1.165 / 1.000 |
-| Book of Thoth | community | 18% | 264 | 48% vs 49% (-0.8 pt) | 0.421 | model rank #21, quality 0.455 (efficiency 0.49, fit 0.42); the weakest item Ichor kept scores 0.675, 0.219 short | for The Cosmic Horror: 0.997 / 1.000 |
-| The Cosmic Horror | ichor | — | — | not in community record | — | model rank #4, quality 0.762 (efficiency 0.52, fit 1.00); the weakest item Ichor kept scores 0.675 | — |
-| Spear of the Magus | ichor | — | — | not in community record | — | model rank #7, quality 0.675 (efficiency 0.56, fit 0.79); the weakest item Ichor kept scores 0.675 | — |
+| Soul Reaver | community | 9% | 188 | 54% vs 49% (+5.3 pt) | 0.471 | rank #10, score 0.507 (efficiency 0.46, fit 0.62, win 0.54, pick 0.19); the weakest item Ichor kept scores 0.522, 0.015 short | for Doom Orb: 1.159 / 1.000 |
+| Book of Thoth | community | 18% | 376 | 49% vs 49% (+0.3 pt) | 0.439 | rank #17, score 0.464 (efficiency 0.49, fit 0.42, win 0.49, pick 0.18); the weakest item Ichor kept scores 0.522, 0.058 short | for The Cosmic Horror: 1.018 / 1.000 |
+| The Cosmic Horror | ichor | — | — | not in community record | — | rank #4, score 0.541 (efficiency 0.52, fit 1.00, win 0.46, pick 0.00); the weakest item Ichor kept scores 0.522 | — |
+| Doom Orb | ichor | 13% | 272 | 48% vs 49% (-0.7 pt) | 0.423 | rank #6, score 0.522 (efficiency 0.52, fit 0.79, win 0.48, pick 0.13); the weakest item Ichor kept scores 0.522 | — |
 
 
 ## Sun Wukong (Solo)
 
-Picked by: most-played 'Ichor better'. God record: 843/1633 won (51.6%). Kit: base.
+Picked by: most-played 'Ichor better'. God record: 1242/2350 won (52.9%). Kit: base.
 
-**Verdict: Ichor better.** Damage axis 1.561, survival axis 1.107 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.476 / 1.011). Without the coverage rule: Ichor better; six items only: Ichor better. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: Ichor better.** Damage axis 1.083, survival axis 1.460 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.194 / 1.227). Without the coverage rule: Ichor better; six items only: Ichor better. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
-- Ichor: Golden Blade, Berserker's Shield, Kinetic Cuirass, Shield Splitter, Tyrfing, Amanita Charm (14,400 g)
+- Ichor: Berserker's Shield, Kinetic Cuirass, Shifter's Shield, Shield Splitter, Freya's Tears, Amanita Charm (14,900 g)
 - Community: Shifter's Shield, Brawler’s Beat Stick, Freya's Tears, Rod of Tahuti, Eye of Erebus, Devourer's Gauntlet (15,950 g)
+- Shared: Shifter's Shield, Freya's Tears
 - Community slot 4: Sundering Echo (unscoreable) → Eye of Erebus
 - Community slot 6: Medal of Defense (unfinished) → Devourer's Gauntlet
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 799 | 784 | 1.020 |
-| Burst vs tank | 537 | 541 | 0.992 |
-| 10s sustained vs squishy | 4,760 | 1,916 | 2.484 |
-| 10s sustained vs tank | 2,953 | 1,250 | 2.362 |
-| Effective health vs physical | 11,209 | 9,365 | 1.197 |
-| Effective health vs magical | 8,726 | 8,516 | 1.025 |
+| Burst vs squishy | 720 | 784 | 0.919 |
+| Burst vs tank | 500 | 544 | 0.919 |
+| 10s sustained vs squishy | 2,473 | 1,918 | 1.289 |
+| 10s sustained vs tank | 1,609 | 1,273 | 1.264 |
+| Effective health vs physical | 14,319 | 9,352 | 1.531 |
+| Effective health vs magical | 11,838 | 8,504 | 1.392 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 1.069 | 0.918 | 1,862 | 1,487 |
-| 4 items | 1.929 | 1.016 | 3,131 | 1,303 |
-| 6 items | 1.561 | 1.107 | 4,760 | 1,916 |
+| 2 items | 0.933 | 1.069 | 1,564 | 1,490 |
+| 4 items | 1.685 | 1.184 | 2,428 | 1,305 |
+| 6 items | 1.083 | 1.460 | 2,473 | 1,918 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Shifter's Shield | community | 24% | 392 | 58% vs 52% (+6.4 pt) | 0.530 | model rank #19, quality 0.463 (efficiency 0.51, fit 0.42); the weakest item Ichor kept scores 0.550, 0.088 short | for Amanita Charm: 1.085 / 0.935 |
-| Brawler’s Beat Stick | community | 14% | 229 | 55% vs 52% (+3.4 pt) | 0.485 | model rank #68, quality 0.342 (efficiency 0.45, fit 0.23); the weakest item Ichor kept scores 0.550, 0.209 short | for Amanita Charm: 1.097 / 0.836 |
-| Freya's Tears | community | 19% | 310 | 54% vs 52% (+2.4 pt) | 0.483 | model rank #32, quality 0.440 (efficiency 0.61, fit 0.27); the weakest item Ichor kept scores 0.550, 0.110 short | for Amanita Charm: 1.022 / 0.906 |
-| Rod of Tahuti | community | 3% | 49 | 53% vs 52% (+1.4 pt) | 0.394 | not in the model's pool for this god (fails the damage-type filter or cannot take a core slot) | for Amanita Charm: 1.059 / 0.754 |
-| Eye of Erebus | community | 23% | 376 | 54% vs 52% (+2.4 pt) | 0.489 | model rank #77, quality 0.312 (efficiency 0.55, fit 0.08); the weakest item Ichor kept scores 0.550, 0.238 short | for Amanita Charm: 1.263 / 0.838 |
-| Devourer's Gauntlet | community | 16% | 261 | 56% vs 52% (+4.4 pt) | 0.499 | model rank #56, quality 0.385 (efficiency 0.40, fit 0.37); the weakest item Ichor kept scores 0.550, 0.165 short | for Kinetic Cuirass: 1.126 / 0.965 |
-| Golden Blade | ichor | — | — | not in community record | — | model rank #1, quality 0.575 (efficiency 0.51, fit 0.65); the weakest item Ichor kept scores 0.550 | — |
-| Berserker's Shield | ichor | — | — | not in community record | — | model rank #2, quality 0.571 (efficiency 0.72, fit 0.42); the weakest item Ichor kept scores 0.550 | — |
-| Kinetic Cuirass | ichor | — | — | not in community record | — | model rank #4, quality 0.562 (efficiency 0.61, fit 0.52); the weakest item Ichor kept scores 0.550 | — |
-| Shield Splitter | ichor | — | — | not in community record | — | model rank #3, quality 0.564 (efficiency 0.65, fit 0.48); the weakest item Ichor kept scores 0.550 | — |
-| Tyrfing | ichor | — | — | not in community record | — | model rank #6, quality 0.550 (efficiency 0.54, fit 0.56); the weakest item Ichor kept scores 0.550 | — |
-| Amanita Charm | ichor | — | — | not in community record | — | model rank #5, quality 0.555 (efficiency 0.69, fit 0.42); the weakest item Ichor kept scores 0.550 | — |
+| Brawler’s Beat Stick | community | 15% | 352 | 55% vs 53% (+2.1 pt) | 0.499 | rank #20, score 0.451 (efficiency 0.45, fit 0.23, win 0.55, pick 0.20); the weakest item Ichor kept scores 0.497, 0.046 short | for Amanita Charm: 1.108 / 0.858 |
+| Rod of Tahuti | community | 3% | 70 | 54% vs 53% (+1.1 pt) | 0.427 | not in Ichor's pool for this god (fails the damage-type filter or cannot take a core slot) | for Amanita Charm: 0.993 / 0.783 |
+| Eye of Erebus | community | 23% | 540 | 57% vs 53% (+4.1 pt) | 0.528 | rank #12, score 0.471 (efficiency 0.55, fit 0.08, win 0.57, pick 0.23); the weakest item Ichor kept scores 0.497, 0.026 short | for Amanita Charm: 1.319 / 0.871 |
+| Devourer's Gauntlet | community | 14% | 329 | 56% vs 53% (+3.1 pt) | 0.505 | rank #18, score 0.455 (efficiency 0.40, fit 0.37, win 0.56, pick 0.14); the weakest item Ichor kept scores 0.497, 0.042 short | for Berserker's Shield: 1.159 / 1.076 |
+| Berserker's Shield | ichor | — | — | not in community record | — | rank #1, score 0.523 (efficiency 0.72, fit 0.42, win 0.46, pick 0.00); the weakest item Ichor kept scores 0.497 | — |
+| Kinetic Cuirass | ichor | — | — | not in community record | — | rank #6, score 0.497 (efficiency 0.61, fit 0.52, win 0.46, pick 0.00); the weakest item Ichor kept scores 0.497 | — |
+| Shield Splitter | ichor | — | — | not in community record | — | rank #4, score 0.506 (efficiency 0.65, fit 0.48, win 0.46, pick 0.00); the weakest item Ichor kept scores 0.497 | — |
+| Amanita Charm | ichor | — | — | not in community record | — | rank #3, score 0.512 (efficiency 0.69, fit 0.42, win 0.46, pick 0.00); the weakest item Ichor kept scores 0.497 | — |
 
 
 ## Cu Chulainn (Solo)
 
-Picked by: no 'community better' god; most-played 'trade-off'. God record: 698/1484 won (47.0%). Kit: base.
+Picked by: kept from the 2026-12-23 draw; the rule now draws another god. God record: 933/1985 won (47.0%). Kit: base.
 
-**Verdict: trade-off.** Damage axis 1.383, survival axis 0.870 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.210 / 0.876). Without the coverage rule: trade-off; six items only: trade-off. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: Ichor better.** Damage axis 1.114, survival axis 1.060 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.080 / 0.980). Without the coverage rule: Ichor better; six items only: Ichor better. Simulated share Ichor 100%, community 100%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
-- Ichor: Golden Blade, Berserker's Shield, Kinetic Cuirass, Shield Splitter, Tyrfing, Amanita Charm (14,400 g)
+- Ichor: Genji's Guard, Berserker's Shield, Shifter's Shield, Shield Splitter, Freya's Tears, Amanita Charm (14,850 g)
 - Community: Shifter's Shield, Brawler’s Beat Stick, Freya's Tears, Hide of the Nemean Lion, Mystical Mail, Devourer's Gauntlet (15,450 g)
+- Shared: Shifter's Shield, Freya's Tears
 - Community slot 4: Sundering Echo (unscoreable) → Mystical Mail
 - Community slot 6: Medal of Defense (unfinished) → Devourer's Gauntlet
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 1,791 | 1,635 | 1.096 |
-| Burst vs tank | 1,135 | 985 | 1.152 |
-| 10s sustained vs squishy | 4,979 | 2,959 | 1.683 |
-| 10s sustained vs tank | 3,085 | 1,793 | 1.720 |
-| Effective health vs physical | 11,346 | 13,774 | 0.824 |
-| Effective health vs magical | 8,904 | 9,681 | 0.920 |
+| Burst vs squishy | 1,705 | 1,635 | 1.043 |
+| Burst vs tank | 1,110 | 1,013 | 1.096 |
+| 10s sustained vs squishy | 3,394 | 2,970 | 1.143 |
+| 10s sustained vs tank | 2,179 | 1,847 | 1.180 |
+| Effective health vs physical | 12,408 | 13,757 | 0.902 |
+| Effective health vs magical | 12,048 | 9,666 | 1.246 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 1.005 | 0.917 | 2,345 | 2,159 |
-| 4 items | 1.277 | 0.842 | 3,507 | 2,474 |
-| 6 items | 1.383 | 0.870 | 4,979 | 2,959 |
+| 2 items | 0.950 | 0.983 | 2,199 | 2,161 |
+| 4 items | 1.190 | 0.903 | 3,050 | 2,485 |
+| 6 items | 1.114 | 1.060 | 3,394 | 2,970 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Shifter's Shield | community | 57% | 846 | 48% vs 47% (+1.0 pt) | 0.446 | model rank #33, quality 0.406 (efficiency 0.51, fit 0.31); the weakest item Ichor kept scores 0.499, 0.093 short | for Amanita Charm: 1.051 / 0.935 |
-| Brawler’s Beat Stick | community | 24% | 356 | 52% vs 47% (+5.0 pt) | 0.468 | model rank #74, quality 0.316 (efficiency 0.45, fit 0.18); the weakest item Ichor kept scores 0.499, 0.184 short | for Amanita Charm: 1.059 / 0.838 |
-| Freya's Tears | community | 29% | 430 | 50% vs 47% (+3.0 pt) | 0.453 | model rank #31, quality 0.409 (efficiency 0.61, fit 0.21); the weakest item Ichor kept scores 0.499, 0.090 short | for Amanita Charm: 0.999 / 0.907 |
-| Hide of the Nemean Lion | community | 9% | 134 | 52% vs 47% (+5.0 pt) | 0.438 | model rank #47, quality 0.381 (efficiency 0.55, fit 0.22); the weakest item Ichor kept scores 0.499, 0.118 short | for Amanita Charm: 1.027 / 0.888 |
-| Mystical Mail | community | 8% | 119 | 52% vs 47% (+5.0 pt) | 0.432 | model rank #70, quality 0.322 (efficiency 0.43, fit 0.22); the weakest item Ichor kept scores 0.499, 0.177 short | for Amanita Charm: 1.019 / 0.883 |
-| Devourer's Gauntlet | community | 8% | 119 | 44% vs 47% (-3.0 pt) | 0.351 | model rank #63, quality 0.349 (efficiency 0.40, fit 0.30); the weakest item Ichor kept scores 0.499, 0.151 short | for Kinetic Cuirass: 1.090 / 0.966 |
-| Golden Blade | ichor | — | — | not in community record | — | model rank #3, quality 0.524 (efficiency 0.51, fit 0.54); the weakest item Ichor kept scores 0.499 | — |
-| Berserker's Shield | ichor | — | — | not in community record | — | model rank #1, quality 0.560 (efficiency 0.72, fit 0.39); the weakest item Ichor kept scores 0.499 | — |
-| Kinetic Cuirass | ichor | — | — | not in community record | — | model rank #5, quality 0.506 (efficiency 0.61, fit 0.41); the weakest item Ichor kept scores 0.499 | — |
-| Shield Splitter | ichor | — | — | not in community record | — | model rank #4, quality 0.515 (efficiency 0.65, fit 0.38); the weakest item Ichor kept scores 0.499 | — |
-| Tyrfing | ichor | — | — | not in community record | — | model rank #2, quality 0.529 (efficiency 0.54, fit 0.52); the weakest item Ichor kept scores 0.499 | — |
-| Amanita Charm | ichor | — | — | not in community record | — | model rank #6, quality 0.499 (efficiency 0.69, fit 0.31); the weakest item Ichor kept scores 0.499 | — |
+| Brawler’s Beat Stick | community | 23% | 457 | 50% vs 47% (+3.0 pt) | 0.453 | rank #14, score 0.426 (efficiency 0.45, fit 0.18, win 0.50, pick 0.31); the weakest item Ichor kept scores 0.463, 0.037 short | for Amanita Charm: 1.084 / 0.852 |
+| Hide of the Nemean Lion | community | 8% | 159 | 51% vs 47% (+4.0 pt) | 0.432 | rank #7, score 0.462 (efficiency 0.55, fit 0.22, win 0.51, pick 0.17); the weakest item Ichor kept scores 0.463, 0.001 short | for Amanita Charm: 1.045 / 0.916 |
+| Mystical Mail | community | 10% | 198 | 53% vs 47% (+6.0 pt) | 0.461 | rank #13, score 0.426 (efficiency 0.43, fit 0.22, win 0.53, pick 0.10); the weakest item Ichor kept scores 0.463, 0.037 short | for Amanita Charm: 1.031 / 0.908 |
+| Devourer's Gauntlet | community | 8% | 159 | 46% vs 47% (-1.0 pt) | 0.384 | rank #46, score 0.396 (efficiency 0.40, fit 0.30, win 0.46, pick 0.08); the weakest item Ichor kept scores 0.463, 0.067 short | for Berserker's Shield: 1.157 / 1.073 |
+| Genji's Guard | ichor | 6% | 119 | 50% vs 47% (+3.0 pt) | 0.416 | rank #2, score 0.491 (efficiency 0.69, fit 0.12, win 0.50, pick 0.09); the weakest item Ichor kept scores 0.463 | — |
+| Berserker's Shield | ichor | — | — | not in community record | — | rank #1, score 0.493 (efficiency 0.72, fit 0.39, win 0.40, pick 0.00); the weakest item Ichor kept scores 0.463 | — |
+| Shield Splitter | ichor | — | — | not in community record | — | rank #5, score 0.464 (efficiency 0.65, fit 0.38, win 0.40, pick 0.00); the weakest item Ichor kept scores 0.463 | — |
+| Amanita Charm | ichor | — | — | not in community record | — | rank #4, score 0.468 (efficiency 0.69, fit 0.31, win 0.40, pick 0.00); the weakest item Ichor kept scores 0.463 | — |
 
 
 ## Athena (Support)
 
-Picked by: kept from the 2026-12-23 draw; the rule now draws another god. Community record: no-aspect Support games in OB50, 323/592 won (54.6%). Kit: base.
+Picked by: kept from the 2026-12-23 draw; the rule now draws another god. Community record: no-aspect Support games in OB50, 567/1033 won (54.9%). Kit: base.
 
-**Verdict: trade-off.** Damage axis 1.245, survival axis 0.831 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.369 / 0.843). Without the coverage rule: trade-off; six items only: trade-off. Simulated share Ichor 84%, community 84%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: trade-off.** Damage axis 1.189, survival axis 0.809 (Ichor ÷ community, 6 items; weighted over 2/4/6: 1.228 / 0.819). Without the coverage rule: trade-off; six items only: trade-off. Simulated share Ichor 84%, community 83%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
-**Damage-only verdict.** Counted as zero, outside what the comparison measures: Erosion (enemy shields); Stampede (movement).
+**Damage-only verdict.** Counted as zero, outside what the comparison measures: Stampede (movement).
 
-- Ichor: Kinetic Cuirass, Shield Splitter, Freya's Tears, Draconic Scale, Amanita Charm, Erosion (14,850 g)
-- Community: Gauntlet of Thebes, Stampede, Freya's Tears, Shell of Rebuke, Hide of the Nemean Lion, Genji's Guard (14,600 g)
-- Shared: Freya's Tears
+- Ichor: Kinetic Cuirass, Genji's Guard, Hide of the Nemean Lion, Stampede, Freya's Tears, Amanita Charm (14,650 g)
+- Community: Gauntlet of Thebes, Stampede, Freya's Tears, Shell of Rebuke, Genji's Guard, Prophetic Cloak (14,450 g)
+- Shared: Genji's Guard, Stampede, Freya's Tears
 - Community slot 4: Freya's Tears (duplicate) → Shell of Rebuke
-- Community slot 5: Freya's Tears (duplicate) → Hide of the Nemean Lion
-- Community slot 6: Medal of Defense (unfinished) → Genji's Guard
+- Community slot 5: Freya's Tears (duplicate) → Genji's Guard
+- Community slot 6: Medal of Defense (unfinished) → Prophetic Cloak
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 1,103 | 907 | 1.215 |
-| Burst vs tank | 697 | 525 | 1.327 |
-| 10s sustained vs squishy | 2,969 | 2,477 | 1.199 |
-| 10s sustained vs tank | 1,812 | 1,459 | 1.242 |
-| Effective health vs physical | 15,790 | 18,648 | 0.847 |
-| Effective health vs magical | 13,536 | 16,604 | 0.815 |
+| Burst vs squishy | 907 | 907 | 1.000 |
+| Burst vs tank | 525 | 525 | 1.000 |
+| 10s sustained vs squishy | 3,042 | 2,174 | 1.400 |
+| 10s sustained vs tank | 1,818 | 1,274 | 1.427 |
+| Effective health vs physical | 14,276 | 16,889 | 0.845 |
+| Effective health vs magical | 13,083 | 16,880 | 0.775 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 1.463 | 1.013 | 2,840 | 1,703 |
-| 4 items | 1.408 | 0.711 | 2,896 | 1,888 |
-| 6 items | 1.245 | 0.831 | 2,969 | 2,477 |
+| 2 items | 1.232 | 1.047 | 2,600 | 1,708 |
+| 4 items | 1.264 | 0.649 | 2,995 | 1,891 |
+| 6 items | 1.189 | 0.809 | 3,042 | 2,174 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Gauntlet of Thebes | community | 40% | 236 | 54% vs 55% (-0.8 pt) | 0.474 | model rank #127, quality 0.243 (efficiency 0.31, fit 0.17); the weakest item Ichor kept scores 0.564, 0.321 short | for Draconic Scale: 1.011 / 1.054 |
-| Stampede | community | 20% | 121 | 54% vs 55% (-0.9 pt) | 0.449 | model rank #35, quality 0.454 (efficiency 0.52, fit 0.39); the weakest item Ichor kept scores 0.564, 0.110 short | for Erosion: 1.000 / 0.970 |
-| Shell of Rebuke | community | 12% | 69 | 62% vs 55% (+7.7 pt) | 0.505 | model rank #46, quality 0.425 (efficiency 0.41, fit 0.44); the weakest item Ichor kept scores 0.564, 0.139 short | for Erosion: 1.029 / 1.253 |
-| Hide of the Nemean Lion | community | 5% | 32 | 62% vs 55% (+7.9 pt) | 0.453 | model rank #31, quality 0.470 (efficiency 0.55, fit 0.39); the weakest item Ichor kept scores 0.564, 0.094 short | for Erosion: 1.052 / 1.002 |
-| Genji's Guard | community | 16% | 93 | 55% vs 55% (+0.2 pt) | 0.447 | model rank #12, quality 0.514 (efficiency 0.69, fit 0.33); the weakest item Ichor kept scores 0.564, 0.050 short | for Erosion: 1.064 / 0.943 |
-| Kinetic Cuirass | ichor | — | — | not in community record | — | model rank #1, quality 0.659 (efficiency 0.61, fit 0.71); the weakest item Ichor kept scores 0.564 | — |
-| Shield Splitter | ichor | — | — | not in community record | — | model rank #4, quality 0.570 (efficiency 0.65, fit 0.49); the weakest item Ichor kept scores 0.564 | — |
-| Draconic Scale | ichor | 5% | 30 | 77% vs 55% (+22.1 pt) | 0.591 | model rank #5, quality 0.569 (efficiency 0.53, fit 0.61); the weakest item Ichor kept scores 0.564 | — |
-| Amanita Charm | ichor | — | — | not in community record | — | model rank #2, quality 0.652 (efficiency 0.69, fit 0.61); the weakest item Ichor kept scores 0.564 | — |
-| Erosion | ichor | — | — | not in community record | — | model rank #6, quality 0.564 (efficiency 0.52, fit 0.61); the weakest item Ichor kept scores 0.564 | — |
+| Gauntlet of Thebes | community | 40% | 412 | 55% vs 55% (-0.3 pt) | 0.498 | rank #80, score 0.401 (efficiency 0.31, fit 0.17, win 0.55, pick 0.40); the weakest item Ichor kept scores 0.510, 0.110 short | for Amanita Charm: 0.998 / 0.830 |
+| Shell of Rebuke | community | 11% | 115 | 58% vs 55% (+3.4 pt) | 0.491 | rank #10, score 0.482 (efficiency 0.41, fit 0.44, win 0.58, pick 0.19); the weakest item Ichor kept scores 0.510, 0.029 short | for Amanita Charm: 0.997 / 1.207 |
+| Prophetic Cloak | community | 9% | 93 | 52% vs 55% (-3.3 pt) | 0.416 | rank #13, score 0.477 (efficiency 0.45, fit 0.55, win 0.52, pick 0.12); the weakest item Ichor kept scores 0.510, 0.033 short | for Amanita Charm: 0.994 / 0.850 |
+| Kinetic Cuirass | ichor | — | — | not in community record | — | rank #4, score 0.515 (efficiency 0.61, fit 0.71, win 0.44, pick 0.00); the weakest item Ichor kept scores 0.510 | — |
+| Hide of the Nemean Lion | ichor | 4% | 44 | 57% vs 55% (+1.9 pt) | 0.422 | rank #6, score 0.510 (efficiency 0.55, fit 0.39, win 0.57, pick 0.09); the weakest item Ichor kept scores 0.510 | — |
+| Amanita Charm | ichor | — | — | not in community record | — | rank #3, score 0.530 (efficiency 0.69, fit 0.61, win 0.44, pick 0.00); the weakest item Ichor kept scores 0.510 | — |
 
 
 ## Ymir (Support)
 
-Picked by: no 'community better' god; most-played 'trade-off'. God record: 825/1572 won (52.5%). Kit: base.
+Picked by: kept from the 2026-12-23 draw; the rule now draws another god. God record: 1146/2204 won (52.0%). Kit: base.
 
-**Verdict: trade-off.** Damage axis 0.753, survival axis 1.040 (Ichor ÷ community, 6 items; weighted over 2/4/6: 0.816 / 1.155). Without the coverage rule: trade-off; six items only: community better. Simulated share Ichor 84%, community 78%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
+**Verdict: trade-off.** Damage axis 0.743, survival axis 1.055 (Ichor ÷ community, 6 items; weighted over 2/4/6: 0.830 / 1.067). Without the coverage rule: trade-off; six items only: trade-off. Simulated share Ichor 78%, community 78%; counted with stated zeros Ichor 100%, community 100% (gap 0.0%).
 
-**Damage-only verdict.** Counted as zero, outside what the comparison measures: Erosion (enemy shields); Hussar's Wings (movement).
+**Damage-only verdict.** Counted as zero, outside what the comparison measures: Hussar's Wings (movement).
 
-- Ichor: Kinetic Cuirass, Draconic Scale, Freya's Tears, Shifter's Shield, Amanita Charm, Erosion (15,200 g)
+- Ichor: Genji's Guard, Kinetic Cuirass, Freya's Tears, Draconic Scale, Hussar's Wings, Amanita Charm (15,900 g)
 - Community: Devourer's Gauntlet, Berserker's Shield, Shogun's Ofuda, Freya's Tears, Kinetic Cuirass, Hussar's Wings (15,900 g)
-- Shared: Kinetic Cuirass, Freya's Tears
+- Shared: Kinetic Cuirass, Freya's Tears, Hussar's Wings
 - Community slot 6: Medal of Defense (unfinished) → Hussar's Wings
 
 | At 6 items | Ichor | Community | Ichor ÷ community |
 |---|---:|---:|---:|
-| Burst vs squishy | 432 | 491 | 0.881 |
-| Burst vs tank | 250 | 280 | 0.893 |
-| 10s sustained vs squishy | 2,105 | 3,327 | 0.633 |
-| 10s sustained vs tank | 1,254 | 1,937 | 0.647 |
-| Effective health vs physical | 17,835 | 16,846 | 1.059 |
-| Effective health vs magical | 15,537 | 15,201 | 1.022 |
+| Burst vs squishy | 404 | 491 | 0.823 |
+| Burst vs tank | 234 | 280 | 0.835 |
+| 10s sustained vs squishy | 2,192 | 3,331 | 0.658 |
+| 10s sustained vs tank | 1,312 | 1,947 | 0.674 |
+| Effective health vs physical | 16,520 | 16,758 | 0.986 |
+| Effective health vs magical | 17,081 | 15,141 | 1.128 |
 
 | Power at | damage axis | survival axis | Ichor sustained vs squishy | community |
 |---|---:|---:|---:|---:|
-| 2 items | 0.881 | 1.276 | 1,722 | 1,999 |
-| 4 items | 0.820 | 1.161 | 2,033 | 2,717 |
-| 6 items | 0.753 | 1.040 | 2,105 | 3,327 |
+| 2 items | 0.957 | 1.090 | 2,036 | 2,004 |
+| 4 items | 0.804 | 1.059 | 2,090 | 2,721 |
+| 6 items | 0.743 | 1.055 | 2,192 | 3,331 |
 
 | Differing item | Side | Pick | Est. matches | Item win vs god | Wilson LB | Ichor's reason (model) | Best swap |
 |---|---|---:|---:|---|---:|---|---|
-| Devourer's Gauntlet | community | 33% | 519 | 58% vs 52% (+5.5 pt) | 0.537 | not in the model's pool for this god (fails the damage-type filter or cannot take a core slot) | for Draconic Scale: 1.262 / 1.029 |
-| Berserker's Shield | community | 32% | 503 | 58% vs 52% (+5.5 pt) | 0.537 | not in the model's pool for this god (fails the damage-type filter or cannot take a core slot) | for Erosion: 1.050 / 0.989 |
-| Shogun's Ofuda | community | 20% | 314 | 57% vs 52% (+4.5 pt) | 0.515 | not in the model's pool for this god (fails the damage-type filter or cannot take a core slot) | for Erosion: 1.083 / 0.977 |
-| Hussar's Wings | community | 4% | 63 | 51% vs 52% (-1.5 pt) | 0.388 | model rank #10, quality 0.522 (efficiency 0.40, fit 0.64); the weakest item Ichor kept scores 0.575, 0.052 short | for Erosion: 1.007 / 1.090 |
-| Draconic Scale | ichor | — | — | not in community record | — | model rank #4, quality 0.584 (efficiency 0.53, fit 0.64); the weakest item Ichor kept scores 0.575 | — |
-| Shifter's Shield | ichor | — | — | not in community record | — | model rank #6, quality 0.575 (efficiency 0.51, fit 0.64); the weakest item Ichor kept scores 0.575 | — |
-| Amanita Charm | ichor | — | — | not in community record | — | model rank #2, quality 0.668 (efficiency 0.69, fit 0.64); the weakest item Ichor kept scores 0.575 | — |
-| Erosion | ichor | — | — | not in community record | — | model rank #5, quality 0.579 (efficiency 0.52, fit 0.64); the weakest item Ichor kept scores 0.575 | — |
-
+| Devourer's Gauntlet | community | 32% | 705 | 58% vs 52% (+6.0 pt) | 0.543 | not in Ichor's pool for this god (fails the damage-type filter or cannot take a core slot) | for Draconic Scale: 1.267 / 1.020 |
+| Berserker's Shield | community | 30% | 661 | 57% vs 52% (+5.0 pt) | 0.532 | not in Ichor's pool for this god (fails the damage-type filter or cannot take a core slot) | for Amanita Charm: 1.034 / 0.906 |
+| Shogun's Ofuda | community | 19% | 419 | 54% vs 52% (+2.0 pt) | 0.492 | not in Ichor's pool for this god (fails the damage-type filter or cannot take a core slot) | for Amanita Charm: 1.083 / 0.888 |
+| Genji's Guard | ichor | — | — | not in community record | — | rank #5, score 0.506 (efficiency 0.69, fit 0.34, win 0.47, pick 0.00); the weakest item Ichor kept scores 0.492 | — |
+| Draconic Scale | ichor | — | — | not in community record | — | rank #7, score 0.492 (efficiency 0.53, fit 0.64, win 0.47, pick 0.00); the weakest item Ichor kept scores 0.492 | — |
+| Amanita Charm | ichor | — | — | not in community record | — | rank #2, score 0.550 (efficiency 0.69, fit 0.64, win 0.47, pick 0.00); the weakest item Ichor kept scores 0.492 | — |
