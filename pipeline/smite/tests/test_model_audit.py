@@ -264,7 +264,12 @@ def test_adding_an_item_never_lowers_a_stat_it_grants(frozen, ibn, snapshot):
 #: Kinetic Cuirass charging on 4 attacks the cast timing no longer loses the
 #: ability (1591 at 4, 5 and 6 items); sustained_squishy reads 3408 -> 3455 ->
 #: 3495.
-KNOWN_POWER_DROPS = {("Bellona", "core", "sustained_squishy"), ("Bellona", "core", "sustained_tank")}
+#: Gone 2026-12-27 with register §4.36 (the lead build's no-aspect record and
+#: `unknown_win_shrink` 1.0): Bellona's `core` swaps Shield Splitter for Hide
+#: of the Nemean Lion. Berserker's Shield and Hussar's Wings are both still in
+#: it, so the mechanism is untouched; this six simply no longer reads a drop
+#: at either breakpoint.
+KNOWN_POWER_DROPS = set()
 
 
 @pytest.fixture(scope="module")

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.59
-    win_rate: 0.4927
-    matches: 1042
+    pick_rate: 0.58
+    win_rate: 0.4971
+    matches: 1430
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.52
+    pick_rate: 0.5
     win_rate: 0.47
-    matches: 918
+    matches: 1232
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Genji's Guard
     removed: Shifter's Shield
-    reason: Conquest community 55% win over 318 matches (vs 49% on this god), taking
+    reason: Conquest community 54% win over 444 matches (vs 49% on this god), taking
       the model's weakest slot from Shifter's Shield
   borrowed_from: Conquest
   starter: *id001

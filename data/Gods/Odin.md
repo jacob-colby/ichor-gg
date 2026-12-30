@@ -13,9 +13,15 @@ base_stats:
   health:
     base: 661.0
     per_level: 94.0
+  health_regen:
+    base: 1.82
+    per_level: 0.2
   mana:
     base: 296.0
     per_level: 42.0
+  mana_regen:
+    base: 1.45
+    per_level: 0.12
   physical_prot:
     base: 20.52
     per_level: 3.24
@@ -25,18 +31,12 @@ base_stats:
   attack_speed:
     base: 0.98
     per_level: 1.4
-  move_speed:
-    base: 370.0
-    per_level: 0.0
   attack_power:
     base: 47.57
     per_level: 2.21
-  health_regen:
-    base: 1.82
-    per_level: 0.2
-  mana_regen:
-    base: 1.45
-    per_level: 0.12
+  move_speed:
+    base: 370.0
+    per_level: 0.0
 abilities:
 - slot: Basic Attack
   name: Odin Basic Attack
@@ -47,14 +47,14 @@ abilities:
   - 'Damage Scaling: 100% Strength + 20% Intelligence + 100% Attack Damage'
   - 'Range: 1.92 meters'
   - 'Cone Angle: 120 degrees'
-  description: Deal Physical Damage to an enemy in front of you
-  damage_type: physical
   detail_kinds:
   - null
   - null
   - physical
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Deal Physical Damage to an enemy in front of you
 - slot: Passive
   name: Path to Valhalla
   details:
@@ -63,14 +63,14 @@ abilities:
   - 'Intelligence: 10% Per Stack'
   - 'Buff Duration: 10 seconds'
   - 'Max Buff Stacks: 2'
-  description: GOD DEATHS GRANT POWER When a god dies, gain a brief increase to Movement
-    Speed , Strength , and Intelligence
   detail_kinds:
   - buff
   - buff
   - buff
   - buff
   - buff
+  description: GOD DEATHS GRANT POWER When a god dies, gain a brief increase to Movement
+    Speed , Strength , and Intelligence
 - slot: 1st Ability
   name: Lunge
   cooldown:
@@ -93,8 +93,6 @@ abilities:
   - 'Radius: 3.2 meters'
   - 'Cooldown: 14 | 13.5 | 13 | 12.5 | 12 seconds'
   - 'Cost: 40 | 45 | 50 | 55 | 60 mana'
-  description: Leap forward, dealing Physical Damage to nearby enemies as you land
-  damage_type: physical
   detail_kinds:
   - shield
   - physical
@@ -103,6 +101,8 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Leap forward, dealing Physical Damage to nearby enemies as you land
 - slot: 2nd Ability
   name: Raven Shout
   cooldown:
@@ -131,7 +131,6 @@ abilities:
   - 'Explosion Radius: 3.2 meters'
   - 'Cooldown: 14 | 13.5 | 13 | 12.5 | 12 seconds'
   - 'Cost: 45 | 50 | 55 | 60 | 65 mana'
-  description: Gain a Health Shield for a duration
   detail_kinds:
   - shield
   - shield
@@ -145,6 +144,7 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Gain a Health Shield for a duration
 - slot: 3rd Ability
   name: Gungnir's Might
   cooldown:
@@ -170,6 +170,8 @@ abilities:
   - 'Pulse Damage Scaling: 60% Intelligence'
   - 'Projectile Damage: 60 | 115 | 170 | 225 | 280'
   - 'Projectile Damage Scaling: 75% Strength'
+  - 'Slow: 20%'
+  - 'Slow Duration: 2 seconds'
   - 'Stun Duration: 0.9 seconds'
   - 'Attack Speed: 30 | 32.5 | 35 | 37.5 | 40%'
   - 'Buff Duration: 4 seconds'
@@ -178,8 +180,6 @@ abilities:
   - 'Projectile Radius: 0.48 meters'
   - 'Cooldown: 14 | 13.5 | 13 | 12.5 | 12 seconds'
   - 'Cost: 50 | 60 | 70 | 80 | 90 mana'
-  description: Charge up, pulsing Physical Damage around you twice, then throw your
-    spear
   detail_kinds:
   - slow
   - physical
@@ -189,6 +189,8 @@ abilities:
   - physical
   - physical
   - physical
+  - slow
+  - slow
   - stun
   - buff
   - buff
@@ -197,6 +199,8 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  description: Charge up, pulsing Physical Damage around you twice, then throw your
+    spear
 - slot: Ultimate
   name: Ring of Spears
   cooldown:
@@ -227,13 +231,6 @@ abilities:
   - 'Radius: 4.8 meters'
   - 'Cooldown: 100 | 95 | 90 | 85 | 80 seconds'
   - 'Cost: 100 mana'
-  description: Enemies in the area cannot Heal , and have reduced Strength and Intelligence
-    Enemies who leave the area take Physical Damage and are Slowed , unless exiting
-    through a segment of the ring destroyed by Attacks does not block ally movement
-    or projectiles, only enemy Attacks and enemy god movement Create a spear ring
-    of walls that impedes enemies. Enemy gods who die in the ring grant Odin a permanent
-    Strength and Intelligence buff . Gain a stack of Path to Valhalla
-  damage_type: physical
   detail_kinds:
   - debuff
   - physical
@@ -251,9 +248,16 @@ abilities:
   - mechanic
   - mechanic
   - mechanic
+  damage_type: physical
+  description: Enemies in the area cannot Heal , and have reduced Strength and Intelligence
+    Enemies who leave the area take Physical Damage and are Slowed , unless exiting
+    through a segment of the ring destroyed by Attacks does not block ally movement
+    or projectiles, only enemy Attacks and enemy god movement Create a spear ring
+    of walls that impedes enemies. Enemy gods who die in the ring grant Odin a permanent
+    Strength and Intelligence buff . Gain a stack of Path to Valhalla
 aspects: []
 source_url: https://wiki.smite2.com/w/Odin
-last_verified: '2026-08-01'
+last_verified: '2026-12-27'
 ---
 <!-- WIKI:START -->
 - Odin Basic Attack

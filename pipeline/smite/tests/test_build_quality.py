@@ -12,7 +12,7 @@ import re
 
 import pytest
 
-from smite import (assemble, build_index, build_quality as bq, combat, efficiency,
+from smite import (aspect_matches, assemble, build_index, build_quality as bq, combat, efficiency,
                    notes, passives, recommend, scoring)
 from smite.tests import frozen
 
@@ -1141,7 +1141,7 @@ def _ward_row(cost_in, cost_out, ehp_in, ehp_out):
             "without_ward": prof(cost_out, ehp_out)}
 
 
-def test_rebuild_core_reproduces_every_shipped_core():
+def test_rebuild_core_reproduces_every_shipped_core(monkeypatch):
     """THE LINCHPIN OF THE WARD SECTION. `rebuild_core` is a second
     implementation of a path `recommend._build_entry_set` already owns, and the
     ward comparison sets a build it assembles against a build that shipped — so
@@ -1153,6 +1153,8 @@ def test_rebuild_core_reproduces_every_shipped_core():
     kind of harness. The autouse fixture turns them OFF for every other test
     here, so this one turns them back on deliberately.
     """
+    # The shipped cores read the no-aspect record, as `recommend.main` runs.
+    monkeypatch.setattr(recommend, "NOASPECT_STORE", aspect_matches.STORE_ROOT)
     items = recommend.load_items()
     gods = recommend.load_gods()
     weights = scoring.load_weights(recommend.WEIGHTS_PATH)

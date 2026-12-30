@@ -491,10 +491,6 @@
     "value": "aspect-of-mischief"
    },
    {
-    "name": "Aspect of Pride",
-    "value": "aspect-of-pride"
-   },
-   {
     "name": "Aspect of Reaping",
     "value": "aspect-of-reaping"
    },
@@ -682,7 +678,7 @@
    "start": "2026-12-01T11:30:00.000Z"
   },
   "ob50": {
-   "end": "2026-12-24T13:13:27.000Z",
+   "end": "2026-12-29T13:13:42.000Z",
    "start": "2026-12-15T11:30:00.000Z"
   }
  }

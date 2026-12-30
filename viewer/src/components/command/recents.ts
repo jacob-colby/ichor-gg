@@ -110,7 +110,7 @@ export function clearRecentGods(): void {
 
 /** The page a recent entry reopens: the god in that mode with that aspect
  *  state, no enemies, written by the app's one god-page hash helper so the
- *  defaults (Conquest, aspect off, Ichor's six) stay out of the URL. */
+ *  defaults (Conquest, aspect off, Ichor's six, the lead `core` build) stay out of the URL. */
 export const recentHash = (e: RecentGod): string => queryHash({ you: e.god, enemies: [], mode: e.mode, aspect: e.aspect });
 
 /** The parsed query a recent entry submits, for the command field. */

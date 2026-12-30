@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.39
-    win_rate: 0.57
-    matches: 450
+    pick_rate: 0.41
+    win_rate: 0.5495
+    matches: 714
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.43
-    win_rate: 0.56
-    matches: 496
+    pick_rate: 0.45
+    win_rate: 0.54
+    matches: 783
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -550,19 +550,19 @@ builds:
   - Kinetic Cuirass
   - Magi's Cloak
   - Shield Splitter
-  - Shell of Rebuke
   - Mantle Of Discord
-  - Amanita Charm
+  - Hussar's Wings
+  - Rod of Asclepius
   flex_slots:
   - Magi's Cloak
-  - Shell of Rebuke
+  - Rod of Asclepius
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
+    swap: Amanita Charm — magical protection
+    swap_item: Amanita Charm
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -590,28 +590,28 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.55
-    Shell of Rebuke:
-      total: 0.38
-      efficiency: 0.41
-      win: 0.5
-      pick: 0.0
-      fit: 0.35
     Mantle Of Discord:
       total: 0.53
       efficiency: 0.52
       win: 0.5
       pick: 0.0
       fit: 0.55
-    Amanita Charm:
-      total: 0.72
-      efficiency: 0.69
+    Hussar's Wings:
+      total: 0.55
+      efficiency: 0.4
       win: 0.5
       pick: 0.0
-      fit: 0.75
+      fit: 0.7
+    Rod of Asclepius:
+      total: 0.46
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
   swaps:
-  - added: Shell of Rebuke
+  - added: Rod of Asclepius
     removed: Freya's Tears
-    reason: Conquest community 67% win over 81 matches (vs 56% on this god), taking
+    reason: Conquest community 64% win over 139 matches (vs 54% on this god), taking
       the model's weakest slot from Freya's Tears
   borrowed_from: Conquest
   starter: *id001

@@ -38,12 +38,12 @@ describe("SideBySide", () => {
     expect(screen.getByTestId("side-by-side")).toHaveTextContent("−11.6%");
   });
 
-  it("gives every differing item its community rates, passive worth and the model's reason", () => {
+  it("gives every differing item its community rates, passive worth and Ichor's reason", () => {
     render(<SideBySideView d={data} meta={null} />);
     const s = screen.getByTestId("side-by-side");
     expect(s).toHaveTextContent("67% pick · 54% win · slot 1");
     expect(s).toHaveTextContent("+1,418 dmg in 10s");
-    expect(s).toHaveTextContent("Model rank #79");
+    expect(s).toHaveTextContent("Ichor’s score rank #79");
     expect(s).toHaveTextContent("for Soul Gem: damage +5.6%");
   });
 

@@ -1711,5 +1711,103 @@ def main(argv=None) -> int:
     return 0
 
 
+
+# ── The no-aspect record (side_by_side WHICH COMMUNITY; recommend's lead) ──
+#: A base-kit god whose aspect is still played in at least this share of games
+#: is read from its no-aspect players. One game in five: Nox's 46% is the case
+#: that showed the pooled six is a blend, and below a fifth the pool is mostly
+#: no-aspect games already.
+NOASPECT_ASPECT_SHARE = 0.20
+#: More than this share of a god's games on one aspect and the record's kit
+#: IS that aspect (`side_by_side` module docstring, the fair kit).
+ASPECT_MAJORITY = 0.5
+#: Fewer no-aspect games in the role than this keeps the pooled record. The
+#: same floor the god page's item evidence counts as a record
+#: (`tierlist.MIN_MATCHES`).
+NOASPECT_MIN_MATCHES = 100
+
+
+def record_kit(build_note):
+    """`{kit, aspect, pick_rate, win_rate}` from the community entry's own
+    aspect pick rate: `kit` is "base" or the aspect's name."""
+    entry = next((b for b in (build_note or {}).get("builds") or [] if b.get("source") == "community"), {})
+    aspect, rate = entry.get("aspect"), entry.get("aspect_pick_rate")
+    on_aspect = bool(aspect) and rate is not None and rate > ASPECT_MAJORITY
+    return {"kit": aspect if on_aspect else "base", "aspect": aspect,
+            "pick_rate": rate, "win_rate": entry.get("aspect_win_rate")}
+
+
+def with_noaspect_record(god_name, build_note, items_by_name, root=STORE_ROOT):
+    """`(build_note, source)`: the note with its community entry's slots and
+    god win rate replaced by the no-aspect record where `noaspect_record`
+    builds one, else the note unchanged. Everything else on the entry (aspect,
+    starter, relics) is kept."""
+    rebuilt, source = noaspect_record(god_name, record_kit(build_note), items_by_name, root)
+    if not rebuilt:
+        return build_note, source
+    builds = [dict(b, slot_order=rebuilt["slot_order"], god_win_rate=rebuilt["god_win_rate"],
+                   god_matches_played=rebuilt["god_matches_played"])
+              if b.get("source") == "community" else b for b in build_note.get("builds") or []]
+    return dict(build_note, builds=builds), source
+
+
+def noaspect_record(god_name, kit, items_by_name, root):
+    """`(entry, source)` for one god: a community entry rebuilt from the
+    store's newest window, no-aspect games only, in the role those games play
+    most, or None and why the pooled record stands. `kit` is
+    `side_by_side.kit_for`'s `{kit, aspect, pick_rate}`.
+
+    `entry` has the shape of a build note's community entry: each of six
+    slots is the most bought shop item at that position, with its pick rate
+    (over every game read) and win rate, and the next three as alternates;
+    `god_win_rate` and `god_matches_played` are those games'. Read by
+    `side_by_side.compare` (the comparison's community six) and by
+    `recommend.kit_record` (the god page's lead build, Jacob
+    2026-12-26), so the two never read different players."""
+    share = kit.get("pick_rate") or 0.0
+    pooled = {"kind": "pooled", "aspect": kit.get("aspect"), "aspect_pick_rate": kit.get("pick_rate")}
+    if kit["kit"] != "base":
+        return None, dict(pooled, reason="the aspect is the kit")
+    if not kit.get("aspect"):
+        return None, dict(pooled, reason="no aspect in the record")
+    if share < NOASPECT_ASPECT_SHARE:
+        return None, dict(pooled, reason=f"aspect under {NOASPECT_ASPECT_SHARE:.0%} of games")
+    if root is None:
+        return None, dict(pooled, reason="no match store read")
+    slug_ = god_slug(god_name)
+    windows = ordered_windows(load_meta(root))
+    games = load_god(root, slug_).get(windows[0], []) if windows else []
+    games = [g for g in games if g.get("aspect") is None]
+    roles = {}
+    for g in games:
+        roles[g.get("role")] = roles.get(g.get("role"), 0) + 1
+    role = max(roles, key=lambda r: (roles[r], str(r))) if roles else None
+    games = [g for g in games if g.get("role") == role]
+    where = {"window": windows[0] if windows else None, "role": role, "matches": len(games)}
+    if len(games) < NOASPECT_MIN_MATCHES:
+        return None, dict(pooled, **where, reason=f"{len(games)} no-aspect games, under "
+                          f"{NOASPECT_MIN_MATCHES}")
+    by_slug = {god_slug(_fold(n)): n for n in items_by_name}
+    n = len(games)
+    slots = []
+    for i in range(6):
+        bought, won = {}, {}
+        for g in games:
+            items = g.get("items") or []
+            name = by_slug.get(items[i]) if i < len(items) and items[i] else None
+            if name:
+                bought[name] = bought.get(name, 0) + 1
+                won[name] = won.get(name, 0) + (g.get("placement") == 1)
+        ranked = sorted(bought, key=lambda k: (-bought[k], k))[:4]
+        if not ranked:
+            continue
+        rate = lambda k: {"name": k, "pick_rate": round(bought[k] / n, 3),
+                          "win_rate": round(won[k] / bought[k], 3)}
+        slots.append(dict(rate(ranked[0]), alternates=[rate(k) for k in ranked[1:]]))
+    wins = sum(g.get("placement") == 1 for g in games)
+    entry = {"source": "community", "slot_order": slots, "god_win_rate": round(wins / n, 3),
+             "god_matches_played": n}
+    return entry, dict(pooled, **where, kind="no aspect", reason=None)
+
 if __name__ == "__main__":
     sys.exit(main())

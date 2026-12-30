@@ -100,6 +100,7 @@ abilities:
   - 'Debuff Duration: 1 second'
   - 'Slow: 12.5%'
   - 'Slow Duration: 1 second'
+  - 'Max Slow Stacks: 2'
   - 'Debuff Duration: 5%'
   - 'Movement Speed: 5%'
   - 'Buff Duration: 2 seconds'
@@ -122,6 +123,7 @@ abilities:
   - physical
   - debuff
   - debuff
+  - slow
   - slow
   - slow
   - buff
@@ -253,7 +255,7 @@ aspects:
     AoE attack that buffs Ne Zha's Attacks and consumes Righteous Spirit to burst
     heal.
 source_url: https://wiki.smite2.com/w/Ne_Zha
-last_verified: '2026-12-20'
+last_verified: '2026-12-27'
 ---
 <!-- WIKI:START -->
 - Ne Zha Basic Attack

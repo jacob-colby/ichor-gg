@@ -2,8 +2,8 @@
  *
  * Two rows of five slots — your team (you in violet, then four allies) and the
  * enemy (ink outline, never a hue) — each slot opening the same picker sheet
- * the god page uses. Under them, the six the god page ships for you (the
- * `model` archetype), adapted to the team, with every swap ringed and its
+ * the god page uses. Under them, the six the god page leads with (the
+ * `core` archetype, `MAIN_ARCHETYPE`), adapted to the team, with every swap ringed and its
  * reason on the row; above them, the swaps said as sentences: "Divine Ruin
  * replaces Spear of the Magus · answers healing".
  *

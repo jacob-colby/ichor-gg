@@ -71,15 +71,15 @@ builds:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.81
-    win_rate: 0.5193
-    matches: 693
+    win_rate: 0.5093
+    matches: 963
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.64
+    pick_rate: 0.63
     win_rate: 0.5
-    matches: 548
+    matches: 749
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -741,13 +741,13 @@ builds:
       pick: 0.0
       fit: 0.97
   swaps:
-  - added: Rod of Tahuti
-    removed: Transcendence
-    reason: Conquest community 57% win over 300 matches (vs 51% on this god), taking
-      the model's weakest slot from Transcendence
   - added: Obsidian Shard
+    removed: Transcendence
+    reason: Conquest community 59% win over 285 matches (vs 50% on this god), taking
+      the model's weakest slot from Transcendence
+  - added: Rod of Tahuti
     removed: Heartseeker
-    reason: Conquest community 58% win over 205 matches (vs 51% on this god), taking
+    reason: Conquest community 56% win over 404 matches (vs 50% on this god), taking
       the model's weakest slot from Heartseeker
   borrowed_from: Conquest
   starter: *id001
