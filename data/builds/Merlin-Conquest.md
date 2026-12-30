@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Pandemonium
   aspect_pick_rate: 0.07
-  aspect_win_rate: 0.55
+  aspect_win_rate: 0.54
   slot_order:
   - name: Spear of Desolation
     pick_rate: 0.34
@@ -16,7 +16,7 @@ builds:
       pick_rate: 0.18
       win_rate: 0.49
     - name: Doom Orb
-      pick_rate: 0.13
+      pick_rate: 0.14
       win_rate: 0.48
   - name: Soul Gem
     pick_rate: 0.16
@@ -27,34 +27,34 @@ builds:
       win_rate: 0.49
     - name: Soul Reaver
       pick_rate: 0.08
-      win_rate: 0.5
+      win_rate: 0.49
   - name: Rod of Tahuti
     pick_rate: 0.22
     win_rate: 0.5
     alternates:
     - name: Soul Gem
-      pick_rate: 0.2
+      pick_rate: 0.21
       win_rate: 0.48
     - name: Spear of Desolation
-      pick_rate: 0.08
-      win_rate: 0.5
+      pick_rate: 0.09
+      win_rate: 0.49
   - name: Obsidian Shard
     pick_rate: 0.14
     win_rate: 0.46
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.31
-      win_rate: 0.52
+      win_rate: 0.51
     - name: Soul Reaver
       pick_rate: 0.1
-      win_rate: 0.49
+      win_rate: 0.5
   - name: Soul Reaver
-    pick_rate: 0.09
-    win_rate: 0.54
+    pick_rate: 0.08
+    win_rate: 0.52
     alternates:
     - name: Obsidian Shard
-      pick_rate: 0.16
-      win_rate: 0.53
+      pick_rate: 0.15
+      win_rate: 0.52
     - name: Rod of Tahuti
       pick_rate: 0.11
       win_rate: 0.53
@@ -64,10 +64,10 @@ builds:
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.05
-      win_rate: 0.53
+      win_rate: 0.54
     - name: Soul Reaver
       pick_rate: 0.04
-      win_rate: 0.63
+      win_rate: 0.61
   community_starters:
   - name: Pendulum of the Ages
     pick_rate: 0.41
@@ -77,7 +77,7 @@ builds:
     win_rate: 0.37
   - name: Bluestone Brooch
     pick_rate: 0.16
-    win_rate: 0.59
+    win_rate: 0.57
   community_relics:
   - name: Purification Beads
     pick_rate: 0.6
@@ -97,19 +97,19 @@ builds:
     win_rate: 0.37
   - name: Bluestone Brooch
     pick_rate: 0.16
-    win_rate: 0.59
+    win_rate: 0.57
   - name: Bluestone Pendant
     pick_rate: 0.08
-    win_rate: 0.38
+    win_rate: 0.4
   - name: Archmage's Gem
     pick_rate: 0.07
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Conduit Gem
     pick_rate: 0.06
-    win_rate: 0.39
+    win_rate: 0.4
   - name: Blood-soaked Shroud
-    pick_rate: 0.002
-    win_rate: 0.5
+    pick_rate: 0.003
+    win_rate: 0.57
   - name: Bumba's Cudgel
     pick_rate: 0.001
     win_rate: 0.0
@@ -119,6 +119,12 @@ builds:
   - name: Death's Toll
     pick_rate: 0.0
     win_rate: 0.0
+  - name: Selflessness
+    pick_rate: 0.0
+    win_rate: 0.0
+  - name: Vampiric Shroud
+    pick_rate: 0.0
+    win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.6
@@ -130,32 +136,32 @@ builds:
     pick_rate: 0.002
     win_rate: 0.4
   - name: Phantom Shell
-    pick_rate: 0.0
-    win_rate: 0.0
+    pick_rate: 0.001
+    win_rate: 0.5
   - name: Sundering Arc
-    pick_rate: 0.0
-    win_rate: 1.0
+    pick_rate: 0.001
+    win_rate: 0.5
   source_url: https://smitebrain.com/gods/merlin/
-  last_verified: '2026-12-29'
-  god_win_rate: 0.48660287081339715
-  god_matches_won: 1017
-  god_matches_played: 2090
+  last_verified: '2026-12-30'
+  god_win_rate: 0.48451809856083733
+  god_matches_won: 1111
+  god_matches_played: 2293
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-29'
-  god_matches_analyzed: 23740
+  god_window_end: '2026-12-30'
+  god_matches_analyzed: 25599
   starter:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.61
     win_rate: 0.4775
-    matches: 1275
+    matches: 1399
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.6
     win_rate: 0.47
-    matches: 1254
+    matches: 1376
     basis: community
 - source: suggested
   archetype: core
@@ -205,7 +211,7 @@ builds:
       total: 0.52
       efficiency: 0.52
       win: 0.48
-      pick: 0.13
+      pick: 0.14
       fit: 0.79
     Rod of Tahuti:
       total: 0.64
@@ -236,13 +242,13 @@ builds:
     upgrade: Pendulum of the Ages
     pick_rate: 0.61
     win_rate: 0.4775
-    matches: 1275
+    matches: 1399
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.6
     win_rate: 0.47
-    matches: 1254
+    matches: 1376
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -254,7 +260,7 @@ builds:
   - Soul Gem
   - Soul Reaver
   flex_slots:
-  - Death Metal
+  - Soul Reaver
   - Book of Thoth
   situational_swaps:
   - vs_tag: heavy_cc
@@ -307,10 +313,10 @@ builds:
       pick: 0.22
       fit: 0.71
     Soul Reaver:
-      total: 0.5
+      total: 0.49
       efficiency: 0.46
-      win: 0.54
-      pick: 0.19
+      win: 0.52
+      pick: 0.17
       fit: 0.59
   community_ordered:
   - Book of Thoth
@@ -368,7 +374,7 @@ builds:
       total: 0.49
       efficiency: 0.52
       win: 0.48
-      pick: 0.13
+      pick: 0.14
       fit: 0.56
     Rod of Tahuti:
       total: 0.61
@@ -519,7 +525,7 @@ builds:
       total: 0.53
       efficiency: 0.52
       win: 0.48
-      pick: 0.13
+      pick: 0.14
       fit: 0.85
     Rod of Tahuti:
       total: 0.65
@@ -648,7 +654,7 @@ builds:
     swap_item: Divine Ruin
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: The Cosmic Horror, Heartwood Charm,
-    Chronos'' Pendant, Gem of Focus, Damaru, Doom Orb, Spear of the Magus, Death Metal,
+    Chronos'' Pendant, Gem of Focus, Doom Orb, Damaru, Spear of the Magus, Death Metal,
     Genji''s Guard, Dreamer''s Idol, Gluttonous Grimoire, Ancient Signet, Polynomicon,
     Breastplate of Valor, Totem of Death, Chandra''s Grace, The World Stone, Bragi''s
     Harp, Staff of Myrddin, Screeching Gargoyle, Eye of Erebus, Freya''s Tears, Shield
@@ -790,62 +796,66 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-29'
-    matches: 115
-    wins: 65
+    window_end: '2026-12-30'
+    matches: 123
+    wins: 70
     win_share: 0.57
     aggregate:
-      aspect_matches: 151
-      aspect_win_rate: 0.55
-      no_aspect_matches: 1939
-      no_aspect_win_rate: 0.482
+      aspect_matches: 167
+      aspect_win_rate: 0.545
+      no_aspect_matches: 2126
+      no_aspect_win_rate: 0.48
     roles:
     - role: Mid
-      matches: 110
-      share: 0.96
+      matches: 115
+      share: 0.93
     - role: Solo
-      matches: 5
-      share: 0.04
+      matches: 8
+      share: 0.07
     base_role: Mid
-    base_role_share: 0.96
+    base_role_share: 0.93
     role_shift: null
     items:
     - name: Spear of Desolation
-      share: 0.61
+      share: 0.59
     - name: Rod of Tahuti
-      share: 0.6
+      share: 0.59
     - name: Soul Gem
-      share: 0.44
+      share: 0.45
     - name: Soul Reaver
       share: 0.43
     - name: The Cosmic Horror
       share: 0.38
     - name: Obsidian Shard
-      share: 0.35
+      share: 0.34
     - name: Totem of Death
       share: 0.28
     - name: Book of Thoth
-      share: 0.27
+      share: 0.26
     starters:
     - name: Pendulum of the Ages
-      share: 0.43
+      share: 0.41
     - name: Bluestone Brooch
       share: 0.27
     - name: Sands Of Time
       share: 0.1
     - name: Archmage's Gem
-      share: 0.08
+      share: 0.07
     - name: Bluestone Pendant
-      share: 0.06
+      share: 0.07
     - name: Conduit Gem
       share: 0.05
+    - name: Blood-soaked Shroud
+      share: 0.02
     relics:
     - name: Aegis of Acceleration
-      share: 0.51
+      share: 0.5
     - name: Purification Beads
       share: 0.49
+    - name: Phantom Shell
+      share: 0.01
     matches_by_window:
-      ob50: 115
+      ob50: 123
       ob49: 113
       ob48: 115
 ---

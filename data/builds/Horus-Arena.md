@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.51
-    win_rate: 0.5553
-    matches: 898
+    pick_rate: 0.52
+    win_rate: 0.5581
+    matches: 1017
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.52
+    pick_rate: 0.53
     win_rate: 0.51
-    matches: 916
+    matches: 1037
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -479,7 +479,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Magi's Cloak
-    reason: Conquest community 62% win over 229 matches (vs 55% on this god), taking
+    reason: Conquest community 63% win over 235 matches (vs 55% on this god), taking
       the model's weakest slot from Magi's Cloak
   borrowed_from: Conquest
   starter: *id001

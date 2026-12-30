@@ -16,120 +16,120 @@ builds:
       pick_rate: 0.22
       win_rate: 0.55
     - name: Thistlethorn Acorn
-      pick_rate: 0.13
-      win_rate: 0.51
+      pick_rate: 0.14
+      win_rate: 0.5
   - name: Thistlethorn Acorn
-    pick_rate: 0.44
-    win_rate: 0.53
+    pick_rate: 0.43
+    win_rate: 0.52
     alternates:
     - name: Briskberry Acorn
       pick_rate: 0.27
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Ashwhorl Acorn
       pick_rate: 0.08
-      win_rate: 0.51
+      win_rate: 0.53
   - name: Jotunn's Revenge
     pick_rate: 0.34
-    win_rate: 0.52
+    win_rate: 0.5
     alternates:
     - name: Thistlethorn Acorn
       pick_rate: 0.22
       win_rate: 0.55
     - name: Briskberry Acorn
       pick_rate: 0.08
-      win_rate: 0.54
+      win_rate: 0.56
   - name: Heartseeker
     pick_rate: 0.16
-    win_rate: 0.52
+    win_rate: 0.51
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.14
-      win_rate: 0.56
+      win_rate: 0.55
     - name: The Crusher
-      pick_rate: 0.11
-      win_rate: 0.48
+      pick_rate: 0.1
+      win_rate: 0.47
   - name: The Crusher
     pick_rate: 0.1
+    win_rate: 0.54
+    alternates:
+    - name: Heartseeker
+      pick_rate: 0.23
+      win_rate: 0.52
+    - name: Titan's Bane
+      pick_rate: 0.06
+      win_rate: 0.42
+  - name: Skeggox
+    pick_rate: 0.05
     win_rate: 0.55
     alternates:
     - name: Heartseeker
-      pick_rate: 0.24
-      win_rate: 0.51
-    - name: Titan's Bane
-      pick_rate: 0.06
-      win_rate: 0.44
-  - name: Skeggox
-    pick_rate: 0.05
-    win_rate: 0.52
-    alternates:
-    - name: Heartseeker
       pick_rate: 0.07
-      win_rate: 0.61
+      win_rate: 0.6
     - name: Titan's Bane
       pick_rate: 0.05
-      win_rate: 0.59
+      win_rate: 0.6
   community_starters:
   - name: Bumba's Hammer
-    pick_rate: 0.27
+    pick_rate: 0.26
     win_rate: 0.53
   - name: Bluestone Brooch
     pick_rate: 0.24
     win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.13
-    win_rate: 0.5
+    win_rate: 0.49
   community_relics:
   - name: Purification Beads
     pick_rate: 0.49
-    win_rate: 0.5
+    win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.21
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Sundering Arc
     pick_rate: 0.15
     win_rate: 0.53
   starter_sightings:
   - name: Bumba's Hammer
-    pick_rate: 0.27
+    pick_rate: 0.26
     win_rate: 0.53
   - name: Bluestone Brooch
     pick_rate: 0.24
     win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.13
-    win_rate: 0.5
+    win_rate: 0.49
   - name: Bumba's Cudgel
     pick_rate: 0.12
-    win_rate: 0.37
+    win_rate: 0.36
   - name: Archmage's Gem
     pick_rate: 0.06
-    win_rate: 0.59
+    win_rate: 0.57
   - name: Hunter's Cowl
     pick_rate: 0.05
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Conduit Gem
     pick_rate: 0.03
     win_rate: 0.41
   - name: Pendulum of the Ages
     pick_rate: 0.03
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Leather Cowl
     pick_rate: 0.02
-    win_rate: 0.4
+    win_rate: 0.41
   - name: Sands Of Time
     pick_rate: 0.02
-    win_rate: 0.41
+    win_rate: 0.4
   - name: Sundering Axe
     pick_rate: 0.02
-    win_rate: 0.52
+    win_rate: 0.55
   - name: Warrior's Axe
     pick_rate: 0.01
-    win_rate: 0.41
+    win_rate: 0.37
   - name: Blood-soaked Shroud
     pick_rate: 0.006
     win_rate: 0.6
   - name: Vampiric Shroud
-    pick_rate: 0.004
+    pick_rate: 0.003
     win_rate: 0.17
   - name: Bumba's Spear
     pick_rate: 0.002
@@ -139,11 +139,14 @@ builds:
     win_rate: 0.33
   - name: Sharpshooter's Arrow
     pick_rate: 0.002
-    win_rate: 0.67
+    win_rate: 0.5
   - name: Bumba's Golden Dagger
     pick_rate: 0.001
     win_rate: 0.0
   - name: Death's Toll
+    pick_rate: 0.001
+    win_rate: 0.0
+  - name: Gilded Arrow
     pick_rate: 0.001
     win_rate: 0.0
   - name: Magic Acorn
@@ -155,46 +158,49 @@ builds:
   - name: Selflessness
     pick_rate: 0.001
     win_rate: 0.0
+  - name: War Banner
+    pick_rate: 0.001
+    win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.49
-    win_rate: 0.5
+    win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.21
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Sundering Arc
     pick_rate: 0.15
     win_rate: 0.53
   - name: Phantom Shell
     pick_rate: 0.08
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Blink Rune
     pick_rate: 0.07
-    win_rate: 0.53
+    win_rate: 0.54
   - name: Magic Acorn
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/ratatoskr/
-  last_verified: '2026-12-29'
-  god_win_rate: 0.5126964933494559
-  god_matches_won: 848
-  god_matches_played: 1654
+  last_verified: '2026-12-30'
+  god_win_rate: 0.5095078299776287
+  god_matches_won: 911
+  god_matches_played: 1788
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-29'
-  god_matches_analyzed: 23740
+  god_window_end: '2026-12-30'
+  god_matches_analyzed: 25599
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.39
-    win_rate: 0.4808
-    matches: 645
+    pick_rate: 0.38
+    win_rate: 0.4763
+    matches: 679
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.49
-    win_rate: 0.5
-    matches: 810
+    win_rate: 0.49
+    matches: 876
     basis: community
 - source: suggested
   archetype: core
@@ -206,7 +212,7 @@ builds:
   - The Crusher
   - Titan's Bane
   flex_slots:
-  - Titan's Bane
+  - Ashwhorl Acorn
   - The Crusher
   situational_swaps:
   - vs_tag: heavy_cc
@@ -223,8 +229,8 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Top weighted-score core (efficiency + fit + win/pick). Underrated for
     this god: Ashwhorl Acorn, Eye of the Storm, The Reaper, Avatar''s Parashu, Pendulum
-    Blade, Hydra''s Lament, Tyrfing, Tekko-Kagi, Arondight, Runeforged Hammer, Shield
-    Splitter, Transcendence, Bloodforge, Avenging Blade, Dominance, Golden Blade,
+    Blade, Hydra''s Lament, Tyrfing, Transcendence, Tekko-Kagi, Arondight, Runeforged
+    Hammer, Shield Splitter, Bloodforge, Avenging Blade, Dominance, Golden Blade,
     Rage, Lernaean Bow, Barbed Carver, Silverbranch Bow, Oath-Sworn Spear, Toxic Blade,
     Devourer''s Gauntlet, Deathbringer, Sanguine Lash.'
   slot_scores:
@@ -235,10 +241,10 @@ builds:
       pick: 0.79
       fit: 0.52
     Ashwhorl Acorn:
-      total: 0.6
+      total: 0.59
       efficiency: 0.68
-      win: 0.62
-      pick: 0.1
+      win: 0.6
+      pick: 0.11
       fit: 0.52
     Thistlethorn Acorn:
       total: 0.62
@@ -247,22 +253,22 @@ builds:
       pick: 0.82
       fit: 0.61
     Jotunn's Revenge:
-      total: 0.66
+      total: 0.65
       efficiency: 0.66
-      win: 0.52
-      pick: 0.83
+      win: 0.51
+      pick: 0.82
       fit: 1.0
     The Crusher:
-      total: 0.59
+      total: 0.58
       efficiency: 0.49
-      win: 0.55
+      win: 0.54
       pick: 0.35
       fit: 1.0
     Titan's Bane:
       total: 0.6
       efficiency: 0.49
       win: 0.59
-      pick: 0.25
+      pick: 0.24
       fit: 1.0
   community_ordered:
   - Briskberry Acorn
@@ -274,15 +280,15 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.39
-    win_rate: 0.4808
-    matches: 645
+    pick_rate: 0.38
+    win_rate: 0.4763
+    matches: 679
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.49
-    win_rate: 0.5
-    matches: 810
+    win_rate: 0.49
+    matches: 876
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -291,8 +297,8 @@ builds:
   - Ashwhorl Acorn
   - Thistlethorn Acorn
   - Jotunn's Revenge
-  - Heartseeker
   - Transcendence
+  - Heartseeker
   flex_slots:
   - Heartseeker
   - Transcendence
@@ -310,11 +316,11 @@ builds:
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
   rationale: 'mana-stack (efficiency + fit + win/pick). Underrated for this god: Ashwhorl
-    Acorn, Hydra''s Lament, Eye of the Storm, Arondight, Pendulum Blade, Tyrfing,
-    The Reaper, Avatar''s Parashu, Transcendence, Dominance, Runeforged Hammer, Shield
-    Splitter, Tekko-Kagi, Bloodforge, Genji''s Guard, Avenging Blade, Damaru, Rage,
-    Breastplate of Valor, Lernaean Bow, Chandra''s Grace, Barbed Carver, Golden Blade,
-    Totem of Death, Oath-Sworn Spear.'
+    Acorn, Hydra''s Lament, Transcendence, Eye of the Storm, Arondight, Pendulum Blade,
+    Tyrfing, The Reaper, Avatar''s Parashu, Dominance, Runeforged Hammer, Shield Splitter,
+    Tekko-Kagi, Bloodforge, Genji''s Guard, Avenging Blade, Damaru, Rage, Breastplate
+    of Valor, Lernaean Bow, Chandra''s Grace, Barbed Carver, Golden Blade, Totem of
+    Death, Oath-Sworn Spear.'
   slot_scores:
     Briskberry Acorn:
       total: 0.57
@@ -323,10 +329,10 @@ builds:
       pick: 0.79
       fit: 0.29
     Ashwhorl Acorn:
-      total: 0.57
+      total: 0.56
       efficiency: 0.68
-      win: 0.62
-      pick: 0.1
+      win: 0.6
+      pick: 0.11
       fit: 0.29
     Thistlethorn Acorn:
       total: 0.59
@@ -337,26 +343,27 @@ builds:
     Jotunn's Revenge:
       total: 0.61
       efficiency: 0.66
-      win: 0.52
-      pick: 0.83
+      win: 0.51
+      pick: 0.82
       fit: 0.71
+    Transcendence:
+      total: 0.48
+      efficiency: 0.49
+      win: 0.56
+      pick: 0.06
+      fit: 0.39
     Heartseeker:
-      total: 0.53
+      total: 0.52
       efficiency: 0.43
-      win: 0.53
+      win: 0.52
       pick: 0.4
       fit: 0.77
-    Transcendence:
-      total: 0.45
-      efficiency: 0.49
-      win: 0.48
-      pick: 0.0
-      fit: 0.39
   community_ordered:
   - Briskberry Acorn
   - Ashwhorl Acorn
   - Thistlethorn Acorn
   - Jotunn's Revenge
+  - Transcendence
   - Heartseeker
   starter: *id001
   relic: *id002
@@ -387,10 +394,10 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Ability / burst skew (efficiency + fit + win/pick). Underrated for this
     god: Ashwhorl Acorn, Hydra''s Lament, Eye of the Storm, Pendulum Blade, The Reaper,
-    Avatar''s Parashu, Arondight, Tyrfing, Tekko-Kagi, Damaru, Runeforged Hammer,
-    Shield Splitter, Genji''s Guard, Transcendence, Silverbranch Bow, Bloodforge,
-    Avenging Blade, Dominance, Breastplate of Valor, Totem of Death, Toxic Blade,
-    Lernaean Bow, Barbed Carver, Screeching Gargoyle, Riptalon.'
+    Avatar''s Parashu, Arondight, Transcendence, Tyrfing, Tekko-Kagi, Damaru, Runeforged
+    Hammer, Shield Splitter, Genji''s Guard, Silverbranch Bow, Bloodforge, Avenging
+    Blade, Dominance, Breastplate of Valor, Totem of Death, Toxic Blade, Lernaean
+    Bow, Barbed Carver, Screeching Gargoyle, Riptalon.'
   slot_scores:
     Briskberry Acorn:
       total: 0.56
@@ -399,10 +406,10 @@ builds:
       pick: 0.79
       fit: 0.22
     Ashwhorl Acorn:
-      total: 0.56
+      total: 0.55
       efficiency: 0.68
-      win: 0.62
-      pick: 0.1
+      win: 0.6
+      pick: 0.11
       fit: 0.22
     Thistlethorn Acorn:
       total: 0.59
@@ -413,20 +420,20 @@ builds:
     Jotunn's Revenge:
       total: 0.62
       efficiency: 0.66
-      win: 0.52
-      pick: 0.83
+      win: 0.51
+      pick: 0.82
       fit: 0.78
     The Crusher:
-      total: 0.54
+      total: 0.53
       efficiency: 0.49
-      win: 0.55
+      win: 0.54
       pick: 0.35
       fit: 0.66
     Titan's Bane:
       total: 0.55
       efficiency: 0.49
       win: 0.59
-      pick: 0.25
+      pick: 0.24
       fit: 0.66
   community_ordered:
   - Briskberry Acorn
@@ -477,13 +484,13 @@ builds:
       pick: 0.79
       fit: 0.44
     Ashwhorl Acorn:
-      total: 0.63
+      total: 0.62
       efficiency: 0.78
-      win: 0.62
-      pick: 0.1
+      win: 0.6
+      pick: 0.11
       fit: 0.44
     Thistlethorn Acorn:
-      total: 0.64
+      total: 0.63
       efficiency: 0.81
       win: 0.53
       pick: 0.82
@@ -491,8 +498,8 @@ builds:
     Jotunn's Revenge:
       total: 0.57
       efficiency: 0.66
-      win: 0.52
-      pick: 0.83
+      win: 0.51
+      pick: 0.82
       fit: 0.44
     Shield Splitter:
       total: 0.53
@@ -540,22 +547,22 @@ builds:
     swap_item: Toxic Blade
   rationale: 'Full-penetration anti-tank skew (efficiency + fit + win/pick). Underrated
     for this god: Ashwhorl Acorn, Eye of the Storm, The Reaper, Avatar''s Parashu,
-    Pendulum Blade, Tekko-Kagi, Hydra''s Lament, Avenging Blade, Tyrfing, Silverbranch
-    Bow, Arondight, Toxic Blade, Oath-Sworn Spear, Runeforged Hammer, Shield Splitter,
-    Transcendence, Bloodforge, Riptalon, Dominance, Rage, Lernaean Bow, Golden Blade,
+    Pendulum Blade, Tekko-Kagi, Hydra''s Lament, Transcendence, Avenging Blade, Tyrfing,
+    Silverbranch Bow, Arondight, Toxic Blade, Oath-Sworn Spear, Runeforged Hammer,
+    Shield Splitter, Bloodforge, Riptalon, Dominance, Rage, Lernaean Bow, Golden Blade,
     Barbed Carver, Screeching Gargoyle, Devourer''s Gauntlet.'
   slot_scores:
     Briskberry Acorn:
-      total: 0.58
+      total: 0.57
       efficiency: 0.73
       win: 0.51
       pick: 0.79
       fit: 0.33
     Ashwhorl Acorn:
-      total: 0.57
+      total: 0.56
       efficiency: 0.68
-      win: 0.62
-      pick: 0.1
+      win: 0.6
+      pick: 0.11
       fit: 0.33
     Thistlethorn Acorn:
       total: 0.58
@@ -564,22 +571,22 @@ builds:
       pick: 0.82
       fit: 0.38
     Jotunn's Revenge:
-      total: 0.66
+      total: 0.65
       efficiency: 0.66
-      win: 0.52
-      pick: 0.83
+      win: 0.51
+      pick: 0.82
       fit: 1.0
     The Crusher:
-      total: 0.59
+      total: 0.58
       efficiency: 0.49
-      win: 0.55
+      win: 0.54
       pick: 0.35
       fit: 1.0
     Titan's Bane:
       total: 0.6
       efficiency: 0.49
       win: 0.59
-      pick: 0.25
+      pick: 0.24
       fit: 1.0
   community_ordered:
   - Briskberry Acorn
@@ -629,13 +636,13 @@ builds:
       pick: 0.79
       fit: 0.17
     Ashwhorl Acorn:
-      total: 0.61
+      total: 0.6
       efficiency: 0.73
-      win: 0.62
-      pick: 0.1
+      win: 0.6
+      pick: 0.11
       fit: 0.48
     Thistlethorn Acorn:
-      total: 0.59
+      total: 0.58
       efficiency: 0.74
       win: 0.53
       pick: 0.82
@@ -643,17 +650,17 @@ builds:
     Jotunn's Revenge:
       total: 0.56
       efficiency: 0.66
-      win: 0.52
-      pick: 0.83
+      win: 0.51
+      pick: 0.82
       fit: 0.37
     Tyrfing:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
       win: 0.48
       pick: 0.0
       fit: 0.79
     Silverbranch Bow:
-      total: 0.5
+      total: 0.49
       efficiency: 0.5
       win: 0.48
       pick: 0.0
@@ -705,10 +712,10 @@ builds:
       pick: 0.79
       fit: 0.15
     Ashwhorl Acorn:
-      total: 0.55
+      total: 0.54
       efficiency: 0.68
-      win: 0.62
-      pick: 0.1
+      win: 0.6
+      pick: 0.11
       fit: 0.15
     Thistlethorn Acorn:
       total: 0.62
@@ -719,8 +726,8 @@ builds:
     Jotunn's Revenge:
       total: 0.63
       efficiency: 0.66
-      win: 0.52
-      pick: 0.83
+      win: 0.51
+      pick: 0.82
       fit: 0.85
     Hydra's Lament:
       total: 0.53
@@ -732,7 +739,7 @@ builds:
       total: 0.52
       efficiency: 0.49
       win: 0.59
-      pick: 0.25
+      pick: 0.24
       fit: 0.45
   community_ordered:
   - Briskberry Acorn
@@ -788,28 +795,28 @@ builds:
       pick: 0.0
       fit: 1.0
     Jotunn's Revenge:
-      total: 0.66
+      total: 0.65
       efficiency: 0.66
-      win: 0.52
-      pick: 0.83
+      win: 0.51
+      pick: 0.82
       fit: 1.0
     The Crusher:
-      total: 0.59
+      total: 0.58
       efficiency: 0.49
-      win: 0.55
+      win: 0.54
       pick: 0.35
       fit: 1.0
     Heartseeker:
-      total: 0.56
+      total: 0.55
       efficiency: 0.43
-      win: 0.53
+      win: 0.52
       pick: 0.4
       fit: 1.0
     Titan's Bane:
       total: 0.6
       efficiency: 0.49
       win: 0.59
-      pick: 0.25
+      pick: 0.24
       fit: 1.0
   community_ordered:
   - Jotunn's Revenge
@@ -836,21 +843,21 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-29'
-    matches: 434
-    wins: 233
-    win_share: 0.54
+    window_end: '2026-12-30'
+    matches: 456
+    wins: 243
+    win_share: 0.53
     aggregate:
-      aspect_matches: 498
-      aspect_win_rate: 0.532
-      no_aspect_matches: 1156
-      no_aspect_win_rate: 0.504
+      aspect_matches: 535
+      aspect_win_rate: 0.535
+      no_aspect_matches: 1253
+      no_aspect_win_rate: 0.499
     roles:
     - role: Solo
-      matches: 289
+      matches: 306
       share: 0.67
     - role: Support
-      matches: 118
+      matches: 123
       share: 0.27
     - role: Jungle
       matches: 27
@@ -866,19 +873,19 @@ community_aspects:
     - name: Ashwhorl Acorn
       share: 0.98
     - name: Briskberry Acorn
-      share: 0.95
+      share: 0.94
     - name: Thistlethorn Acorn
       share: 0.82
     - name: Genji's Guard
-      share: 0.46
+      share: 0.45
     - name: Shield of the Phoenix
-      share: 0.42
+      share: 0.43
     - name: Freya's Tears
       share: 0.4
     - name: Breastplate of Valor
       share: 0.2
     - name: Brawler’s Beat Stick
-      share: 0.18
+      share: 0.19
     starters:
     - name: Bluestone Brooch
       share: 0.54
@@ -888,11 +895,11 @@ community_aspects:
       share: 0.06
     - name: Bumba's Hammer
       share: 0.04
-    - name: Bumba's Cudgel
-      share: 0.03
-    - name: Blood-soaked Shroud
-      share: 0.02
     - name: Warrior's Axe
+      share: 0.03
+    - name: Bumba's Cudgel
+      share: 0.02
+    - name: Blood-soaked Shroud
       share: 0.02
     - name: Vampiric Shroud
       share: 0.01
@@ -908,11 +915,11 @@ community_aspects:
     - name: Sundering Arc
       share: 0.47
     - name: Phantom Shell
-      share: 0.24
+      share: 0.25
     - name: Purification Beads
-      share: 0.15
+      share: 0.14
     matches_by_window:
-      ob50: 434
+      ob50: 456
       ob49: 454
       ob48: 687
     unmapped_slugs:

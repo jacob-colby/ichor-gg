@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Disruption
   aspect_pick_rate: 0.1
-  aspect_win_rate: 0.38
+  aspect_win_rate: 0.36
   slot_order:
   - name: Jotunn's Revenge
     pick_rate: 0.5
@@ -14,40 +14,40 @@ builds:
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.35
-      win_rate: 0.54
+      win_rate: 0.55
     - name: Transcendence
       pick_rate: 0.04
-      win_rate: 0.64
+      win_rate: 0.63
   - name: Hydra's Lament
     pick_rate: 0.44
     win_rate: 0.52
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.27
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Transcendence
       pick_rate: 0.09
-      win_rate: 0.51
+      win_rate: 0.52
   - name: The Crusher
     pick_rate: 0.22
-    win_rate: 0.6
+    win_rate: 0.58
     alternates:
     - name: Heartseeker
       pick_rate: 0.1
       win_rate: 0.48
     - name: Transcendence
       pick_rate: 0.1
-      win_rate: 0.53
+      win_rate: 0.54
   - name: Heartseeker
-    pick_rate: 0.44
-    win_rate: 0.52
+    pick_rate: 0.43
+    win_rate: 0.53
     alternates:
     - name: The Crusher
       pick_rate: 0.1
-      win_rate: 0.6
+      win_rate: 0.59
     - name: Blinking Abyss
       pick_rate: 0.05
-      win_rate: 0.62
+      win_rate: 0.6
   - name: Titan's Bane
     pick_rate: 0.11
     win_rate: 0.48
@@ -64,7 +64,7 @@ builds:
     alternates:
     - name: Titan's Bane
       pick_rate: 0.06
-      win_rate: 0.56
+      win_rate: 0.58
     - name: Blinking Abyss
       pick_rate: 0.06
       win_rate: 0.63
@@ -74,33 +74,33 @@ builds:
     win_rate: 0.56
   - name: Bumba's Cudgel
     pick_rate: 0.29
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Bluestone Brooch
     pick_rate: 0.03
-    win_rate: 0.73
+    win_rate: 0.71
   community_relics:
   - name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.53
   - name: Blink Rune
     pick_rate: 0.23
-    win_rate: 0.53
+    win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.18
-    win_rate: 0.56
+    win_rate: 0.54
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.59
     win_rate: 0.56
   - name: Bumba's Cudgel
     pick_rate: 0.29
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Bluestone Brooch
     pick_rate: 0.03
-    win_rate: 0.73
+    win_rate: 0.71
   - name: Bluestone Pendant
-    pick_rate: 0.02
-    win_rate: 0.24
+    pick_rate: 0.03
+    win_rate: 0.26
   - name: Hunter's Cowl
     pick_rate: 0.02
     win_rate: 0.56
@@ -110,12 +110,12 @@ builds:
   - name: Archmage's Gem
     pick_rate: 0.007
     win_rate: 0.57
+  - name: Leather Cowl
+    pick_rate: 0.005
+    win_rate: 0.2
   - name: Conduit Gem
     pick_rate: 0.004
     win_rate: 0.5
-  - name: Leather Cowl
-    pick_rate: 0.004
-    win_rate: 0.25
   - name: Warrior's Axe
     pick_rate: 0.004
     win_rate: 0.0
@@ -128,6 +128,9 @@ builds:
   - name: Blood-soaked Shroud
     pick_rate: 0.002
     win_rate: 0.5
+  - name: Pendulum of the Ages
+    pick_rate: 0.002
+    win_rate: 1.0
   - name: Sands Of Time
     pick_rate: 0.002
     win_rate: 0.0
@@ -149,49 +152,46 @@ builds:
   - name: Gilded Arrow
     pick_rate: 0.001
     win_rate: 0.0
-  - name: Pendulum of the Ages
-    pick_rate: 0.001
-    win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.53
   - name: Blink Rune
     pick_rate: 0.23
-    win_rate: 0.53
+    win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.18
-    win_rate: 0.56
+    win_rate: 0.54
   - name: Phantom Shell
     pick_rate: 0.02
-    win_rate: 0.27
+    win_rate: 0.25
   - name: Sundering Arc
-    pick_rate: 0.02
+    pick_rate: 0.01
     win_rate: 0.27
   - name: Agility Relic
     pick_rate: 0.002
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/hun-batz/
-  last_verified: '2026-12-29'
-  god_win_rate: 0.5216049382716049
-  god_matches_won: 507
-  god_matches_played: 972
+  last_verified: '2026-12-30'
+  god_win_rate: 0.5224450811843362
+  god_matches_won: 547
+  god_matches_played: 1047
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-29'
-  god_matches_analyzed: 23740
+  god_window_end: '2026-12-30'
+  god_matches_analyzed: 25599
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.88
-    win_rate: 0.5303
-    matches: 855
+    win_rate: 0.527
+    matches: 921
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.53
-    matches: 535
+    matches: 576
     basis: community
 - source: suggested
   archetype: core
@@ -239,20 +239,20 @@ builds:
     Transcendence:
       total: 0.5
       efficiency: 0.49
-      win: 0.53
+      win: 0.54
       pick: 0.16
       fit: 0.52
     The Crusher:
-      total: 0.61
+      total: 0.6
       efficiency: 0.49
-      win: 0.6
+      win: 0.58
       pick: 0.34
       fit: 1.0
     Heartseeker:
-      total: 0.57
+      total: 0.58
       efficiency: 0.43
-      win: 0.52
-      pick: 0.73
+      win: 0.53
+      pick: 0.72
       fit: 1.0
     Avatar's Parashu:
       total: 0.61
@@ -271,14 +271,14 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.88
-    win_rate: 0.5303
-    matches: 855
+    win_rate: 0.527
+    matches: 921
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.55
     win_rate: 0.53
-    matches: 535
+    matches: 576
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -290,7 +290,7 @@ builds:
   - Heartseeker
   - Avatar's Parashu
   flex_slots:
-  - Heartseeker
+  - The Crusher
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -327,20 +327,20 @@ builds:
     Transcendence:
       total: 0.48
       efficiency: 0.49
-      win: 0.53
+      win: 0.54
       pick: 0.16
       fit: 0.39
     The Crusher:
-      total: 0.54
+      total: 0.53
       efficiency: 0.49
-      win: 0.6
+      win: 0.58
       pick: 0.34
       fit: 0.57
     Heartseeker:
       total: 0.54
       efficiency: 0.43
-      win: 0.52
-      pick: 0.73
+      win: 0.53
+      pick: 0.72
       fit: 0.77
     Avatar's Parashu:
       total: 0.54
@@ -367,7 +367,7 @@ builds:
   - Heartseeker
   - Avatar's Parashu
   flex_slots:
-  - Heartseeker
+  - Hydra's Lament
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -404,20 +404,20 @@ builds:
     Transcendence:
       total: 0.45
       efficiency: 0.49
-      win: 0.53
+      win: 0.54
       pick: 0.16
       fit: 0.22
     The Crusher:
-      total: 0.56
+      total: 0.55
       efficiency: 0.49
-      win: 0.6
+      win: 0.58
       pick: 0.34
       fit: 0.66
     Heartseeker:
       total: 0.54
       efficiency: 0.43
-      win: 0.52
-      pick: 0.73
+      win: 0.53
+      pick: 0.72
       fit: 0.76
     Avatar's Parashu:
       total: 0.56
@@ -438,21 +438,21 @@ builds:
   archetype: bruiser
   slot_order:
   - Jotunn's Revenge
+  - Kinetic Cuirass
   - Shield Splitter
   - Shield of the Phoenix
-  - The Crusher
   - Avatar's Parashu
   - Amanita Charm
   flex_slots:
-  - Shield Splitter
   - Shield of the Phoenix
+  - Kinetic Cuirass
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
     swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Kinetic Cuirass — magical protection
-    swap_item: Kinetic Cuirass
+    swap: Phoenix Feather — magical protection
+    swap_item: Phoenix Feather
   - vs_tag: physical_heavy
     swap: Berserker's Shield — physical protection
     swap_item: Berserker's Shield
@@ -473,6 +473,12 @@ builds:
       win: 0.53
       pick: 0.5
       fit: 0.44
+    Kinetic Cuirass:
+      total: 0.53
+      efficiency: 0.61
+      win: 0.48
+      pick: 0.0
+      fit: 0.66
     Shield Splitter:
       total: 0.53
       efficiency: 0.65
@@ -485,12 +491,6 @@ builds:
       win: 0.48
       pick: 0.0
       fit: 0.73
-    The Crusher:
-      total: 0.53
-      efficiency: 0.49
-      win: 0.6
-      pick: 0.34
-      fit: 0.5
     Avatar's Parashu:
       total: 0.53
       efficiency: 0.49
@@ -505,7 +505,6 @@ builds:
       fit: 0.86
   community_ordered:
   - Jotunn's Revenge
-  - The Crusher
   - Avatar's Parashu
   starter: *id001
   relic: *id002
@@ -554,16 +553,16 @@ builds:
       pick: 0.0
       fit: 0.94
     The Crusher:
-      total: 0.61
+      total: 0.6
       efficiency: 0.49
-      win: 0.6
+      win: 0.58
       pick: 0.34
       fit: 1.0
     Heartseeker:
-      total: 0.57
+      total: 0.58
       efficiency: 0.43
-      win: 0.52
-      pick: 0.73
+      win: 0.53
+      pick: 0.72
       fit: 1.0
     Titan's Bane:
       total: 0.55
@@ -642,9 +641,9 @@ builds:
       pick: 0.0
       fit: 0.69
     The Crusher:
-      total: 0.52
+      total: 0.51
       efficiency: 0.49
-      win: 0.6
+      win: 0.58
       pick: 0.34
       fit: 0.43
     Avatar's Parashu:
@@ -711,16 +710,16 @@ builds:
       pick: 0.0
       fit: 0.85
     The Crusher:
-      total: 0.53
+      total: 0.52
       efficiency: 0.49
-      win: 0.6
+      win: 0.58
       pick: 0.34
       fit: 0.45
     Heartseeker:
-      total: 0.5
+      total: 0.51
       efficiency: 0.43
-      win: 0.52
-      pick: 0.73
+      win: 0.53
+      pick: 0.72
       fit: 0.55
     Avatar's Parashu:
       total: 0.52
@@ -787,16 +786,16 @@ builds:
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.61
+      total: 0.6
       efficiency: 0.49
-      win: 0.6
+      win: 0.58
       pick: 0.34
       fit: 1.0
     Heartseeker:
-      total: 0.57
+      total: 0.58
       efficiency: 0.43
-      win: 0.52
-      pick: 0.73
+      win: 0.53
+      pick: 0.72
       fit: 1.0
     Titan's Bane:
       total: 0.55
@@ -862,9 +861,9 @@ builds:
       pick: 0.0
       fit: 1.0
     The Crusher:
-      total: 0.61
+      total: 0.6
       efficiency: 0.49
-      win: 0.6
+      win: 0.58
       pick: 0.34
       fit: 1.0
     Titan's Bane:
@@ -887,7 +886,7 @@ builds:
   swaps:
   - added: Avatar's Parashu
     removed: Heartseeker
-    reason: community 65% win over 58 matches (vs 52% on this god), taking the model's
+    reason: community 65% win over 63 matches (vs 52% on this god), taking the model's
       weakest slot from Heartseeker
   starter: *id001
   relic: *id002
@@ -909,30 +908,30 @@ community_aspects:
     patches: OB50
     window_rule: newest
     window_start: '2026-12-15'
-    window_end: '2026-12-29'
-    matches: 81
-    wins: 33
-    win_share: 0.41
+    window_end: '2026-12-30'
+    matches: 86
+    wins: 34
+    win_share: 0.4
     aggregate:
-      aspect_matches: 98
-      aspect_win_rate: 0.378
-      no_aspect_matches: 874
-      no_aspect_win_rate: 0.538
+      aspect_matches: 103
+      aspect_win_rate: 0.359
+      no_aspect_matches: 944
+      no_aspect_win_rate: 0.54
     roles:
     - role: Jungle
-      matches: 46
-      share: 0.57
+      matches: 48
+      share: 0.56
     - role: Support
-      matches: 27
-      share: 0.33
+      matches: 30
+      share: 0.35
     - role: Solo
       matches: 7
-      share: 0.09
+      share: 0.08
     - role: Carry
       matches: 1
       share: 0.01
     base_role: Jungle
-    base_role_share: 0.57
+    base_role_share: 0.56
     role_shift: null
     items:
     - name: Jotunn's Revenge
@@ -940,30 +939,30 @@ community_aspects:
     - name: Hydra's Lament
       share: 0.49
     - name: Freya's Tears
-      share: 0.33
+      share: 0.34
     - name: Heartseeker
-      share: 0.28
-    - name: Shifter's Shield
-      share: 0.19
+      share: 0.29
     - name: The Crusher
-      share: 0.19
+      share: 0.2
     - name: Titan's Bane
       share: 0.19
+    - name: Shifter's Shield
+      share: 0.17
     - name: Barbed Carver
-      share: 0.16
+      share: 0.15
     starters:
     - name: Bumba's Hammer
       share: 0.41
     - name: Bumba's Cudgel
-      share: 0.17
+      share: 0.16
     - name: Bluestone Brooch
-      share: 0.12
+      share: 0.13
     - name: Bluestone Pendant
-      share: 0.09
+      share: 0.1
     - name: Hunter's Cowl
-      share: 0.04
+      share: 0.03
     - name: Warrior's Axe
-      share: 0.04
+      share: 0.03
     - name: Selflessness
       share: 0.02
     - name: Sundering Axe
@@ -982,13 +981,13 @@ community_aspects:
       share: 0.01
     relics:
     - name: Blink Rune
-      share: 0.32
+      share: 0.33
     - name: Purification Beads
-      share: 0.31
+      share: 0.3
     - name: Phantom Shell
-      share: 0.15
+      share: 0.16
     matches_by_window:
-      ob50: 81
+      ob50: 86
       ob49: 87
       ob48: 84
 ---
