@@ -314,10 +314,14 @@ comes from the kit overlay alone and lands at 0.35 against Strength's 1.1.
 read the words Basic Attack Damage, so the ability has no scaling and is
 skipped by the damage value AND the Sim. (3) Nothing in the repo lets an
 ability crit; Critical Chance is priced on the basic attack only. The result is
-close: on the merged blend, Rage (71% of his players, slot 1) misses the core by
-0.014 and Deathbringer (60%, slot 3) by 0.003. The Sim already reads the
-community's crit six as 45% ahead on 10s sustained damage, which is why the
-verdict is community better. Local probe only: lifting his fit-map crit weight
+close. On main `16acbb6d` (Dec 29 data) Rage (71% of his players, slot 1)
+missed the core by 0.014 and Deathbringer (60%, slot 3) by 0.003. On main
+`d493fbbe` (Dec 30 refresh, which swapped Avatar's Parashu for Transcendence)
+both score above the weakest kept item (0.527 and 0.534 against 0.479) and
+the assembler's coherence charge keeps them out: their Strength repeats what
+the core already holds, and their crit is weighted too low to make up for it.
+The Sim already reads the community's crit six as 45% (Dec 29) to 67% (Dec 30)
+ahead on 10s sustained damage, which is why the verdict is community better. Local probe only: lifting his fit-map crit weight
 to about 0.5 brings Deathbringer into the core, about 0.7 brings Rage and
 Deathbringer. Reading Basic Attack Damage would add a component on exactly two
 gods (Mercury's Made You Look, Hachiman's Eagle Eye); letting stated crit
