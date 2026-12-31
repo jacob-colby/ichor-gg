@@ -10,17 +10,17 @@ builds:
   slot_order:
   - name: Book of Thoth
     pick_rate: 0.37
-    win_rate: 0.52
+    win_rate: 0.53
     alternates:
     - name: Chandra's Grace
       pick_rate: 0.15
       win_rate: 0.51
     - name: Ancient Signet
       pick_rate: 0.08
-      win_rate: 0.5
+      win_rate: 0.51
   - name: Freya's Tears
     pick_rate: 0.17
-    win_rate: 0.52
+    win_rate: 0.5
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.13
@@ -30,14 +30,14 @@ builds:
       win_rate: 0.53
   - name: Rod of Tahuti
     pick_rate: 0.11
-    win_rate: 0.47
+    win_rate: 0.48
     alternates:
     - name: Freya's Tears
       pick_rate: 0.17
-      win_rate: 0.55
+      win_rate: 0.57
     - name: Spear of Desolation
       pick_rate: 0.07
-      win_rate: 0.49
+      win_rate: 0.48
   - name: Obsidian Shard
     pick_rate: 0.08
     win_rate: 0.49
@@ -47,40 +47,40 @@ builds:
       win_rate: 0.56
     - name: Rod of Asclepius
       pick_rate: 0.06
-      win_rate: 0.53
+      win_rate: 0.54
   - name: Evil Eye
     pick_rate: 0.04
-    win_rate: 0.6
+    win_rate: 0.58
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.09
       win_rate: 0.58
     - name: Rod of Tahuti
       pick_rate: 0.05
-      win_rate: 0.57
+      win_rate: 0.59
   - name: Killing Stone
     pick_rate: 0.03
-    win_rate: 0.53
+    win_rate: 0.57
     alternates:
     - name: Evil Eye
       pick_rate: 0.03
-      win_rate: 0.53
+      win_rate: 0.51
     - name: Oracle Staff
       pick_rate: 0.02
-      win_rate: 0.42
+      win_rate: 0.45
   community_starters:
   - name: Sands Of Time
     pick_rate: 0.25
     win_rate: 0.47
   - name: Pendulum of the Ages
-    pick_rate: 0.19
+    pick_rate: 0.2
     win_rate: 0.61
-  - name: Conduit Gem
+  - name: Bumba's Hammer
     pick_rate: 0.11
-    win_rate: 0.43
+    win_rate: 0.61
   community_relics:
   - name: Aegis of Acceleration
-    pick_rate: 0.45
+    pick_rate: 0.46
     win_rate: 0.55
   - name: Purification Beads
     pick_rate: 0.27
@@ -93,41 +93,41 @@ builds:
     pick_rate: 0.25
     win_rate: 0.47
   - name: Pendulum of the Ages
-    pick_rate: 0.19
+    pick_rate: 0.2
+    win_rate: 0.61
+  - name: Bumba's Hammer
+    pick_rate: 0.11
     win_rate: 0.61
   - name: Conduit Gem
     pick_rate: 0.11
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Archmage's Gem
     pick_rate: 0.1
     win_rate: 0.51
-  - name: Bumba's Hammer
-    pick_rate: 0.1
-    win_rate: 0.62
   - name: Bumba's Cudgel
     pick_rate: 0.09
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Selflessness
     pick_rate: 0.05
-    win_rate: 0.45
+    win_rate: 0.47
   - name: Bluestone Pendant
     pick_rate: 0.02
-    win_rate: 0.45
+    win_rate: 0.43
   - name: Heroism
     pick_rate: 0.02
-    win_rate: 0.53
+    win_rate: 0.56
   - name: Bluestone Brooch
     pick_rate: 0.01
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Sundering Axe
     pick_rate: 0.01
-    win_rate: 0.55
+    win_rate: 0.52
   - name: War Flag
     pick_rate: 0.01
-    win_rate: 0.38
+    win_rate: 0.36
   - name: War Banner
     pick_rate: 0.004
-    win_rate: 0.67
+    win_rate: 0.57
   - name: Warrior's Axe
     pick_rate: 0.004
     win_rate: 0.14
@@ -139,10 +139,10 @@ builds:
     win_rate: 1.0
   - name: Vampiric Shroud
     pick_rate: 0.001
-    win_rate: 1.0
+    win_rate: 0.5
   relic_sightings:
   - name: Aegis of Acceleration
-    pick_rate: 0.45
+    pick_rate: 0.46
     win_rate: 0.55
   - name: Purification Beads
     pick_rate: 0.27
@@ -152,34 +152,34 @@ builds:
     win_rate: 0.46
   - name: Sundering Arc
     pick_rate: 0.01
-    win_rate: 0.32
+    win_rate: 0.35
+  - name: Blink Rune
+    pick_rate: 0.006
+    win_rate: 0.6
   - name: Agility Relic
     pick_rate: 0.005
     win_rate: 0.38
-  - name: Blink Rune
-    pick_rate: 0.005
-    win_rate: 0.62
   source_url: https://smitebrain.com/gods/hel/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.5096693699313787
-  god_matches_won: 817
-  god_matches_played: 1603
+  last_verified: '2026-12-31'
+  god_win_rate: 0.5085616438356164
+  god_matches_won: 891
+  god_matches_played: 1752
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.44
-    win_rate: 0.5305
-    matches: 705
+    pick_rate: 0.45
+    win_rate: 0.5322
+    matches: 788
     basis: community
   relic:
     name: Aegis of Acceleration
-    pick_rate: 0.45
+    pick_rate: 0.46
     win_rate: 0.55
-    matches: 721
+    matches: 806
     basis: community
 - source: suggested
   archetype: core
@@ -260,15 +260,15 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.44
-    win_rate: 0.5305
-    matches: 705
+    pick_rate: 0.45
+    win_rate: 0.5322
+    matches: 788
     basis: community
   relic: &id002
     name: Aegis of Acceleration
-    pick_rate: 0.45
+    pick_rate: 0.46
     win_rate: 0.55
-    matches: 721
+    matches: 806
     basis: community
 - source: suggested
   archetype: mana-stack

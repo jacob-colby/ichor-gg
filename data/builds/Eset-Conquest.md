@@ -5,39 +5,39 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Lifewarden
-  aspect_pick_rate: 0.26
-  aspect_win_rate: 0.54
+  aspect_pick_rate: 0.25
+  aspect_win_rate: 0.53
   slot_order:
   - name: Spear of Desolation
     pick_rate: 0.23
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Book of Thoth
       pick_rate: 0.16
       win_rate: 0.52
     - name: Lifebinder
       pick_rate: 0.1
-      win_rate: 0.57
-  - name: Freya's Tears
+      win_rate: 0.56
+  - name: Soul Gem
     pick_rate: 0.07
-    win_rate: 0.64
+    win_rate: 0.54
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.24
+      pick_rate: 0.26
       win_rate: 0.56
-    - name: Soul Gem
+    - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.58
+      win_rate: 0.63
   - name: Rod of Tahuti
     pick_rate: 0.16
     win_rate: 0.56
     alternates:
     - name: Soul Gem
-      pick_rate: 0.09
-      win_rate: 0.61
+      pick_rate: 0.1
+      win_rate: 0.6
     - name: Freya's Tears
-      pick_rate: 0.08
-      win_rate: 0.49
+      pick_rate: 0.07
+      win_rate: 0.47
   - name: Obsidian Shard
     pick_rate: 0.09
     win_rate: 0.47
@@ -47,10 +47,10 @@ builds:
       win_rate: 0.58
     - name: Freya's Tears
       pick_rate: 0.05
-      win_rate: 0.57
+      win_rate: 0.55
   - name: Evil Eye
     pick_rate: 0.04
-    win_rate: 0.48
+    win_rate: 0.45
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.12
@@ -58,16 +58,16 @@ builds:
     - name: Rod of Tahuti
       pick_rate: 0.07
       win_rate: 0.69
-  - name: Void Shard
+  - name: Oracle Staff
     pick_rate: 0.03
-    win_rate: 0.48
+    win_rate: 0.67
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.03
       win_rate: 0.59
     - name: Evil Eye
       pick_rate: 0.03
-      win_rate: 0.72
+      win_rate: 0.67
   community_starters:
   - name: Archmage's Gem
     pick_rate: 0.24
@@ -81,7 +81,7 @@ builds:
   community_relics:
   - name: Purification Beads
     pick_rate: 0.45
-    win_rate: 0.55
+    win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.36
     win_rate: 0.56
@@ -99,54 +99,54 @@ builds:
     pick_rate: 0.12
     win_rate: 0.48
   - name: Pendulum of the Ages
-    pick_rate: 0.11
+    pick_rate: 0.1
     win_rate: 0.57
   - name: Selflessness
     pick_rate: 0.07
-    win_rate: 0.49
+    win_rate: 0.47
   - name: Bumba's Cudgel
     pick_rate: 0.05
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Bumba's Hammer
     pick_rate: 0.05
-    win_rate: 0.6
+    win_rate: 0.57
   - name: Heroism
     pick_rate: 0.03
-    win_rate: 0.45
+    win_rate: 0.47
   - name: Bluestone Brooch
     pick_rate: 0.02
-    win_rate: 0.54
+    win_rate: 0.48
   - name: Bluestone Pendant
     pick_rate: 0.02
-    win_rate: 0.56
+    win_rate: 0.5
   - name: War Flag
     pick_rate: 0.02
-    win_rate: 0.5
+    win_rate: 0.54
   - name: War Banner
-    pick_rate: 0.01
+    pick_rate: 0.009
     win_rate: 0.6
-  - name: Blood-soaked Shroud
-    pick_rate: 0.004
-    win_rate: 0.5
   - name: Sharpshooter's Arrow
     pick_rate: 0.004
+    win_rate: 0.6
+  - name: Blood-soaked Shroud
+    pick_rate: 0.003
     win_rate: 0.5
   - name: Sundering Axe
-    pick_rate: 0.004
+    pick_rate: 0.003
     win_rate: 0.5
   - name: Warrior's Axe
-    pick_rate: 0.004
+    pick_rate: 0.003
     win_rate: 0.75
   - name: Gilded Arrow
     pick_rate: 0.002
     win_rate: 0.0
   - name: Vampiric Shroud
-    pick_rate: 0.001
-    win_rate: 1.0
+    pick_rate: 0.002
+    win_rate: 0.5
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.45
-    win_rate: 0.55
+    win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.36
     win_rate: 0.56
@@ -157,32 +157,32 @@ builds:
     pick_rate: 0.02
     win_rate: 0.67
   - name: Blink Rune
-    pick_rate: 0.008
+    pick_rate: 0.007
     win_rate: 0.5
   - name: Agility Relic
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/eset/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.5506692160611855
-  god_matches_won: 576
-  god_matches_played: 1046
+  last_verified: '2026-12-31'
+  god_win_rate: 0.5476394849785408
+  god_matches_won: 638
+  god_matches_played: 1165
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.48
     win_rate: 0.575
-    matches: 502
+    matches: 559
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.45
-    win_rate: 0.55
-    matches: 471
+    win_rate: 0.54
+    matches: 524
     basis: community
 - source: suggested
   archetype: core
@@ -264,13 +264,13 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.48
     win_rate: 0.575
-    matches: 502
+    matches: 559
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.45
-    win_rate: 0.55
-    matches: 471
+    win_rate: 0.54
+    matches: 524
     basis: community
 - source: suggested
   archetype: mana-stack

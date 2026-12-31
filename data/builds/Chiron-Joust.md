@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.52
-    win_rate: 0.4554
-    matches: 746
+    pick_rate: 0.51
+    win_rate: 0.4612
+    matches: 806
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.55
-    win_rate: 0.49
-    matches: 789
+    win_rate: 0.5
+    matches: 870
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,7 +677,7 @@ builds:
   swaps:
   - added: Titan's Bane
     removed: Demon Blade
-    reason: Conquest community 55% win over 272 matches (vs 49% on this god), taking
+    reason: Conquest community 55% win over 285 matches (vs 49% on this god), taking
       the model's weakest slot from Demon Blade
   borrowed_from: Conquest
   starter: *id001
@@ -1352,7 +1352,7 @@ builds:
   swaps:
   - added: Titan's Bane
     removed: The Crusher
-    reason: Conquest community 55% win over 272 matches (vs 49% on this god), taking
+    reason: Conquest community 55% win over 285 matches (vs 49% on this god), taking
       the model's weakest slot from The Crusher
   borrowed_from: Conquest
   starter: *id001

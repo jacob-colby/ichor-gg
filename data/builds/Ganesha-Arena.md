@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Selflessness
     upgrade: Heroism
-    pick_rate: 0.52
-    win_rate: 0.5325
-    matches: 712
+    pick_rate: 0.5
+    win_rate: 0.5248
+    matches: 754
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.45
-    win_rate: 0.5
-    matches: 616
+    pick_rate: 0.44
+    win_rate: 0.51
+    matches: 663
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -549,13 +549,13 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Magi's Cloak
+  - Shell of Rebuke
   - Freya's Tears
   - Mantle Of Discord
-  - Rod of Tahuti
   - Amanita Charm
   flex_slots:
   - Magi's Cloak
-  - Rod of Tahuti
+  - Shell of Rebuke
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Hussar's Wings — CC-immunity / cleanse
@@ -584,6 +584,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.65
+    Shell of Rebuke:
+      total: 0.43
+      efficiency: 0.41
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
     Freya's Tears:
       total: 0.59
       efficiency: 0.61
@@ -596,12 +602,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.65
-    Rod of Tahuti:
-      total: 0.47
-      efficiency: 0.81
-      win: 0.5
-      pick: 0.0
-      fit: 0.13
     Amanita Charm:
       total: 0.78
       efficiency: 0.69
@@ -609,9 +609,9 @@ builds:
       pick: 0.0
       fit: 0.88
   swaps:
-  - added: Rod of Tahuti
+  - added: Shell of Rebuke
     removed: Erosion
-    reason: Conquest community 69% win over 55 matches (vs 53% on this god), taking
+    reason: Conquest community 66% win over 60 matches (vs 53% on this god), taking
       the model's weakest slot from Erosion
   borrowed_from: Conquest
   starter: *id001

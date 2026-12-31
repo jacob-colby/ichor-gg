@@ -68,18 +68,18 @@ builds:
       pick: 0.0
       fit: 0.65
   starter: &id001
-    base: Gilded Arrow
-    upgrade: Sharpshooter's Arrow
+    base: Leather Cowl
+    upgrade: Hunter's Cowl
     pick_rate: 0.32
-    win_rate: 0.4875
-    matches: 528
+    win_rate: 0.5887
+    matches: 577
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.59
     win_rate: 0.5
-    matches: 973
+    matches: 1063
     basis: community
     borrowed_from: Conquest
 - source: suggested

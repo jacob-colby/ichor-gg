@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.44
-    win_rate: 0.545
-    matches: 1045
+    pick_rate: 0.45
+    win_rate: 0.5567
+    matches: 1179
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.47
+    pick_rate: 0.46
     win_rate: 0.51
-    matches: 1116
+    matches: 1206
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,78 +542,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.64
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Kinetic Cuirass
-  - Shield Splitter
-  - Freya's Tears
-  - Deathbringer
-  - Amanita Charm
-  - Erosion
-  flex_slots:
-  - Shield Splitter
-  - Deathbringer
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Hussar's Wings — CC-immunity / cleanse
-    swap_item: Hussar's Wings
-  - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Brawler’s Beat Stick — anti-heal
-    swap_item: Brawler’s Beat Stick
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Kinetic Cuirass:
-      total: 0.66
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.71
-    Shield Splitter:
-      total: 0.57
-      efficiency: 0.65
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Freya's Tears:
-      total: 0.58
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
-    Deathbringer:
-      total: 0.2
-      efficiency: 0.35
-      win: 0.5
-      pick: 0.0
-      fit: 0.05
-    Amanita Charm:
-      total: 0.79
-      efficiency: 0.69
-      win: 0.5
-      pick: 0.0
-      fit: 0.89
-    Erosion:
-      total: 0.58
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.64
-  swaps:
-  - added: Deathbringer
-    removed: Draconic Scale
-    reason: Conquest community 64% win over 95 matches (vs 53% on this god), taking
-      the model's weakest slot from Draconic Scale
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

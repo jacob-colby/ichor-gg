@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.84
-    win_rate: 0.5821
-    matches: 1922
+    win_rate: 0.5757
+    matches: 2082
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.52
-    win_rate: 0.55
-    matches: 1190
+    win_rate: 0.54
+    matches: 1289
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,11 +677,11 @@ builds:
   swaps:
   - added: Genji's Guard
     removed: Erosion
-    reason: Conquest community 73% win over 69 matches (vs 58% on this god), taking
+    reason: Conquest community 71% win over 74 matches (vs 57% on this god), taking
       the model's weakest slot from Erosion
   - added: Shell of Rebuke
     removed: Freya's Tears
-    reason: Conquest community 64% win over 320 matches (vs 58% on this god), taking
+    reason: Conquest community 65% win over 347 matches (vs 57% on this god), taking
       the model's weakest slot from Freya's Tears
   borrowed_from: Conquest
   starter: *id001

@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.57
-    win_rate: 0.5033
-    matches: 1921
+    win_rate: 0.5068
+    matches: 2079
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.51
     win_rate: 0.5
-    matches: 1719
+    matches: 1860
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -542,78 +542,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.67
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Jotunn's Revenge
-  - Kinetic Cuirass
-  - Shield Splitter
-  - Runeforged Hammer
-  - Titan's Bane
-  - Amanita Charm
-  flex_slots:
-  - Runeforged Hammer
-  - Titan's Bane
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Phoenix Feather — magical protection
-    swap_item: Phoenix Feather
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Toxic Blade — anti-heal
-    swap_item: Toxic Blade
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Jotunn's Revenge:
-      total: 0.57
-      efficiency: 0.66
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Kinetic Cuirass:
-      total: 0.55
-      efficiency: 0.61
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Shield Splitter:
-      total: 0.57
-      efficiency: 0.65
-      win: 0.5
-      pick: 0.0
-      fit: 0.49
-    Runeforged Hammer:
-      total: 0.54
-      efficiency: 0.56
-      win: 0.5
-      pick: 0.0
-      fit: 0.52
-    Titan's Bane:
-      total: 0.52
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
-    Amanita Charm:
-      total: 0.68
-      efficiency: 0.69
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
-  swaps:
-  - added: Titan's Bane
-    removed: Heartseeker
-    reason: Conquest community 59% win over 270 matches (vs 51% on this god), taking
-      the model's weakest slot from Heartseeker
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

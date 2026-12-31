@@ -9,22 +9,22 @@ builds:
   aspect_win_rate: 0.56
   slot_order:
   - name: Devourer's Gauntlet
-    pick_rate: 0.52
+    pick_rate: 0.53
     win_rate: 0.46
     alternates:
     - name: Eye of Erebus
-      pick_rate: 0.17
+      pick_rate: 0.16
       win_rate: 0.59
-    - name: Runeforged Hammer
-      pick_rate: 0.04
-      win_rate: 0.62
+    - name: Shifter's Shield
+      pick_rate: 0.05
+      win_rate: 0.51
   - name: Dagger of Frenzy
     pick_rate: 0.38
     win_rate: 0.44
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.13
-      win_rate: 0.57
+      win_rate: 0.56
     - name: Brawler’s Beat Stick
       pick_rate: 0.07
       win_rate: 0.59
@@ -40,27 +40,27 @@ builds:
       win_rate: 0.46
   - name: Deathbringer
     pick_rate: 0.09
-    win_rate: 0.47
+    win_rate: 0.46
     alternates:
-    - name: Dominance
+    - name: Demon Blade
       pick_rate: 0.08
-      win_rate: 0.42
+      win_rate: 0.43
     - name: Freya's Tears
       pick_rate: 0.08
       win_rate: 0.54
   - name: Demon Blade
     pick_rate: 0.06
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Deathbringer
       pick_rate: 0.09
-      win_rate: 0.48
+      win_rate: 0.49
     - name: Freya's Tears
       pick_rate: 0.04
-      win_rate: 0.6
+      win_rate: 0.59
   - name: Blinking Abyss
     pick_rate: 0.03
-    win_rate: 0.48
+    win_rate: 0.46
     alternates:
     - name: Deathbringer
       pick_rate: 0.04
@@ -70,10 +70,10 @@ builds:
       win_rate: 0.41
   community_starters:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.26
+    pick_rate: 0.27
     win_rate: 0.51
   - name: Bluestone Brooch
-    pick_rate: 0.15
+    pick_rate: 0.16
     win_rate: 0.61
   - name: Gilded Arrow
     pick_rate: 0.13
@@ -84,16 +84,16 @@ builds:
     win_rate: 0.48
   - name: Aegis of Acceleration
     pick_rate: 0.25
-    win_rate: 0.47
+    win_rate: 0.48
   - name: Sundering Arc
     pick_rate: 0.14
-    win_rate: 0.62
+    win_rate: 0.6
   starter_sightings:
   - name: Sharpshooter's Arrow
-    pick_rate: 0.26
+    pick_rate: 0.27
     win_rate: 0.51
   - name: Bluestone Brooch
-    pick_rate: 0.15
+    pick_rate: 0.16
     win_rate: 0.61
   - name: Gilded Arrow
     pick_rate: 0.13
@@ -106,37 +106,37 @@ builds:
     win_rate: 0.56
   - name: Leather Cowl
     pick_rate: 0.06
-    win_rate: 0.37
+    win_rate: 0.38
   - name: Sundering Axe
     pick_rate: 0.06
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Warrior's Axe
     pick_rate: 0.04
     win_rate: 0.6
   - name: Death's Embrace
     pick_rate: 0.03
-    win_rate: 0.55
+    win_rate: 0.53
   - name: Death's Toll
     pick_rate: 0.02
     win_rate: 0.38
   - name: War Flag
     pick_rate: 0.008
-    win_rate: 0.48
-  - name: Bumba's Hammer
-    pick_rate: 0.007
-    win_rate: 0.52
+    win_rate: 0.5
   - name: Archmage's Gem
+    pick_rate: 0.007
+    win_rate: 0.26
+  - name: Bumba's Hammer
     pick_rate: 0.006
-    win_rate: 0.2
+    win_rate: 0.5
   - name: War Banner
     pick_rate: 0.005
-    win_rate: 0.8
+    win_rate: 0.75
+  - name: Conduit Gem
+    pick_rate: 0.004
+    win_rate: 0.36
   - name: Selflessness
     pick_rate: 0.004
     win_rate: 0.46
-  - name: Conduit Gem
-    pick_rate: 0.003
-    win_rate: 0.36
   - name: Bumba's Cudgel
     pick_rate: 0.002
     win_rate: 0.29
@@ -145,10 +145,7 @@ builds:
     win_rate: 0.86
   - name: Pendulum of the Ages
     pick_rate: 0.002
-    win_rate: 0.67
-  - name: Sands Of Time
-    pick_rate: 0.002
-    win_rate: 0.4
+    win_rate: 0.71
   - name: Blood-soaked Shroud
     pick_rate: 0.001
     win_rate: 0.5
@@ -158,6 +155,9 @@ builds:
   - name: Bumba's Spear
     pick_rate: 0.001
     win_rate: 0.75
+  - name: Sands Of Time
+    pick_rate: 0.001
+    win_rate: 0.4
   - name: Vampiric Shroud
     pick_rate: 0.001
     win_rate: 0.0
@@ -167,40 +167,40 @@ builds:
     win_rate: 0.48
   - name: Aegis of Acceleration
     pick_rate: 0.25
-    win_rate: 0.47
+    win_rate: 0.48
   - name: Sundering Arc
     pick_rate: 0.14
-    win_rate: 0.62
+    win_rate: 0.6
   - name: Phantom Shell
     pick_rate: 0.06
     win_rate: 0.52
   - name: Blink Rune
     pick_rate: 0.05
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Agility Relic
     pick_rate: 0.03
-    win_rate: 0.55
+    win_rate: 0.54
   source_url: https://smitebrain.com/gods/heimdallr/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.5011051468266499
-  god_matches_won: 1587
-  god_matches_played: 3167
+  last_verified: '2026-12-31'
+  god_win_rate: 0.49970760233918127
+  god_matches_won: 1709
+  god_matches_played: 3420
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.39
-    win_rate: 0.4367
-    matches: 1235
+    pick_rate: 0.4
+    win_rate: 0.4385
+    matches: 1368
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.46
     win_rate: 0.48
-    matches: 1457
+    matches: 1573
     basis: community
 - source: suggested
   archetype: core
@@ -280,15 +280,15 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.39
-    win_rate: 0.4367
-    matches: 1235
+    pick_rate: 0.4
+    win_rate: 0.4385
+    matches: 1368
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.46
     win_rate: 0.48
-    matches: 1457
+    matches: 1573
     basis: community
 - source: suggested
   archetype: mana-stack

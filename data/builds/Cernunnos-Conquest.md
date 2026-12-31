@@ -5,86 +5,86 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Strife
-  aspect_pick_rate: 0.12
+  aspect_pick_rate: 0.13
   aspect_win_rate: 0.44
   slot_order:
   - name: Devourer's Gauntlet
-    pick_rate: 0.76
+    pick_rate: 0.75
     win_rate: 0.53
     alternates:
     - name: Tyrfing
       pick_rate: 0.09
-      win_rate: 0.46
+      win_rate: 0.44
     - name: Bloodforge
-      pick_rate: 0.02
-      win_rate: 0.76
+      pick_rate: 0.03
+      win_rate: 0.68
   - name: Dagger of Frenzy
-    pick_rate: 0.38
-    win_rate: 0.53
+    pick_rate: 0.37
+    win_rate: 0.54
     alternates:
     - name: Tyrfing
-      pick_rate: 0.12
-      win_rate: 0.57
+      pick_rate: 0.13
+      win_rate: 0.55
     - name: Vital Amplifier
       pick_rate: 0.07
-      win_rate: 0.47
+      win_rate: 0.45
   - name: Dominance
     pick_rate: 0.21
     win_rate: 0.54
     alternates:
     - name: The Executioner
-      pick_rate: 0.15
+      pick_rate: 0.16
       win_rate: 0.55
     - name: Dagger of Frenzy
       pick_rate: 0.09
-      win_rate: 0.6
+      win_rate: 0.58
   - name: The Executioner
     pick_rate: 0.14
     win_rate: 0.56
     alternates:
     - name: Qin's Blade
       pick_rate: 0.1
-      win_rate: 0.52
+      win_rate: 0.53
     - name: Silverbranch Bow
       pick_rate: 0.09
       win_rate: 0.58
   - name: Silverbranch Bow
-    pick_rate: 0.1
-    win_rate: 0.61
+    pick_rate: 0.11
+    win_rate: 0.6
     alternates:
     - name: The Executioner
       pick_rate: 0.09
       win_rate: 0.54
     - name: Qin's Blade
       pick_rate: 0.09
-      win_rate: 0.59
+      win_rate: 0.6
   - name: Manchu Bow
     pick_rate: 0.07
-    win_rate: 0.57
+    win_rate: 0.58
     alternates:
+    - name: Silverbranch Bow
+      pick_rate: 0.06
+      win_rate: 0.67
     - name: Qin's Blade
       pick_rate: 0.05
-      win_rate: 0.62
-    - name: Silverbranch Bow
-      pick_rate: 0.05
-      win_rate: 0.65
+      win_rate: 0.61
   community_starters:
   - name: Hunter's Cowl
     pick_rate: 0.31
     win_rate: 0.58
   - name: Sharpshooter's Arrow
-    pick_rate: 0.21
-    win_rate: 0.58
+    pick_rate: 0.22
+    win_rate: 0.59
   - name: Leather Cowl
     pick_rate: 0.19
     win_rate: 0.48
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.62
+    pick_rate: 0.61
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.31
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Agility Relic
     pick_rate: 0.04
     win_rate: 0.5
@@ -93,49 +93,49 @@ builds:
     pick_rate: 0.31
     win_rate: 0.58
   - name: Sharpshooter's Arrow
-    pick_rate: 0.21
-    win_rate: 0.58
+    pick_rate: 0.22
+    win_rate: 0.59
   - name: Leather Cowl
     pick_rate: 0.19
     win_rate: 0.48
   - name: Gilded Arrow
     pick_rate: 0.14
-    win_rate: 0.39
+    win_rate: 0.36
   - name: Death's Embrace
     pick_rate: 0.05
-    win_rate: 0.56
+    win_rate: 0.54
   - name: Death's Toll
     pick_rate: 0.03
     win_rate: 0.5
   - name: Pendulum of the Ages
     pick_rate: 0.01
-    win_rate: 0.57
-  - name: Bumba's Hammer
+    win_rate: 0.53
+  - name: Archmage's Gem
     pick_rate: 0.007
-    win_rate: 0.5
+    win_rate: 0.22
   - name: Bumba's Spear
     pick_rate: 0.007
-    win_rate: 0.62
-  - name: Archmage's Gem
+    win_rate: 0.56
+  - name: Bluestone Pendant
     pick_rate: 0.006
-    win_rate: 0.0
-  - name: Conduit Gem
+    win_rate: 0.75
+  - name: Bumba's Golden Dagger
     pick_rate: 0.006
-    win_rate: 0.43
+    win_rate: 0.5
+  - name: Bumba's Hammer
+    pick_rate: 0.006
+    win_rate: 0.5
   - name: Bluestone Brooch
     pick_rate: 0.005
     win_rate: 0.67
-  - name: Bluestone Pendant
+  - name: Conduit Gem
     pick_rate: 0.005
-    win_rate: 0.67
-  - name: Bumba's Golden Dagger
-    pick_rate: 0.005
-    win_rate: 0.67
+    win_rate: 0.43
   - name: Sands Of Time
     pick_rate: 0.004
     win_rate: 0.6
   - name: Bumba's Cudgel
-    pick_rate: 0.003
+    pick_rate: 0.002
     win_rate: 0.33
   - name: Blood-soaked Shroud
     pick_rate: 0.001
@@ -148,44 +148,44 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.62
+    pick_rate: 0.61
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.31
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Agility Relic
     pick_rate: 0.04
     win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.02
-    win_rate: 0.29
+    win_rate: 0.3
   - name: Phantom Shell
-    pick_rate: 0.01
-    win_rate: 0.59
+    pick_rate: 0.02
+    win_rate: 0.5
   - name: Sundering Arc
-    pick_rate: 0.006
-    win_rate: 0.43
+    pick_rate: 0.007
+    win_rate: 0.56
   source_url: https://smitebrain.com/gods/cernunnos/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.525963149078727
-  god_matches_won: 628
-  god_matches_played: 1194
+  last_verified: '2026-12-31'
+  god_win_rate: 0.521505376344086
+  god_matches_won: 679
+  god_matches_played: 1302
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.5
     win_rate: 0.542
-    matches: 597
+    matches: 651
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.62
+    pick_rate: 0.61
     win_rate: 0.54
-    matches: 740
+    matches: 794
     basis: community
 - source: suggested
   archetype: core
@@ -197,8 +197,8 @@ builds:
   - Bloodforge
   - Silverbranch Bow
   flex_slots:
+  - Jotunn's Revenge
   - Dominance
-  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -220,16 +220,16 @@ builds:
     Dual Swords, Avenging Blade, Odysseus'' Bow.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.44
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.58
     Dominance:
       total: 0.5
@@ -240,20 +240,20 @@ builds:
     Qin's Blade:
       total: 0.5
       efficiency: 0.42
-      win: 0.59
+      win: 0.6
       pick: 0.19
       fit: 0.5
     Bloodforge:
-      total: 0.57
+      total: 0.53
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.27
     Silverbranch Bow:
       total: 0.53
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.47
   community_ordered:
   - Tyrfing
@@ -266,13 +266,13 @@ builds:
     upgrade: Hunter's Cowl
     pick_rate: 0.5
     win_rate: 0.542
-    matches: 597
+    matches: 651
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.62
+    pick_rate: 0.61
     win_rate: 0.54
-    matches: 740
+    matches: 794
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -307,22 +307,22 @@ builds:
     Dual Swords, Odysseus'' Bow.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.44
     Transcendence:
-      total: 0.42
+      total: 0.41
       efficiency: 0.49
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.24
     Tyrfing:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.48
     Dominance:
       total: 0.5
@@ -331,16 +331,16 @@ builds:
       pick: 0.33
       fit: 0.5
     Bloodforge:
-      total: 0.57
+      total: 0.53
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.24
     Silverbranch Bow:
-      total: 0.51
+      total: 0.5
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.32
   community_ordered:
   - Tyrfing
@@ -382,39 +382,39 @@ builds:
     Musashi''s Dual Swords, Avenging Blade, Odysseus'' Bow.'
   slot_scores:
     Rage:
-      total: 0.45
+      total: 0.44
       efficiency: 0.49
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.42
     Tyrfing:
       total: 0.53
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.53
     Bloodforge:
-      total: 0.57
+      total: 0.53
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.24
     Silverbranch Bow:
-      total: 0.53
+      total: 0.52
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.46
     Demon Blade:
       total: 0.44
       efficiency: 0.39
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.64
     Deathbringer:
-      total: 0.43
+      total: 0.42
       efficiency: 0.45
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.42
   community_ordered:
@@ -456,16 +456,16 @@ builds:
     Blade, Odysseus'' Bow, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.46
     Tyrfing:
-      total: 0.52
+      total: 0.51
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.45
     Dominance:
       total: 0.48
@@ -474,22 +474,22 @@ builds:
       pick: 0.33
       fit: 0.4
     Qin's Blade:
-      total: 0.48
+      total: 0.49
       efficiency: 0.42
-      win: 0.59
+      win: 0.6
       pick: 0.19
       fit: 0.42
     Bloodforge:
-      total: 0.56
+      total: 0.52
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.2
     Silverbranch Bow:
       total: 0.52
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.42
   community_ordered:
   - Tyrfing
@@ -503,14 +503,14 @@ builds:
   archetype: bruiser
   slot_order:
   - Berserker's Shield
-  - Jotunn's Revenge
   - Tyrfing
   - Bloodforge
+  - Qin's Blade
   - Silverbranch Bow
   - Amanita Charm
   flex_slots:
   - Silverbranch Bow
-  - Jotunn's Revenge
+  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -533,44 +533,45 @@ builds:
     Pridwen, Heartseeker, Spirit Robe.'
   slot_scores:
     Berserker's Shield:
-      total: 0.52
+      total: 0.51
       efficiency: 0.72
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.38
-    Jotunn's Revenge:
-      total: 0.49
-      efficiency: 0.66
-      win: 0.47
-      pick: 0.0
-      fit: 0.3
     Tyrfing:
-      total: 0.52
+      total: 0.51
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.42
     Bloodforge:
-      total: 0.6
+      total: 0.57
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.48
+    Qin's Blade:
+      total: 0.49
+      efficiency: 0.42
+      win: 0.6
+      pick: 0.19
+      fit: 0.4
     Silverbranch Bow:
-      total: 0.51
+      total: 0.5
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.32
     Amanita Charm:
-      total: 0.55
+      total: 0.54
       efficiency: 0.69
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.62
   community_ordered:
   - Tyrfing
   - Bloodforge
+  - Qin's Blade
   - Silverbranch Bow
   starter: *id001
   relic: *id002
@@ -584,8 +585,8 @@ builds:
   - Bloodforge
   - Silverbranch Bow
   flex_slots:
-  - Dominance
   - Qin's Blade
+  - Dominance
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -607,16 +608,16 @@ builds:
     Hammer, Screeching Gargoyle, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.52
+      total: 0.51
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.53
     Tyrfing:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.5
     Dominance:
       total: 0.49
@@ -627,20 +628,20 @@ builds:
     Qin's Blade:
       total: 0.49
       efficiency: 0.42
-      win: 0.59
+      win: 0.6
       pick: 0.19
       fit: 0.45
     Bloodforge:
-      total: 0.56
+      total: 0.53
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.23
     Silverbranch Bow:
       total: 0.54
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.55
   community_ordered:
   - Tyrfing
@@ -660,8 +661,8 @@ builds:
   - Bloodforge
   - Silverbranch Bow
   flex_slots:
-  - Jotunn's Revenge
   - Dominance
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -683,16 +684,16 @@ builds:
     Beam Bow, Odysseus'' Bow, Musashi''s Dual Swords.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.5
+      total: 0.49
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.35
     Tyrfing:
       total: 0.54
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.6
     Dominance:
       total: 0.49
@@ -703,20 +704,20 @@ builds:
     Qin's Blade:
       total: 0.51
       efficiency: 0.42
-      win: 0.59
+      win: 0.6
       pick: 0.19
       fit: 0.58
     Bloodforge:
-      total: 0.56
+      total: 0.52
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.2
     Silverbranch Bow:
-      total: 0.54
+      total: 0.53
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.52
   community_ordered:
   - Tyrfing
@@ -760,40 +761,40 @@ builds:
     Gargoyle.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.52
+      total: 0.51
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.49
     Tyrfing:
-      total: 0.52
+      total: 0.51
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.41
     Hydra's Lament:
-      total: 0.47
+      total: 0.46
       efficiency: 0.54
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.46
     Arondight:
-      total: 0.45
+      total: 0.44
       efficiency: 0.53
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.36
     Bloodforge:
-      total: 0.55
+      total: 0.52
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.15
     Silverbranch Bow:
       total: 0.51
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.36
   community_ordered:
   - Tyrfing
@@ -834,39 +835,39 @@ builds:
     Runeforged Hammer, Odysseus'' Bow, Berserker''s Shield, Avenging Blade.'
   slot_scores:
     Lernaean Bow:
-      total: 0.46
+      total: 0.45
       efficiency: 0.48
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.51
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.44
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.58
     The Reaper:
-      total: 0.47
+      total: 0.46
       efficiency: 0.55
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.44
     Tekko-Kagi:
-      total: 0.47
+      total: 0.46
       efficiency: 0.48
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.58
     Demon Blade:
-      total: 0.45
+      total: 0.44
       efficiency: 0.39
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.65
   community_ordered:
@@ -878,13 +879,13 @@ builds:
   slot_order:
   - Jotunn's Revenge
   - Tyrfing
-  - Dominance
   - The Reaper
+  - Qin's Blade
   - Bloodforge
   - Silverbranch Bow
   flex_slots:
   - The Reaper
-  - Dominance
+  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -906,44 +907,44 @@ builds:
     Demon Blade, Shield of the Phoenix, Barbed Carver.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.41
     Tyrfing:
-      total: 0.52
+      total: 0.51
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.46
-    Dominance:
-      total: 0.48
-      efficiency: 0.47
-      win: 0.54
-      pick: 0.33
-      fit: 0.4
     The Reaper:
-      total: 0.5
+      total: 0.49
       efficiency: 0.55
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.66
+    Qin's Blade:
+      total: 0.49
+      efficiency: 0.42
+      win: 0.6
+      pick: 0.19
+      fit: 0.39
     Bloodforge:
-      total: 0.61
+      total: 0.57
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.5
     Silverbranch Bow:
       total: 0.51
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.35
   community_ordered:
   - Tyrfing
-  - Dominance
+  - Qin's Blade
   - Bloodforge
   - Silverbranch Bow
   starter: *id001
@@ -982,22 +983,22 @@ builds:
     Deathbringer, Barbed Carver, Demon Blade.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.42
     Transcendence:
-      total: 0.42
+      total: 0.41
       efficiency: 0.49
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.23
     Tyrfing:
       total: 0.51
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.4
     Dominance:
       total: 0.49
@@ -1006,16 +1007,16 @@ builds:
       pick: 0.33
       fit: 0.42
     Bloodforge:
-      total: 0.6
+      total: 0.56
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.46
     Silverbranch Bow:
-      total: 0.5
+      total: 0.49
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.24
   community_ordered:
   - Tyrfing
@@ -1058,39 +1059,39 @@ builds:
     Shield of the Phoenix, Pendulum Blade, Barbed Carver.'
   slot_scores:
     Rage:
-      total: 0.44
+      total: 0.43
       efficiency: 0.49
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.36
     Tyrfing:
       total: 0.52
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.47
     Bloodforge:
-      total: 0.6
+      total: 0.56
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.45
     Silverbranch Bow:
       total: 0.52
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.39
     Demon Blade:
-      total: 0.43
+      total: 0.42
       efficiency: 0.39
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.55
     Deathbringer:
-      total: 0.42
+      total: 0.41
       efficiency: 0.45
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.36
   community_ordered:
@@ -1133,16 +1134,16 @@ builds:
     Avenging Blade, Barbed Carver, Demon Blade.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.44
     Tyrfing:
-      total: 0.51
+      total: 0.5
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.37
     Dominance:
       total: 0.47
@@ -1151,22 +1152,22 @@ builds:
       pick: 0.33
       fit: 0.33
     Qin's Blade:
-      total: 0.47
+      total: 0.48
       efficiency: 0.42
-      win: 0.59
+      win: 0.6
       pick: 0.19
       fit: 0.34
     Bloodforge:
-      total: 0.59
+      total: 0.56
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.43
     Silverbranch Bow:
       total: 0.51
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.33
   community_ordered:
   - Tyrfing
@@ -1213,37 +1214,37 @@ builds:
     Berserker's Shield:
       total: 0.51
       efficiency: 0.72
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.33
     Jotunn's Revenge:
-      total: 0.49
+      total: 0.48
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.31
     Tyrfing:
-      total: 0.51
+      total: 0.5
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.37
     Bloodforge:
-      total: 0.61
+      total: 0.57
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.53
     Silverbranch Bow:
       total: 0.5
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.26
     Amanita Charm:
-      total: 0.55
+      total: 0.54
       efficiency: 0.69
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.63
   community_ordered:
@@ -1286,16 +1287,16 @@ builds:
     the Phoenix, Demon Blade, Oath-Sworn Spear, Screeching Gargoyle.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.52
+      total: 0.51
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.5
     Tyrfing:
-      total: 0.52
+      total: 0.51
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.41
     Dominance:
       total: 0.48
@@ -1306,20 +1307,20 @@ builds:
     Qin's Blade:
       total: 0.48
       efficiency: 0.42
-      win: 0.59
+      win: 0.6
       pick: 0.19
       fit: 0.36
     Bloodforge:
-      total: 0.6
+      total: 0.56
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.46
     Silverbranch Bow:
-      total: 0.53
+      total: 0.52
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.45
   community_ordered:
   - Tyrfing
@@ -1340,8 +1341,8 @@ builds:
   - Bloodforge
   - Silverbranch Bow
   flex_slots:
-  - Jotunn's Revenge
   - Dominance
+  - Jotunn's Revenge
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -1363,16 +1364,16 @@ builds:
     the Phoenix, Vital Amplifier, Pendulum Blade.'
   slot_scores:
     Jotunn's Revenge:
-      total: 0.49
+      total: 0.48
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.32
     Tyrfing:
-      total: 0.54
+      total: 0.53
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.56
     Dominance:
       total: 0.49
@@ -1381,22 +1382,22 @@ builds:
       pick: 0.33
       fit: 0.42
     Qin's Blade:
-      total: 0.5
+      total: 0.51
       efficiency: 0.42
-      win: 0.59
+      win: 0.6
       pick: 0.19
       fit: 0.55
     Bloodforge:
-      total: 0.59
+      total: 0.55
       efficiency: 0.53
-      win: 0.76
-      pick: 0.02
+      win: 0.68
+      pick: 0.03
       fit: 0.38
     Silverbranch Bow:
       total: 0.53
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.48
   community_ordered:
   - Tyrfing
@@ -1441,40 +1442,40 @@ builds:
     Shield.'
   slot_scores:
     Chandra's Grace:
-      total: 0.46
+      total: 0.45
       efficiency: 0.48
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.54
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.46
     Tyrfing:
       total: 0.5
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.33
     Hydra's Lament:
-      total: 0.47
+      total: 0.46
       efficiency: 0.54
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.44
     Qin's Blade:
-      total: 0.47
+      total: 0.48
       efficiency: 0.42
-      win: 0.59
+      win: 0.6
       pick: 0.19
       fit: 0.35
     Silverbranch Bow:
       total: 0.5
       efficiency: 0.5
-      win: 0.61
-      pick: 0.22
+      win: 0.6
+      pick: 0.24
       fit: 0.27
   community_ordered:
   - Tyrfing
@@ -1516,39 +1517,39 @@ builds:
     Shield of the Phoenix, Barbed Carver, Avatar''s Parashu, Amanita Charm.'
   slot_scores:
     Golden Blade:
-      total: 0.46
+      total: 0.45
       efficiency: 0.51
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.46
     Jotunn's Revenge:
-      total: 0.51
+      total: 0.5
       efficiency: 0.66
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.41
     Tyrfing:
-      total: 0.52
+      total: 0.51
       efficiency: 0.54
-      win: 0.57
-      pick: 0.16
+      win: 0.55
+      pick: 0.18
       fit: 0.46
     The Reaper:
-      total: 0.5
+      total: 0.49
       efficiency: 0.55
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.66
     Riptalon:
       total: 0.46
       efficiency: 0.43
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.69
     Heartseeker:
-      total: 0.44
+      total: 0.43
       efficiency: 0.43
-      win: 0.47
+      win: 0.45
       pick: 0.0
       fit: 0.52
   community_ordered:

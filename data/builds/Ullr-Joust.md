@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.87
-    win_rate: 0.5241
-    matches: 1737
+    win_rate: 0.5341
+    matches: 1886
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.64
-    win_rate: 0.51
-    matches: 1278
+    pick_rate: 0.65
+    win_rate: 0.52
+    matches: 1409
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -614,14 +614,14 @@ builds:
   archetype: hybrid
   slot_order:
   - Toxic Blade
-  - Jotunn's Revenge
   - Tyrfing
   - The Reaper
   - Riptalon
+  - Titan's Bane
   - Heartseeker
   flex_slots:
-  - Jotunn's Revenge
   - Heartseeker
+  - Titan's Bane
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -644,12 +644,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.68
-    Jotunn's Revenge:
-      total: 0.54
-      efficiency: 0.66
-      win: 0.5
-      pick: 0.0
-      fit: 0.42
     Tyrfing:
       total: 0.56
       efficiency: 0.54
@@ -668,6 +662,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.8
+    Titan's Bane:
+      total: 0.45
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
     Heartseeker:
       total: 0.48
       efficiency: 0.43
@@ -677,8 +677,12 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Demon Blade
-    reason: Conquest community 55% win over 1,178 matches (vs 52% on this god), taking
+    reason: Conquest community 55% win over 1,257 matches (vs 52% on this god), taking
       the model's weakest slot from Demon Blade
+  - added: Titan's Bane
+    removed: Jotunn's Revenge
+    reason: Conquest community 56% win over 585 matches (vs 52% on this god), taking
+      the model's weakest slot from Jotunn's Revenge
   borrowed_from: Conquest
   starter: *id001
   relic: *id002

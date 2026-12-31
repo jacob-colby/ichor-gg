@@ -5,132 +5,132 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Spirits
-  aspect_pick_rate: 0.43
-  aspect_win_rate: 0.52
+  aspect_pick_rate: 0.42
+  aspect_win_rate: 0.51
   slot_order:
   - name: Gauntlet of Thebes
-    pick_rate: 0.17
-    win_rate: 0.47
+    pick_rate: 0.18
+    win_rate: 0.48
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.15
       win_rate: 0.49
     - name: Prophetic Cloak
       pick_rate: 0.1
-      win_rate: 0.5
+      win_rate: 0.49
   - name: Prophetic Cloak
-    pick_rate: 0.22
-    win_rate: 0.51
+    pick_rate: 0.23
+    win_rate: 0.52
     alternates:
     - name: Genji's Guard
       pick_rate: 0.13
-      win_rate: 0.5
+      win_rate: 0.49
     - name: Freya's Tears
       pick_rate: 0.1
-      win_rate: 0.48
+      win_rate: 0.49
   - name: Freya's Tears
     pick_rate: 0.22
     win_rate: 0.54
     alternates:
     - name: Genji's Guard
       pick_rate: 0.11
-      win_rate: 0.43
+      win_rate: 0.42
     - name: Prophetic Cloak
       pick_rate: 0.06
-      win_rate: 0.48
+      win_rate: 0.47
   - name: Hide of the Nemean Lion
     pick_rate: 0.08
-    win_rate: 0.54
+    win_rate: 0.52
     alternates:
     - name: Freya's Tears
       pick_rate: 0.15
       win_rate: 0.51
     - name: Genji's Guard
-      pick_rate: 0.07
-      win_rate: 0.58
+      pick_rate: 0.08
+      win_rate: 0.61
   - name: Sundering Echo
     pick_rate: 0.04
-    win_rate: 0.53
+    win_rate: 0.51
     alternates:
-    - name: Hide of the Nemean Lion
-      pick_rate: 0.08
-      win_rate: 0.56
     - name: Freya's Tears
       pick_rate: 0.08
       win_rate: 0.57
+    - name: Hide of the Nemean Lion
+      pick_rate: 0.08
+      win_rate: 0.56
   - name: Medal of Defense
     pick_rate: 0.05
-    win_rate: 0.51
+    win_rate: 0.53
     alternates:
     - name: Hide of the Nemean Lion
       pick_rate: 0.04
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Sage's Ring
       pick_rate: 0.03
-      win_rate: 0.49
+      win_rate: 0.51
   community_starters:
   - name: Bluestone Brooch
-    pick_rate: 0.21
+    pick_rate: 0.2
     win_rate: 0.57
+  - name: Selflessness
+    pick_rate: 0.2
+    win_rate: 0.45
   - name: Bluestone Pendant
     pick_rate: 0.19
     win_rate: 0.4
-  - name: Selflessness
-    pick_rate: 0.19
-    win_rate: 0.46
   community_relics:
   - name: Phantom Shell
     pick_rate: 0.39
-    win_rate: 0.46
+    win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.34
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.14
-    win_rate: 0.49
+    win_rate: 0.48
   starter_sightings:
   - name: Bluestone Brooch
-    pick_rate: 0.21
+    pick_rate: 0.2
     win_rate: 0.57
+  - name: Selflessness
+    pick_rate: 0.2
+    win_rate: 0.45
   - name: Bluestone Pendant
     pick_rate: 0.19
     win_rate: 0.4
-  - name: Selflessness
-    pick_rate: 0.19
-    win_rate: 0.46
   - name: Heroism
     pick_rate: 0.15
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Sundering Axe
     pick_rate: 0.09
-    win_rate: 0.64
+    win_rate: 0.63
   - name: Warrior's Axe
     pick_rate: 0.09
-    win_rate: 0.33
+    win_rate: 0.34
   - name: Archmage's Gem
     pick_rate: 0.02
-    win_rate: 0.61
+    win_rate: 0.59
+  - name: Conduit Gem
+    pick_rate: 0.02
+    win_rate: 0.11
   - name: War Flag
     pick_rate: 0.02
-    win_rate: 0.38
-  - name: Conduit Gem
-    pick_rate: 0.01
-    win_rate: 0.12
+    win_rate: 0.37
   - name: Pendulum of the Ages
     pick_rate: 0.01
-    win_rate: 0.6
+    win_rate: 0.62
+  - name: War Banner
+    pick_rate: 0.008
+    win_rate: 0.5
   - name: Sands Of Time
     pick_rate: 0.007
-    win_rate: 0.27
-  - name: War Banner
-    pick_rate: 0.005
-    win_rate: 0.44
+    win_rate: 0.25
   - name: Blood-soaked Shroud
     pick_rate: 0.004
-    win_rate: 0.86
+    win_rate: 0.75
   - name: Bumba's Hammer
     pick_rate: 0.004
-    win_rate: 0.5
+    win_rate: 0.57
   - name: Bumba's Cudgel
     pick_rate: 0.002
     win_rate: 0.25
@@ -143,43 +143,43 @@ builds:
   relic_sightings:
   - name: Phantom Shell
     pick_rate: 0.39
-    win_rate: 0.46
+    win_rate: 0.47
   - name: Sundering Arc
     pick_rate: 0.34
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.14
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Aegis of Acceleration
     pick_rate: 0.07
     win_rate: 0.53
   - name: Purification Beads
     pick_rate: 0.06
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Agility Relic
     pick_rate: 0.008
-    win_rate: 0.79
+    win_rate: 0.73
   source_url: https://smitebrain.com/gods/kuzenbo/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.49023090586145646
-  god_matches_won: 828
-  god_matches_played: 1689
+  last_verified: '2026-12-31'
+  god_win_rate: 0.48933843630399126
+  god_matches_won: 895
+  god_matches_played: 1829
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.4892
-    matches: 676
+    pick_rate: 0.39
+    win_rate: 0.4872
+    matches: 713
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.39
-    win_rate: 0.46
-    matches: 659
+    win_rate: 0.47
+    matches: 713
     basis: community
 - source: suggested
   archetype: core
@@ -259,15 +259,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.4892
-    matches: 676
+    pick_rate: 0.39
+    win_rate: 0.4872
+    matches: 713
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.39
-    win_rate: 0.46
-    matches: 659
+    win_rate: 0.47
+    matches: 713
     basis: community
 - source: suggested
   archetype: bruiser

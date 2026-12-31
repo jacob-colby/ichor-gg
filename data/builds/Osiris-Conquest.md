@@ -6,65 +6,65 @@ builds:
 - source: community
   aspect: Aspect of the Fragmented
   aspect_pick_rate: 0.25
-  aspect_win_rate: 0.47
+  aspect_win_rate: 0.46
   slot_order:
   - name: Golden Blade
     pick_rate: 0.12
-    win_rate: 0.24
+    win_rate: 0.27
     alternates:
     - name: Leviathan's Hide
       pick_rate: 0.11
       win_rate: 0.45
-    - name: Lifebinder
+    - name: Berserker's Shield
       pick_rate: 0.11
       win_rate: 0.52
-  - name: Prophetic Cloak
+  - name: Berserker's Shield
     pick_rate: 0.17
-    win_rate: 0.51
+    win_rate: 0.37
     alternates:
-    - name: Berserker's Shield
+    - name: Prophetic Cloak
       pick_rate: 0.17
-      win_rate: 0.37
+      win_rate: 0.53
     - name: Golden Blade
       pick_rate: 0.08
       win_rate: 0.42
   - name: Freya's Tears
     pick_rate: 0.13
-    win_rate: 0.53
+    win_rate: 0.51
     alternates:
     - name: Prophetic Cloak
-      pick_rate: 0.1
-      win_rate: 0.43
+      pick_rate: 0.11
+      win_rate: 0.42
     - name: Berserker's Shield
       pick_rate: 0.08
-      win_rate: 0.34
+      win_rate: 0.38
   - name: Sundering Echo
     pick_rate: 0.07
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.11
+      pick_rate: 0.12
       win_rate: 0.5
-    - name: Berserker's Shield
+    - name: Shifter's Shield
       pick_rate: 0.05
-      win_rate: 0.5
+      win_rate: 0.46
   - name: Oni Hunter's Garb
     pick_rate: 0.04
-    win_rate: 0.61
+    win_rate: 0.63
     alternates:
     - name: Freya's Tears
       pick_rate: 0.07
       win_rate: 0.52
     - name: Sundering Echo
       pick_rate: 0.05
-      win_rate: 0.57
-  - name: Medal of Defense
+      win_rate: 0.55
+  - name: Hide of the Nemean Lion
     pick_rate: 0.04
-    win_rate: 0.41
+    win_rate: 0.65
     alternates:
-    - name: Hide of the Nemean Lion
+    - name: Medal of Defense
       pick_rate: 0.04
-      win_rate: 0.62
+      win_rate: 0.41
     - name: Medal of Disruption
       pick_rate: 0.03
       win_rate: 0.31
@@ -73,113 +73,116 @@ builds:
     pick_rate: 0.29
     win_rate: 0.56
   - name: Death's Toll
-    pick_rate: 0.16
-    win_rate: 0.24
+    pick_rate: 0.17
+    win_rate: 0.26
   - name: Bluestone Pendant
     pick_rate: 0.13
-    win_rate: 0.45
+    win_rate: 0.44
   community_relics:
   - name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.39
+    win_rate: 0.38
   - name: Phantom Shell
     pick_rate: 0.24
-    win_rate: 0.41
-  - name: Aegis of Acceleration
-    pick_rate: 0.18
-    win_rate: 0.51
+    win_rate: 0.43
+  - name: Purification Beads
+    pick_rate: 0.19
+    win_rate: 0.54
   starter_sightings:
   - name: Death's Embrace
     pick_rate: 0.29
     win_rate: 0.56
   - name: Death's Toll
-    pick_rate: 0.16
-    win_rate: 0.24
+    pick_rate: 0.17
+    win_rate: 0.26
   - name: Bluestone Pendant
     pick_rate: 0.13
-    win_rate: 0.45
-  - name: Bluestone Brooch
-    pick_rate: 0.11
-    win_rate: 0.45
+    win_rate: 0.44
   - name: Sundering Axe
     pick_rate: 0.11
-    win_rate: 0.59
+    win_rate: 0.56
+  - name: Bluestone Brooch
+    pick_rate: 0.1
+    win_rate: 0.47
   - name: Warrior's Axe
     pick_rate: 0.06
-    win_rate: 0.24
+    win_rate: 0.23
   - name: Hunter's Cowl
     pick_rate: 0.04
     win_rate: 0.29
   - name: Conduit Gem
     pick_rate: 0.03
-    win_rate: 0.38
+    win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.02
     win_rate: 0.5
   - name: Leather Cowl
     pick_rate: 0.02
     win_rate: 0.14
-  - name: Bumba's Cudgel
-    pick_rate: 0.01
-    win_rate: 0.5
   - name: Bumba's Hammer
     pick_rate: 0.01
     win_rate: 0.5
+  - name: Bumba's Cudgel
+    pick_rate: 0.009
+    win_rate: 0.5
   - name: Heroism
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 1.0
+  - name: Pendulum of the Ages
+    pick_rate: 0.004
+    win_rate: 0.5
   - name: War Banner
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.5
   - name: Bumba's Spear
     pick_rate: 0.002
     win_rate: 0.0
-  - name: Pendulum of the Ages
+  - name: Sands Of Time
     pick_rate: 0.002
-    win_rate: 1.0
+    win_rate: 0.0
   - name: Selflessness
     pick_rate: 0.002
     win_rate: 1.0
   relic_sightings:
   - name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.39
+    win_rate: 0.38
   - name: Phantom Shell
     pick_rate: 0.24
-    win_rate: 0.41
-  - name: Aegis of Acceleration
-    pick_rate: 0.18
-    win_rate: 0.51
+    win_rate: 0.43
   - name: Purification Beads
-    pick_rate: 0.18
-    win_rate: 0.57
+    pick_rate: 0.19
+    win_rate: 0.54
+  - name: Aegis of Acceleration
+    pick_rate: 0.17
+    win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.09
-    win_rate: 0.41
+    win_rate: 0.42
   - name: Agility Relic
     pick_rate: 0.05
-    win_rate: 0.3
+    win_rate: 0.32
   source_url: https://smitebrain.com/gods/osiris/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.44285714285714284
-  god_matches_won: 186
-  god_matches_played: 420
+  last_verified: '2026-12-31'
+  god_win_rate: 0.4419642857142857
+  god_matches_won: 198
+  god_matches_played: 448
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.45
-    win_rate: 0.4462
-    matches: 189
+    pick_rate: 0.46
+    win_rate: 0.4491
+    matches: 206
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.39
-    matches: 109
+    win_rate: 0.38
+    matches: 116
     basis: community
 - source: suggested
   archetype: core
@@ -259,15 +262,15 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.45
-    win_rate: 0.4462
-    matches: 189
+    pick_rate: 0.46
+    win_rate: 0.4491
+    matches: 206
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.39
-    matches: 109
+    win_rate: 0.38
+    matches: 116
     basis: community
 - source: suggested
   archetype: bruiser

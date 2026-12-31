@@ -71,15 +71,15 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.57
-    win_rate: 0.5661
-    matches: 958
+    win_rate: 0.5596
+    matches: 1031
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.54
     win_rate: 0.53
-    matches: 907
+    matches: 977
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Shifter's Shield
-    reason: Conquest community 65% win over 151 matches (vs 55% on this god), taking
+    reason: Conquest community 63% win over 163 matches (vs 55% on this god), taking
       the model's weakest slot from Shifter's Shield
   borrowed_from: Conquest
   starter: *id001

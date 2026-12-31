@@ -72,14 +72,14 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.81
     win_rate: 0.5165
-    matches: 1057
+    matches: 1164
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.63
     win_rate: 0.5
-    matches: 822
+    matches: 905
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -674,6 +674,82 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.97
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Jotunn's Revenge
+  - Pendulum Blade
+  - Obsidian Shard
+  - Rod of Tahuti
+  - Avatar's Parashu
+  - Soul Gem
+  flex_slots:
+  - Rod of Tahuti
+  - Obsidian Shard
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Dreamer's Idol — CC-immunity / cleanse
+    swap_item: Dreamer's Idol
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Toxic Blade — anti-heal
+    swap_item: Toxic Blade
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Arena — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Jotunn's Revenge:
+      total: 0.78
+      efficiency: 0.66
+      win: 0.5
+      pick: 0.0
+      fit: 0.9
+    Pendulum Blade:
+      total: 0.67
+      efficiency: 0.45
+      win: 0.5
+      pick: 0.0
+      fit: 0.9
+    Obsidian Shard:
+      total: 0.53
+      efficiency: 0.54
+      win: 0.5
+      pick: 0.0
+      fit: 0.52
+    Rod of Tahuti:
+      total: 0.61
+      efficiency: 0.81
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Avatar's Parashu:
+      total: 0.69
+      efficiency: 0.49
+      win: 0.5
+      pick: 0.0
+      fit: 0.89
+    Soul Gem:
+      total: 0.75
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.97
+  swaps:
+  - added: Obsidian Shard
+    removed: Transcendence
+    reason: Conquest community 59% win over 345 matches (vs 51% on this god), taking
+      the model's weakest slot from Transcendence
+  - added: Rod of Tahuti
+    removed: Heartseeker
+    reason: Conquest community 56% win over 503 matches (vs 51% on this god), taking
+      the model's weakest slot from Heartseeker
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---
