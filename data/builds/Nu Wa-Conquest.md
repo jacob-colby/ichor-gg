@@ -6,14 +6,14 @@ builds:
 - source: community
   aspect: Aspect of Shining Mist
   aspect_pick_rate: 0.05
-  aspect_win_rate: 0.56
+  aspect_win_rate: 0.54
   slot_order:
   - name: Ancient Signet
-    pick_rate: 0.39
-    win_rate: 0.59
+    pick_rate: 0.4
+    win_rate: 0.58
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.16
+      pick_rate: 0.15
       win_rate: 0.56
     - name: Book of Thoth
       pick_rate: 0.15
@@ -23,20 +23,20 @@ builds:
     win_rate: 0.58
     alternates:
     - name: Chronos' Pendant
-      pick_rate: 0.21
+      pick_rate: 0.22
       win_rate: 0.61
     - name: Ancient Signet
       pick_rate: 0.11
-      win_rate: 0.56
+      win_rate: 0.58
   - name: Soul Gem
     pick_rate: 0.19
     win_rate: 0.59
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.15
-      win_rate: 0.6
+      win_rate: 0.59
     - name: The World Stone
-      pick_rate: 0.13
+      pick_rate: 0.12
       win_rate: 0.58
   - name: Rod of Tahuti
     pick_rate: 0.33
@@ -54,30 +54,30 @@ builds:
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.12
-      win_rate: 0.65
-    - name: Soul Reaver
-      pick_rate: 0.06
-      win_rate: 0.59
+      win_rate: 0.66
+    - name: Evil Eye
+      pick_rate: 0.07
+      win_rate: 0.57
   - name: Soul Reaver
     pick_rate: 0.05
-    win_rate: 0.63
+    win_rate: 0.62
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.06
       win_rate: 0.69
     - name: Oracle Staff
       pick_rate: 0.05
-      win_rate: 0.63
+      win_rate: 0.62
   community_starters:
   - name: Archmage's Gem
     pick_rate: 0.42
     win_rate: 0.61
   - name: Conduit Gem
-    pick_rate: 0.32
-    win_rate: 0.53
+    pick_rate: 0.31
+    win_rate: 0.52
   - name: Pendulum of the Ages
     pick_rate: 0.09
-    win_rate: 0.62
+    win_rate: 0.64
   community_relics:
   - name: Aegis of Acceleration
     pick_rate: 0.52
@@ -86,45 +86,48 @@ builds:
     pick_rate: 0.46
     win_rate: 0.55
   - name: Agility Relic
-    pick_rate: 0.007
-    win_rate: 0.62
+    pick_rate: 0.008
+    win_rate: 0.65
   starter_sightings:
   - name: Archmage's Gem
     pick_rate: 0.42
     win_rate: 0.61
   - name: Conduit Gem
-    pick_rate: 0.32
-    win_rate: 0.53
+    pick_rate: 0.31
+    win_rate: 0.52
   - name: Pendulum of the Ages
     pick_rate: 0.09
-    win_rate: 0.62
+    win_rate: 0.64
   - name: Sands Of Time
     pick_rate: 0.06
-    win_rate: 0.49
+    win_rate: 0.51
   - name: Bluestone Brooch
     pick_rate: 0.04
-    win_rate: 0.64
+    win_rate: 0.65
   - name: Bluestone Pendant
     pick_rate: 0.03
-    win_rate: 0.38
+    win_rate: 0.4
+  - name: Death's Embrace
+    pick_rate: 0.01
+    win_rate: 0.48
   - name: Sharpshooter's Arrow
     pick_rate: 0.01
     win_rate: 0.57
-  - name: Death's Embrace
+  - name: Gilded Arrow
     pick_rate: 0.008
-    win_rate: 0.47
+    win_rate: 0.42
   - name: Hunter's Cowl
     pick_rate: 0.008
-    win_rate: 0.78
-  - name: Gilded Arrow
-    pick_rate: 0.007
-    win_rate: 0.47
+    win_rate: 0.74
   - name: Death's Toll
-    pick_rate: 0.005
-    win_rate: 0.42
+    pick_rate: 0.006
+    win_rate: 0.36
   - name: Leather Cowl
     pick_rate: 0.005
-    win_rate: 0.58
+    win_rate: 0.62
+  - name: Bumba's Cudgel
+    pick_rate: 0.001
+    win_rate: 0.67
   - name: Bumba's Hammer
     pick_rate: 0.001
     win_rate: 1.0
@@ -140,9 +143,6 @@ builds:
   - name: Warrior's Axe
     pick_rate: 0.001
     win_rate: 0.5
-  - name: Bumba's Cudgel
-    pick_rate: 0.0
-    win_rate: 1.0
   - name: Selflessness
     pick_rate: 0.0
     win_rate: 0.0
@@ -154,38 +154,38 @@ builds:
     pick_rate: 0.46
     win_rate: 0.55
   - name: Agility Relic
-    pick_rate: 0.007
-    win_rate: 0.62
+    pick_rate: 0.008
+    win_rate: 0.65
   - name: Phantom Shell
     pick_rate: 0.007
-    win_rate: 0.5
+    win_rate: 0.47
   - name: Blink Rune
     pick_rate: 0.006
-    win_rate: 0.38
+    win_rate: 0.43
   - name: Sundering Arc
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/nu-wa/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.5708678587003925
-  god_matches_won: 1309
-  god_matches_played: 2293
+  last_verified: '2026-12-31'
+  god_win_rate: 0.5714853057982526
+  god_matches_won: 1439
+  god_matches_played: 2518
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.74
-    win_rate: 0.5754
-    matches: 1697
+    pick_rate: 0.73
+    win_rate: 0.5718
+    matches: 1838
     basis: community
   relic:
     name: Aegis of Acceleration
     pick_rate: 0.52
     win_rate: 0.6
-    matches: 1192
+    matches: 1309
     basis: community
 - source: suggested
   archetype: core
@@ -223,7 +223,7 @@ builds:
       total: 0.58
       efficiency: 0.56
       win: 0.61
-      pick: 0.29
+      pick: 0.3
       fit: 0.63
     Spear of Desolation:
       total: 0.64
@@ -264,15 +264,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.74
-    win_rate: 0.5754
-    matches: 1697
+    pick_rate: 0.73
+    win_rate: 0.5718
+    matches: 1838
     basis: community
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.52
     win_rate: 0.6
-    matches: 1192
+    matches: 1309
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -315,8 +315,8 @@ builds:
     Ancient Signet:
       total: 0.55
       efficiency: 0.56
-      win: 0.59
-      pick: 0.39
+      win: 0.58
+      pick: 0.4
       fit: 0.49
     Spear of Desolation:
       total: 0.58
@@ -387,7 +387,7 @@ builds:
       total: 0.55
       efficiency: 0.56
       win: 0.61
-      pick: 0.29
+      pick: 0.3
       fit: 0.44
     Spear of Desolation:
       total: 0.6
@@ -688,7 +688,7 @@ builds:
       total: 0.58
       efficiency: 0.56
       win: 0.61
-      pick: 0.29
+      pick: 0.3
       fit: 0.63
     Spear of Desolation:
       total: 0.61
@@ -842,7 +842,7 @@ builds:
       total: 0.55
       efficiency: 0.56
       win: 0.61
-      pick: 0.29
+      pick: 0.3
       fit: 0.44
     Jotunn's Revenge:
       total: 0.59

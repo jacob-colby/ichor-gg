@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of the Thickbark
   aspect_pick_rate: 0.3
-  aspect_win_rate: 0.53
+  aspect_win_rate: 0.54
   slot_order:
   - name: Briskberry Acorn
     pick_rate: 0.59
@@ -14,7 +14,7 @@ builds:
     alternates:
     - name: Ashwhorl Acorn
       pick_rate: 0.22
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Thistlethorn Acorn
       pick_rate: 0.14
       win_rate: 0.5
@@ -24,9 +24,9 @@ builds:
     alternates:
     - name: Briskberry Acorn
       pick_rate: 0.27
-      win_rate: 0.52
+      win_rate: 0.53
     - name: Ashwhorl Acorn
-      pick_rate: 0.08
+      pick_rate: 0.09
       win_rate: 0.53
   - name: Jotunn's Revenge
     pick_rate: 0.34
@@ -34,23 +34,23 @@ builds:
     alternates:
     - name: Thistlethorn Acorn
       pick_rate: 0.22
-      win_rate: 0.55
+      win_rate: 0.56
     - name: Briskberry Acorn
       pick_rate: 0.08
       win_rate: 0.56
   - name: Heartseeker
     pick_rate: 0.16
-    win_rate: 0.51
+    win_rate: 0.5
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.14
-      win_rate: 0.55
+      win_rate: 0.56
     - name: The Crusher
       pick_rate: 0.1
-      win_rate: 0.47
+      win_rate: 0.48
   - name: The Crusher
     pick_rate: 0.1
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Heartseeker
       pick_rate: 0.23
@@ -60,80 +60,80 @@ builds:
       win_rate: 0.42
   - name: Skeggox
     pick_rate: 0.05
-    win_rate: 0.55
+    win_rate: 0.54
     alternates:
     - name: Heartseeker
       pick_rate: 0.07
-      win_rate: 0.6
+      win_rate: 0.61
     - name: Titan's Bane
       pick_rate: 0.05
-      win_rate: 0.6
+      win_rate: 0.61
   community_starters:
   - name: Bumba's Hammer
-    pick_rate: 0.26
+    pick_rate: 0.25
     win_rate: 0.53
   - name: Bluestone Brooch
     pick_rate: 0.24
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Bluestone Pendant
     pick_rate: 0.13
-    win_rate: 0.49
+    win_rate: 0.48
   community_relics:
   - name: Purification Beads
     pick_rate: 0.49
     win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.21
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.15
-    win_rate: 0.53
+    win_rate: 0.54
   starter_sightings:
   - name: Bumba's Hammer
-    pick_rate: 0.26
+    pick_rate: 0.25
     win_rate: 0.53
   - name: Bluestone Brooch
     pick_rate: 0.24
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Bluestone Pendant
     pick_rate: 0.13
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Bumba's Cudgel
     pick_rate: 0.12
     win_rate: 0.36
   - name: Archmage's Gem
     pick_rate: 0.06
-    win_rate: 0.57
+    win_rate: 0.56
   - name: Hunter's Cowl
     pick_rate: 0.05
-    win_rate: 0.59
+    win_rate: 0.58
   - name: Conduit Gem
     pick_rate: 0.03
-    win_rate: 0.41
+    win_rate: 0.4
   - name: Pendulum of the Ages
     pick_rate: 0.03
-    win_rate: 0.53
+    win_rate: 0.55
   - name: Leather Cowl
     pick_rate: 0.02
-    win_rate: 0.41
+    win_rate: 0.4
   - name: Sands Of Time
     pick_rate: 0.02
-    win_rate: 0.4
+    win_rate: 0.39
   - name: Sundering Axe
     pick_rate: 0.02
-    win_rate: 0.55
+    win_rate: 0.57
   - name: Warrior's Axe
     pick_rate: 0.01
-    win_rate: 0.37
+    win_rate: 0.36
   - name: Blood-soaked Shroud
-    pick_rate: 0.006
+    pick_rate: 0.005
     win_rate: 0.6
+  - name: Bumba's Spear
+    pick_rate: 0.003
+    win_rate: 0.67
   - name: Vampiric Shroud
     pick_rate: 0.003
     win_rate: 0.17
-  - name: Bumba's Spear
-    pick_rate: 0.002
-    win_rate: 0.5
   - name: Heroism
     pick_rate: 0.002
     win_rate: 0.33
@@ -167,13 +167,13 @@ builds:
     win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.21
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.15
-    win_rate: 0.53
+    win_rate: 0.54
   - name: Phantom Shell
     pick_rate: 0.08
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Blink Rune
     pick_rate: 0.07
     win_rate: 0.54
@@ -181,26 +181,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/ratatoskr/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.5095078299776287
-  god_matches_won: 911
-  god_matches_played: 1788
+  last_verified: '2026-12-31'
+  god_win_rate: 0.5119916579770595
+  god_matches_won: 982
+  god_matches_played: 1918
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
-    base: Bumba's Cudgel
-    upgrade: Bumba's Hammer
-    pick_rate: 0.38
-    win_rate: 0.4763
-    matches: 679
+    base: Bluestone Pendant
+    upgrade: Bluestone Brooch
+    pick_rate: 0.37
+    win_rate: 0.5514
+    matches: 710
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.49
     win_rate: 0.49
-    matches: 876
+    matches: 940
     basis: community
 - source: suggested
   archetype: core
@@ -278,17 +278,17 @@ builds:
   - The Crusher
   - Titan's Bane
   starter: &id001
-    base: Bumba's Cudgel
-    upgrade: Bumba's Hammer
-    pick_rate: 0.38
-    win_rate: 0.4763
-    matches: 679
+    base: Bluestone Pendant
+    upgrade: Bluestone Brooch
+    pick_rate: 0.37
+    win_rate: 0.5514
+    matches: 710
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.49
     win_rate: 0.49
-    matches: 876
+    matches: 940
     basis: community
 - source: suggested
   archetype: mana-stack

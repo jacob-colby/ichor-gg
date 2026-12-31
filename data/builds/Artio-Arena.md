@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.41
-    win_rate: 0.5456
-    matches: 790
+    win_rate: 0.5449
+    matches: 865
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.45
     win_rate: 0.54
-    matches: 867
+    matches: 950
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -548,18 +548,18 @@ builds:
   archetype: hybrid
   slot_order:
   - Kinetic Cuirass
-  - Magi's Cloak
   - Shield Splitter
   - Mantle Of Discord
+  - Draconic Scale
   - Hussar's Wings
   - Rod of Asclepius
   flex_slots:
-  - Magi's Cloak
+  - Draconic Scale
   - Rod of Asclepius
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Stampede — CC-immunity / cleanse
-    swap_item: Stampede
+    swap: Magi's Cloak — CC-immunity / cleanse
+    swap_item: Magi's Cloak
   - vs_tag: magic_heavy
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
@@ -578,12 +578,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.6
-    Magi's Cloak:
-      total: 0.53
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.55
     Shield Splitter:
       total: 0.6
       efficiency: 0.65
@@ -596,6 +590,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.55
+    Draconic Scale:
+      total: 0.51
+      efficiency: 0.53
+      win: 0.5
+      pick: 0.0
+      fit: 0.5
     Hussar's Wings:
       total: 0.55
       efficiency: 0.4
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Rod of Asclepius
     removed: Freya's Tears
-    reason: Conquest community 63% win over 154 matches (vs 54% on this god), taking
+    reason: Conquest community 66% win over 169 matches (vs 54% on this god), taking
       the model's weakest slot from Freya's Tears
   borrowed_from: Conquest
   starter: *id001

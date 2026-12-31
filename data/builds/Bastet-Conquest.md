@@ -5,8 +5,8 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Watchful Pride
-  aspect_pick_rate: 0.11
-  aspect_win_rate: 0.43
+  aspect_pick_rate: 0.1
+  aspect_win_rate: 0.44
   slot_order:
   - name: Jotunn's Revenge
     pick_rate: 0.72
@@ -14,10 +14,10 @@ builds:
     alternates:
     - name: Transcendence
       pick_rate: 0.08
-      win_rate: 0.53
+      win_rate: 0.51
     - name: Gauntlet of Thebes
       pick_rate: 0.04
-      win_rate: 0.46
+      win_rate: 0.49
   - name: Pendulum Blade
     pick_rate: 0.3
     win_rate: 0.53
@@ -39,32 +39,32 @@ builds:
       pick_rate: 0.14
       win_rate: 0.56
   - name: Heartseeker
-    pick_rate: 0.29
+    pick_rate: 0.3
     win_rate: 0.58
     alternates:
     - name: The Crusher
       pick_rate: 0.16
-      win_rate: 0.5
+      win_rate: 0.52
     - name: Titan's Bane
       pick_rate: 0.08
-      win_rate: 0.58
+      win_rate: 0.57
   - name: Titan's Bane
     pick_rate: 0.11
-    win_rate: 0.62
+    win_rate: 0.6
     alternates:
     - name: Heartseeker
-      pick_rate: 0.14
-      win_rate: 0.61
-    - name: The Crusher
-      pick_rate: 0.07
+      pick_rate: 0.15
       win_rate: 0.62
+    - name: The Crusher
+      pick_rate: 0.06
+      win_rate: 0.63
   - name: Skeggox
     pick_rate: 0.05
-    win_rate: 0.6
+    win_rate: 0.58
     alternates:
     - name: Titan's Bane
       pick_rate: 0.06
-      win_rate: 0.5
+      win_rate: 0.54
     - name: Lucerne Hammer
       pick_rate: 0.04
       win_rate: 0.46
@@ -77,7 +77,7 @@ builds:
     win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.05
-    win_rate: 0.55
+    win_rate: 0.56
   community_relics:
   - name: Purification Beads
     pick_rate: 0.59
@@ -97,55 +97,55 @@ builds:
     win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.05
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Bumba's Hammer
     pick_rate: 0.05
-    win_rate: 0.63
+    win_rate: 0.62
   - name: Bumba's Cudgel
     pick_rate: 0.04
-    win_rate: 0.41
+    win_rate: 0.4
   - name: Conduit Gem
     pick_rate: 0.03
     win_rate: 0.32
   - name: Pendulum of the Ages
     pick_rate: 0.02
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Sands Of Time
     pick_rate: 0.02
-    win_rate: 0.55
+    win_rate: 0.53
   - name: Hunter's Cowl
-    pick_rate: 0.009
-    win_rate: 0.72
+    pick_rate: 0.01
+    win_rate: 0.7
   - name: Selflessness
     pick_rate: 0.007
     win_rate: 0.5
+  - name: Leather Cowl
+    pick_rate: 0.004
+    win_rate: 0.12
   - name: Heroism
     pick_rate: 0.003
     win_rate: 0.67
-  - name: Leather Cowl
-    pick_rate: 0.003
-    win_rate: 0.0
   - name: Bumba's Golden Dagger
     pick_rate: 0.002
     win_rate: 1.0
-  - name: Bumba's Spear
-    pick_rate: 0.002
-    win_rate: 1.0
-  - name: Sundering Axe
-    pick_rate: 0.002
-    win_rate: 0.33
   - name: War Flag
     pick_rate: 0.002
-    win_rate: 0.33
+    win_rate: 0.4
   - name: Warrior's Axe
     pick_rate: 0.002
     win_rate: 0.0
-  - name: Vampiric Shroud
+  - name: Bumba's Spear
     pick_rate: 0.001
     win_rate: 1.0
+  - name: Sundering Axe
+    pick_rate: 0.001
+    win_rate: 0.33
   - name: War Banner
     pick_rate: 0.001
-    win_rate: 0.5
+    win_rate: 0.67
+  - name: Vampiric Shroud
+    pick_rate: 0.0
+    win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.59
@@ -158,34 +158,34 @@ builds:
     win_rate: 0.52
   - name: Sundering Arc
     pick_rate: 0.05
-    win_rate: 0.47
+    win_rate: 0.46
   - name: Phantom Shell
     pick_rate: 0.04
-    win_rate: 0.36
+    win_rate: 0.38
   - name: Agility Relic
-    pick_rate: 0.001
+    pick_rate: 0.0
     win_rate: 1.0
   source_url: https://smitebrain.com/gods/bastet/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.5220356768100735
-  god_matches_won: 995
-  god_matches_played: 1906
+  last_verified: '2026-12-31'
+  god_win_rate: 0.5222748815165876
+  god_matches_won: 1102
+  god_matches_played: 2110
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.76
     win_rate: 0.5205
-    matches: 1449
+    matches: 1604
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.59
     win_rate: 0.54
-    matches: 1125
+    matches: 1245
     basis: community
 - source: suggested
   archetype: core
@@ -247,12 +247,12 @@ builds:
       total: 0.59
       efficiency: 0.43
       win: 0.58
-      pick: 0.48
+      pick: 0.5
       fit: 1.0
     Titan's Bane:
-      total: 0.61
+      total: 0.6
       efficiency: 0.49
-      win: 0.62
+      win: 0.6
       pick: 0.24
       fit: 1.0
   community_ordered:
@@ -267,13 +267,13 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.76
     win_rate: 0.5205
-    matches: 1449
+    matches: 1604
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.59
     win_rate: 0.54
-    matches: 1125
+    matches: 1245
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -334,12 +334,12 @@ builds:
       total: 0.55
       efficiency: 0.43
       win: 0.58
-      pick: 0.48
+      pick: 0.5
       fit: 0.77
     Titan's Bane:
-      total: 0.55
+      total: 0.54
       efficiency: 0.49
-      win: 0.62
+      win: 0.6
       pick: 0.24
       fit: 0.57
   community_ordered:
@@ -411,12 +411,12 @@ builds:
       total: 0.55
       efficiency: 0.43
       win: 0.58
-      pick: 0.48
+      pick: 0.5
       fit: 0.76
     Titan's Bane:
-      total: 0.56
+      total: 0.55
       efficiency: 0.49
-      win: 0.62
+      win: 0.6
       pick: 0.24
       fit: 0.66
   community_ordered:
@@ -483,12 +483,12 @@ builds:
       total: 0.53
       efficiency: 0.43
       win: 0.58
-      pick: 0.48
+      pick: 0.5
       fit: 0.6
     Titan's Bane:
-      total: 0.54
+      total: 0.53
       efficiency: 0.49
-      win: 0.62
+      win: 0.6
       pick: 0.24
       fit: 0.5
     Amanita Charm:
@@ -563,12 +563,12 @@ builds:
       total: 0.59
       efficiency: 0.43
       win: 0.58
-      pick: 0.48
+      pick: 0.5
       fit: 1.0
     Titan's Bane:
-      total: 0.61
+      total: 0.6
       efficiency: 0.49
-      win: 0.62
+      win: 0.6
       pick: 0.24
       fit: 1.0
   community_ordered:
@@ -587,7 +587,7 @@ builds:
   - Riptalon
   - Silverbranch Bow
   - The Crusher
-  - Titan's Bane
+  - Heartseeker
   flex_slots:
   - Silverbranch Bow
   - Riptalon
@@ -641,16 +641,16 @@ builds:
       win: 0.56
       pick: 0.33
       fit: 0.43
-    Titan's Bane:
-      total: 0.53
-      efficiency: 0.49
-      win: 0.62
-      pick: 0.24
-      fit: 0.43
+    Heartseeker:
+      total: 0.52
+      efficiency: 0.43
+      win: 0.58
+      pick: 0.5
+      fit: 0.53
   community_ordered:
   - Jotunn's Revenge
   - The Crusher
-  - Titan's Bane
+  - Heartseeker
   starter: *id001
   relic: *id002
 - source: suggested
@@ -714,12 +714,12 @@ builds:
       total: 0.52
       efficiency: 0.43
       win: 0.58
-      pick: 0.48
+      pick: 0.5
       fit: 0.55
     Titan's Bane:
-      total: 0.53
+      total: 0.52
       efficiency: 0.49
-      win: 0.62
+      win: 0.6
       pick: 0.24
       fit: 0.45
   community_ordered:
@@ -790,12 +790,12 @@ builds:
       total: 0.59
       efficiency: 0.43
       win: 0.58
-      pick: 0.48
+      pick: 0.5
       fit: 1.0
     Titan's Bane:
-      total: 0.61
+      total: 0.6
       efficiency: 0.49
-      win: 0.62
+      win: 0.6
       pick: 0.24
       fit: 1.0
   community_ordered:

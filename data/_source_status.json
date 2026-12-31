@@ -1,10 +1,11 @@
 {
   "aspect_feed": {
-    "held": false,
-    "last_ok": "2026-12-30"
+    "held": true,
+    "last_ok": "2026-12-30",
+    "since": "2026-12-31"
   },
   "stats": {
     "held": false,
-    "last_ok": "2026-12-30"
+    "last_ok": "2026-12-31"
   }
 }

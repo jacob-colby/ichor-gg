@@ -71,15 +71,15 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.28
-    win_rate: 0.4829
-    matches: 508
+    win_rate: 0.4729
+    matches: 552
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.41
-    win_rate: 0.45
-    matches: 743
+    win_rate: 0.44
+    matches: 809
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,11 +611,11 @@ builds:
   swaps:
   - added: Titan's Bane
     removed: The Crusher
-    reason: Conquest community 58% win over 163 matches (vs 48% on this god), taking
+    reason: Conquest community 59% win over 197 matches (vs 48% on this god), taking
       the model's weakest slot from The Crusher
   - added: Deathbringer
     removed: Heartseeker
-    reason: Conquest community 54% win over 490 matches (vs 48% on this god), taking
+    reason: Conquest community 54% win over 532 matches (vs 48% on this god), taking
       the model's weakest slot from Heartseeker
   borrowed_from: Conquest
   starter: *id001

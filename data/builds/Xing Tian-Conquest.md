@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Relentless Spite
-  aspect_pick_rate: 0.21
+  aspect_pick_rate: 0.2
   aspect_win_rate: 0.44
   slot_order:
   - name: Gauntlet of Thebes
@@ -13,21 +13,21 @@ builds:
     win_rate: 0.53
     alternates:
     - name: Shifter's Shield
-      pick_rate: 0.15
+      pick_rate: 0.14
       win_rate: 0.51
     - name: Stampede
       pick_rate: 0.09
       win_rate: 0.53
   - name: Freya's Tears
-    pick_rate: 0.15
+    pick_rate: 0.16
     win_rate: 0.52
     alternates:
     - name: Genji's Guard
-      pick_rate: 0.12
+      pick_rate: 0.13
       win_rate: 0.51
     - name: Stampede
       pick_rate: 0.12
-      win_rate: 0.49
+      win_rate: 0.5
   - name: Genji's Guard
     pick_rate: 0.13
     win_rate: 0.51
@@ -37,93 +37,93 @@ builds:
       win_rate: 0.52
     - name: Stampede
       pick_rate: 0.08
-      win_rate: 0.57
+      win_rate: 0.54
   - name: Shell of Rebuke
     pick_rate: 0.09
     win_rate: 0.52
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.15
+      pick_rate: 0.16
       win_rate: 0.56
     - name: Genji's Guard
       pick_rate: 0.08
       win_rate: 0.5
   - name: Hide of the Nemean Lion
     pick_rate: 0.04
-    win_rate: 0.49
+    win_rate: 0.48
     alternates:
     - name: Freya's Tears
       pick_rate: 0.06
       win_rate: 0.49
     - name: Shell of Rebuke
       pick_rate: 0.04
-      win_rate: 0.65
+      win_rate: 0.64
   - name: Medal of Defense
     pick_rate: 0.04
-    win_rate: 0.5
+    win_rate: 0.49
     alternates:
     - name: Sage's Ring
       pick_rate: 0.03
-      win_rate: 0.53
+      win_rate: 0.54
     - name: Engraved Guard
       pick_rate: 0.02
-      win_rate: 0.48
+      win_rate: 0.52
   community_starters:
   - name: Bluestone Pendant
     pick_rate: 0.37
     win_rate: 0.43
   - name: Bluestone Brooch
-    pick_rate: 0.32
-    win_rate: 0.57
+    pick_rate: 0.31
+    win_rate: 0.58
   - name: Selflessness
-    pick_rate: 0.12
-    win_rate: 0.51
+    pick_rate: 0.13
+    win_rate: 0.5
   community_relics:
   - name: Phantom Shell
-    pick_rate: 0.4
+    pick_rate: 0.41
     win_rate: 0.51
   - name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.46
+    win_rate: 0.47
   - name: Blink Rune
     pick_rate: 0.24
-    win_rate: 0.58
+    win_rate: 0.57
   starter_sightings:
   - name: Bluestone Pendant
     pick_rate: 0.37
     win_rate: 0.43
   - name: Bluestone Brooch
-    pick_rate: 0.32
-    win_rate: 0.57
+    pick_rate: 0.31
+    win_rate: 0.58
   - name: Selflessness
-    pick_rate: 0.12
-    win_rate: 0.51
+    pick_rate: 0.13
+    win_rate: 0.5
   - name: Heroism
     pick_rate: 0.08
-    win_rate: 0.56
+    win_rate: 0.58
   - name: War Flag
     pick_rate: 0.02
-    win_rate: 0.61
+    win_rate: 0.59
   - name: Warrior's Axe
     pick_rate: 0.02
-    win_rate: 0.49
+    win_rate: 0.51
   - name: Blood-soaked Shroud
     pick_rate: 0.01
-    win_rate: 0.59
+    win_rate: 0.6
   - name: Conduit Gem
     pick_rate: 0.01
-    win_rate: 0.46
+    win_rate: 0.48
   - name: Sundering Axe
     pick_rate: 0.01
     win_rate: 0.62
-  - name: Vampiric Shroud
-    pick_rate: 0.01
-    win_rate: 0.4
   - name: War Banner
     pick_rate: 0.01
     win_rate: 0.52
+  - name: Vampiric Shroud
+    pick_rate: 0.009
+    win_rate: 0.4
   - name: Archmage's Gem
-    pick_rate: 0.008
+    pick_rate: 0.007
     win_rate: 0.5
   - name: Pendulum of the Ages
     pick_rate: 0.004
@@ -139,44 +139,44 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Phantom Shell
-    pick_rate: 0.4
+    pick_rate: 0.41
     win_rate: 0.51
   - name: Sundering Arc
     pick_rate: 0.26
-    win_rate: 0.46
+    win_rate: 0.47
   - name: Blink Rune
     pick_rate: 0.24
-    win_rate: 0.58
-  - name: Purification Beads
-    pick_rate: 0.05
-    win_rate: 0.46
+    win_rate: 0.57
   - name: Aegis of Acceleration
     pick_rate: 0.04
-    win_rate: 0.42
+    win_rate: 0.43
+  - name: Purification Beads
+    pick_rate: 0.04
+    win_rate: 0.45
   - name: Agility Relic
     pick_rate: 0.008
-    win_rate: 0.53
+    win_rate: 0.56
   source_url: https://smitebrain.com/gods/xing-tian/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.5047984644913628
-  god_matches_won: 1052
-  god_matches_played: 2084
+  last_verified: '2026-12-31'
+  god_win_rate: 0.506993006993007
+  god_matches_won: 1160
+  god_matches_played: 2288
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.69
-    win_rate: 0.4949
-    matches: 1438
+    pick_rate: 0.68
+    win_rate: 0.4984
+    matches: 1556
     basis: community
   relic:
     name: Phantom Shell
-    pick_rate: 0.4
+    pick_rate: 0.41
     win_rate: 0.51
-    matches: 834
+    matches: 938
     basis: community
 - source: suggested
   archetype: core
@@ -255,15 +255,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.69
-    win_rate: 0.4949
-    matches: 1438
+    pick_rate: 0.68
+    win_rate: 0.4984
+    matches: 1556
     basis: community
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.4
+    pick_rate: 0.41
     win_rate: 0.51
-    matches: 834
+    matches: 938
     basis: community
 - source: suggested
   archetype: bruiser

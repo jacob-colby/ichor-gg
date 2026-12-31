@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
-    pick_rate: 0.58
-    win_rate: 0.5214
-    matches: 1542
+    pick_rate: 0.59
+    win_rate: 0.519
+    matches: 1717
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.61
+    pick_rate: 0.62
     win_rate: 0.51
-    matches: 1621
+    matches: 1805
     basis: community
     borrowed_from: Conquest
 - source: suggested

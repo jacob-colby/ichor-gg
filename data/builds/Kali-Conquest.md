@@ -5,129 +5,129 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Unbound Destruction
-  aspect_pick_rate: 0.25
-  aspect_win_rate: 0.49
+  aspect_pick_rate: 0.26
+  aspect_win_rate: 0.48
   slot_order:
   - name: Tyrfing
     pick_rate: 0.44
-    win_rate: 0.53
+    win_rate: 0.54
     alternates:
     - name: Spear of Desolation
-      pick_rate: 0.08
-      win_rate: 0.53
-    - name: Odysseus' Bow
+      pick_rate: 0.07
+      win_rate: 0.5
+    - name: Devourer's Gauntlet
       pick_rate: 0.06
-      win_rate: 0.38
+      win_rate: 0.4
   - name: Odysseus' Bow
-    pick_rate: 0.19
+    pick_rate: 0.2
     win_rate: 0.52
     alternates:
     - name: Hastened Fatalis
-      pick_rate: 0.15
-      win_rate: 0.54
-    - name: Polynomicon
+      pick_rate: 0.16
+      win_rate: 0.58
+    - name: Spear of Desolation
       pick_rate: 0.06
-      win_rate: 0.51
+      win_rate: 0.39
   - name: Hastened Fatalis
     pick_rate: 0.12
-    win_rate: 0.49
+    win_rate: 0.51
     alternates:
     - name: Odysseus' Bow
       pick_rate: 0.11
-      win_rate: 0.53
+      win_rate: 0.55
     - name: The Executioner
       pick_rate: 0.09
       win_rate: 0.53
   - name: Silverbranch Bow
     pick_rate: 0.13
-    win_rate: 0.44
+    win_rate: 0.46
     alternates:
     - name: Qin's Blade
       pick_rate: 0.1
-      win_rate: 0.53
+      win_rate: 0.54
     - name: Rod of Tahuti
       pick_rate: 0.1
-      win_rate: 0.51
+      win_rate: 0.47
   - name: Qin's Blade
-    pick_rate: 0.07
-    win_rate: 0.5
+    pick_rate: 0.08
+    win_rate: 0.54
     alternates:
     - name: Silverbranch Bow
-      pick_rate: 0.1
-      win_rate: 0.59
+      pick_rate: 0.12
+      win_rate: 0.61
     - name: The Executioner
       pick_rate: 0.05
-      win_rate: 0.6
+      win_rate: 0.58
   - name: Blinking Abyss
     pick_rate: 0.05
     win_rate: 0.5
     alternates:
     - name: Manchu Bow
       pick_rate: 0.05
-      win_rate: 0.65
+      win_rate: 0.66
     - name: Qin's Blade
-      pick_rate: 0.04
-      win_rate: 0.6
+      pick_rate: 0.05
+      win_rate: 0.63
   community_starters:
   - name: Hunter's Cowl
     pick_rate: 0.21
-    win_rate: 0.52
+    win_rate: 0.54
   - name: Archmage's Gem
-    pick_rate: 0.16
-    win_rate: 0.57
-  - name: Leather Cowl
+    pick_rate: 0.15
+    win_rate: 0.55
+  - name: Death's Embrace
     pick_rate: 0.12
-    win_rate: 0.42
+    win_rate: 0.58
   community_relics:
   - name: Purification Beads
     pick_rate: 0.52
     win_rate: 0.48
   - name: Blink Rune
     pick_rate: 0.32
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.11
-    win_rate: 0.54
+    win_rate: 0.53
   starter_sightings:
   - name: Hunter's Cowl
     pick_rate: 0.21
-    win_rate: 0.52
+    win_rate: 0.54
   - name: Archmage's Gem
-    pick_rate: 0.16
-    win_rate: 0.57
+    pick_rate: 0.15
+    win_rate: 0.55
+  - name: Death's Embrace
+    pick_rate: 0.12
+    win_rate: 0.58
   - name: Leather Cowl
     pick_rate: 0.12
-    win_rate: 0.42
-  - name: Death's Embrace
-    pick_rate: 0.11
-    win_rate: 0.58
+    win_rate: 0.46
   - name: Conduit Gem
     pick_rate: 0.09
-    win_rate: 0.33
+    win_rate: 0.3
   - name: Death's Toll
     pick_rate: 0.06
     win_rate: 0.43
   - name: Bumba's Spear
     pick_rate: 0.05
-    win_rate: 0.66
+    win_rate: 0.67
   - name: Bumba's Golden Dagger
     pick_rate: 0.04
-    win_rate: 0.41
+    win_rate: 0.4
   - name: Bumba's Hammer
     pick_rate: 0.04
     win_rate: 0.48
   - name: Sharpshooter's Arrow
     pick_rate: 0.03
     win_rate: 0.6
+  - name: Bluestone Brooch
+    pick_rate: 0.02
+    win_rate: 0.42
   - name: Bumba's Cudgel
     pick_rate: 0.02
-    win_rate: 0.21
+    win_rate: 0.2
   - name: Gilded Arrow
     pick_rate: 0.02
     win_rate: 0.19
-  - name: Bluestone Brooch
-    pick_rate: 0.01
-    win_rate: 0.4
   - name: Pendulum of the Ages
     pick_rate: 0.01
     win_rate: 0.5
@@ -140,6 +140,9 @@ builds:
   - name: Blood-soaked Shroud
     pick_rate: 0.001
     win_rate: 0.0
+  - name: Vampiric Shroud
+    pick_rate: 0.001
+    win_rate: 0.0
   - name: Warrior's Axe
     pick_rate: 0.001
     win_rate: 0.0
@@ -149,37 +152,37 @@ builds:
     win_rate: 0.48
   - name: Blink Rune
     pick_rate: 0.32
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Aegis of Acceleration
     pick_rate: 0.11
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Agility Relic
-    pick_rate: 0.03
-    win_rate: 0.52
+    pick_rate: 0.04
+    win_rate: 0.54
   - name: Sundering Arc
-    pick_rate: 0.009
-    win_rate: 0.17
+    pick_rate: 0.01
+    win_rate: 0.38
   source_url: https://smitebrain.com/gods/kali/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.484304932735426
-  god_matches_won: 324
-  god_matches_played: 669
+  last_verified: '2026-12-31'
+  god_win_rate: 0.49038461538461536
+  god_matches_won: 357
+  god_matches_played: 728
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.33
-    win_rate: 0.4836
-    matches: 221
+    win_rate: 0.5109
+    matches: 240
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.52
     win_rate: 0.48
-    matches: 348
+    matches: 379
     basis: community
 - source: suggested
   archetype: core
@@ -259,14 +262,14 @@ builds:
     base: Leather Cowl
     upgrade: Hunter's Cowl
     pick_rate: 0.33
-    win_rate: 0.4836
-    matches: 221
+    win_rate: 0.5109
+    matches: 240
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
     win_rate: 0.48
-    matches: 348
+    matches: 379
     basis: community
 - source: suggested
   archetype: mana-stack

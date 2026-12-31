@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.41
-    win_rate: 0.5456
-    matches: 790
+    win_rate: 0.5449
+    matches: 865
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.45
     win_rate: 0.54
-    matches: 867
+    matches: 950
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -549,12 +549,12 @@ builds:
   slot_order:
   - Kinetic Cuirass
   - Shield Splitter
+  - Runeforged Hammer
   - Freya's Tears
   - Draconic Scale
   - Rod of Asclepius
-  - Erosion
   flex_slots:
-  - Draconic Scale
+  - Runeforged Hammer
   - Rod of Asclepius
   situational_swaps:
   - vs_tag: heavy_cc
@@ -584,6 +584,12 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.55
+    Runeforged Hammer:
+      total: 0.51
+      efficiency: 0.56
+      win: 0.5
+      pick: 0.0
+      fit: 0.45
     Freya's Tears:
       total: 0.53
       efficiency: 0.61
@@ -602,16 +608,10 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.48
-    Erosion:
-      total: 0.52
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.0
-      fit: 0.53
   swaps:
   - added: Rod of Asclepius
     removed: Brawler’s Beat Stick
-    reason: Conquest community 63% win over 154 matches (vs 54% on this god), taking
+    reason: Conquest community 66% win over 169 matches (vs 54% on this god), taking
       the model's weakest slot from Brawler’s Beat Stick
   borrowed_from: Conquest
   starter: *id001

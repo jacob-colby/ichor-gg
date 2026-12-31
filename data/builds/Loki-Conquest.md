@@ -14,117 +14,117 @@ builds:
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.24
-      win_rate: 0.52
+      win_rate: 0.51
     - name: Transcendence
       pick_rate: 0.08
-      win_rate: 0.52
+      win_rate: 0.53
   - name: Jotunn's Revenge
-    pick_rate: 0.19
-    win_rate: 0.49
+    pick_rate: 0.2
+    win_rate: 0.5
     alternates:
     - name: Hydra's Lament
-      pick_rate: 0.29
+      pick_rate: 0.28
       win_rate: 0.5
     - name: Barbed Carver
       pick_rate: 0.13
       win_rate: 0.54
   - name: Barbed Carver
-    pick_rate: 0.14
-    win_rate: 0.5
+    pick_rate: 0.15
+    win_rate: 0.49
     alternates:
-    - name: Jotunn's Revenge
-      pick_rate: 0.12
-      win_rate: 0.52
     - name: The Crusher
+      pick_rate: 0.13
+      win_rate: 0.52
+    - name: Jotunn's Revenge
       pick_rate: 0.12
       win_rate: 0.51
   - name: Heartseeker
-    pick_rate: 0.31
-    win_rate: 0.54
+    pick_rate: 0.3
+    win_rate: 0.55
     alternates:
     - name: The Crusher
       pick_rate: 0.12
       win_rate: 0.49
     - name: Titan's Bane
       pick_rate: 0.06
-      win_rate: 0.53
+      win_rate: 0.54
   - name: Titan's Bane
     pick_rate: 0.1
-    win_rate: 0.53
+    win_rate: 0.54
     alternates:
     - name: Heartseeker
       pick_rate: 0.14
-      win_rate: 0.54
+      win_rate: 0.55
     - name: The Crusher
       pick_rate: 0.07
       win_rate: 0.61
   - name: Skeggox
     pick_rate: 0.05
-    win_rate: 0.58
+    win_rate: 0.56
     alternates:
     - name: Titan's Bane
       pick_rate: 0.06
       win_rate: 0.61
     - name: Lucerne Hammer
       pick_rate: 0.04
-      win_rate: 0.51
+      win_rate: 0.52
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.41
     win_rate: 0.58
   - name: Bumba's Cudgel
     pick_rate: 0.22
-    win_rate: 0.41
+    win_rate: 0.4
   - name: Bluestone Brooch
     pick_rate: 0.18
-    win_rate: 0.56
+    win_rate: 0.57
   community_relics:
   - name: Purification Beads
     pick_rate: 0.51
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Aegis of Acceleration
     pick_rate: 0.26
     win_rate: 0.5
   - name: Sundering Arc
     pick_rate: 0.13
-    win_rate: 0.51
+    win_rate: 0.5
   starter_sightings:
   - name: Bumba's Hammer
     pick_rate: 0.41
     win_rate: 0.58
   - name: Bumba's Cudgel
     pick_rate: 0.22
-    win_rate: 0.41
+    win_rate: 0.4
   - name: Bluestone Brooch
     pick_rate: 0.18
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Bluestone Pendant
     pick_rate: 0.1
     win_rate: 0.38
   - name: Archmage's Gem
     pick_rate: 0.02
-    win_rate: 0.56
+    win_rate: 0.6
   - name: Sundering Axe
     pick_rate: 0.02
     win_rate: 0.54
+  - name: Hunter's Cowl
+    pick_rate: 0.01
+    win_rate: 0.7
   - name: Warrior's Axe
     pick_rate: 0.01
-    win_rate: 0.34
-  - name: Hunter's Cowl
-    pick_rate: 0.009
-    win_rate: 0.73
+    win_rate: 0.38
   - name: Conduit Gem
     pick_rate: 0.008
-    win_rate: 0.41
+    win_rate: 0.42
   - name: Leather Cowl
-    pick_rate: 0.007
-    win_rate: 0.32
+    pick_rate: 0.008
+    win_rate: 0.35
   - name: Pendulum of the Ages
-    pick_rate: 0.005
+    pick_rate: 0.006
     win_rate: 0.47
   - name: Heroism
     pick_rate: 0.003
-    win_rate: 0.5
+    win_rate: 0.44
   - name: Selflessness
     pick_rate: 0.003
     win_rate: 0.5
@@ -133,62 +133,68 @@ builds:
     win_rate: 0.67
   - name: Blood-soaked Shroud
     pick_rate: 0.001
-    win_rate: 0.5
+    win_rate: 0.33
   - name: Bumba's Golden Dagger
     pick_rate: 0.001
-    win_rate: 0.33
+    win_rate: 0.25
   - name: Sands Of Time
     pick_rate: 0.001
     win_rate: 0.75
   - name: Death's Toll
     pick_rate: 0.0
     win_rate: 1.0
+  - name: Gilded Arrow
+    pick_rate: 0.0
+    win_rate: 0.0
   - name: Vampiric Shroud
     pick_rate: 0.0
     win_rate: 0.0
+  - name: War Banner
+    pick_rate: 0.0
+    win_rate: 1.0
   - name: War Flag
     pick_rate: 0.0
     win_rate: 1.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.51
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Aegis of Acceleration
     pick_rate: 0.26
     win_rate: 0.5
   - name: Sundering Arc
     pick_rate: 0.13
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.06
     win_rate: 0.48
   - name: Phantom Shell
     pick_rate: 0.03
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Agility Relic
     pick_rate: 0.01
-    win_rate: 0.63
+    win_rate: 0.61
   source_url: https://smitebrain.com/gods/loki/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.5137809187279152
-  god_matches_won: 1454
-  god_matches_played: 2830
+  last_verified: '2026-12-31'
+  god_win_rate: 0.5130463144161774
+  god_matches_won: 1573
+  god_matches_played: 3066
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.63
-    win_rate: 0.5206
-    matches: 1783
+    win_rate: 0.5171
+    matches: 1932
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.51
-    win_rate: 0.53
-    matches: 1443
+    win_rate: 0.52
+    matches: 1564
     basis: community
 - source: suggested
   archetype: core
@@ -269,14 +275,14 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.63
-    win_rate: 0.5206
-    matches: 1783
+    win_rate: 0.5171
+    matches: 1932
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.51
-    win_rate: 0.53
-    matches: 1443
+    win_rate: 0.52
+    matches: 1564
     basis: community
 - source: suggested
   archetype: mana-stack

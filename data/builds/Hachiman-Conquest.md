@@ -5,8 +5,8 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Steel Wind
-  aspect_pick_rate: 0.47
-  aspect_win_rate: 0.53
+  aspect_pick_rate: 0.48
+  aspect_win_rate: 0.52
   slot_order:
   - name: Devourer's Gauntlet
     pick_rate: 0.51
@@ -17,40 +17,40 @@ builds:
       win_rate: 0.52
     - name: Transcendence
       pick_rate: 0.04
-      win_rate: 0.58
+      win_rate: 0.59
   - name: Dagger of Frenzy
     pick_rate: 0.37
     win_rate: 0.49
     alternates:
     - name: Pendulum Blade
-      pick_rate: 0.1
-      win_rate: 0.53
+      pick_rate: 0.09
+      win_rate: 0.52
     - name: Transcendence
       pick_rate: 0.09
-      win_rate: 0.51
+      win_rate: 0.52
   - name: Dominance
-    pick_rate: 0.24
-    win_rate: 0.49
+    pick_rate: 0.23
+    win_rate: 0.48
     alternates:
     - name: The Executioner
       pick_rate: 0.09
-      win_rate: 0.52
+      win_rate: 0.51
     - name: Mercury's Talaria
       pick_rate: 0.08
-      win_rate: 0.52
+      win_rate: 0.51
   - name: Heartseeker
-    pick_rate: 0.18
+    pick_rate: 0.19
     win_rate: 0.51
     alternates:
     - name: Deathbringer
       pick_rate: 0.12
       win_rate: 0.46
     - name: The Executioner
-      pick_rate: 0.08
-      win_rate: 0.54
+      pick_rate: 0.07
+      win_rate: 0.55
   - name: Deathbringer
     pick_rate: 0.1
-    win_rate: 0.58
+    win_rate: 0.59
     alternates:
     - name: Heartseeker
       pick_rate: 0.07
@@ -60,41 +60,41 @@ builds:
       win_rate: 0.53
   - name: Manchu Bow
     pick_rate: 0.04
-    win_rate: 0.52
+    win_rate: 0.51
     alternates:
     - name: Skeggox
       pick_rate: 0.04
       win_rate: 0.52
     - name: Silverbranch Bow
       pick_rate: 0.04
-      win_rate: 0.67
+      win_rate: 0.65
   community_starters:
   - name: Sharpshooter's Arrow
     pick_rate: 0.3
     win_rate: 0.54
   - name: Archmage's Gem
     pick_rate: 0.15
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Gilded Arrow
     pick_rate: 0.15
     win_rate: 0.36
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.54
+    pick_rate: 0.53
     win_rate: 0.48
   - name: Aegis of Acceleration
     pick_rate: 0.37
     win_rate: 0.53
   - name: Agility Relic
     pick_rate: 0.07
-    win_rate: 0.55
+    win_rate: 0.54
   starter_sightings:
   - name: Sharpshooter's Arrow
     pick_rate: 0.3
     win_rate: 0.54
   - name: Archmage's Gem
     pick_rate: 0.15
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Gilded Arrow
     pick_rate: 0.15
     win_rate: 0.36
@@ -104,88 +104,91 @@ builds:
   - name: Conduit Gem
     pick_rate: 0.07
     win_rate: 0.46
-  - name: Hunter's Cowl
-    pick_rate: 0.07
-    win_rate: 0.59
   - name: Bumba's Cudgel
     pick_rate: 0.06
-    win_rate: 0.42
+    win_rate: 0.43
+  - name: Hunter's Cowl
+    pick_rate: 0.06
+    win_rate: 0.58
   - name: Leather Cowl
     pick_rate: 0.03
-    win_rate: 0.38
+    win_rate: 0.4
   - name: Bluestone Brooch
     pick_rate: 0.02
     win_rate: 0.54
   - name: Bluestone Pendant
     pick_rate: 0.01
-    win_rate: 0.45
+    win_rate: 0.43
   - name: Death's Embrace
     pick_rate: 0.008
     win_rate: 0.66
   - name: Death's Toll
     pick_rate: 0.005
-    win_rate: 0.33
+    win_rate: 0.32
   - name: Pendulum of the Ages
     pick_rate: 0.005
-    win_rate: 0.47
+    win_rate: 0.48
+  - name: Sands Of Time
+    pick_rate: 0.003
+    win_rate: 0.36
   - name: Sundering Axe
     pick_rate: 0.003
     win_rate: 0.5
-  - name: Bumba's Spear
-    pick_rate: 0.002
-    win_rate: 0.5
-  - name: Sands Of Time
-    pick_rate: 0.002
-    win_rate: 0.29
-  - name: Warrior's Axe
-    pick_rate: 0.002
-    win_rate: 0.17
   - name: Bumba's Golden Dagger
     pick_rate: 0.001
     win_rate: 0.2
-  - name: War Flag
+  - name: Bumba's Spear
+    pick_rate: 0.001
+    win_rate: 0.5
+  - name: Warrior's Axe
+    pick_rate: 0.001
+    win_rate: 0.17
+  - name: War Banner
     pick_rate: 0.0
     win_rate: 0.0
+  - name: War Flag
+    pick_rate: 0.0
+    win_rate: 0.5
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.54
+    pick_rate: 0.53
     win_rate: 0.48
   - name: Aegis of Acceleration
     pick_rate: 0.37
     win_rate: 0.53
   - name: Agility Relic
     pick_rate: 0.07
-    win_rate: 0.55
+    win_rate: 0.54
   - name: Sundering Arc
     pick_rate: 0.01
     win_rate: 0.49
-  - name: Blink Rune
-    pick_rate: 0.007
-    win_rate: 0.38
   - name: Phantom Shell
     pick_rate: 0.007
-    win_rate: 0.56
+    win_rate: 0.57
+  - name: Blink Rune
+    pick_rate: 0.006
+    win_rate: 0.37
   source_url: https://smitebrain.com/gods/hachiman/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.5040983606557377
-  god_matches_won: 1968
-  god_matches_played: 3904
+  last_verified: '2026-12-31'
+  god_win_rate: 0.5027218934911243
+  god_matches_won: 2124
+  god_matches_played: 4225
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.45
     win_rate: 0.48
-    matches: 1757
+    matches: 1901
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.54
+    pick_rate: 0.53
     win_rate: 0.48
-    matches: 2108
+    matches: 2239
     basis: community
 - source: suggested
   archetype: core
@@ -267,13 +270,13 @@ builds:
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.45
     win_rate: 0.48
-    matches: 1757
+    matches: 1901
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.54
+    pick_rate: 0.53
     win_rate: 0.48
-    matches: 2108
+    matches: 2239
     basis: community
 - source: suggested
   archetype: mana-stack

@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.53
-    win_rate: 0.5092
-    matches: 588
+    pick_rate: 0.54
+    win_rate: 0.5146
+    matches: 659
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.35
     win_rate: 0.49
-    matches: 388
+    matches: 427
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -1343,79 +1343,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.92
-  starter: *id001
-  relic: *id002
-  aspect: Aspect of the Cursed Crown
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Gluttonous Grimoire
-  - Spear of Desolation
-  - Obsidian Shard
-  - Rod of Tahuti
-  - Dreamer's Idol
-  - Soul Gem
-  flex_slots:
-  - Spear of Desolation
-  - Obsidian Shard
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Resolute Mantle — CC-immunity / cleanse
-    swap_item: Resolute Mantle
-  - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Arena — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Gluttonous Grimoire:
-      total: 0.69
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.85
-    Spear of Desolation:
-      total: 0.6
-      efficiency: 0.59
-      win: 0.5
-      pick: 0.0
-      fit: 0.62
-    Obsidian Shard:
-      total: 0.56
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.57
-    Rod of Tahuti:
-      total: 0.64
-      efficiency: 0.81
-      win: 0.5
-      pick: 0.0
-      fit: 0.47
-    Dreamer's Idol:
-      total: 0.61
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.67
-    Soul Gem:
-      total: 0.73
-      efficiency: 0.53
-      win: 0.5
-      pick: 0.0
-      fit: 0.92
-  swaps:
-  - added: Obsidian Shard
-    removed: The Cosmic Horror
-    reason: Conquest community 62% win over 100 matches (vs 51% on this god), taking
-      the model's weakest slot from The Cosmic Horror
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
   aspect: Aspect of the Cursed Crown

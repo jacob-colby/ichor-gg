@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of the Gilded Victor
   aspect_pick_rate: 0.05
-  aspect_win_rate: 0.44
+  aspect_win_rate: 0.42
   slot_order:
   - name: Spear of Desolation
     pick_rate: 0.27
@@ -27,17 +27,17 @@ builds:
       win_rate: 0.49
     - name: Soul Reaver
       pick_rate: 0.12
-      win_rate: 0.5
+      win_rate: 0.49
   - name: Rod of Tahuti
     pick_rate: 0.21
-    win_rate: 0.49
+    win_rate: 0.5
     alternates:
     - name: Soul Gem
       pick_rate: 0.19
       win_rate: 0.51
     - name: Spear of Desolation
-      pick_rate: 0.09
-      win_rate: 0.47
+      pick_rate: 0.1
+      win_rate: 0.46
   - name: Obsidian Shard
     pick_rate: 0.15
     win_rate: 0.47
@@ -47,9 +47,9 @@ builds:
       win_rate: 0.53
     - name: Soul Reaver
       pick_rate: 0.09
-      win_rate: 0.55
+      win_rate: 0.53
   - name: Evil Eye
-    pick_rate: 0.09
+    pick_rate: 0.08
     win_rate: 0.52
     alternates:
     - name: Obsidian Shard
@@ -64,13 +64,13 @@ builds:
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.05
-      win_rate: 0.64
+      win_rate: 0.63
     - name: Evil Eye
       pick_rate: 0.05
       win_rate: 0.49
   community_starters:
   - name: Archmage's Gem
-    pick_rate: 0.27
+    pick_rate: 0.28
     win_rate: 0.53
   - name: Conduit Gem
     pick_rate: 0.26
@@ -80,7 +80,7 @@ builds:
     win_rate: 0.57
   community_relics:
   - name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.5
   - name: Aegis of Acceleration
     pick_rate: 0.48
@@ -90,7 +90,7 @@ builds:
     win_rate: 0.4
   starter_sightings:
   - name: Archmage's Gem
-    pick_rate: 0.27
+    pick_rate: 0.28
     win_rate: 0.53
   - name: Conduit Gem
     pick_rate: 0.26
@@ -100,34 +100,34 @@ builds:
     win_rate: 0.57
   - name: Bluestone Brooch
     pick_rate: 0.11
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Sands Of Time
-    pick_rate: 0.1
-    win_rate: 0.37
+    pick_rate: 0.09
+    win_rate: 0.38
   - name: Bluestone Pendant
     pick_rate: 0.07
-    win_rate: 0.46
+    win_rate: 0.44
   - name: Death's Embrace
     pick_rate: 0.01
-    win_rate: 0.68
+    win_rate: 0.6
   - name: Hunter's Cowl
     pick_rate: 0.009
     win_rate: 0.47
-  - name: Gilded Arrow
-    pick_rate: 0.008
-    win_rate: 0.23
   - name: Sharpshooter's Arrow
     pick_rate: 0.008
-    win_rate: 0.43
+    win_rate: 0.4
+  - name: Gilded Arrow
+    pick_rate: 0.007
+    win_rate: 0.23
   - name: Death's Toll
     pick_rate: 0.006
     win_rate: 0.18
-  - name: Leather Cowl
-    pick_rate: 0.004
-    win_rate: 0.33
   - name: Bumba's Hammer
     pick_rate: 0.003
     win_rate: 0.8
+  - name: Leather Cowl
+    pick_rate: 0.003
+    win_rate: 0.33
   - name: Bumba's Cudgel
     pick_rate: 0.001
     win_rate: 1.0
@@ -145,7 +145,7 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.5
   - name: Aegis of Acceleration
     pick_rate: 0.48
@@ -163,26 +163,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/discordia/
-  last_verified: '2026-12-30'
-  god_win_rate: 0.4970622796709753
-  god_matches_won: 846
-  god_matches_played: 1702
+  last_verified: '2026-12-31'
+  god_win_rate: 0.4959261271048343
+  god_matches_won: 913
+  god_matches_played: 1841
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-30'
-  god_matches_analyzed: 25599
+  god_window_end: '2026-12-31'
+  god_matches_analyzed: 28219
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.53
-    win_rate: 0.4957
-    matches: 902
+    pick_rate: 0.54
+    win_rate: 0.4963
+    matches: 994
     basis: community
   relic:
     name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.5
-    matches: 868
+    matches: 957
     basis: community
 - source: suggested
   archetype: core
@@ -237,7 +237,7 @@ builds:
     Rod of Tahuti:
       total: 0.64
       efficiency: 0.81
-      win: 0.49
+      win: 0.5
       pick: 0.33
       fit: 0.79
     Obsidian Shard:
@@ -261,15 +261,15 @@ builds:
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
-    pick_rate: 0.53
-    win_rate: 0.4957
-    matches: 902
+    pick_rate: 0.54
+    win_rate: 0.4963
+    matches: 994
     basis: community
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.51
+    pick_rate: 0.52
     win_rate: 0.5
-    matches: 868
+    matches: 957
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -324,13 +324,13 @@ builds:
     Soul Reaver:
       total: 0.48
       efficiency: 0.46
-      win: 0.5
+      win: 0.49
       pick: 0.16
       fit: 0.59
     Rod of Tahuti:
       total: 0.61
       efficiency: 0.81
-      win: 0.49
+      win: 0.5
       pick: 0.33
       fit: 0.57
     Soul Gem:
@@ -399,9 +399,9 @@ builds:
       pick: 0.0
       fit: 0.78
     Rod of Tahuti:
-      total: 0.6
+      total: 0.61
       efficiency: 0.81
-      win: 0.49
+      win: 0.5
       pick: 0.33
       fit: 0.56
     Obsidian Shard:
@@ -472,7 +472,7 @@ builds:
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.81
-      win: 0.49
+      win: 0.5
       pick: 0.33
       fit: 0.39
     Obsidian Shard:
@@ -553,7 +553,7 @@ builds:
     Rod of Tahuti:
       total: 0.65
       efficiency: 0.81
-      win: 0.49
+      win: 0.5
       pick: 0.33
       fit: 0.85
     Obsidian Shard:
@@ -634,7 +634,7 @@ builds:
     Rod of Tahuti:
       total: 0.57
       efficiency: 0.81
-      win: 0.49
+      win: 0.5
       pick: 0.33
       fit: 0.32
     Soul Gem:
@@ -703,7 +703,7 @@ builds:
     Rod of Tahuti:
       total: 0.58
       efficiency: 0.81
-      win: 0.49
+      win: 0.5
       pick: 0.33
       fit: 0.37
     The Cosmic Horror:
@@ -778,7 +778,7 @@ builds:
     Rod of Tahuti:
       total: 0.64
       efficiency: 0.81
-      win: 0.49
+      win: 0.5
       pick: 0.33
       fit: 0.79
     Obsidian Shard:
