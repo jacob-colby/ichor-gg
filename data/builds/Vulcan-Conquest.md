@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of Fortification
   aspect_pick_rate: 0.12
-  aspect_win_rate: 0.5
+  aspect_win_rate: 0.51
   slot_order:
   - name: Book of Thoth
     pick_rate: 0.29
@@ -19,15 +19,15 @@ builds:
       pick_rate: 0.17
       win_rate: 0.57
   - name: Spear of Desolation
-    pick_rate: 0.33
-    win_rate: 0.54
+    pick_rate: 0.34
+    win_rate: 0.53
     alternates:
     - name: Chronos' Pendant
-      pick_rate: 0.09
+      pick_rate: 0.08
       win_rate: 0.54
     - name: Book of Thoth
       pick_rate: 0.08
-      win_rate: 0.58
+      win_rate: 0.57
   - name: Rod of Tahuti
     pick_rate: 0.25
     win_rate: 0.56
@@ -47,7 +47,7 @@ builds:
       win_rate: 0.58
     - name: Soul Reaver
       pick_rate: 0.05
-      win_rate: 0.49
+      win_rate: 0.48
   - name: Soul Reaver
     pick_rate: 0.07
     win_rate: 0.55
@@ -56,21 +56,21 @@ builds:
       pick_rate: 0.14
       win_rate: 0.61
     - name: Rod of Tahuti
-      pick_rate: 0.1
-      win_rate: 0.62
+      pick_rate: 0.09
+      win_rate: 0.61
   - name: Evil Eye
     pick_rate: 0.05
     win_rate: 0.53
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.04
-      win_rate: 0.6
+      win_rate: 0.59
     - name: Oracle Staff
       pick_rate: 0.04
       win_rate: 0.55
   community_starters:
   - name: Pendulum of the Ages
-    pick_rate: 0.33
+    pick_rate: 0.32
     win_rate: 0.57
   - name: Archmage's Gem
     pick_rate: 0.21
@@ -81,7 +81,7 @@ builds:
   community_relics:
   - name: Purification Beads
     pick_rate: 0.54
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.43
     win_rate: 0.54
@@ -90,7 +90,7 @@ builds:
     win_rate: 0.48
   starter_sightings:
   - name: Pendulum of the Ages
-    pick_rate: 0.33
+    pick_rate: 0.32
     win_rate: 0.57
   - name: Archmage's Gem
     pick_rate: 0.21
@@ -103,10 +103,10 @@ builds:
     win_rate: 0.44
   - name: Bluestone Brooch
     pick_rate: 0.02
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Bluestone Pendant
     pick_rate: 0.02
-    win_rate: 0.4
+    win_rate: 0.42
   - name: Warrior's Axe
     pick_rate: 0.005
     win_rate: 0.5
@@ -131,7 +131,7 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.54
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.43
     win_rate: 0.54
@@ -148,26 +148,26 @@ builds:
     pick_rate: 0.0
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/vulcan/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5296064729680029
-  god_matches_won: 1440
-  god_matches_played: 2719
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5297277936962751
+  god_matches_won: 1479
+  god_matches_played: 2792
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.54
-    win_rate: 0.5272
-    matches: 1468
+    pick_rate: 0.53
+    win_rate: 0.5264
+    matches: 1480
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.54
-    win_rate: 0.52
-    matches: 1468
+    win_rate: 0.53
+    matches: 1508
     basis: community
 - source: suggested
   archetype: core
@@ -202,10 +202,10 @@ builds:
     of Radiance, Staff of Myrddin, Typhon’s Heart.'
   slot_scores:
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.59
-      win: 0.54
-      pick: 0.45
+      win: 0.53
+      pick: 0.46
       fit: 0.83
     The Cosmic Horror:
       total: 0.54
@@ -246,15 +246,15 @@ builds:
   starter: &id001
     base: Sands Of Time
     upgrade: Pendulum of the Ages
-    pick_rate: 0.54
-    win_rate: 0.5272
-    matches: 1468
+    pick_rate: 0.53
+    win_rate: 0.5264
+    matches: 1480
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.54
-    win_rate: 0.52
-    matches: 1468
+    win_rate: 0.53
+    matches: 1508
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -297,8 +297,8 @@ builds:
     Spear of Desolation:
       total: 0.55
       efficiency: 0.59
-      win: 0.54
-      pick: 0.45
+      win: 0.53
+      pick: 0.46
       fit: 0.56
     Doom Orb:
       total: 0.52
@@ -366,10 +366,10 @@ builds:
     of Death, Staff of Myrddin.'
   slot_scores:
     Spear of Desolation:
-      total: 0.58
+      total: 0.57
       efficiency: 0.59
-      win: 0.54
-      pick: 0.45
+      win: 0.53
+      pick: 0.46
       fit: 0.7
     The Cosmic Horror:
       total: 0.52
@@ -449,10 +449,10 @@ builds:
       pick: 0.0
       fit: 0.56
     Spear of Desolation:
-      total: 0.54
+      total: 0.53
       efficiency: 0.59
-      win: 0.54
-      pick: 0.45
+      win: 0.53
+      pick: 0.46
       fit: 0.45
     Rod of Tahuti:
       total: 0.61
@@ -520,8 +520,8 @@ builds:
     Spear of Desolation:
       total: 0.6
       efficiency: 0.59
-      win: 0.54
-      pick: 0.45
+      win: 0.53
+      pick: 0.46
       fit: 0.88
     The Cosmic Horror:
       total: 0.55
@@ -608,8 +608,8 @@ builds:
     Spear of Desolation:
       total: 0.53
       efficiency: 0.59
-      win: 0.54
-      pick: 0.45
+      win: 0.53
+      pick: 0.46
       fit: 0.4
     Bragi's Harp:
       total: 0.5
@@ -672,7 +672,7 @@ builds:
       total: 0.53
       efficiency: 0.56
       win: 0.54
-      pick: 0.12
+      pick: 0.11
       fit: 0.56
     Heartwood Charm:
       total: 0.52
@@ -681,10 +681,10 @@ builds:
       pick: 0.0
       fit: 0.56
     Spear of Desolation:
-      total: 0.59
+      total: 0.58
       efficiency: 0.59
-      win: 0.54
-      pick: 0.45
+      win: 0.53
+      pick: 0.46
       fit: 0.76
     Rod of Tahuti:
       total: 0.6
@@ -744,10 +744,10 @@ builds:
     Bancroft''s Talon, Death Metal, Helm of Radiance, Typhon’s Heart.'
   slot_scores:
     Spear of Desolation:
-      total: 0.6
+      total: 0.59
       efficiency: 0.59
-      win: 0.54
-      pick: 0.45
+      win: 0.53
+      pick: 0.46
       fit: 0.83
     The Cosmic Horror:
       total: 0.54

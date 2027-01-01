@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.74
-    win_rate: 0.5008
-    matches: 703
+    win_rate: 0.5053
+    matches: 723
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.44
     win_rate: 0.46
-    matches: 418
+    matches: 430
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Rod of Tahuti
     removed: Shifter's Shield
-    reason: Conquest community 65% win over 48 matches (vs 48% on this god), taking
+    reason: Conquest community 66% win over 49 matches (vs 49% on this god), taking
       the model's weakest slot from Shifter's Shield
   borrowed_from: Conquest
   starter: *id001

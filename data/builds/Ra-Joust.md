@@ -72,14 +72,14 @@ builds:
     upgrade: Pendulum of the Ages
     pick_rate: 0.58
     win_rate: 0.5252
-    matches: 2061
+    matches: 2126
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
     win_rate: 0.52
-    matches: 1848
+    matches: 1906
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -1147,7 +1147,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: The Cosmic Horror
-    reason: Conquest community 57% win over 604 matches (vs 53% on this god), taking
+    reason: Conquest community 57% win over 623 matches (vs 53% on this god), taking
       the model's weakest slot from The Cosmic Horror
   borrowed_from: Conquest
   starter: *id001

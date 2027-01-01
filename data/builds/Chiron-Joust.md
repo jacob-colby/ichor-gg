@@ -72,14 +72,14 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.51
     win_rate: 0.4612
-    matches: 806
+    matches: 827
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.55
-    win_rate: 0.5
-    matches: 870
+    win_rate: 0.49
+    matches: 892
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -608,78 +608,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.64
-  starter: *id001
-  relic: *id002
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Toxic Blade
-  - Jotunn's Revenge
-  - Tyrfing
-  - The Reaper
-  - Riptalon
-  - Titan's Bane
-  flex_slots:
-  - Jotunn's Revenge
-  - Titan's Bane
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
-  - vs_tag: physical_heavy
-    swap: Shield of the Phoenix — physical protection
-    swap_item: Shield of the Phoenix
-  - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Toxic Blade:
-      total: 0.56
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.7
-    Jotunn's Revenge:
-      total: 0.55
-      efficiency: 0.66
-      win: 0.5
-      pick: 0.0
-      fit: 0.44
-    Tyrfing:
-      total: 0.56
-      efficiency: 0.54
-      win: 0.5
-      pick: 0.0
-      fit: 0.57
-    The Reaper:
-      total: 0.62
-      efficiency: 0.55
-      win: 0.5
-      pick: 0.0
-      fit: 0.68
-    Riptalon:
-      total: 0.62
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.81
-    Titan's Bane:
-      total: 0.46
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.44
-  swaps:
-  - added: Titan's Bane
-    removed: Demon Blade
-    reason: Conquest community 55% win over 285 matches (vs 49% on this god), taking
-      the model's weakest slot from Demon Blade
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 - source: suggested
@@ -1282,79 +1210,6 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.61
-  starter: *id001
-  relic: *id002
-  aspect: Aspect of the Heroic Tutor
-- source: suggested
-  archetype: hybrid
-  slot_order:
-  - Toxic Blade
-  - Jotunn's Revenge
-  - The Reaper
-  - Riptalon
-  - Titan's Bane
-  - Heartseeker
-  flex_slots:
-  - Toxic Blade
-  - Titan's Bane
-  situational_swaps:
-  - vs_tag: heavy_cc
-    swap: Avatar's Parashu — CC-immunity / cleanse
-    swap_item: Avatar's Parashu
-  - vs_tag: magic_heavy
-    swap: Sanguine Lash — magical protection
-    swap_item: Sanguine Lash
-  - vs_tag: physical_heavy
-    swap: Amanita Charm — physical protection
-    swap_item: Amanita Charm
-  - vs_tag: sustain
-    swap: Contagion — anti-heal
-    swap_item: Contagion
-  rationale: The model's core, corrected where the community is clearly right (efficiency
-    + fit). Joust — math + mode profile (no meta win/pick data).
-  slot_scores:
-    Toxic Blade:
-      total: 0.51
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.58
-    Jotunn's Revenge:
-      total: 0.6
-      efficiency: 0.66
-      win: 0.5
-      pick: 0.0
-      fit: 0.53
-    The Reaper:
-      total: 0.66
-      efficiency: 0.55
-      win: 0.5
-      pick: 0.0
-      fit: 0.78
-    Riptalon:
-      total: 0.57
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.72
-    Titan's Bane:
-      total: 0.5
-      efficiency: 0.49
-      win: 0.5
-      pick: 0.0
-      fit: 0.51
-    Heartseeker:
-      total: 0.52
-      efficiency: 0.43
-      win: 0.5
-      pick: 0.0
-      fit: 0.61
-  swaps:
-  - added: Titan's Bane
-    removed: The Crusher
-    reason: Conquest community 55% win over 285 matches (vs 49% on this god), taking
-      the model's weakest slot from The Crusher
-  borrowed_from: Conquest
   starter: *id001
   relic: *id002
   aspect: Aspect of the Heroic Tutor

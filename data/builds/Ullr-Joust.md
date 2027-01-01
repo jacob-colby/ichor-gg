@@ -72,14 +72,14 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.87
     win_rate: 0.5341
-    matches: 1886
+    matches: 1956
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.65
     win_rate: 0.52
-    matches: 1409
+    matches: 1461
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -677,11 +677,11 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Demon Blade
-    reason: Conquest community 55% win over 1,257 matches (vs 52% on this god), taking
+    reason: Conquest community 55% win over 1,304 matches (vs 52% on this god), taking
       the model's weakest slot from Demon Blade
   - added: Titan's Bane
     removed: Jotunn's Revenge
-    reason: Conquest community 56% win over 585 matches (vs 52% on this god), taking
+    reason: Conquest community 56% win over 607 matches (vs 52% on this god), taking
       the model's weakest slot from Jotunn's Revenge
   borrowed_from: Conquest
   starter: *id001

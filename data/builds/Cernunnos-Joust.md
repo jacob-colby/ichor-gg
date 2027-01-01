@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.5
-    win_rate: 0.542
-    matches: 651
+    pick_rate: 0.48
+    win_rate: 0.5425
+    matches: 641
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.61
     win_rate: 0.54
-    matches: 794
+    matches: 814
     basis: community
     borrowed_from: Conquest
 - source: suggested

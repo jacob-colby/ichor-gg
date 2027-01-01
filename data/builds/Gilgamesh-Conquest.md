@@ -5,8 +5,8 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Shamash
-  aspect_pick_rate: 0.43
-  aspect_win_rate: 0.54
+  aspect_pick_rate: 0.44
+  aspect_win_rate: 0.55
   slot_order:
   - name: Jotunn's Revenge
     pick_rate: 0.2
@@ -14,13 +14,13 @@ builds:
     alternates:
     - name: Devourer's Gauntlet
       pick_rate: 0.14
-      win_rate: 0.53
+      win_rate: 0.54
     - name: Shifter's Shield
       pick_rate: 0.1
       win_rate: 0.54
   - name: Berserker's Shield
     pick_rate: 0.21
-    win_rate: 0.56
+    win_rate: 0.55
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.11
@@ -29,18 +29,18 @@ builds:
       pick_rate: 0.09
       win_rate: 0.57
   - name: Barbed Carver
-    pick_rate: 0.11
+    pick_rate: 0.12
     win_rate: 0.56
     alternates:
     - name: Berserker's Shield
       pick_rate: 0.13
       win_rate: 0.51
-    - name: Shogun's Ofuda
+    - name: Shifter's Shield
       pick_rate: 0.07
-      win_rate: 0.47
+      win_rate: 0.51
   - name: Heartseeker
     pick_rate: 0.09
-    win_rate: 0.5
+    win_rate: 0.51
     alternates:
     - name: Freya's Tears
       pick_rate: 0.08
@@ -49,29 +49,29 @@ builds:
       pick_rate: 0.06
       win_rate: 0.53
   - name: Freya's Tears
-    pick_rate: 0.05
-    win_rate: 0.59
+    pick_rate: 0.06
+    win_rate: 0.6
     alternates:
     - name: Heartseeker
       pick_rate: 0.08
-      win_rate: 0.61
+      win_rate: 0.6
     - name: Sundering Echo
       pick_rate: 0.04
       win_rate: 0.7
   - name: Medal of Defense
     pick_rate: 0.02
-    win_rate: 0.43
+    win_rate: 0.42
     alternates:
     - name: Freya's Tears
       pick_rate: 0.03
       win_rate: 0.64
     - name: Skeggox
       pick_rate: 0.02
-      win_rate: 0.68
+      win_rate: 0.7
   community_starters:
   - name: Bluestone Brooch
-    pick_rate: 0.24
-    win_rate: 0.58
+    pick_rate: 0.25
+    win_rate: 0.57
   - name: Hunter's Cowl
     pick_rate: 0.19
     win_rate: 0.66
@@ -90,35 +90,38 @@ builds:
     win_rate: 0.58
   starter_sightings:
   - name: Bluestone Brooch
-    pick_rate: 0.24
-    win_rate: 0.58
+    pick_rate: 0.25
+    win_rate: 0.57
   - name: Hunter's Cowl
     pick_rate: 0.19
     win_rate: 0.66
   - name: Bluestone Pendant
     pick_rate: 0.16
     win_rate: 0.44
-  - name: Bumba's Hammer
-    pick_rate: 0.1
-    win_rate: 0.66
   - name: Leather Cowl
     pick_rate: 0.1
-    win_rate: 0.43
+    win_rate: 0.42
+  - name: Bumba's Hammer
+    pick_rate: 0.09
+    win_rate: 0.66
   - name: Bumba's Cudgel
     pick_rate: 0.06
     win_rate: 0.47
   - name: Death's Embrace
-    pick_rate: 0.03
-    win_rate: 0.59
+    pick_rate: 0.04
+    win_rate: 0.56
   - name: Death's Toll
     pick_rate: 0.03
-    win_rate: 0.4
+    win_rate: 0.38
   - name: Bumba's Golden Dagger
     pick_rate: 0.01
     win_rate: 0.5
   - name: Bumba's Spear
     pick_rate: 0.01
     win_rate: 0.58
+  - name: Warrior's Axe
+    pick_rate: 0.009
+    win_rate: 0.44
   - name: Sundering Axe
     pick_rate: 0.008
     win_rate: 1.0
@@ -126,9 +129,6 @@ builds:
     pick_rate: 0.008
     win_rate: 0.62
   - name: War Flag
-    pick_rate: 0.008
-    win_rate: 0.38
-  - name: Warrior's Axe
     pick_rate: 0.008
     win_rate: 0.38
   - name: Archmage's Gem
@@ -166,7 +166,7 @@ builds:
     pick_rate: 0.17
     win_rate: 0.58
   - name: Aegis of Acceleration
-    pick_rate: 0.15
+    pick_rate: 0.16
     win_rate: 0.61
   - name: Agility Relic
     pick_rate: 0.1
@@ -175,26 +175,26 @@ builds:
     pick_rate: 0.09
     win_rate: 0.52
   source_url: https://smitebrain.com/gods/gilgamesh/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5478615071283096
-  god_matches_won: 538
-  god_matches_played: 982
+  last_verified: '2027-01-01'
+  god_win_rate: 0.546
+  god_matches_won: 546
+  god_matches_played: 1000
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.524
-    matches: 393
+    pick_rate: 0.41
+    win_rate: 0.5193
+    matches: 410
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.26
     win_rate: 0.53
-    matches: 255
+    matches: 260
     basis: community
 - source: suggested
   archetype: core
@@ -273,15 +273,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.524
-    matches: 393
+    pick_rate: 0.41
+    win_rate: 0.5193
+    matches: 410
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.26
     win_rate: 0.53
-    matches: 255
+    matches: 260
     basis: community
 - source: suggested
   archetype: mana-stack

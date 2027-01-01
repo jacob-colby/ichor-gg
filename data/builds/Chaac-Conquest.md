@@ -6,48 +6,48 @@ builds:
 - source: community
   aspect: Aspect of Fulmination
   aspect_pick_rate: 0.28
-  aspect_win_rate: 0.57
+  aspect_win_rate: 0.56
   slot_order:
   - name: Bancroft's Talon
     pick_rate: 0.2
-    win_rate: 0.44
+    win_rate: 0.46
     alternates:
     - name: Devourer's Gauntlet
       pick_rate: 0.19
-      win_rate: 0.57
+      win_rate: 0.56
     - name: Shifter's Shield
       pick_rate: 0.1
-      win_rate: 0.46
+      win_rate: 0.48
   - name: Shifter's Shield
     pick_rate: 0.13
-    win_rate: 0.53
+    win_rate: 0.52
     alternates:
     - name: Prophetic Cloak
-      pick_rate: 0.11
-      win_rate: 0.47
+      pick_rate: 0.12
+      win_rate: 0.5
     - name: Brawler’s Beat Stick
-      pick_rate: 0.08
+      pick_rate: 0.07
       win_rate: 0.47
   - name: Freya's Tears
     pick_rate: 0.11
-    win_rate: 0.4
+    win_rate: 0.39
     alternates:
     - name: Genji's Guard
       pick_rate: 0.08
       win_rate: 0.5
     - name: Brawler’s Beat Stick
       pick_rate: 0.08
-      win_rate: 0.49
+      win_rate: 0.5
   - name: Genji's Guard
     pick_rate: 0.08
-    win_rate: 0.62
+    win_rate: 0.61
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.13
+      pick_rate: 0.12
       win_rate: 0.52
     - name: Brawler’s Beat Stick
       pick_rate: 0.07
-      win_rate: 0.58
+      win_rate: 0.56
   - name: Sundering Echo
     pick_rate: 0.04
     win_rate: 0.47
@@ -55,9 +55,9 @@ builds:
     - name: Freya's Tears
       pick_rate: 0.11
       win_rate: 0.64
-    - name: Soul Reaver
+    - name: Brawler’s Beat Stick
       pick_rate: 0.03
-      win_rate: 0.54
+      win_rate: 0.64
   - name: Legionnaire Armor
     pick_rate: 0.02
     win_rate: 0.67
@@ -71,16 +71,16 @@ builds:
   community_starters:
   - name: Bluestone Brooch
     pick_rate: 0.35
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Bluestone Pendant
     pick_rate: 0.35
-    win_rate: 0.42
+    win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.05
     win_rate: 0.42
   community_relics:
   - name: Sundering Arc
-    pick_rate: 0.37
+    pick_rate: 0.38
     win_rate: 0.49
   - name: Blink Rune
     pick_rate: 0.21
@@ -91,19 +91,19 @@ builds:
   starter_sightings:
   - name: Bluestone Brooch
     pick_rate: 0.35
-    win_rate: 0.61
+    win_rate: 0.62
   - name: Bluestone Pendant
     pick_rate: 0.35
-    win_rate: 0.42
+    win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.05
     win_rate: 0.42
+  - name: Conduit Gem
+    pick_rate: 0.05
+    win_rate: 0.33
   - name: Sundering Axe
     pick_rate: 0.05
-    win_rate: 0.5
-  - name: Conduit Gem
-    pick_rate: 0.04
-    win_rate: 0.35
+    win_rate: 0.48
   - name: Pendulum of the Ages
     pick_rate: 0.03
     win_rate: 0.43
@@ -142,7 +142,7 @@ builds:
     win_rate: 0.0
   relic_sightings:
   - name: Sundering Arc
-    pick_rate: 0.37
+    pick_rate: 0.38
     win_rate: 0.49
   - name: Blink Rune
     pick_rate: 0.21
@@ -152,34 +152,34 @@ builds:
     win_rate: 0.43
   - name: Phantom Shell
     pick_rate: 0.13
-    win_rate: 0.41
+    win_rate: 0.42
   - name: Purification Beads
     pick_rate: 0.13
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Agility Relic
     pick_rate: 0.01
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/chaac/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.48008849557522126
-  god_matches_won: 217
-  god_matches_played: 452
+  last_verified: '2027-01-01'
+  god_win_rate: 0.48060344827586204
+  god_matches_won: 223
+  god_matches_played: 464
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.7
-    win_rate: 0.515
-    matches: 316
+    win_rate: 0.525
+    matches: 325
     basis: community
   relic:
     name: Sundering Arc
-    pick_rate: 0.37
+    pick_rate: 0.38
     win_rate: 0.49
-    matches: 167
+    matches: 176
     basis: community
 - source: suggested
   archetype: core
@@ -259,14 +259,14 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.7
-    win_rate: 0.515
-    matches: 316
+    win_rate: 0.525
+    matches: 325
     basis: community
   relic: &id002
     name: Sundering Arc
-    pick_rate: 0.37
+    pick_rate: 0.38
     win_rate: 0.49
-    matches: 167
+    matches: 176
     basis: community
 - source: suggested
   archetype: mana-stack

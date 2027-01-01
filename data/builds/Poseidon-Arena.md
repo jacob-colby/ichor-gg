@@ -71,15 +71,15 @@ builds:
     base: Sands Of Time
     upgrade: Pendulum of the Ages
     pick_rate: 0.54
-    win_rate: 0.5367
-    matches: 1706
+    win_rate: 0.5433
+    matches: 1769
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
-    pick_rate: 0.59
+    pick_rate: 0.58
     win_rate: 0.53
-    matches: 1864
+    matches: 1900
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -743,7 +743,7 @@ builds:
   swaps:
   - added: Doom Orb
     removed: Obsidian Shard
-    reason: Conquest community 59% win over 821 matches (vs 54% on this god), taking
+    reason: Conquest community 60% win over 852 matches (vs 54% on this god), taking
       the model's weakest slot from Obsidian Shard
   borrowed_from: Conquest
   starter: *id001

@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Unyielding
-  aspect_pick_rate: 0.23
+  aspect_pick_rate: 0.22
   aspect_win_rate: 0.52
   slot_order:
   - name: Eye of Erebus
@@ -13,18 +13,18 @@ builds:
     win_rate: 0.52
     alternates:
     - name: Devourer's Gauntlet
-      pick_rate: 0.23
+      pick_rate: 0.22
       win_rate: 0.54
     - name: Shifter's Shield
       pick_rate: 0.08
-      win_rate: 0.51
+      win_rate: 0.52
   - name: Prophetic Cloak
     pick_rate: 0.21
     win_rate: 0.54
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.14
-      win_rate: 0.53
+      win_rate: 0.54
     - name: Sun Beam Bow
       pick_rate: 0.12
       win_rate: 0.56
@@ -34,30 +34,30 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.09
-      win_rate: 0.48
+      win_rate: 0.47
     - name: Shifter's Shield
       pick_rate: 0.06
-      win_rate: 0.58
+      win_rate: 0.59
   - name: Freya's Tears
     pick_rate: 0.16
     win_rate: 0.53
     alternates:
     - name: Soul Reaver
       pick_rate: 0.06
-      win_rate: 0.58
+      win_rate: 0.56
     - name: Ethereal Staff
       pick_rate: 0.04
-      win_rate: 0.48
+      win_rate: 0.49
   - name: Soul Reaver
     pick_rate: 0.08
-    win_rate: 0.57
+    win_rate: 0.56
     alternates:
     - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.6
+      win_rate: 0.61
     - name: Shell of Rebuke
       pick_rate: 0.04
-      win_rate: 0.68
+      win_rate: 0.66
   - name: Medal of Defense
     pick_rate: 0.04
     win_rate: 0.41
@@ -74,7 +74,7 @@ builds:
     win_rate: 0.6
   - name: Bluestone Pendant
     pick_rate: 0.22
-    win_rate: 0.43
+    win_rate: 0.44
   - name: Death's Embrace
     pick_rate: 0.13
     win_rate: 0.52
@@ -84,7 +84,7 @@ builds:
     win_rate: 0.56
   - name: Phantom Shell
     pick_rate: 0.28
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Sundering Arc
     pick_rate: 0.25
     win_rate: 0.51
@@ -94,34 +94,37 @@ builds:
     win_rate: 0.6
   - name: Bluestone Pendant
     pick_rate: 0.22
-    win_rate: 0.43
+    win_rate: 0.44
   - name: Death's Embrace
     pick_rate: 0.13
     win_rate: 0.52
   - name: Death's Toll
     pick_rate: 0.07
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Sundering Axe
     pick_rate: 0.03
-    win_rate: 0.67
+    win_rate: 0.69
   - name: Sands Of Time
     pick_rate: 0.02
     win_rate: 0.62
-  - name: Selflessness
-    pick_rate: 0.02
-    win_rate: 0.2
   - name: Warrior's Axe
     pick_rate: 0.02
     win_rate: 0.25
   - name: Heroism
     pick_rate: 0.01
     win_rate: 0.57
+  - name: Selflessness
+    pick_rate: 0.01
+    win_rate: 0.2
   - name: Vampiric Shroud
     pick_rate: 0.01
-    win_rate: 0.5
+    win_rate: 0.53
   - name: War Flag
     pick_rate: 0.01
     win_rate: 0.5
+  - name: Pendulum of the Ages
+    pick_rate: 0.009
+    win_rate: 0.67
   - name: Sharpshooter's Arrow
     pick_rate: 0.009
     win_rate: 0.44
@@ -131,18 +134,15 @@ builds:
   - name: Hunter's Cowl
     pick_rate: 0.007
     win_rate: 0.71
-  - name: Pendulum of the Ages
-    pick_rate: 0.007
-    win_rate: 0.71
   - name: Blood-soaked Shroud
     pick_rate: 0.006
     win_rate: 0.67
+  - name: Gilded Arrow
+    pick_rate: 0.006
+    win_rate: 0.33
   - name: Leather Cowl
     pick_rate: 0.006
     win_rate: 0.5
-  - name: Gilded Arrow
-    pick_rate: 0.005
-    win_rate: 0.4
   - name: War Banner
     pick_rate: 0.005
     win_rate: 0.4
@@ -158,40 +158,40 @@ builds:
     win_rate: 0.56
   - name: Phantom Shell
     pick_rate: 0.28
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Sundering Arc
     pick_rate: 0.25
     win_rate: 0.51
   - name: Blink Rune
     pick_rate: 0.04
     win_rate: 0.71
+  - name: Agility Relic
+    pick_rate: 0.03
+    win_rate: 0.42
   - name: Purification Beads
     pick_rate: 0.03
     win_rate: 0.31
-  - name: Agility Relic
-    pick_rate: 0.02
-    win_rate: 0.42
   source_url: https://smitebrain.com/gods/jormungandr/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5261538461538462
-  god_matches_won: 513
-  god_matches_played: 975
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5284715284715285
+  god_matches_won: 529
+  god_matches_played: 1001
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.61
-    win_rate: 0.5387
-    matches: 595
+    win_rate: 0.5423
+    matches: 611
     basis: community
   relic:
     name: Aegis of Acceleration
     pick_rate: 0.38
     win_rate: 0.56
-    matches: 370
+    matches: 380
     basis: community
 - source: suggested
   archetype: core
@@ -274,14 +274,14 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.61
-    win_rate: 0.5387
-    matches: 595
+    win_rate: 0.5423
+    matches: 611
     basis: community
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.38
     win_rate: 0.56
-    matches: 370
+    matches: 380
     basis: community
 - source: suggested
   archetype: bruiser

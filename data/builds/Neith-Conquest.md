@@ -17,17 +17,17 @@ builds:
       win_rate: 0.48
     - name: Spear of Desolation
       pick_rate: 0.15
-      win_rate: 0.49
+      win_rate: 0.48
   - name: Spear of Desolation
     pick_rate: 0.16
     win_rate: 0.49
     alternates:
     - name: Book of Thoth
       pick_rate: 0.1
-      win_rate: 0.58
+      win_rate: 0.57
     - name: Dagger of Frenzy
       pick_rate: 0.09
-      win_rate: 0.52
+      win_rate: 0.51
   - name: Rod of Tahuti
     pick_rate: 0.14
     win_rate: 0.45
@@ -40,7 +40,7 @@ builds:
       win_rate: 0.51
   - name: Obsidian Shard
     pick_rate: 0.1
-    win_rate: 0.47
+    win_rate: 0.46
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.18
@@ -57,14 +57,14 @@ builds:
       win_rate: 0.57
     - name: Rod of Tahuti
       pick_rate: 0.07
-      win_rate: 0.54
+      win_rate: 0.55
   - name: Manchu Bow
     pick_rate: 0.04
-    win_rate: 0.55
+    win_rate: 0.54
     alternates:
     - name: Evil Eye
       pick_rate: 0.03
-      win_rate: 0.5
+      win_rate: 0.51
     - name: Silverbranch Bow
       pick_rate: 0.03
       win_rate: 0.58
@@ -77,7 +77,7 @@ builds:
     win_rate: 0.41
   - name: Death's Embrace
     pick_rate: 0.09
-    win_rate: 0.61
+    win_rate: 0.6
   community_relics:
   - name: Purification Beads
     pick_rate: 0.64
@@ -97,13 +97,13 @@ builds:
     win_rate: 0.41
   - name: Death's Embrace
     pick_rate: 0.09
-    win_rate: 0.61
+    win_rate: 0.6
   - name: Sharpshooter's Arrow
     pick_rate: 0.08
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Death's Toll
     pick_rate: 0.06
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Hunter's Cowl
     pick_rate: 0.06
     win_rate: 0.59
@@ -112,19 +112,19 @@ builds:
     win_rate: 0.57
   - name: Gilded Arrow
     pick_rate: 0.04
-    win_rate: 0.44
+    win_rate: 0.43
   - name: Leather Cowl
     pick_rate: 0.04
-    win_rate: 0.43
+    win_rate: 0.44
   - name: Bluestone Brooch
     pick_rate: 0.03
-    win_rate: 0.65
+    win_rate: 0.63
+  - name: Sands Of Time
+    pick_rate: 0.03
+    win_rate: 0.41
   - name: Bluestone Pendant
     pick_rate: 0.02
     win_rate: 0.59
-  - name: Sands Of Time
-    pick_rate: 0.02
-    win_rate: 0.43
   - name: Bumba's Cudgel
     pick_rate: 0.001
     win_rate: 0.0
@@ -148,32 +148,32 @@ builds:
     pick_rate: 0.006
     win_rate: 0.67
   - name: Agility Relic
-    pick_rate: 0.003
-    win_rate: 0.6
+    pick_rate: 0.004
+    win_rate: 0.67
   - name: Blink Rune
     pick_rate: 0.001
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/neith/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5187623436471362
-  god_matches_won: 788
-  god_matches_played: 1519
+  last_verified: '2027-01-01'
+  god_win_rate: 0.517219387755102
+  god_matches_won: 811
+  god_matches_played: 1568
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.5
     win_rate: 0.4932
-    matches: 760
+    matches: 784
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.64
     win_rate: 0.51
-    matches: 972
+    matches: 1004
     basis: community
 - source: suggested
   archetype: core
@@ -249,13 +249,13 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.5
     win_rate: 0.4932
-    matches: 760
+    matches: 784
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.64
     win_rate: 0.51
-    matches: 972
+    matches: 1004
     basis: community
 - source: suggested
   archetype: mana-stack

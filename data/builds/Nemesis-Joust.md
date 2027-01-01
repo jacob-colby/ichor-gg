@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
-    pick_rate: 0.56
-    win_rate: 0.5275
-    matches: 750
+    pick_rate: 0.55
+    win_rate: 0.5222
+    matches: 756
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.52
     win_rate: 0.52
-    matches: 696
+    matches: 714
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -545,7 +545,7 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Golden Blade
-    reason: Conquest community 61% win over 254 matches (vs 52% on this god), taking
+    reason: Conquest community 61% win over 261 matches (vs 52% on this god), taking
       the model's weakest slot from Golden Blade
   borrowed_from: Conquest
   starter: *id001

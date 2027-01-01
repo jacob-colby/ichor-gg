@@ -9,15 +9,15 @@ builds:
   aspect_win_rate: 0.55
   slot_order:
   - name: Ancient Signet
-    pick_rate: 0.27
+    pick_rate: 0.26
     win_rate: 0.56
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.2
-      win_rate: 0.55
+      win_rate: 0.54
     - name: Book of Thoth
       pick_rate: 0.16
-      win_rate: 0.55
+      win_rate: 0.54
   - name: Spear of Desolation
     pick_rate: 0.27
     win_rate: 0.52
@@ -26,15 +26,15 @@ builds:
       pick_rate: 0.16
       win_rate: 0.52
     - name: Gem of Focus
-      pick_rate: 0.13
+      pick_rate: 0.12
       win_rate: 0.59
   - name: Polynomicon
     pick_rate: 0.4
     win_rate: 0.54
     alternates:
     - name: The World Stone
-      pick_rate: 0.11
-      win_rate: 0.5
+      pick_rate: 0.1
+      win_rate: 0.49
     - name: Rod of Tahuti
       pick_rate: 0.1
       win_rate: 0.49
@@ -46,7 +46,7 @@ builds:
       pick_rate: 0.16
       win_rate: 0.51
     - name: The World Stone
-      pick_rate: 0.11
+      pick_rate: 0.1
       win_rate: 0.63
   - name: Obsidian Shard
     pick_rate: 0.14
@@ -60,7 +60,7 @@ builds:
       win_rate: 0.51
   - name: Evil Eye
     pick_rate: 0.06
-    win_rate: 0.57
+    win_rate: 0.56
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.1
@@ -74,7 +74,7 @@ builds:
     win_rate: 0.6
   - name: Conduit Gem
     pick_rate: 0.32
-    win_rate: 0.48
+    win_rate: 0.47
   - name: Pendulum of the Ages
     pick_rate: 0.08
     win_rate: 0.54
@@ -87,14 +87,14 @@ builds:
     win_rate: 0.52
   - name: Phantom Shell
     pick_rate: 0.03
-    win_rate: 0.51
+    win_rate: 0.5
   starter_sightings:
   - name: Archmage's Gem
     pick_rate: 0.43
     win_rate: 0.6
   - name: Conduit Gem
     pick_rate: 0.32
-    win_rate: 0.48
+    win_rate: 0.47
   - name: Pendulum of the Ages
     pick_rate: 0.08
     win_rate: 0.54
@@ -112,7 +112,7 @@ builds:
     win_rate: 0.44
   - name: Sharpshooter's Arrow
     pick_rate: 0.01
-    win_rate: 0.72
+    win_rate: 0.65
   - name: Bluestone Brooch
     pick_rate: 0.009
     win_rate: 0.62
@@ -124,13 +124,13 @@ builds:
     win_rate: 0.6
   - name: Hunter's Cowl
     pick_rate: 0.006
-    win_rate: 0.62
+    win_rate: 0.67
   - name: Death's Toll
     pick_rate: 0.005
     win_rate: 0.43
   - name: Gilded Arrow
     pick_rate: 0.004
-    win_rate: 0.4
+    win_rate: 0.5
   - name: War Banner
     pick_rate: 0.004
     win_rate: 1.0
@@ -140,24 +140,24 @@ builds:
   - name: War Flag
     pick_rate: 0.003
     win_rate: 0.5
+  - name: Death's Embrace
+    pick_rate: 0.002
+    win_rate: 0.33
+  - name: Leather Cowl
+    pick_rate: 0.002
+    win_rate: 0.33
   - name: Blood-soaked Shroud
     pick_rate: 0.001
     win_rate: 0.0
   - name: Bumba's Golden Dagger
     pick_rate: 0.001
-    win_rate: 0.0
+    win_rate: 0.5
   - name: Bumba's Spear
     pick_rate: 0.001
     win_rate: 1.0
-  - name: Death's Embrace
-    pick_rate: 0.001
-    win_rate: 0.0
   - name: Heroism
     pick_rate: 0.001
     win_rate: 1.0
-  - name: Leather Cowl
-    pick_rate: 0.001
-    win_rate: 0.0
   - name: Vampiric Shroud
     pick_rate: 0.001
     win_rate: 1.0
@@ -170,10 +170,10 @@ builds:
     win_rate: 0.52
   - name: Phantom Shell
     pick_rate: 0.03
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.02
-    win_rate: 0.73
+    win_rate: 0.74
   - name: Sundering Arc
     pick_rate: 0.02
     win_rate: 0.45
@@ -181,39 +181,39 @@ builds:
     pick_rate: 0.002
     win_rate: 0.33
   source_url: https://smitebrain.com/gods/the-morrigan/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5437956204379562
-  god_matches_won: 745
-  god_matches_played: 1370
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5418439716312057
+  god_matches_won: 764
+  god_matches_played: 1410
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.75
-    win_rate: 0.5488
-    matches: 1028
+    win_rate: 0.5445
+    matches: 1058
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.59
     win_rate: 0.55
-    matches: 808
+    matches: 832
     basis: community
 - source: suggested
   archetype: core
   slot_order:
-  - Gem of Focus
   - Spear of Desolation
   - The Cosmic Horror
+  - Polynomicon
   - Rod of Tahuti
   - Obsidian Shard
   - Soul Gem
   flex_slots:
   - The Cosmic Horror
-  - Gem of Focus
+  - Polynomicon
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -234,12 +234,6 @@ builds:
     Helm of Radiance, Bracer of The Abyss, Staff of Myrddin, Typhon’s Heart, Alchemist
     Coat, Bragi''s Harp.'
   slot_scores:
-    Gem of Focus:
-      total: 0.54
-      efficiency: 0.51
-      win: 0.59
-      pick: 0.18
-      fit: 0.6
     Spear of Desolation:
       total: 0.61
       efficiency: 0.59
@@ -252,6 +246,12 @@ builds:
       win: 0.49
       pick: 0.0
       fit: 1.0
+    Polynomicon:
+      total: 0.54
+      efficiency: 0.55
+      win: 0.54
+      pick: 0.62
+      fit: 0.5
     Rod of Tahuti:
       total: 0.68
       efficiency: 0.81
@@ -271,22 +271,22 @@ builds:
       pick: 0.0
       fit: 1.0
   community_ordered:
-  - Gem of Focus
   - Spear of Desolation
+  - Polynomicon
   - Rod of Tahuti
   - Obsidian Shard
   starter: &id001
     base: Conduit Gem
     upgrade: Archmage's Gem
     pick_rate: 0.75
-    win_rate: 0.5488
-    matches: 1028
+    win_rate: 0.5445
+    matches: 1058
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.59
     win_rate: 0.55
-    matches: 808
+    matches: 832
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -320,16 +320,16 @@ builds:
     Divine Ruin, Ethereal Staff, Wish-Granting Pearl, Necronomicon, Staff of Myrddin.'
   slot_scores:
     Book of Thoth:
-      total: 0.49
+      total: 0.48
       efficiency: 0.49
-      win: 0.55
+      win: 0.54
       pick: 0.16
       fit: 0.39
     Ancient Signet:
       total: 0.53
       efficiency: 0.56
       win: 0.56
-      pick: 0.27
+      pick: 0.26
       fit: 0.49
     Spear of Desolation:
       total: 0.55
@@ -400,7 +400,7 @@ builds:
       total: 0.52
       efficiency: 0.51
       win: 0.59
-      pick: 0.18
+      pick: 0.16
       fit: 0.44
     Spear of Desolation:
       total: 0.57
@@ -697,7 +697,7 @@ builds:
       total: 0.55
       efficiency: 0.51
       win: 0.59
-      pick: 0.18
+      pick: 0.16
       fit: 0.62
     Spear of Desolation:
       total: 0.59
@@ -773,7 +773,7 @@ builds:
     Book of Thoth:
       total: 0.46
       efficiency: 0.49
-      win: 0.55
+      win: 0.54
       pick: 0.16
       fit: 0.22
     Jotunn's Revenge:
@@ -850,7 +850,7 @@ builds:
     Book of Thoth:
       total: 0.47
       efficiency: 0.49
-      win: 0.55
+      win: 0.54
       pick: 0.16
       fit: 0.31
     Jotunn's Revenge:

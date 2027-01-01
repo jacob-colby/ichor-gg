@@ -17,7 +17,7 @@ builds:
       win_rate: 0.54
     - name: Devourer's Gauntlet
       pick_rate: 0.04
-      win_rate: 0.57
+      win_rate: 0.58
   - name: Hydra's Lament
     pick_rate: 0.54
     win_rate: 0.51
@@ -27,14 +27,14 @@ builds:
       win_rate: 0.55
     - name: The Reaper
       pick_rate: 0.08
-      win_rate: 0.46
+      win_rate: 0.47
   - name: The Reaper
-    pick_rate: 0.29
+    pick_rate: 0.3
     win_rate: 0.54
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.07
-      win_rate: 0.42
+      win_rate: 0.41
     - name: Heartseeker
       pick_rate: 0.07
       win_rate: 0.57
@@ -44,10 +44,10 @@ builds:
     alternates:
     - name: The Reaper
       pick_rate: 0.08
-      win_rate: 0.53
+      win_rate: 0.54
     - name: The Crusher
       pick_rate: 0.08
-      win_rate: 0.55
+      win_rate: 0.54
   - name: Titan's Bane
     pick_rate: 0.11
     win_rate: 0.59
@@ -60,14 +60,14 @@ builds:
       win_rate: 0.5
   - name: Skeggox
     pick_rate: 0.06
-    win_rate: 0.57
+    win_rate: 0.56
     alternates:
     - name: Titan's Bane
       pick_rate: 0.05
-      win_rate: 0.62
+      win_rate: 0.61
     - name: Blinking Abyss
       pick_rate: 0.05
-      win_rate: 0.6
+      win_rate: 0.61
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.42
@@ -77,7 +77,7 @@ builds:
     win_rate: 0.43
   - name: Hunter's Cowl
     pick_rate: 0.13
-    win_rate: 0.58
+    win_rate: 0.57
   community_relics:
   - name: Purification Beads
     pick_rate: 0.41
@@ -97,19 +97,19 @@ builds:
     win_rate: 0.43
   - name: Hunter's Cowl
     pick_rate: 0.13
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Leather Cowl
     pick_rate: 0.07
     win_rate: 0.35
   - name: Bumba's Spear
     pick_rate: 0.02
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Archmage's Gem
     pick_rate: 0.01
-    win_rate: 0.58
+    win_rate: 0.6
   - name: Bluestone Brooch
     pick_rate: 0.01
-    win_rate: 0.7
+    win_rate: 0.68
   - name: Bumba's Golden Dagger
     pick_rate: 0.01
     win_rate: 0.41
@@ -118,7 +118,7 @@ builds:
     win_rate: 0.36
   - name: Warrior's Axe
     pick_rate: 0.01
-    win_rate: 0.29
+    win_rate: 0.3
   - name: Sundering Axe
     pick_rate: 0.008
     win_rate: 0.68
@@ -167,7 +167,7 @@ builds:
     win_rate: 0.54
   - name: Sundering Arc
     pick_rate: 0.02
-    win_rate: 0.49
+    win_rate: 0.5
   - name: Phantom Shell
     pick_rate: 0.01
     win_rate: 0.58
@@ -175,26 +175,26 @@ builds:
     pick_rate: 0.005
     win_rate: 0.42
   source_url: https://smitebrain.com/gods/thanatos/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5169124024284475
-  god_matches_won: 1192
-  god_matches_played: 2306
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5158428390367554
+  god_matches_won: 1221
+  god_matches_played: 2367
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.69
     win_rate: 0.5274
-    matches: 1591
+    matches: 1633
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.41
     win_rate: 0.51
-    matches: 945
+    matches: 970
     basis: community
 - source: suggested
   archetype: core
@@ -276,13 +276,13 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.69
     win_rate: 0.5274
-    matches: 1591
+    matches: 1633
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.41
     win_rate: 0.51
-    matches: 945
+    matches: 970
     basis: community
 - source: suggested
   archetype: mana-stack

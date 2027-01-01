@@ -24,7 +24,7 @@ builds:
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.13
-      win_rate: 0.49
+      win_rate: 0.48
     - name: Freya's Tears
       pick_rate: 0.11
       win_rate: 0.46
@@ -34,10 +34,10 @@ builds:
     alternates:
     - name: Brawler’s Beat Stick
       pick_rate: 0.12
-      win_rate: 0.51
+      win_rate: 0.5
     - name: Genji's Guard
       pick_rate: 0.06
-      win_rate: 0.47
+      win_rate: 0.46
   - name: Sundering Echo
     pick_rate: 0.15
     win_rate: 0.52
@@ -47,7 +47,7 @@ builds:
       win_rate: 0.47
     - name: Brawler’s Beat Stick
       pick_rate: 0.07
-      win_rate: 0.44
+      win_rate: 0.45
   - name: Hide of the Nemean Lion
     pick_rate: 0.08
     win_rate: 0.49
@@ -60,7 +60,7 @@ builds:
       win_rate: 0.55
   - name: Medal of Defense
     pick_rate: 0.05
-    win_rate: 0.5
+    win_rate: 0.49
     alternates:
     - name: Hide of the Nemean Lion
       pick_rate: 0.04
@@ -77,7 +77,7 @@ builds:
     win_rate: 0.37
   - name: Sundering Axe
     pick_rate: 0.03
-    win_rate: 0.55
+    win_rate: 0.56
   community_relics:
   - name: Sundering Arc
     pick_rate: 0.39
@@ -97,13 +97,13 @@ builds:
     win_rate: 0.37
   - name: Sundering Axe
     pick_rate: 0.03
-    win_rate: 0.55
+    win_rate: 0.56
   - name: Hunter's Cowl
     pick_rate: 0.02
-    win_rate: 0.65
+    win_rate: 0.63
   - name: Leather Cowl
     pick_rate: 0.02
-    win_rate: 0.36
+    win_rate: 0.35
   - name: Warrior's Axe
     pick_rate: 0.02
     win_rate: 0.38
@@ -112,10 +112,10 @@ builds:
     win_rate: 0.53
   - name: Bumba's Cudgel
     pick_rate: 0.006
-    win_rate: 0.31
+    win_rate: 0.29
   - name: Bumba's Hammer
     pick_rate: 0.005
-    win_rate: 0.58
+    win_rate: 0.62
   - name: Selflessness
     pick_rate: 0.002
     win_rate: 0.25
@@ -155,34 +155,34 @@ builds:
     win_rate: 0.48
   - name: Aegis of Acceleration
     pick_rate: 0.09
-    win_rate: 0.45
+    win_rate: 0.46
   - name: Purification Beads
-    pick_rate: 0.08
+    pick_rate: 0.09
     win_rate: 0.48
   - name: Agility Relic
     pick_rate: 0.02
-    win_rate: 0.64
+    win_rate: 0.61
   source_url: https://smitebrain.com/gods/cu-chulainn/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.46930012881064836
-  god_matches_won: 1093
-  god_matches_played: 2329
+  last_verified: '2027-01-01'
+  god_win_rate: 0.4702455264253017
+  god_matches_won: 1130
+  god_matches_played: 2403
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.88
     win_rate: 0.4705
-    matches: 2050
+    matches: 2115
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.39
     win_rate: 0.43
-    matches: 908
+    matches: 937
     basis: community
 - source: suggested
   archetype: core
@@ -218,9 +218,9 @@ builds:
     Sanguine Lash, Barbed Carver, Qin''s Blade.'
   slot_scores:
     Genji's Guard:
-      total: 0.48
+      total: 0.47
       efficiency: 0.69
-      win: 0.47
+      win: 0.46
       pick: 0.09
       fit: 0.12
     Berserker's Shield:
@@ -262,13 +262,13 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.88
     win_rate: 0.4705
-    matches: 2050
+    matches: 2115
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.39
     win_rate: 0.43
-    matches: 908
+    matches: 937
     basis: community
 - source: suggested
   archetype: bruiser
@@ -306,7 +306,7 @@ builds:
     Genji's Guard:
       total: 0.48
       efficiency: 0.69
-      win: 0.47
+      win: 0.46
       pick: 0.09
       fit: 0.15
     Berserker's Shield:
@@ -381,7 +381,7 @@ builds:
     Genji's Guard:
       total: 0.47
       efficiency: 0.69
-      win: 0.47
+      win: 0.46
       pick: 0.09
       fit: 0.09
     Berserker's Shield:
@@ -462,7 +462,7 @@ builds:
     Genji's Guard:
       total: 0.47
       efficiency: 0.69
-      win: 0.47
+      win: 0.46
       pick: 0.09
       fit: 0.1
     Berserker's Shield:
@@ -529,9 +529,9 @@ builds:
     Totem of Death, Glorious Pridwen.'
   slot_scores:
     Genji's Guard:
-      total: 0.51
+      total: 0.5
       efficiency: 0.69
-      win: 0.47
+      win: 0.46
       pick: 0.09
       fit: 0.34
     Berserker's Shield:

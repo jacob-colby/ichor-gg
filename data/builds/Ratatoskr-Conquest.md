@@ -24,10 +24,10 @@ builds:
     alternates:
     - name: Briskberry Acorn
       pick_rate: 0.27
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Ashwhorl Acorn
       pick_rate: 0.09
-      win_rate: 0.53
+      win_rate: 0.54
   - name: Jotunn's Revenge
     pick_rate: 0.34
     win_rate: 0.5
@@ -44,7 +44,7 @@ builds:
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.14
-      win_rate: 0.56
+      win_rate: 0.55
     - name: The Crusher
       pick_rate: 0.1
       win_rate: 0.48
@@ -57,17 +57,17 @@ builds:
       win_rate: 0.52
     - name: Titan's Bane
       pick_rate: 0.06
-      win_rate: 0.42
+      win_rate: 0.43
   - name: Skeggox
     pick_rate: 0.05
     win_rate: 0.54
     alternates:
     - name: Heartseeker
       pick_rate: 0.07
-      win_rate: 0.61
+      win_rate: 0.6
     - name: Titan's Bane
       pick_rate: 0.05
-      win_rate: 0.61
+      win_rate: 0.6
   community_starters:
   - name: Bumba's Hammer
     pick_rate: 0.25
@@ -106,7 +106,7 @@ builds:
     win_rate: 0.56
   - name: Hunter's Cowl
     pick_rate: 0.05
-    win_rate: 0.58
+    win_rate: 0.59
   - name: Conduit Gem
     pick_rate: 0.03
     win_rate: 0.4
@@ -115,22 +115,22 @@ builds:
     win_rate: 0.55
   - name: Leather Cowl
     pick_rate: 0.02
-    win_rate: 0.4
+    win_rate: 0.39
   - name: Sands Of Time
     pick_rate: 0.02
     win_rate: 0.39
   - name: Sundering Axe
     pick_rate: 0.02
-    win_rate: 0.57
+    win_rate: 0.61
   - name: Warrior's Axe
     pick_rate: 0.01
     win_rate: 0.36
   - name: Blood-soaked Shroud
-    pick_rate: 0.005
-    win_rate: 0.6
+    pick_rate: 0.006
+    win_rate: 0.55
   - name: Bumba's Spear
-    pick_rate: 0.003
-    win_rate: 0.67
+    pick_rate: 0.004
+    win_rate: 0.57
   - name: Vampiric Shroud
     pick_rate: 0.003
     win_rate: 0.17
@@ -161,6 +161,9 @@ builds:
   - name: War Banner
     pick_rate: 0.001
     win_rate: 1.0
+  - name: War Flag
+    pick_rate: 0.001
+    win_rate: 0.0
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.49
@@ -175,32 +178,32 @@ builds:
     pick_rate: 0.08
     win_rate: 0.52
   - name: Blink Rune
-    pick_rate: 0.07
+    pick_rate: 0.06
     win_rate: 0.54
   - name: Magic Acorn
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/ratatoskr/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5119916579770595
-  god_matches_won: 982
-  god_matches_played: 1918
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5122199592668024
+  god_matches_won: 1006
+  god_matches_played: 1964
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.37
     win_rate: 0.5514
-    matches: 710
+    matches: 727
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.49
     win_rate: 0.49
-    matches: 940
+    matches: 962
     basis: community
 - source: suggested
   archetype: core
@@ -282,13 +285,13 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.37
     win_rate: 0.5514
-    matches: 710
+    matches: 727
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.49
     win_rate: 0.49
-    matches: 940
+    matches: 962
     basis: community
 - source: suggested
   archetype: mana-stack

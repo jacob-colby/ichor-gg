@@ -72,14 +72,14 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.76
     win_rate: 0.5205
-    matches: 1604
+    matches: 1655
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.59
     win_rate: 0.54
-    matches: 1245
+    matches: 1285
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Pendulum Blade
-    reason: Conquest community 58% win over 633 matches (vs 52% on this god), taking
+    reason: Conquest community 58% win over 653 matches (vs 52% on this god), taking
       the model's weakest slot from Pendulum Blade
   borrowed_from: Conquest
   starter: *id001
