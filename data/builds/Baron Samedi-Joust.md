@@ -70,16 +70,16 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.31
-    win_rate: 0.5074
-    matches: 425
+    pick_rate: 0.3
+    win_rate: 0.5067
+    matches: 426
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
-    pick_rate: 0.39
+    pick_rate: 0.38
     win_rate: 0.5
-    matches: 535
+    matches: 539
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Lifebinder
     removed: Lotus Sickle
-    reason: Conquest community 57% win over 274 matches (vs 50% on this god), taking
+    reason: Conquest community 57% win over 284 matches (vs 50% on this god), taking
       the model's weakest slot from Lotus Sickle
   borrowed_from: Conquest
   starter: *id001

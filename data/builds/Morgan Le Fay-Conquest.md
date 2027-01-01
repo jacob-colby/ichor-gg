@@ -14,30 +14,30 @@ builds:
     alternates:
     - name: Lifebinder
       pick_rate: 0.15
-      win_rate: 0.59
+      win_rate: 0.58
     - name: Chronos' Pendant
       pick_rate: 0.09
-      win_rate: 0.54
+      win_rate: 0.55
   - name: Chronos' Pendant
     pick_rate: 0.1
     win_rate: 0.46
     alternates:
     - name: Spear of Desolation
       pick_rate: 0.14
-      win_rate: 0.45
+      win_rate: 0.46
     - name: Soul Reaver
       pick_rate: 0.08
       win_rate: 0.56
   - name: Rod of Tahuti
     pick_rate: 0.13
-    win_rate: 0.46
+    win_rate: 0.48
     alternates:
     - name: Soul Gem
       pick_rate: 0.12
       win_rate: 0.52
     - name: Freya's Tears
-      pick_rate: 0.07
-      win_rate: 0.54
+      pick_rate: 0.08
+      win_rate: 0.53
   - name: Obsidian Shard
     pick_rate: 0.08
     win_rate: 0.53
@@ -47,37 +47,37 @@ builds:
       win_rate: 0.52
     - name: Soul Reaver
       pick_rate: 0.08
-      win_rate: 0.45
+      win_rate: 0.46
   - name: Soul Reaver
     pick_rate: 0.05
-    win_rate: 0.6
+    win_rate: 0.61
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.09
       win_rate: 0.6
     - name: Rod of Tahuti
       pick_rate: 0.07
-      win_rate: 0.62
+      win_rate: 0.63
   - name: Evil Eye
     pick_rate: 0.03
-    win_rate: 0.47
+    win_rate: 0.5
     alternates:
     - name: Obsidian Shard
       pick_rate: 0.03
-      win_rate: 0.53
-    - name: Oracle Staff
+      win_rate: 0.54
+    - name: Soul Reaver
       pick_rate: 0.02
-      win_rate: 0.59
+      win_rate: 0.52
   community_starters:
   - name: Bluestone Brooch
     pick_rate: 0.31
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.23
-    win_rate: 0.44
+    win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.14
-    win_rate: 0.53
+    win_rate: 0.54
   community_relics:
   - name: Aegis of Acceleration
     pick_rate: 0.35
@@ -91,13 +91,13 @@ builds:
   starter_sightings:
   - name: Bluestone Brooch
     pick_rate: 0.31
-    win_rate: 0.57
+    win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.23
-    win_rate: 0.44
+    win_rate: 0.43
   - name: Archmage's Gem
     pick_rate: 0.14
-    win_rate: 0.53
+    win_rate: 0.54
   - name: Conduit Gem
     pick_rate: 0.12
     win_rate: 0.39
@@ -106,7 +106,7 @@ builds:
     win_rate: 0.61
   - name: Sands Of Time
     pick_rate: 0.05
-    win_rate: 0.37
+    win_rate: 0.36
   - name: Heroism
     pick_rate: 0.02
     win_rate: 0.67
@@ -164,34 +164,34 @@ builds:
     win_rate: 0.59
   - name: Phantom Shell
     pick_rate: 0.08
-    win_rate: 0.52
+    win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.07
-    win_rate: 0.5
+    win_rate: 0.49
   - name: Agility Relic
     pick_rate: 0.008
     win_rate: 0.6
   source_url: https://smitebrain.com/gods/morgan-le-fay/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5085995085995086
-  god_matches_won: 621
-  god_matches_played: 1221
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5111287758346582
+  god_matches_won: 643
+  god_matches_played: 1258
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.54
-    win_rate: 0.5146
-    matches: 659
+    win_rate: 0.5161
+    matches: 679
     basis: community
   relic:
     name: Aegis of Acceleration
     pick_rate: 0.35
     win_rate: 0.49
-    matches: 427
+    matches: 440
     basis: community
 - source: suggested
   archetype: core
@@ -272,14 +272,14 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.54
-    win_rate: 0.5146
-    matches: 659
+    win_rate: 0.5161
+    matches: 679
     basis: community
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.35
     win_rate: 0.49
-    matches: 427
+    matches: 440
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -995,8 +995,8 @@ builds:
     swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
   - vs_tag: physical_heavy
-    swap: Freya's Tears — physical protection
-    swap_item: Freya's Tears
+    swap: Kinetic Cuirass — physical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: sustain
     swap: Contagion — anti-heal
     swap_item: Contagion
@@ -1023,19 +1023,19 @@ builds:
     Soul Reaver:
       total: 0.5
       efficiency: 0.46
-      win: 0.6
+      win: 0.61
       pick: 0.11
       fit: 0.42
     Rod of Tahuti:
-      total: 0.57
+      total: 0.58
       efficiency: 0.81
-      win: 0.46
+      win: 0.48
       pick: 0.2
       fit: 0.47
     Lifebinder:
       total: 0.54
       efficiency: 0.47
-      win: 0.59
+      win: 0.58
       pick: 0.15
       fit: 0.69
     Soul Gem:
@@ -1106,15 +1106,15 @@ builds:
       pick: 0.13
       fit: 0.47
     Soul Reaver:
-      total: 0.51
+      total: 0.52
       efficiency: 0.46
-      win: 0.6
+      win: 0.61
       pick: 0.11
       fit: 0.5
     Rod of Tahuti:
-      total: 0.57
+      total: 0.58
       efficiency: 0.81
-      win: 0.46
+      win: 0.48
       pick: 0.2
       fit: 0.44
     Soul Gem:
@@ -1184,15 +1184,15 @@ builds:
       pick: 0.13
       fit: 0.52
     Soul Reaver:
-      total: 0.49
+      total: 0.5
       efficiency: 0.46
-      win: 0.6
+      win: 0.61
       pick: 0.11
       fit: 0.37
     Rod of Tahuti:
-      total: 0.56
+      total: 0.57
       efficiency: 0.81
-      win: 0.46
+      win: 0.48
       pick: 0.2
       fit: 0.42
     Soul Gem:
@@ -1250,10 +1250,10 @@ builds:
       pick: 0.0
       fit: 0.63
     Freya's Tears:
-      total: 0.53
+      total: 0.52
       efficiency: 0.61
-      win: 0.54
-      pick: 0.11
+      win: 0.53
+      pick: 0.12
       fit: 0.44
     Spear of Desolation:
       total: 0.5
@@ -1262,9 +1262,9 @@ builds:
       pick: 0.21
       fit: 0.47
     Rod of Tahuti:
-      total: 0.55
+      total: 0.56
       efficiency: 0.81
-      win: 0.46
+      win: 0.48
       pick: 0.2
       fit: 0.36
     Amanita Charm:
@@ -1297,8 +1297,8 @@ builds:
   - Rod of Tahuti
   - Soul Gem
   flex_slots:
-  - The Cosmic Horror
   - Soul Reaver
+  - The Cosmic Horror
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
@@ -1339,15 +1339,15 @@ builds:
       pick: 0.13
       fit: 0.69
     Soul Reaver:
-      total: 0.49
+      total: 0.5
       efficiency: 0.46
-      win: 0.6
+      win: 0.61
       pick: 0.11
       fit: 0.37
     Rod of Tahuti:
-      total: 0.59
+      total: 0.6
       efficiency: 0.81
-      win: 0.46
+      win: 0.48
       pick: 0.2
       fit: 0.59
     Soul Gem:
@@ -1371,8 +1371,8 @@ builds:
   - Bracer of The Abyss
   - Nimble Ring
   - Bragi's Harp
+  - Soul Reaver
   - Rod of Tahuti
-  - Obsidian Shard
   - Soul Gem
   flex_slots:
   - Bragi's Harp
@@ -1391,7 +1391,7 @@ builds:
     swap: Contagion — anti-heal
     swap_item: Contagion
   rationale: 'Basic-attack DPS skew (efficiency + fit + win/pick). Underrated for
-    this god: Lifebinder, Gluttonous Grimoire, Obsidian Shard, Soul Reaver, Amanita
+    this god: Lifebinder, Gluttonous Grimoire, Soul Reaver, Obsidian Shard, Amanita
     Charm, Blood-Bound Book, Genji''s Guard, Nimble Ring, Ethereal Staff, Phoenix
     Feather, Yogi''s Necklace, Bragi''s Harp, Bancroft''s Talon, Death Metal, Oni
     Hunter''s Garb, Bracer of The Abyss, Spear of the Magus, Chandra''s Grace, The
@@ -1416,18 +1416,18 @@ builds:
       win: 0.46
       pick: 0.0
       fit: 0.51
+    Soul Reaver:
+      total: 0.49
+      efficiency: 0.46
+      win: 0.61
+      pick: 0.11
+      fit: 0.31
     Rod of Tahuti:
       total: 0.54
       efficiency: 0.81
-      win: 0.46
+      win: 0.48
       pick: 0.2
       fit: 0.23
-    Obsidian Shard:
-      total: 0.48
-      efficiency: 0.54
-      win: 0.53
-      pick: 0.13
-      fit: 0.33
     Soul Gem:
       total: 0.55
       efficiency: 0.59
@@ -1435,8 +1435,8 @@ builds:
       pick: 0.19
       fit: 0.67
   community_ordered:
+  - Soul Reaver
   - Rod of Tahuti
-  - Obsidian Shard
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -1446,30 +1446,30 @@ builds:
   slot_order:
   - Genji's Guard
   - Spear of Desolation
-  - The Cosmic Horror
-  - Rod of Tahuti
   - Obsidian Shard
+  - Soul Reaver
+  - Rod of Tahuti
   - Soul Gem
   flex_slots:
   - Obsidian Shard
-  - The Cosmic Horror
+  - Soul Reaver
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Dreamer's Idol — CC-immunity / cleanse
     swap_item: Dreamer's Idol
   - vs_tag: magic_heavy
-    swap: Freya's Tears — magical protection
-    swap_item: Freya's Tears
-  - vs_tag: physical_heavy
-    swap: Amanita Charm — physical protection
+    swap: Amanita Charm — magical protection
     swap_item: Amanita Charm
+  - vs_tag: physical_heavy
+    swap: Freya's Tears — physical protection
+    swap_item: Freya's Tears
   - vs_tag: sustain
     swap: Contagion — anti-heal
     swap_item: Contagion
   rationale: 'Ability-uptime skew — Cooldown Rate is a rate, not a reduction (efficiency
     + fit + win/pick). Underrated for this god: Genji''s Guard, Lifebinder, Obsidian
-    Shard, Chandra''s Grace, The Cosmic Horror, Freya''s Tears, Amanita Charm, Chronos''
-    Pendant, Heartwood Charm, Gluttonous Grimoire, Shield of the Phoenix, Screeching
+    Shard, Chandra''s Grace, The Cosmic Horror, Amanita Charm, Chronos'' Pendant,
+    Freya''s Tears, Heartwood Charm, Gluttonous Grimoire, Shield of the Phoenix, Screeching
     Gargoyle, Phoenix Feather, Ethereal Staff, Yogi''s Necklace, Eye of Erebus, Gem
     of Focus, Oni Hunter''s Garb, Damaru, Blood-Bound Book, Kinetic Cuirass, Triton''s
     Conch, Gladiator''s Shield, Totem of Death, Glorious Pridwen, Regrowth Striders.'
@@ -1486,24 +1486,24 @@ builds:
       win: 0.48
       pick: 0.21
       fit: 0.64
-    The Cosmic Horror:
-      total: 0.49
-      efficiency: 0.52
-      win: 0.46
-      pick: 0.0
-      fit: 0.64
-    Rod of Tahuti:
-      total: 0.54
-      efficiency: 0.81
-      win: 0.46
-      pick: 0.2
-      fit: 0.28
     Obsidian Shard:
       total: 0.49
       efficiency: 0.54
       win: 0.53
       pick: 0.13
       fit: 0.38
+    Soul Reaver:
+      total: 0.49
+      efficiency: 0.46
+      win: 0.61
+      pick: 0.11
+      fit: 0.31
+    Rod of Tahuti:
+      total: 0.55
+      efficiency: 0.81
+      win: 0.48
+      pick: 0.2
+      fit: 0.28
     Soul Gem:
       total: 0.57
       efficiency: 0.53
@@ -1512,8 +1512,9 @@ builds:
       fit: 0.94
   community_ordered:
   - Spear of Desolation
-  - Rod of Tahuti
   - Obsidian Shard
+  - Soul Reaver
+  - Rod of Tahuti
   - Soul Gem
   starter: *id001
   relic: *id002
@@ -1572,9 +1573,9 @@ builds:
       pick: 0.0
       fit: 0.26
     Rod of Tahuti:
-      total: 0.55
+      total: 0.56
       efficiency: 0.81
-      win: 0.46
+      win: 0.48
       pick: 0.2
       fit: 0.31
     Obsidian Shard:
@@ -1651,15 +1652,15 @@ builds:
       pick: 0.13
       fit: 0.51
     Soul Reaver:
-      total: 0.5
+      total: 0.51
       efficiency: 0.46
-      win: 0.6
+      win: 0.61
       pick: 0.11
       fit: 0.43
     Rod of Tahuti:
-      total: 0.56
+      total: 0.57
       efficiency: 0.81
-      win: 0.46
+      win: 0.48
       pick: 0.2
       fit: 0.41
     Soul Gem:
@@ -1729,9 +1730,9 @@ builds:
       pick: 0.0
       fit: 0.62
     Rod of Tahuti:
-      total: 0.57
+      total: 0.58
       efficiency: 0.81
-      win: 0.46
+      win: 0.48
       pick: 0.2
       fit: 0.47
     Obsidian Shard:

@@ -6,7 +6,7 @@ builds:
 - source: community
   aspect: Aspect of the Triumphant
   aspect_pick_rate: 0.39
-  aspect_win_rate: 0.54
+  aspect_win_rate: 0.53
   slot_order:
   - name: Gauntlet of Thebes
     pick_rate: 0.32
@@ -14,30 +14,30 @@ builds:
     alternates:
     - name: Stampede
       pick_rate: 0.1
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Spear of Desolation
       pick_rate: 0.08
-      win_rate: 0.61
+      win_rate: 0.6
   - name: Stampede
     pick_rate: 0.16
     win_rate: 0.57
     alternates:
-    - name: Freya's Tears
-      pick_rate: 0.1
-      win_rate: 0.52
     - name: Genji's Guard
       pick_rate: 0.1
       win_rate: 0.61
+    - name: Freya's Tears
+      pick_rate: 0.1
+      win_rate: 0.51
   - name: Freya's Tears
     pick_rate: 0.17
     win_rate: 0.56
     alternates:
     - name: Genji's Guard
       pick_rate: 0.1
-      win_rate: 0.53
+      win_rate: 0.52
     - name: Stampede
       pick_rate: 0.07
-      win_rate: 0.47
+      win_rate: 0.48
   - name: Rod of Tahuti
     pick_rate: 0.08
     win_rate: 0.57
@@ -46,7 +46,7 @@ builds:
       pick_rate: 0.12
       win_rate: 0.52
     - name: Shell of Rebuke
-      pick_rate: 0.08
+      pick_rate: 0.07
       win_rate: 0.61
   - name: Shell of Rebuke
     pick_rate: 0.04
@@ -54,65 +54,65 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.05
-      win_rate: 0.54
+      win_rate: 0.56
     - name: Rod of Tahuti
       pick_rate: 0.04
-      win_rate: 0.71
+      win_rate: 0.7
   - name: Engraved Guard
     pick_rate: 0.03
     win_rate: 0.66
     alternates:
     - name: Sage's Ring
-      pick_rate: 0.02
-      win_rate: 0.63
+      pick_rate: 0.03
+      win_rate: 0.62
     - name: Legionnaire Armor
       pick_rate: 0.02
-      win_rate: 0.59
+      win_rate: 0.57
   community_starters:
   - name: Selflessness
     pick_rate: 0.34
     win_rate: 0.48
   - name: Archmage's Gem
     pick_rate: 0.17
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Heroism
     pick_rate: 0.16
     win_rate: 0.62
   community_relics:
   - name: Phantom Shell
     pick_rate: 0.44
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.18
     win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.14
-    win_rate: 0.49
+    win_rate: 0.48
   starter_sightings:
   - name: Selflessness
     pick_rate: 0.34
     win_rate: 0.48
   - name: Archmage's Gem
     pick_rate: 0.17
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Heroism
     pick_rate: 0.16
     win_rate: 0.62
   - name: Conduit Gem
     pick_rate: 0.14
-    win_rate: 0.48
+    win_rate: 0.49
   - name: Bluestone Brooch
     pick_rate: 0.03
-    win_rate: 0.64
+    win_rate: 0.61
   - name: Bluestone Pendant
     pick_rate: 0.03
-    win_rate: 0.36
+    win_rate: 0.37
   - name: Pendulum of the Ages
     pick_rate: 0.03
-    win_rate: 0.68
+    win_rate: 0.67
   - name: War Flag
     pick_rate: 0.03
-    win_rate: 0.43
+    win_rate: 0.45
   - name: Sands Of Time
     pick_rate: 0.02
     win_rate: 0.43
@@ -140,43 +140,43 @@ builds:
   relic_sightings:
   - name: Phantom Shell
     pick_rate: 0.44
-    win_rate: 0.51
+    win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.18
     win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.14
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Sundering Arc
     pick_rate: 0.13
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Blink Rune
     pick_rate: 0.1
     win_rate: 0.66
   - name: Agility Relic
-    pick_rate: 0.009
-    win_rate: 0.64
+    pick_rate: 0.01
+    win_rate: 0.67
   source_url: https://smitebrain.com/gods/ganesha/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5268745852687459
-  god_matches_won: 794
-  god_matches_played: 1507
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5242091672046482
+  god_matches_won: 812
+  god_matches_played: 1549
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.5
     win_rate: 0.5248
-    matches: 754
+    matches: 774
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.44
-    win_rate: 0.51
-    matches: 663
+    win_rate: 0.5
+    matches: 682
     basis: community
 - source: suggested
   archetype: core
@@ -256,13 +256,13 @@ builds:
     upgrade: Heroism
     pick_rate: 0.5
     win_rate: 0.5248
-    matches: 754
+    matches: 774
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.44
-    win_rate: 0.51
-    matches: 663
+    win_rate: 0.5
+    matches: 682
     basis: community
 - source: suggested
   archetype: bruiser

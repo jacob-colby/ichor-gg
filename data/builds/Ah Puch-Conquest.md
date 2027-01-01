@@ -5,114 +5,114 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Death March
-  aspect_pick_rate: 0.41
-  aspect_win_rate: 0.47
+  aspect_pick_rate: 0.42
+  aspect_win_rate: 0.48
   slot_order:
   - name: Book of Thoth
     pick_rate: 0.17
-    win_rate: 0.45
+    win_rate: 0.47
     alternates:
     - name: Lifebinder
       pick_rate: 0.13
-      win_rate: 0.47
-    - name: Gem of Isolation
+      win_rate: 0.49
+    - name: Chronos' Pendant
       pick_rate: 0.08
-      win_rate: 0.39
+      win_rate: 0.43
   - name: Spear of Desolation
     pick_rate: 0.13
     win_rate: 0.45
     alternates:
     - name: Prophetic Cloak
       pick_rate: 0.1
-      win_rate: 0.49
+      win_rate: 0.5
     - name: Chronos' Pendant
       pick_rate: 0.09
-      win_rate: 0.51
+      win_rate: 0.52
   - name: Gem of Isolation
     pick_rate: 0.09
-    win_rate: 0.59
+    win_rate: 0.57
     alternates:
     - name: Shield of the Phoenix
       pick_rate: 0.09
-      win_rate: 0.47
+      win_rate: 0.48
     - name: Rod of Tahuti
       pick_rate: 0.07
-      win_rate: 0.44
+      win_rate: 0.45
   - name: Rod of Tahuti
-    pick_rate: 0.11
-    win_rate: 0.54
+    pick_rate: 0.12
+    win_rate: 0.53
     alternates:
     - name: Freya's Tears
       pick_rate: 0.09
-      win_rate: 0.54
+      win_rate: 0.53
     - name: Soul Reaver
       pick_rate: 0.07
-      win_rate: 0.51
-  - name: Soul Reaver
+      win_rate: 0.52
+  - name: Obsidian Shard
     pick_rate: 0.06
-    win_rate: 0.44
+    win_rate: 0.53
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.08
-      win_rate: 0.57
-    - name: Obsidian Shard
+      pick_rate: 0.07
+      win_rate: 0.56
+    - name: Soul Reaver
       pick_rate: 0.06
-      win_rate: 0.53
+      win_rate: 0.45
   - name: Oracle Staff
     pick_rate: 0.04
     win_rate: 0.46
     alternates:
+    - name: Obsidian Shard
+      pick_rate: 0.03
+      win_rate: 0.61
     - name: Soul Reaver
       pick_rate: 0.03
       win_rate: 0.73
-    - name: Obsidian Shard
-      pick_rate: 0.03
-      win_rate: 0.62
   community_starters:
   - name: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.57
+    pick_rate: 0.39
+    win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.29
     win_rate: 0.43
   - name: Pendulum of the Ages
     pick_rate: 0.09
-    win_rate: 0.55
+    win_rate: 0.54
   community_relics:
   - name: Aegis of Acceleration
     pick_rate: 0.48
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Purification Beads
     pick_rate: 0.33
-    win_rate: 0.45
+    win_rate: 0.46
   - name: Phantom Shell
     pick_rate: 0.12
-    win_rate: 0.52
+    win_rate: 0.51
   starter_sightings:
   - name: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.57
+    pick_rate: 0.39
+    win_rate: 0.58
   - name: Bluestone Pendant
     pick_rate: 0.29
     win_rate: 0.43
   - name: Pendulum of the Ages
     pick_rate: 0.09
-    win_rate: 0.55
-  - name: Archmage's Gem
-    pick_rate: 0.07
-    win_rate: 0.47
+    win_rate: 0.54
   - name: Sands Of Time
     pick_rate: 0.07
     win_rate: 0.38
+  - name: Archmage's Gem
+    pick_rate: 0.06
+    win_rate: 0.46
   - name: Conduit Gem
     pick_rate: 0.05
-    win_rate: 0.49
+    win_rate: 0.51
   - name: Bumba's Cudgel
-    pick_rate: 0.01
-    win_rate: 0.36
+    pick_rate: 0.02
+    win_rate: 0.43
   - name: Bumba's Hammer
     pick_rate: 0.01
-    win_rate: 0.6
+    win_rate: 0.62
   - name: Vampiric Shroud
     pick_rate: 0.007
     win_rate: 0.17
@@ -131,43 +131,43 @@ builds:
   relic_sightings:
   - name: Aegis of Acceleration
     pick_rate: 0.48
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Purification Beads
     pick_rate: 0.33
-    win_rate: 0.45
+    win_rate: 0.46
   - name: Phantom Shell
     pick_rate: 0.12
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Sundering Arc
     pick_rate: 0.04
     win_rate: 0.42
   - name: Agility Relic
     pick_rate: 0.02
-    win_rate: 0.44
+    win_rate: 0.5
   - name: Blink Rune
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.5
   source_url: https://smitebrain.com/gods/ah-puch/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.4937853107344633
-  god_matches_won: 437
-  god_matches_played: 885
+  last_verified: '2027-01-01'
+  god_win_rate: 0.498371335504886
+  god_matches_won: 459
+  god_matches_played: 921
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.69
-    win_rate: 0.5112
-    matches: 611
+    pick_rate: 0.68
+    win_rate: 0.516
+    matches: 626
     basis: community
   relic:
     name: Aegis of Acceleration
     pick_rate: 0.48
-    win_rate: 0.52
-    matches: 425
+    win_rate: 0.53
+    matches: 442
     basis: community
 - source: suggested
   archetype: core
@@ -247,15 +247,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.69
-    win_rate: 0.5112
-    matches: 611
+    pick_rate: 0.68
+    win_rate: 0.516
+    matches: 626
     basis: community
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.48
-    win_rate: 0.52
-    matches: 425
+    win_rate: 0.53
+    matches: 442
     basis: community
 - source: suggested
   archetype: mana-stack

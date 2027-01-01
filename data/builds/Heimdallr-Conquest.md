@@ -9,12 +9,12 @@ builds:
   aspect_win_rate: 0.56
   slot_order:
   - name: Devourer's Gauntlet
-    pick_rate: 0.53
+    pick_rate: 0.52
     win_rate: 0.46
     alternates:
     - name: Eye of Erebus
-      pick_rate: 0.16
-      win_rate: 0.59
+      pick_rate: 0.17
+      win_rate: 0.58
     - name: Shifter's Shield
       pick_rate: 0.05
       win_rate: 0.51
@@ -24,10 +24,10 @@ builds:
     alternates:
     - name: Shifter's Shield
       pick_rate: 0.13
-      win_rate: 0.56
+      win_rate: 0.57
     - name: Brawler’s Beat Stick
       pick_rate: 0.07
-      win_rate: 0.59
+      win_rate: 0.58
   - name: Dominance
     pick_rate: 0.23
     win_rate: 0.46
@@ -53,11 +53,11 @@ builds:
     win_rate: 0.53
     alternates:
     - name: Deathbringer
-      pick_rate: 0.09
+      pick_rate: 0.1
       win_rate: 0.49
     - name: Freya's Tears
       pick_rate: 0.04
-      win_rate: 0.59
+      win_rate: 0.58
   - name: Blinking Abyss
     pick_rate: 0.03
     win_rate: 0.46
@@ -77,11 +77,11 @@ builds:
     win_rate: 0.61
   - name: Gilded Arrow
     pick_rate: 0.13
-    win_rate: 0.29
+    win_rate: 0.3
   community_relics:
   - name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.48
+    win_rate: 0.47
   - name: Aegis of Acceleration
     pick_rate: 0.25
     win_rate: 0.48
@@ -97,13 +97,13 @@ builds:
     win_rate: 0.61
   - name: Gilded Arrow
     pick_rate: 0.13
-    win_rate: 0.29
+    win_rate: 0.3
   - name: Bluestone Pendant
     pick_rate: 0.11
-    win_rate: 0.53
+    win_rate: 0.52
   - name: Hunter's Cowl
     pick_rate: 0.1
-    win_rate: 0.56
+    win_rate: 0.55
   - name: Leather Cowl
     pick_rate: 0.06
     win_rate: 0.38
@@ -112,13 +112,13 @@ builds:
     win_rate: 0.55
   - name: Warrior's Axe
     pick_rate: 0.04
-    win_rate: 0.6
+    win_rate: 0.59
   - name: Death's Embrace
     pick_rate: 0.03
     win_rate: 0.53
   - name: Death's Toll
     pick_rate: 0.02
-    win_rate: 0.38
+    win_rate: 0.39
   - name: War Flag
     pick_rate: 0.008
     win_rate: 0.5
@@ -126,11 +126,11 @@ builds:
     pick_rate: 0.007
     win_rate: 0.26
   - name: Bumba's Hammer
-    pick_rate: 0.006
-    win_rate: 0.5
+    pick_rate: 0.007
+    win_rate: 0.52
   - name: War Banner
     pick_rate: 0.005
-    win_rate: 0.75
+    win_rate: 0.76
   - name: Conduit Gem
     pick_rate: 0.004
     win_rate: 0.36
@@ -138,8 +138,8 @@ builds:
     pick_rate: 0.004
     win_rate: 0.46
   - name: Bumba's Cudgel
-    pick_rate: 0.002
-    win_rate: 0.29
+    pick_rate: 0.003
+    win_rate: 0.33
   - name: Heroism
     pick_rate: 0.002
     win_rate: 0.86
@@ -164,7 +164,7 @@ builds:
   relic_sightings:
   - name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.48
+    win_rate: 0.47
   - name: Aegis of Acceleration
     pick_rate: 0.25
     win_rate: 0.48
@@ -173,34 +173,34 @@ builds:
     win_rate: 0.6
   - name: Phantom Shell
     pick_rate: 0.06
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Blink Rune
     pick_rate: 0.05
-    win_rate: 0.52
+    win_rate: 0.51
   - name: Agility Relic
     pick_rate: 0.03
-    win_rate: 0.54
+    win_rate: 0.53
   source_url: https://smitebrain.com/gods/heimdallr/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.49970760233918127
-  god_matches_won: 1709
-  god_matches_played: 3420
+  last_verified: '2027-01-01'
+  god_win_rate: 0.4998583168036271
+  god_matches_won: 1764
+  god_matches_played: 3529
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.4
-    win_rate: 0.4385
-    matches: 1368
+    win_rate: 0.4418
+    matches: 1412
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.48
-    matches: 1573
+    win_rate: 0.47
+    matches: 1623
     basis: community
 - source: suggested
   archetype: core
@@ -281,14 +281,14 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.4
-    win_rate: 0.4385
-    matches: 1368
+    win_rate: 0.4418
+    matches: 1412
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.46
-    win_rate: 0.48
-    matches: 1573
+    win_rate: 0.47
+    matches: 1623
     basis: community
 - source: suggested
   archetype: mana-stack

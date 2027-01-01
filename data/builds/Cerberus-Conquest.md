@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of Souls
-  aspect_pick_rate: 0.18
+  aspect_pick_rate: 0.19
   aspect_win_rate: 0.44
   slot_order:
   - name: Gauntlet of Thebes
@@ -17,34 +17,34 @@ builds:
       win_rate: 0.45
     - name: Shifter's Shield
       pick_rate: 0.09
-      win_rate: 0.37
+      win_rate: 0.38
   - name: Freya's Tears
     pick_rate: 0.16
     win_rate: 0.46
     alternates:
     - name: Genji's Guard
       pick_rate: 0.16
-      win_rate: 0.53
+      win_rate: 0.54
     - name: Stampede
       pick_rate: 0.12
-      win_rate: 0.46
+      win_rate: 0.45
   - name: Genji's Guard
     pick_rate: 0.11
     win_rate: 0.52
     alternates:
     - name: Freya's Tears
       pick_rate: 0.24
-      win_rate: 0.49
+      win_rate: 0.5
     - name: Shell of Rebuke
       pick_rate: 0.09
       win_rate: 0.5
   - name: Shell of Rebuke
     pick_rate: 0.14
-    win_rate: 0.56
+    win_rate: 0.55
     alternates:
     - name: Freya's Tears
       pick_rate: 0.16
-      win_rate: 0.47
+      win_rate: 0.48
     - name: Genji's Guard
       pick_rate: 0.07
       win_rate: 0.62
@@ -54,10 +54,10 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.5
+      win_rate: 0.49
     - name: Shell of Rebuke
       pick_rate: 0.04
-      win_rate: 0.63
+      win_rate: 0.61
   - name: Medal of Defense
     pick_rate: 0.04
     win_rate: 0.48
@@ -66,18 +66,18 @@ builds:
       pick_rate: 0.03
       win_rate: 0.57
     - name: Engraved Guard
-      pick_rate: 0.03
+      pick_rate: 0.02
       win_rate: 0.71
   community_starters:
   - name: Bluestone Pendant
-    pick_rate: 0.23
+    pick_rate: 0.22
     win_rate: 0.38
   - name: Bluestone Brooch
     pick_rate: 0.19
-    win_rate: 0.51
+    win_rate: 0.53
   - name: Conduit Gem
-    pick_rate: 0.14
-    win_rate: 0.44
+    pick_rate: 0.15
+    win_rate: 0.45
   community_relics:
   - name: Phantom Shell
     pick_rate: 0.36
@@ -86,30 +86,30 @@ builds:
     pick_rate: 0.29
     win_rate: 0.52
   - name: Sundering Arc
-    pick_rate: 0.24
-    win_rate: 0.46
+    pick_rate: 0.23
+    win_rate: 0.47
   starter_sightings:
   - name: Bluestone Pendant
-    pick_rate: 0.23
+    pick_rate: 0.22
     win_rate: 0.38
   - name: Bluestone Brooch
     pick_rate: 0.19
-    win_rate: 0.51
+    win_rate: 0.53
   - name: Conduit Gem
-    pick_rate: 0.14
-    win_rate: 0.44
+    pick_rate: 0.15
+    win_rate: 0.45
   - name: Selflessness
     pick_rate: 0.13
-    win_rate: 0.49
+    win_rate: 0.48
   - name: Heroism
     pick_rate: 0.1
-    win_rate: 0.67
+    win_rate: 0.68
   - name: Archmage's Gem
     pick_rate: 0.08
-    win_rate: 0.53
+    win_rate: 0.55
   - name: Warrior's Axe
     pick_rate: 0.04
-    win_rate: 0.39
+    win_rate: 0.37
   - name: Sundering Axe
     pick_rate: 0.03
     win_rate: 0.65
@@ -139,11 +139,11 @@ builds:
     pick_rate: 0.29
     win_rate: 0.52
   - name: Sundering Arc
-    pick_rate: 0.24
-    win_rate: 0.46
+    pick_rate: 0.23
+    win_rate: 0.47
   - name: Purification Beads
     pick_rate: 0.06
-    win_rate: 0.57
+    win_rate: 0.56
   - name: Aegis of Acceleration
     pick_rate: 0.05
     win_rate: 0.42
@@ -151,26 +151,26 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   source_url: https://smitebrain.com/gods/cerberus/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.4749082007343941
-  god_matches_won: 388
-  god_matches_played: 817
+  last_verified: '2027-01-01'
+  god_win_rate: 0.4773809523809524
+  god_matches_won: 401
+  god_matches_played: 840
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.42
-    win_rate: 0.4388
-    matches: 343
+    pick_rate: 0.41
+    win_rate: 0.4495
+    matches: 344
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.36
     win_rate: 0.44
-    matches: 294
+    matches: 302
     basis: community
 - source: suggested
   archetype: core
@@ -214,7 +214,7 @@ builds:
     Kinetic Cuirass:
       total: 0.48
       efficiency: 0.61
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.67
     Freya's Tears:
@@ -224,21 +224,21 @@ builds:
       pick: 0.22
       fit: 0.51
     Shell of Rebuke:
-      total: 0.47
+      total: 0.46
       efficiency: 0.41
-      win: 0.56
+      win: 0.55
       pick: 0.23
       fit: 0.4
     Stampede:
       total: 0.45
       efficiency: 0.52
-      win: 0.46
+      win: 0.45
       pick: 0.16
       fit: 0.36
     Amanita Charm:
-      total: 0.49
+      total: 0.5
       efficiency: 0.69
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.57
   community_ordered:
@@ -249,15 +249,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.42
-    win_rate: 0.4388
-    matches: 343
+    pick_rate: 0.41
+    win_rate: 0.4495
+    matches: 344
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.36
     win_rate: 0.44
-    matches: 294
+    matches: 302
     basis: community
 - source: suggested
   archetype: bruiser
@@ -301,13 +301,13 @@ builds:
     Kinetic Cuirass:
       total: 0.48
       efficiency: 0.61
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.65
     Shield of the Phoenix:
       total: 0.49
       efficiency: 0.58
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.79
     Freya's Tears:
@@ -317,15 +317,15 @@ builds:
       pick: 0.22
       fit: 0.45
     Shell of Rebuke:
-      total: 0.46
+      total: 0.45
       efficiency: 0.41
-      win: 0.56
+      win: 0.55
       pick: 0.23
       fit: 0.34
     Amanita Charm:
       total: 0.54
       efficiency: 0.69
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.85
   community_ordered:
@@ -344,8 +344,8 @@ builds:
   - Shell of Rebuke
   - Amanita Charm
   flex_slots:
-  - Shell of Rebuke
   - Screeching Gargoyle
+  - Shell of Rebuke
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -370,7 +370,7 @@ builds:
     Screeching Gargoyle:
       total: 0.45
       efficiency: 0.53
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.63
     Genji's Guard:
@@ -382,7 +382,7 @@ builds:
     Kinetic Cuirass:
       total: 0.46
       efficiency: 0.61
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.52
     Freya's Tears:
@@ -394,13 +394,13 @@ builds:
     Shell of Rebuke:
       total: 0.45
       efficiency: 0.41
-      win: 0.56
+      win: 0.55
       pick: 0.23
       fit: 0.3
     Amanita Charm:
-      total: 0.47
+      total: 0.48
       efficiency: 0.69
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.42
   community_ordered:
@@ -451,13 +451,13 @@ builds:
     Bracer of The Abyss:
       total: 0.39
       efficiency: 0.53
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.24
     Nimble Ring:
       total: 0.42
       efficiency: 0.58
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.31
     Freya's Tears:
@@ -469,13 +469,13 @@ builds:
     Bragi's Harp:
       total: 0.4
       efficiency: 0.48
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.44
     Amanita Charm:
-      total: 0.46
+      total: 0.47
       efficiency: 0.69
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.36
   community_ordered:
@@ -493,8 +493,8 @@ builds:
   - Shell of Rebuke
   - Soul Gem
   flex_slots:
-  - Shell of Rebuke
   - Breastplate of Valor
+  - Shell of Rebuke
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Stampede — CC-immunity / cleanse
@@ -526,13 +526,13 @@ builds:
     Breastplate of Valor:
       total: 0.45
       efficiency: 0.63
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.41
     Kinetic Cuirass:
-      total: 0.45
+      total: 0.46
       efficiency: 0.61
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.49
     Freya's Tears:
@@ -544,13 +544,13 @@ builds:
     Shell of Rebuke:
       total: 0.45
       efficiency: 0.41
-      win: 0.56
+      win: 0.55
       pick: 0.23
       fit: 0.28
     Soul Gem:
       total: 0.46
       efficiency: 0.59
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.56
   community_ordered:
@@ -604,13 +604,13 @@ builds:
     Berserker's Shield:
       total: 0.47
       efficiency: 0.72
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.33
     Jotunn's Revenge:
       total: 0.46
       efficiency: 0.66
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.41
     Freya's Tears:
@@ -622,13 +622,13 @@ builds:
     Shield Splitter:
       total: 0.47
       efficiency: 0.65
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.48
     Amanita Charm:
       total: 0.47
       efficiency: 0.69
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.38
   community_ordered:
@@ -679,15 +679,15 @@ builds:
       pick: 0.17
       fit: 0.2
     Berserker's Shield:
-      total: 0.46
+      total: 0.47
       efficiency: 0.72
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.3
     Jotunn's Revenge:
-      total: 0.45
+      total: 0.46
       efficiency: 0.66
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.35
     Freya's Tears:
@@ -699,13 +699,13 @@ builds:
     Shield Splitter:
       total: 0.46
       efficiency: 0.65
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.41
     Amanita Charm:
-      total: 0.46
+      total: 0.47
       efficiency: 0.69
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.36
   community_ordered:
@@ -749,13 +749,13 @@ builds:
     Kinetic Cuirass:
       total: 0.48
       efficiency: 0.61
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.67
     Draconic Scale:
       total: 0.44
       efficiency: 0.53
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.57
     Freya's Tears:
@@ -765,21 +765,21 @@ builds:
       pick: 0.22
       fit: 0.51
     Shifter's Shield:
-      total: 0.43
+      total: 0.44
       efficiency: 0.51
-      win: 0.37
+      win: 0.38
       pick: 0.09
       fit: 0.57
     Amanita Charm:
-      total: 0.49
+      total: 0.5
       efficiency: 0.69
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.57
     Erosion:
-      total: 0.43
+      total: 0.44
       efficiency: 0.52
-      win: 0.37
+      win: 0.38
       pick: 0.0
       fit: 0.57
   community_ordered:

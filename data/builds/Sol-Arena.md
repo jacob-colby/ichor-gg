@@ -72,14 +72,14 @@ builds:
     upgrade: Archmage's Gem
     pick_rate: 0.37
     win_rate: 0.5308
-    matches: 633
+    matches: 660
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.49
     win_rate: 0.55
-    matches: 838
+    matches: 874
     basis: community
     borrowed_from: Conquest
 - source: suggested

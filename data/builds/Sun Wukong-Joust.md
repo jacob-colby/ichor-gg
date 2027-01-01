@@ -71,15 +71,15 @@ builds:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.8
-    win_rate: 0.5413
-    matches: 2216
+    win_rate: 0.5475
+    matches: 2277
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.31
     win_rate: 0.5
-    matches: 859
+    matches: 882
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -410,6 +410,82 @@ builds:
       win: 0.5
       pick: 0.0
       fit: 0.7
+  starter: *id001
+  relic: *id002
+- source: suggested
+  archetype: hybrid
+  slot_order:
+  - Golden Blade
+  - Toxic Blade
+  - Berserker's Shield
+  - Eye of Erebus
+  - Shifter's Shield
+  - Amanita Charm
+  flex_slots:
+  - Shifter's Shield
+  - Eye of Erebus
+  situational_swaps:
+  - vs_tag: heavy_cc
+    swap: Hussar's Wings — CC-immunity / cleanse
+    swap_item: Hussar's Wings
+  - vs_tag: magic_heavy
+    swap: Shield Splitter — magical protection
+    swap_item: Shield Splitter
+  - vs_tag: physical_heavy
+    swap: Shield of the Phoenix — physical protection
+    swap_item: Shield of the Phoenix
+  - vs_tag: sustain
+    swap: Contagion — anti-heal
+    swap_item: Contagion
+  rationale: The model's core, corrected where the community is clearly right (efficiency
+    + fit). Joust — math + mode profile (no meta win/pick data).
+  slot_scores:
+    Golden Blade:
+      total: 0.58
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.65
+    Toxic Blade:
+      total: 0.57
+      efficiency: 0.46
+      win: 0.5
+      pick: 0.0
+      fit: 0.68
+    Berserker's Shield:
+      total: 0.57
+      efficiency: 0.72
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Eye of Erebus:
+      total: 0.31
+      efficiency: 0.55
+      win: 0.5
+      pick: 0.0
+      fit: 0.08
+    Shifter's Shield:
+      total: 0.46
+      efficiency: 0.51
+      win: 0.5
+      pick: 0.0
+      fit: 0.42
+    Amanita Charm:
+      total: 0.7
+      efficiency: 0.69
+      win: 0.5
+      pick: 0.0
+      fit: 0.7
+  swaps:
+  - added: Shifter's Shield
+    removed: Kinetic Cuirass
+    reason: Conquest community 57% win over 768 matches (vs 53% on this god), taking
+      the model's weakest slot from Kinetic Cuirass
+  - added: Eye of Erebus
+    removed: Shield Splitter
+    reason: Conquest community 57% win over 712 matches (vs 53% on this god), taking
+      the model's weakest slot from Shield Splitter
+  borrowed_from: Conquest
   starter: *id001
   relic: *id002
 ---

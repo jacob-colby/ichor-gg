@@ -72,14 +72,14 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.41
     win_rate: 0.5449
-    matches: 865
+    matches: 887
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.45
-    win_rate: 0.54
-    matches: 950
+    win_rate: 0.53
+    matches: 974
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Rod of Asclepius
     removed: Freya's Tears
-    reason: Conquest community 66% win over 169 matches (vs 54% on this god), taking
+    reason: Conquest community 66% win over 173 matches (vs 54% on this god), taking
       the model's weakest slot from Freya's Tears
   borrowed_from: Conquest
   starter: *id001

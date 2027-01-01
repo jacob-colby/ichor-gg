@@ -10,17 +10,17 @@ builds:
   slot_order:
   - name: Golden Blade
     pick_rate: 0.12
-    win_rate: 0.27
+    win_rate: 0.26
     alternates:
     - name: Leviathan's Hide
       pick_rate: 0.11
-      win_rate: 0.45
+      win_rate: 0.47
     - name: Berserker's Shield
       pick_rate: 0.11
-      win_rate: 0.52
+      win_rate: 0.5
   - name: Berserker's Shield
     pick_rate: 0.17
-    win_rate: 0.37
+    win_rate: 0.35
     alternates:
     - name: Prophetic Cloak
       pick_rate: 0.17
@@ -30,24 +30,24 @@ builds:
       win_rate: 0.42
   - name: Freya's Tears
     pick_rate: 0.13
-    win_rate: 0.51
+    win_rate: 0.5
     alternates:
     - name: Prophetic Cloak
       pick_rate: 0.11
-      win_rate: 0.42
+      win_rate: 0.41
     - name: Berserker's Shield
-      pick_rate: 0.08
-      win_rate: 0.38
+      pick_rate: 0.09
+      win_rate: 0.41
   - name: Sundering Echo
     pick_rate: 0.07
     win_rate: 0.53
     alternates:
     - name: Freya's Tears
       pick_rate: 0.12
-      win_rate: 0.5
+      win_rate: 0.49
     - name: Shifter's Shield
       pick_rate: 0.05
-      win_rate: 0.46
+      win_rate: 0.44
   - name: Oni Hunter's Garb
     pick_rate: 0.04
     win_rate: 0.63
@@ -58,13 +58,13 @@ builds:
     - name: Sundering Echo
       pick_rate: 0.05
       win_rate: 0.55
-  - name: Hide of the Nemean Lion
+  - name: Medal of Defense
     pick_rate: 0.04
-    win_rate: 0.65
+    win_rate: 0.39
     alternates:
-    - name: Medal of Defense
+    - name: Hide of the Nemean Lion
       pick_rate: 0.04
-      win_rate: 0.41
+      win_rate: 0.65
     - name: Medal of Disruption
       pick_rate: 0.03
       win_rate: 0.31
@@ -73,10 +73,10 @@ builds:
     pick_rate: 0.29
     win_rate: 0.56
   - name: Death's Toll
-    pick_rate: 0.17
-    win_rate: 0.26
+    pick_rate: 0.16
+    win_rate: 0.25
   - name: Bluestone Pendant
-    pick_rate: 0.13
+    pick_rate: 0.12
     win_rate: 0.44
   community_relics:
   - name: Sundering Arc
@@ -87,29 +87,29 @@ builds:
     win_rate: 0.43
   - name: Purification Beads
     pick_rate: 0.19
-    win_rate: 0.54
+    win_rate: 0.53
   starter_sightings:
   - name: Death's Embrace
     pick_rate: 0.29
     win_rate: 0.56
   - name: Death's Toll
-    pick_rate: 0.17
-    win_rate: 0.26
+    pick_rate: 0.16
+    win_rate: 0.25
   - name: Bluestone Pendant
-    pick_rate: 0.13
+    pick_rate: 0.12
     win_rate: 0.44
+  - name: Bluestone Brooch
+    pick_rate: 0.11
+    win_rate: 0.48
   - name: Sundering Axe
     pick_rate: 0.11
     win_rate: 0.56
-  - name: Bluestone Brooch
-    pick_rate: 0.1
-    win_rate: 0.47
   - name: Warrior's Axe
     pick_rate: 0.06
     win_rate: 0.23
   - name: Hunter's Cowl
     pick_rate: 0.04
-    win_rate: 0.29
+    win_rate: 0.28
   - name: Conduit Gem
     pick_rate: 0.03
     win_rate: 0.43
@@ -119,11 +119,11 @@ builds:
   - name: Leather Cowl
     pick_rate: 0.02
     win_rate: 0.14
+  - name: Bumba's Cudgel
+    pick_rate: 0.01
+    win_rate: 0.4
   - name: Bumba's Hammer
     pick_rate: 0.01
-    win_rate: 0.5
-  - name: Bumba's Cudgel
-    pick_rate: 0.009
     win_rate: 0.5
   - name: Heroism
     pick_rate: 0.004
@@ -152,37 +152,37 @@ builds:
     win_rate: 0.43
   - name: Purification Beads
     pick_rate: 0.19
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Aegis of Acceleration
     pick_rate: 0.17
     win_rate: 0.5
   - name: Blink Rune
     pick_rate: 0.09
-    win_rate: 0.42
+    win_rate: 0.44
   - name: Agility Relic
     pick_rate: 0.05
-    win_rate: 0.32
+    win_rate: 0.29
   source_url: https://smitebrain.com/gods/osiris/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.4419642857142857
-  god_matches_won: 198
-  god_matches_played: 448
+  last_verified: '2027-01-01'
+  god_win_rate: 0.43982494529540483
+  god_matches_won: 201
+  god_matches_played: 457
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.46
-    win_rate: 0.4491
+    pick_rate: 0.45
+    win_rate: 0.4498
     matches: 206
     basis: community
   relic:
     name: Sundering Arc
     pick_rate: 0.26
     win_rate: 0.38
-    matches: 116
+    matches: 119
     basis: community
 - source: suggested
   archetype: core
@@ -262,15 +262,15 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.46
-    win_rate: 0.4491
+    pick_rate: 0.45
+    win_rate: 0.4498
     matches: 206
     basis: community
   relic: &id002
     name: Sundering Arc
     pick_rate: 0.26
     win_rate: 0.38
-    matches: 116
+    matches: 119
     basis: community
 - source: suggested
   archetype: bruiser

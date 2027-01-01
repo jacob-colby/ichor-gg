@@ -72,14 +72,14 @@ builds:
     upgrade: Pendulum of the Ages
     pick_rate: 0.51
     win_rate: 0.4353
-    matches: 514
+    matches: 529
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Aegis of Acceleration
     pick_rate: 0.36
     win_rate: 0.5
-    matches: 363
+    matches: 374
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Obsidian Shard
     removed: Magi's Cloak
-    reason: Conquest community 62% win over 111 matches (vs 47% on this god), taking
+    reason: Conquest community 62% win over 114 matches (vs 47% on this god), taking
       the model's weakest slot from Magi's Cloak
   borrowed_from: Conquest
   starter: *id001

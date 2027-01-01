@@ -5,7 +5,7 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Unburdened
-  aspect_pick_rate: 0.05
+  aspect_pick_rate: 0.06
   aspect_win_rate: 0.51
   slot_order:
   - name: Gauntlet of Thebes
@@ -14,19 +14,19 @@ builds:
     alternates:
     - name: Stampede
       pick_rate: 0.1
-      win_rate: 0.42
+      win_rate: 0.41
     - name: Prophetic Cloak
       pick_rate: 0.08
-      win_rate: 0.46
+      win_rate: 0.47
   - name: Prophetic Cloak
     pick_rate: 0.14
-    win_rate: 0.51
+    win_rate: 0.52
     alternates:
     - name: Genji's Guard
       pick_rate: 0.12
-      win_rate: 0.46
+      win_rate: 0.45
     - name: Stampede
-      pick_rate: 0.12
+      pick_rate: 0.11
       win_rate: 0.5
   - name: Freya's Tears
     pick_rate: 0.17
@@ -34,30 +34,30 @@ builds:
     alternates:
     - name: Genji's Guard
       pick_rate: 0.09
-      win_rate: 0.45
+      win_rate: 0.44
     - name: Stampede
       pick_rate: 0.07
-      win_rate: 0.58
+      win_rate: 0.59
   - name: Shell of Rebuke
     pick_rate: 0.09
-    win_rate: 0.48
+    win_rate: 0.47
     alternates:
     - name: Freya's Tears
       pick_rate: 0.13
-      win_rate: 0.5
+      win_rate: 0.49
     - name: Stampede
-      pick_rate: 0.04
-      win_rate: 0.59
+      pick_rate: 0.05
+      win_rate: 0.58
   - name: Spirit Robe
     pick_rate: 0.03
     win_rate: 0.55
     alternates:
     - name: Freya's Tears
-      pick_rate: 0.06
+      pick_rate: 0.07
       win_rate: 0.68
     - name: Shell of Rebuke
       pick_rate: 0.04
-      win_rate: 0.41
+      win_rate: 0.43
   - name: Engraved Guard
     pick_rate: 0.03
     win_rate: 0.28
@@ -70,13 +70,13 @@ builds:
       win_rate: 0.23
   community_starters:
   - name: Bluestone Brooch
-    pick_rate: 0.23
-    win_rate: 0.56
+    pick_rate: 0.24
+    win_rate: 0.55
   - name: Bluestone Pendant
     pick_rate: 0.17
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Bumba's Hammer
-    pick_rate: 0.12
+    pick_rate: 0.13
     win_rate: 0.59
   community_relics:
   - name: Phantom Shell
@@ -87,38 +87,38 @@ builds:
     win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.14
-    win_rate: 0.47
+    win_rate: 0.45
   starter_sightings:
   - name: Bluestone Brooch
-    pick_rate: 0.23
-    win_rate: 0.56
+    pick_rate: 0.24
+    win_rate: 0.55
   - name: Bluestone Pendant
     pick_rate: 0.17
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Bumba's Hammer
-    pick_rate: 0.12
+    pick_rate: 0.13
     win_rate: 0.59
   - name: Bumba's Cudgel
     pick_rate: 0.11
-    win_rate: 0.44
+    win_rate: 0.45
   - name: Selflessness
     pick_rate: 0.07
     win_rate: 0.34
+  - name: Heroism
+    pick_rate: 0.05
+    win_rate: 0.48
   - name: War Flag
     pick_rate: 0.05
     win_rate: 0.35
-  - name: Heroism
-    pick_rate: 0.04
-    win_rate: 0.45
   - name: War Banner
     pick_rate: 0.04
     win_rate: 0.48
   - name: Warrior's Axe
-    pick_rate: 0.04
+    pick_rate: 0.03
     win_rate: 0.48
   - name: Archmage's Gem
     pick_rate: 0.02
-    win_rate: 0.64
+    win_rate: 0.58
   - name: Conduit Gem
     pick_rate: 0.02
     win_rate: 0.33
@@ -132,25 +132,25 @@ builds:
     pick_rate: 0.01
     win_rate: 0.43
   - name: Pendulum of the Ages
-    pick_rate: 0.008
+    pick_rate: 0.007
     win_rate: 0.2
   - name: Leather Cowl
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.33
   - name: Sands Of Time
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.33
   - name: Bumba's Golden Dagger
     pick_rate: 0.003
     win_rate: 0.0
-  - name: Bumba's Spear
-    pick_rate: 0.002
-    win_rate: 1.0
   - name: Hunter's Cowl
-    pick_rate: 0.002
+    pick_rate: 0.003
+    win_rate: 0.5
+  - name: Bumba's Spear
+    pick_rate: 0.001
     win_rate: 1.0
   - name: Sharpshooter's Arrow
-    pick_rate: 0.002
+    pick_rate: 0.001
     win_rate: 0.0
   relic_sightings:
   - name: Phantom Shell
@@ -161,37 +161,37 @@ builds:
     win_rate: 0.5
   - name: Purification Beads
     pick_rate: 0.14
-    win_rate: 0.47
+    win_rate: 0.45
   - name: Aegis of Acceleration
-    pick_rate: 0.12
+    pick_rate: 0.13
     win_rate: 0.45
   - name: Blink Rune
     pick_rate: 0.05
-    win_rate: 0.43
+    win_rate: 0.42
   - name: Agility Relic
     pick_rate: 0.03
     win_rate: 0.75
   source_url: https://smitebrain.com/gods/atlas/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.4815384615384615
-  god_matches_won: 313
-  god_matches_played: 650
+  last_verified: '2027-01-01'
+  god_win_rate: 0.47832585949177875
+  god_matches_won: 320
+  god_matches_played: 669
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.5048
-    matches: 260
+    pick_rate: 0.41
+    win_rate: 0.4961
+    matches: 274
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.47
     win_rate: 0.48
-    matches: 306
+    matches: 314
     basis: community
 - source: suggested
   archetype: core
@@ -229,19 +229,19 @@ builds:
     Genji's Guard:
       total: 0.51
       efficiency: 0.69
-      win: 0.46
+      win: 0.45
       pick: 0.16
       fit: 0.35
     Prophetic Cloak:
-      total: 0.48
+      total: 0.49
       efficiency: 0.45
-      win: 0.51
+      win: 0.52
       pick: 0.19
       fit: 0.57
     Shell of Rebuke:
-      total: 0.44
+      total: 0.43
       efficiency: 0.41
-      win: 0.48
+      win: 0.47
       pick: 0.15
       fit: 0.45
     Freya's Tears:
@@ -251,10 +251,10 @@ builds:
       pick: 0.26
       fit: 0.57
     Stampede:
-      total: 0.48
+      total: 0.47
       efficiency: 0.52
       win: 0.5
-      pick: 0.16
+      pick: 0.15
       fit: 0.41
     Amanita Charm:
       total: 0.44
@@ -271,15 +271,15 @@ builds:
   starter: &id001
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
-    pick_rate: 0.4
-    win_rate: 0.5048
-    matches: 260
+    pick_rate: 0.41
+    win_rate: 0.4961
+    matches: 274
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.47
     win_rate: 0.48
-    matches: 306
+    matches: 314
     basis: community
 - source: suggested
   archetype: bruiser
@@ -291,15 +291,15 @@ builds:
   - Stampede
   - Amanita Charm
   flex_slots:
-  - Spirit Robe
   - Prophetic Cloak
+  - Spirit Robe
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Shell of Rebuke — magical protection
-    swap_item: Shell of Rebuke
+    swap: Kinetic Cuirass — magical protection
+    swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
     swap: Shield of the Phoenix — physical protection
     swap_item: Shield of the Phoenix
@@ -315,15 +315,15 @@ builds:
     Stone, Sphere of Negation, Void Shield, Umbral Link, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
-      total: 0.51
+      total: 0.5
       efficiency: 0.69
-      win: 0.46
+      win: 0.45
       pick: 0.16
       fit: 0.32
     Prophetic Cloak:
-      total: 0.47
+      total: 0.48
       efficiency: 0.45
-      win: 0.51
+      win: 0.52
       pick: 0.19
       fit: 0.51
     Spirit Robe:
@@ -342,7 +342,7 @@ builds:
       total: 0.48
       efficiency: 0.52
       win: 0.5
-      pick: 0.16
+      pick: 0.15
       fit: 0.43
     Amanita Charm:
       total: 0.48
@@ -392,21 +392,21 @@ builds:
     Ragnarok''s Wake, Gladiator''s Shield, The World Stone, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
-      total: 0.5
+      total: 0.49
       efficiency: 0.69
-      win: 0.46
+      win: 0.45
       pick: 0.16
       fit: 0.25
     Prophetic Cloak:
       total: 0.46
       efficiency: 0.45
-      win: 0.51
+      win: 0.52
       pick: 0.19
       fit: 0.41
     Shell of Rebuke:
-      total: 0.42
+      total: 0.41
       efficiency: 0.41
-      win: 0.48
+      win: 0.47
       pick: 0.15
       fit: 0.32
     Spirit Robe:
@@ -425,7 +425,7 @@ builds:
       total: 0.46
       efficiency: 0.52
       win: 0.5
-      pick: 0.16
+      pick: 0.15
       fit: 0.29
   community_ordered:
   - Genji's Guard
@@ -440,24 +440,24 @@ builds:
   archetype: attack-speed
   slot_order:
   - Genji's Guard
+  - Prophetic Cloak
   - Nimble Ring
   - Bragi's Harp
   - Freya's Tears
-  - Stampede
   - Eros' Bow
   flex_slots:
   - Bragi's Harp
   - Eros' Bow
   situational_swaps:
   - vs_tag: heavy_cc
-    swap: Mantle Of Discord — CC-immunity / cleanse
-    swap_item: Mantle Of Discord
+    swap: Stampede — CC-immunity / cleanse
+    swap_item: Stampede
   - vs_tag: magic_heavy
-    swap: Prophetic Cloak — magical protection
-    swap_item: Prophetic Cloak
-  - vs_tag: physical_heavy
-    swap: Spirit Robe — physical protection
+    swap: Spirit Robe — magical protection
     swap_item: Spirit Robe
+  - vs_tag: physical_heavy
+    swap: Shell of Rebuke — physical protection
+    swap_item: Shell of Rebuke
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -470,11 +470,17 @@ builds:
     Mantle Of Discord, Helm of Darkness, Gladiator''s Shield, Void Stone, Void Shield.'
   slot_scores:
     Genji's Guard:
-      total: 0.49
+      total: 0.48
       efficiency: 0.69
-      win: 0.46
+      win: 0.45
       pick: 0.16
       fit: 0.2
+    Prophetic Cloak:
+      total: 0.45
+      efficiency: 0.45
+      win: 0.52
+      pick: 0.19
+      fit: 0.33
     Nimble Ring:
       total: 0.35
       efficiency: 0.58
@@ -493,12 +499,6 @@ builds:
       win: 0.5
       pick: 0.26
       fit: 0.33
-    Stampede:
-      total: 0.45
-      efficiency: 0.52
-      win: 0.5
-      pick: 0.16
-      fit: 0.23
     Eros' Bow:
       total: 0.33
       efficiency: 0.51
@@ -507,8 +507,8 @@ builds:
       fit: 0.34
   community_ordered:
   - Genji's Guard
+  - Prophetic Cloak
   - Freya's Tears
-  - Stampede
   starter: *id001
   relic: *id002
 - source: suggested
@@ -546,21 +546,21 @@ builds:
     Glorious Pridwen, Void Stone.'
   slot_scores:
     Genji's Guard:
-      total: 0.53
+      total: 0.52
       efficiency: 0.69
-      win: 0.46
+      win: 0.45
       pick: 0.16
       fit: 0.45
     Prophetic Cloak:
-      total: 0.48
+      total: 0.49
       efficiency: 0.45
-      win: 0.51
+      win: 0.52
       pick: 0.19
       fit: 0.6
     Shell of Rebuke:
       total: 0.41
       efficiency: 0.41
-      win: 0.48
+      win: 0.47
       pick: 0.15
       fit: 0.3
     Spirit Robe:
@@ -579,7 +579,7 @@ builds:
       total: 0.45
       efficiency: 0.52
       win: 0.5
-      pick: 0.16
+      pick: 0.15
       fit: 0.27
   community_ordered:
   - Genji's Guard
@@ -594,24 +594,24 @@ builds:
   archetype: strength
   slot_order:
   - Genji's Guard
+  - Berserker's Shield
   - Prophetic Cloak
-  - Shell of Rebuke
   - Spirit Robe
   - Freya's Tears
   - Stampede
   flex_slots:
   - Spirit Robe
-  - Shell of Rebuke
+  - Berserker's Shield
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Mantle Of Discord — CC-immunity / cleanse
     swap_item: Mantle Of Discord
   - vs_tag: magic_heavy
-    swap: Amanita Charm — magical protection
-    swap_item: Amanita Charm
+    swap: Shell of Rebuke — magical protection
+    swap_item: Shell of Rebuke
   - vs_tag: physical_heavy
-    swap: Berserker's Shield — physical protection
-    swap_item: Berserker's Shield
+    swap: Amanita Charm — physical protection
+    swap_item: Amanita Charm
   - vs_tag: sustain
     swap: Toxic Blade — anti-heal
     swap_item: Toxic Blade
@@ -629,21 +629,21 @@ builds:
     Genji's Guard:
       total: 0.49
       efficiency: 0.69
-      win: 0.46
+      win: 0.45
       pick: 0.16
       fit: 0.21
+    Berserker's Shield:
+      total: 0.41
+      efficiency: 0.72
+      win: 0.23
+      pick: 0.0
+      fit: 0.33
     Prophetic Cloak:
       total: 0.45
       efficiency: 0.45
-      win: 0.51
+      win: 0.52
       pick: 0.19
       fit: 0.35
-    Shell of Rebuke:
-      total: 0.41
-      efficiency: 0.41
-      win: 0.48
-      pick: 0.15
-      fit: 0.28
     Spirit Robe:
       total: 0.41
       efficiency: 0.35
@@ -660,12 +660,11 @@ builds:
       total: 0.45
       efficiency: 0.52
       win: 0.5
-      pick: 0.16
+      pick: 0.15
       fit: 0.25
   community_ordered:
   - Genji's Guard
   - Prophetic Cloak
-  - Shell of Rebuke
   - Spirit Robe
   - Freya's Tears
   - Stampede
@@ -710,19 +709,19 @@ builds:
     Genji's Guard:
       total: 0.49
       efficiency: 0.69
-      win: 0.46
+      win: 0.45
       pick: 0.16
       fit: 0.21
     Prophetic Cloak:
       total: 0.45
       efficiency: 0.45
-      win: 0.51
+      win: 0.52
       pick: 0.19
       fit: 0.35
     Shell of Rebuke:
       total: 0.41
       efficiency: 0.41
-      win: 0.48
+      win: 0.47
       pick: 0.15
       fit: 0.28
     Spirit Robe:
@@ -741,7 +740,7 @@ builds:
       total: 0.45
       efficiency: 0.52
       win: 0.5
-      pick: 0.16
+      pick: 0.15
       fit: 0.25
   community_ordered:
   - Genji's Guard

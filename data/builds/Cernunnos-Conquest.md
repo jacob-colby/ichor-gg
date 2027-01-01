@@ -6,34 +6,34 @@ builds:
 - source: community
   aspect: Aspect of Strife
   aspect_pick_rate: 0.13
-  aspect_win_rate: 0.44
+  aspect_win_rate: 0.45
   slot_order:
   - name: Devourer's Gauntlet
-    pick_rate: 0.75
-    win_rate: 0.53
+    pick_rate: 0.76
+    win_rate: 0.54
     alternates:
     - name: Tyrfing
       pick_rate: 0.09
       win_rate: 0.44
     - name: Bloodforge
       pick_rate: 0.03
-      win_rate: 0.68
+      win_rate: 0.66
   - name: Dagger of Frenzy
     pick_rate: 0.37
-    win_rate: 0.54
+    win_rate: 0.53
     alternates:
     - name: Tyrfing
-      pick_rate: 0.13
+      pick_rate: 0.12
       win_rate: 0.55
     - name: Vital Amplifier
       pick_rate: 0.07
       win_rate: 0.45
   - name: Dominance
     pick_rate: 0.21
-    win_rate: 0.54
+    win_rate: 0.55
     alternates:
     - name: The Executioner
-      pick_rate: 0.16
+      pick_rate: 0.15
       win_rate: 0.55
     - name: Dagger of Frenzy
       pick_rate: 0.09
@@ -54,29 +54,29 @@ builds:
     alternates:
     - name: The Executioner
       pick_rate: 0.09
-      win_rate: 0.54
+      win_rate: 0.55
     - name: Qin's Blade
       pick_rate: 0.09
       win_rate: 0.6
   - name: Manchu Bow
     pick_rate: 0.07
-    win_rate: 0.58
+    win_rate: 0.56
     alternates:
     - name: Silverbranch Bow
-      pick_rate: 0.06
+      pick_rate: 0.05
       win_rate: 0.67
     - name: Qin's Blade
       pick_rate: 0.05
       win_rate: 0.61
   community_starters:
   - name: Hunter's Cowl
-    pick_rate: 0.31
+    pick_rate: 0.3
     win_rate: 0.58
   - name: Sharpshooter's Arrow
     pick_rate: 0.22
     win_rate: 0.59
   - name: Leather Cowl
-    pick_rate: 0.19
+    pick_rate: 0.18
     win_rate: 0.48
   community_relics:
   - name: Purification Beads
@@ -84,38 +84,38 @@ builds:
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.31
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Agility Relic
     pick_rate: 0.04
-    win_rate: 0.5
+    win_rate: 0.49
   starter_sightings:
   - name: Hunter's Cowl
-    pick_rate: 0.31
+    pick_rate: 0.3
     win_rate: 0.58
   - name: Sharpshooter's Arrow
     pick_rate: 0.22
     win_rate: 0.59
   - name: Leather Cowl
-    pick_rate: 0.19
+    pick_rate: 0.18
     win_rate: 0.48
   - name: Gilded Arrow
     pick_rate: 0.14
     win_rate: 0.36
   - name: Death's Embrace
     pick_rate: 0.05
-    win_rate: 0.54
+    win_rate: 0.55
   - name: Death's Toll
     pick_rate: 0.03
     win_rate: 0.5
   - name: Pendulum of the Ages
     pick_rate: 0.01
-    win_rate: 0.53
+    win_rate: 0.5
   - name: Archmage's Gem
     pick_rate: 0.007
     win_rate: 0.22
   - name: Bumba's Spear
     pick_rate: 0.007
-    win_rate: 0.56
+    win_rate: 0.5
   - name: Bluestone Pendant
     pick_rate: 0.006
     win_rate: 0.75
@@ -125,18 +125,18 @@ builds:
   - name: Bumba's Hammer
     pick_rate: 0.006
     win_rate: 0.5
-  - name: Bluestone Brooch
-    pick_rate: 0.005
-    win_rate: 0.67
   - name: Conduit Gem
     pick_rate: 0.005
     win_rate: 0.43
+  - name: Bluestone Brooch
+    pick_rate: 0.004
+    win_rate: 0.67
   - name: Sands Of Time
     pick_rate: 0.004
     win_rate: 0.6
   - name: Bumba's Cudgel
-    pick_rate: 0.002
-    win_rate: 0.33
+    pick_rate: 0.003
+    win_rate: 0.5
   - name: Blood-soaked Shroud
     pick_rate: 0.001
     win_rate: 0.0
@@ -152,40 +152,40 @@ builds:
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.31
-    win_rate: 0.5
+    win_rate: 0.51
   - name: Agility Relic
     pick_rate: 0.04
-    win_rate: 0.5
+    win_rate: 0.49
   - name: Blink Rune
     pick_rate: 0.02
     win_rate: 0.3
   - name: Phantom Shell
-    pick_rate: 0.02
+    pick_rate: 0.01
     win_rate: 0.5
   - name: Sundering Arc
     pick_rate: 0.007
     win_rate: 0.56
   source_url: https://smitebrain.com/gods/cernunnos/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.521505376344086
-  god_matches_won: 679
-  god_matches_played: 1302
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5235955056179775
+  god_matches_won: 699
+  god_matches_played: 1335
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.5
-    win_rate: 0.542
-    matches: 651
+    pick_rate: 0.48
+    win_rate: 0.5425
+    matches: 641
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.61
     win_rate: 0.54
-    matches: 794
+    matches: 814
     basis: community
 - source: suggested
   archetype: core
@@ -197,8 +197,8 @@ builds:
   - Bloodforge
   - Silverbranch Bow
   flex_slots:
+  - Qin's Blade
   - Jotunn's Revenge
-  - Dominance
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -229,12 +229,12 @@ builds:
       total: 0.53
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.58
     Dominance:
       total: 0.5
       efficiency: 0.47
-      win: 0.54
+      win: 0.55
       pick: 0.33
       fit: 0.51
     Qin's Blade:
@@ -246,7 +246,7 @@ builds:
     Bloodforge:
       total: 0.53
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.27
     Silverbranch Bow:
@@ -264,15 +264,15 @@ builds:
   starter: &id001
     base: Leather Cowl
     upgrade: Hunter's Cowl
-    pick_rate: 0.5
-    win_rate: 0.542
-    matches: 651
+    pick_rate: 0.48
+    win_rate: 0.5425
+    matches: 641
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.61
     win_rate: 0.54
-    matches: 794
+    matches: 814
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -284,7 +284,7 @@ builds:
   - Bloodforge
   - Silverbranch Bow
   flex_slots:
-  - Dominance
+  - Jotunn's Revenge
   - Transcendence
   situational_swaps:
   - vs_tag: heavy_cc
@@ -322,18 +322,18 @@ builds:
       total: 0.52
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.48
     Dominance:
       total: 0.5
       efficiency: 0.47
-      win: 0.54
+      win: 0.55
       pick: 0.33
       fit: 0.5
     Bloodforge:
-      total: 0.53
+      total: 0.52
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.24
     Silverbranch Bow:
@@ -388,15 +388,15 @@ builds:
       pick: 0.0
       fit: 0.42
     Tyrfing:
-      total: 0.53
+      total: 0.52
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.53
     Bloodforge:
-      total: 0.53
+      total: 0.52
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.24
     Silverbranch Bow:
@@ -465,12 +465,12 @@ builds:
       total: 0.51
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.45
     Dominance:
-      total: 0.48
+      total: 0.49
       efficiency: 0.47
-      win: 0.54
+      win: 0.55
       pick: 0.33
       fit: 0.4
     Qin's Blade:
@@ -482,7 +482,7 @@ builds:
     Bloodforge:
       total: 0.52
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.2
     Silverbranch Bow:
@@ -542,12 +542,12 @@ builds:
       total: 0.51
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.42
     Bloodforge:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.48
     Qin's Blade:
@@ -585,8 +585,8 @@ builds:
   - Bloodforge
   - Silverbranch Bow
   flex_slots:
-  - Qin's Blade
   - Dominance
+  - Qin's Blade
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -617,12 +617,12 @@ builds:
       total: 0.52
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.5
     Dominance:
       total: 0.49
       efficiency: 0.47
-      win: 0.54
+      win: 0.55
       pick: 0.33
       fit: 0.45
     Qin's Blade:
@@ -632,9 +632,9 @@ builds:
       pick: 0.19
       fit: 0.45
     Bloodforge:
-      total: 0.53
+      total: 0.52
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.23
     Silverbranch Bow:
@@ -693,12 +693,12 @@ builds:
       total: 0.54
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.6
     Dominance:
       total: 0.49
       efficiency: 0.47
-      win: 0.54
+      win: 0.55
       pick: 0.33
       fit: 0.45
     Qin's Blade:
@@ -710,7 +710,7 @@ builds:
     Bloodforge:
       total: 0.52
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.2
     Silverbranch Bow:
@@ -770,7 +770,7 @@ builds:
       total: 0.51
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.41
     Hydra's Lament:
       total: 0.46
@@ -785,9 +785,9 @@ builds:
       pick: 0.0
       fit: 0.36
     Bloodforge:
-      total: 0.52
+      total: 0.51
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.15
     Silverbranch Bow:
@@ -850,7 +850,7 @@ builds:
       total: 0.53
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.58
     The Reaper:
       total: 0.46
@@ -878,14 +878,14 @@ builds:
   archetype: core
   slot_order:
   - Jotunn's Revenge
+  - Devourer's Gauntlet
   - Tyrfing
-  - The Reaper
-  - Qin's Blade
+  - Dominance
   - Bloodforge
   - Silverbranch Bow
   flex_slots:
-  - The Reaper
-  - Qin's Blade
+  - Jotunn's Revenge
+  - Dominance
   situational_swaps:
   - vs_tag: heavy_cc
     swap: Avatar's Parashu — CC-immunity / cleanse
@@ -912,28 +912,28 @@ builds:
       win: 0.45
       pick: 0.0
       fit: 0.41
+    Devourer's Gauntlet:
+      total: 0.5
+      efficiency: 0.4
+      win: 0.54
+      pick: 0.76
+      fit: 0.5
     Tyrfing:
       total: 0.51
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.46
-    The Reaper:
+    Dominance:
       total: 0.49
-      efficiency: 0.55
-      win: 0.45
-      pick: 0.0
-      fit: 0.66
-    Qin's Blade:
-      total: 0.49
-      efficiency: 0.42
-      win: 0.6
-      pick: 0.19
-      fit: 0.39
+      efficiency: 0.47
+      win: 0.55
+      pick: 0.33
+      fit: 0.4
     Bloodforge:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.5
     Silverbranch Bow:
@@ -943,8 +943,9 @@ builds:
       pick: 0.24
       fit: 0.35
   community_ordered:
+  - Devourer's Gauntlet
   - Tyrfing
-  - Qin's Blade
+  - Dominance
   - Bloodforge
   - Silverbranch Bow
   starter: *id001
@@ -998,18 +999,18 @@ builds:
       total: 0.51
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.4
     Dominance:
       total: 0.49
       efficiency: 0.47
-      win: 0.54
+      win: 0.55
       pick: 0.33
       fit: 0.42
     Bloodforge:
-      total: 0.56
+      total: 0.55
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.46
     Silverbranch Bow:
@@ -1068,12 +1069,12 @@ builds:
       total: 0.52
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.47
     Bloodforge:
-      total: 0.56
+      total: 0.55
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.45
     Silverbranch Bow:
@@ -1143,12 +1144,12 @@ builds:
       total: 0.5
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.37
     Dominance:
-      total: 0.47
+      total: 0.48
       efficiency: 0.47
-      win: 0.54
+      win: 0.55
       pick: 0.33
       fit: 0.33
     Qin's Blade:
@@ -1158,9 +1159,9 @@ builds:
       pick: 0.19
       fit: 0.34
     Bloodforge:
-      total: 0.56
+      total: 0.55
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.43
     Silverbranch Bow:
@@ -1227,12 +1228,12 @@ builds:
       total: 0.5
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.37
     Bloodforge:
-      total: 0.57
+      total: 0.56
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.53
     Silverbranch Bow:
@@ -1296,12 +1297,12 @@ builds:
       total: 0.51
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.41
     Dominance:
       total: 0.48
       efficiency: 0.47
-      win: 0.54
+      win: 0.55
       pick: 0.33
       fit: 0.36
     Qin's Blade:
@@ -1311,9 +1312,9 @@ builds:
       pick: 0.19
       fit: 0.36
     Bloodforge:
-      total: 0.56
+      total: 0.55
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.46
     Silverbranch Bow:
@@ -1373,12 +1374,12 @@ builds:
       total: 0.53
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.56
     Dominance:
       total: 0.49
       efficiency: 0.47
-      win: 0.54
+      win: 0.55
       pick: 0.33
       fit: 0.42
     Qin's Blade:
@@ -1388,9 +1389,9 @@ builds:
       pick: 0.19
       fit: 0.55
     Bloodforge:
-      total: 0.55
+      total: 0.54
       efficiency: 0.53
-      win: 0.68
+      win: 0.66
       pick: 0.03
       fit: 0.38
     Silverbranch Bow:
@@ -1454,10 +1455,10 @@ builds:
       pick: 0.0
       fit: 0.46
     Tyrfing:
-      total: 0.5
+      total: 0.49
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.33
     Hydra's Lament:
       total: 0.46
@@ -1532,7 +1533,7 @@ builds:
       total: 0.51
       efficiency: 0.54
       win: 0.55
-      pick: 0.18
+      pick: 0.16
       fit: 0.46
     The Reaper:
       total: 0.49

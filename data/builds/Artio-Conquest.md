@@ -9,22 +9,22 @@ builds:
   aspect_win_rate: 0.57
   slot_order:
   - name: Lifebinder
-    pick_rate: 0.39
-    win_rate: 0.58
+    pick_rate: 0.4
+    win_rate: 0.57
     alternates:
     - name: Chandra's Grace
       pick_rate: 0.1
       win_rate: 0.54
     - name: Shifter's Shield
       pick_rate: 0.09
-      win_rate: 0.52
+      win_rate: 0.51
   - name: Freya's Tears
     pick_rate: 0.26
     win_rate: 0.57
     alternates:
     - name: Prophetic Cloak
       pick_rate: 0.1
-      win_rate: 0.57
+      win_rate: 0.56
     - name: Shifter's Shield
       pick_rate: 0.07
       win_rate: 0.51
@@ -34,30 +34,30 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.2
-      win_rate: 0.51
+      win_rate: 0.5
     - name: Genji's Guard
-      pick_rate: 0.06
-      win_rate: 0.55
+      pick_rate: 0.07
+      win_rate: 0.53
   - name: Shell of Rebuke
     pick_rate: 0.07
     win_rate: 0.56
     alternates:
     - name: Freya's Tears
       pick_rate: 0.13
-      win_rate: 0.56
+      win_rate: 0.55
     - name: Rod of Asclepius
       pick_rate: 0.1
       win_rate: 0.62
   - name: Genji's Guard
     pick_rate: 0.03
-    win_rate: 0.62
+    win_rate: 0.61
     alternates:
     - name: Shell of Rebuke
       pick_rate: 0.07
       win_rate: 0.61
     - name: Freya's Tears
       pick_rate: 0.06
-      win_rate: 0.69
+      win_rate: 0.68
   - name: Medal of Defense
     pick_rate: 0.04
     win_rate: 0.54
@@ -81,7 +81,7 @@ builds:
   community_relics:
   - name: Phantom Shell
     pick_rate: 0.45
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.19
     win_rate: 0.48
@@ -103,31 +103,31 @@ builds:
     win_rate: 0.59
   - name: Bumba's Hammer
     pick_rate: 0.07
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Bumba's Cudgel
     pick_rate: 0.06
-    win_rate: 0.44
+    win_rate: 0.43
   - name: Sands Of Time
     pick_rate: 0.06
     win_rate: 0.5
   - name: Conduit Gem
-    pick_rate: 0.05
+    pick_rate: 0.04
     win_rate: 0.58
   - name: Pendulum of the Ages
     pick_rate: 0.03
     win_rate: 0.66
   - name: Archmage's Gem
     pick_rate: 0.02
-    win_rate: 0.58
+    win_rate: 0.57
   - name: Warrior's Axe
     pick_rate: 0.02
-    win_rate: 0.57
+    win_rate: 0.59
   - name: Sundering Axe
     pick_rate: 0.01
-    win_rate: 0.54
+    win_rate: 0.52
   - name: War Flag
     pick_rate: 0.01
-    win_rate: 0.48
+    win_rate: 0.44
   - name: Blood-soaked Shroud
     pick_rate: 0.009
     win_rate: 0.63
@@ -149,7 +149,7 @@ builds:
   relic_sightings:
   - name: Phantom Shell
     pick_rate: 0.45
-    win_rate: 0.54
+    win_rate: 0.53
   - name: Sundering Arc
     pick_rate: 0.19
     win_rate: 0.48
@@ -158,34 +158,34 @@ builds:
     win_rate: 0.55
   - name: Aegis of Acceleration
     pick_rate: 0.16
-    win_rate: 0.57
+    win_rate: 0.56
   - name: Blink Rune
     pick_rate: 0.04
     win_rate: 0.69
   - name: Agility Relic
     pick_rate: 0.002
-    win_rate: 0.75
+    win_rate: 0.6
   source_url: https://smitebrain.com/gods/artio/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5383886255924171
-  god_matches_won: 1136
-  god_matches_played: 2110
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5360443622920518
+  god_matches_won: 1160
+  god_matches_played: 2164
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bluestone Pendant
     upgrade: Bluestone Brooch
     pick_rate: 0.41
     win_rate: 0.5449
-    matches: 865
+    matches: 887
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.45
-    win_rate: 0.54
-    matches: 950
+    win_rate: 0.53
+    matches: 974
     basis: community
 - source: suggested
   archetype: core
@@ -216,7 +216,7 @@ builds:
     this god: Genji''s Guard, Amanita Charm, Shield Splitter, Kinetic Cuirass, Rod
     of Tahuti, Jotunn''s Revenge, Berserker''s Shield, Gluttonous Grimoire, Shield
     of the Phoenix, Soul Gem, Runeforged Hammer, Breastplate of Valor, Draconic Scale,
-    Shifter''s Shield, Prophetic Cloak, Erosion, Oni Hunter''s Garb, Eye of Providence,
+    Shifter''s Shield, Erosion, Oni Hunter''s Garb, Eye of Providence, Prophetic Cloak,
     Hydra''s Lament, Xibalban Effigy, The Reaper, Midgardian Mail, Phoenix Feather,
     Screeching Gargoyle, Leviathan''s Hide, Hide of the Nemean Lion, Stone of Binding,
     Wyrmskin Hide, Ragnarok''s Wake, Avenging Blade, Helm of Darkness, Gladiator''s
@@ -224,9 +224,9 @@ builds:
     Void Shield, Triton''s Conch, Heartseeker, Hussar''s Wings.'
   slot_scores:
     Genji's Guard:
-      total: 0.57
+      total: 0.56
       efficiency: 0.69
-      win: 0.62
+      win: 0.61
       pick: 0.06
       fit: 0.28
     Jotunn's Revenge:
@@ -267,13 +267,13 @@ builds:
     upgrade: Bluestone Brooch
     pick_rate: 0.41
     win_rate: 0.5449
-    matches: 865
+    matches: 887
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.45
-    win_rate: 0.54
-    matches: 950
+    win_rate: 0.53
+    matches: 974
     basis: community
 - source: suggested
   archetype: bruiser
@@ -314,7 +314,7 @@ builds:
     Genji's Guard:
       total: 0.56
       efficiency: 0.69
-      win: 0.62
+      win: 0.61
       pick: 0.06
       fit: 0.26
     Kinetic Cuirass:
@@ -390,9 +390,9 @@ builds:
     Toxic Blade, Oath-Sworn Spear.'
   slot_scores:
     Genji's Guard:
-      total: 0.56
+      total: 0.55
       efficiency: 0.69
-      win: 0.62
+      win: 0.61
       pick: 0.06
       fit: 0.21
     Jotunn's Revenge:
@@ -475,7 +475,7 @@ builds:
     Genji's Guard:
       total: 0.55
       efficiency: 0.69
-      win: 0.62
+      win: 0.61
       pick: 0.06
       fit: 0.19
     Berserker's Shield:
@@ -547,7 +547,7 @@ builds:
     Genji's Guard:
       total: 0.59
       efficiency: 0.69
-      win: 0.62
+      win: 0.61
       pick: 0.06
       fit: 0.44
     Breastplate of Valor:
@@ -622,9 +622,9 @@ builds:
     Gladiator''s Shield, Triton''s Conch.'
   slot_scores:
     Genji's Guard:
-      total: 0.56
+      total: 0.55
       efficiency: 0.69
-      win: 0.62
+      win: 0.61
       pick: 0.06
       fit: 0.2
     Berserker's Shield:
@@ -699,9 +699,9 @@ builds:
     Gladiator''s Shield, Soul Reaver, Pendulum Blade, Sanguine Lash.'
   slot_scores:
     Genji's Guard:
-      total: 0.56
+      total: 0.55
       efficiency: 0.69
-      win: 0.62
+      win: 0.61
       pick: 0.06
       fit: 0.2
     Jotunn's Revenge:
@@ -894,7 +894,7 @@ builds:
   swaps:
   - added: Rod of Asclepius
     removed: Erosion
-    reason: community 66% win over 169 matches (vs 54% on this god), taking the model's
+    reason: community 66% win over 173 matches (vs 54% on this god), taking the model's
       weakest slot from Erosion
   starter: *id001
   relic: *id002

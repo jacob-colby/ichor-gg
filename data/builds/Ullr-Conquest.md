@@ -14,29 +14,29 @@ builds:
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.04
-      win_rate: 0.44
+      win_rate: 0.46
     - name: Jotunn's Revenge
       pick_rate: 0.03
-      win_rate: 0.54
+      win_rate: 0.53
   - name: Hydra's Lament
     pick_rate: 0.65
     win_rate: 0.54
     alternates:
     - name: Jotunn's Revenge
       pick_rate: 0.24
-      win_rate: 0.48
+      win_rate: 0.49
     - name: Transcendence
       pick_rate: 0.05
-      win_rate: 0.46
+      win_rate: 0.47
   - name: Jotunn's Revenge
-    pick_rate: 0.52
+    pick_rate: 0.53
     win_rate: 0.53
     alternates:
     - name: Hydra's Lament
       pick_rate: 0.23
       win_rate: 0.51
     - name: Talisman of Purification
-      pick_rate: 0.05
+      pick_rate: 0.04
       win_rate: 0.49
   - name: Heartseeker
     pick_rate: 0.58
@@ -54,17 +54,17 @@ builds:
     alternates:
     - name: Heartseeker
       pick_rate: 0.15
-      win_rate: 0.54
+      win_rate: 0.53
     - name: The Crusher
       pick_rate: 0.08
       win_rate: 0.55
   - name: Blinking Abyss
     pick_rate: 0.08
-    win_rate: 0.6
+    win_rate: 0.61
     alternates:
     - name: Titan's Bane
       pick_rate: 0.08
-      win_rate: 0.59
+      win_rate: 0.58
     - name: Lucerne Hammer
       pick_rate: 0.05
       win_rate: 0.44
@@ -83,10 +83,10 @@ builds:
     pick_rate: 0.65
     win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.34
+    pick_rate: 0.33
     win_rate: 0.53
   - name: Blink Rune
-    pick_rate: 0.02
+    pick_rate: 0.01
     win_rate: 0.42
   starter_sightings:
   - name: Bumba's Hammer
@@ -100,16 +100,16 @@ builds:
     win_rate: 0.49
   - name: Bluestone Pendant
     pick_rate: 0.04
-    win_rate: 0.35
+    win_rate: 0.33
   - name: Archmage's Gem
-    pick_rate: 0.006
-    win_rate: 0.57
+    pick_rate: 0.007
+    win_rate: 0.53
   - name: Conduit Gem
     pick_rate: 0.003
     win_rate: 0.67
   - name: Pendulum of the Ages
     pick_rate: 0.003
-    win_rate: 0.33
+    win_rate: 0.29
   - name: Sands Of Time
     pick_rate: 0.003
     win_rate: 0.29
@@ -142,10 +142,10 @@ builds:
     pick_rate: 0.65
     win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.34
+    pick_rate: 0.33
     win_rate: 0.53
   - name: Blink Rune
-    pick_rate: 0.02
+    pick_rate: 0.01
     win_rate: 0.42
   - name: Agility Relic
     pick_rate: 0.003
@@ -153,27 +153,30 @@ builds:
   - name: Phantom Shell
     pick_rate: 0.001
     win_rate: 0.5
+  - name: Sundering Arc
+    pick_rate: 0.0
+    win_rate: 0.0
   source_url: https://smitebrain.com/gods/ullr/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5193726937269373
-  god_matches_won: 1126
-  god_matches_played: 2168
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5186832740213523
+  god_matches_won: 1166
+  god_matches_played: 2248
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.87
     win_rate: 0.5341
-    matches: 1886
+    matches: 1956
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.65
     win_rate: 0.52
-    matches: 1409
+    matches: 1461
     basis: community
 - source: suggested
   archetype: core
@@ -223,7 +226,7 @@ builds:
       total: 0.57
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.42
     Tyrfing:
       total: 0.47
@@ -254,13 +257,13 @@ builds:
     upgrade: Bumba's Hammer
     pick_rate: 0.87
     win_rate: 0.5341
-    matches: 1886
+    matches: 1956
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.65
     win_rate: 0.52
-    matches: 1409
+    matches: 1461
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -310,7 +313,7 @@ builds:
       total: 0.58
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.44
     Tyrfing:
       total: 0.46
@@ -392,7 +395,7 @@ builds:
       total: 0.57
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.4
     Demon Blade:
       total: 0.43
@@ -460,7 +463,7 @@ builds:
       total: 0.58
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.46
     The Crusher:
       total: 0.47
@@ -544,7 +547,7 @@ builds:
       total: 0.55
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.28
     Heartseeker:
       total: 0.51
@@ -613,7 +616,7 @@ builds:
       total: 0.59
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.53
     The Crusher:
       total: 0.48
@@ -690,7 +693,7 @@ builds:
       total: 0.56
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.33
     Tyrfing:
       total: 0.48
@@ -764,7 +767,7 @@ builds:
       total: 0.58
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.48
     Arondight:
       total: 0.44
@@ -834,7 +837,7 @@ builds:
       total: 0.57
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.42
     Tyrfing:
       total: 0.47
@@ -907,7 +910,7 @@ builds:
       total: 0.57
       efficiency: 0.66
       win: 0.53
-      pick: 0.81
+      pick: 0.83
       fit: 0.42
     Tekko-Kagi:
       total: 0.45
@@ -940,11 +943,11 @@ builds:
   swaps:
   - added: Heartseeker
     removed: Dominance
-    reason: community 55% win over 1,257 matches (vs 52% on this god), taking the
+    reason: community 55% win over 1,304 matches (vs 52% on this god), taking the
       model's weakest slot from Dominance
   - added: Titan's Bane
     removed: Lernaean Bow
-    reason: community 56% win over 585 matches (vs 52% on this god), taking the model's
+    reason: community 56% win over 607 matches (vs 52% on this god), taking the model's
       weakest slot from Lernaean Bow
   starter: *id001
   relic: *id002

@@ -17,10 +17,10 @@ builds:
       win_rate: 0.51
     - name: Book of Thoth
       pick_rate: 0.12
-      win_rate: 0.46
+      win_rate: 0.47
   - name: Spear of Desolation
     pick_rate: 0.13
-    win_rate: 0.45
+    win_rate: 0.46
     alternates:
     - name: Chronos' Pendant
       pick_rate: 0.12
@@ -30,11 +30,11 @@ builds:
       win_rate: 0.63
   - name: Freya's Tears
     pick_rate: 0.11
-    win_rate: 0.6
+    win_rate: 0.61
     alternates:
     - name: Rod of Tahuti
       pick_rate: 0.1
-      win_rate: 0.47
+      win_rate: 0.48
     - name: Spear of Desolation
       pick_rate: 0.07
       win_rate: 0.49
@@ -44,17 +44,17 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.08
-      win_rate: 0.64
+      win_rate: 0.63
     - name: Obsidian Shard
-      pick_rate: 0.06
-      win_rate: 0.49
+      pick_rate: 0.07
+      win_rate: 0.5
   - name: Obsidian Shard
     pick_rate: 0.08
-    win_rate: 0.49
+    win_rate: 0.5
     alternates:
     - name: Rod of Tahuti
-      pick_rate: 0.06
-      win_rate: 0.6
+      pick_rate: 0.07
+      win_rate: 0.59
     - name: Soul Reaver
       pick_rate: 0.03
       win_rate: 0.57
@@ -63,15 +63,15 @@ builds:
     win_rate: 0.49
     alternates:
     - name: Oracle Staff
-      pick_rate: 0.02
+      pick_rate: 0.03
       win_rate: 0.52
     - name: Obsidian Shard
       pick_rate: 0.02
-      win_rate: 0.58
+      win_rate: 0.57
   community_starters:
   - name: Selflessness
     pick_rate: 0.2
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Archmage's Gem
     pick_rate: 0.16
     win_rate: 0.55
@@ -84,14 +84,14 @@ builds:
     win_rate: 0.56
   - name: Purification Beads
     pick_rate: 0.31
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Aegis of Acceleration
     pick_rate: 0.29
     win_rate: 0.5
   starter_sightings:
   - name: Selflessness
     pick_rate: 0.2
-    win_rate: 0.56
+    win_rate: 0.57
   - name: Archmage's Gem
     pick_rate: 0.16
     win_rate: 0.55
@@ -100,15 +100,15 @@ builds:
     win_rate: 0.47
   - name: Conduit Gem
     pick_rate: 0.13
-    win_rate: 0.45
+    win_rate: 0.46
   - name: Pendulum of the Ages
     pick_rate: 0.13
     win_rate: 0.56
   - name: Heroism
     pick_rate: 0.12
-    win_rate: 0.64
+    win_rate: 0.63
   - name: Bluestone Brooch
-    pick_rate: 0.04
+    pick_rate: 0.05
     win_rate: 0.54
   - name: Bluestone Pendant
     pick_rate: 0.03
@@ -118,12 +118,12 @@ builds:
     win_rate: 0.61
   - name: War Banner
     pick_rate: 0.007
-    win_rate: 0.8
+    win_rate: 0.81
   - name: Sundering Axe
     pick_rate: 0.006
     win_rate: 0.69
   - name: Warrior's Axe
-    pick_rate: 0.005
+    pick_rate: 0.004
     win_rate: 0.7
   - name: Bumba's Cudgel
     pick_rate: 0.001
@@ -134,7 +134,7 @@ builds:
     win_rate: 0.56
   - name: Purification Beads
     pick_rate: 0.31
-    win_rate: 0.51
+    win_rate: 0.52
   - name: Aegis of Acceleration
     pick_rate: 0.29
     win_rate: 0.5
@@ -148,26 +148,26 @@ builds:
     pick_rate: 0.005
     win_rate: 0.36
   source_url: https://smitebrain.com/gods/nox/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5368945224083296
-  god_matches_won: 1186
-  god_matches_played: 2209
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5383267630310994
+  god_matches_won: 1229
+  god_matches_played: 2283
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.32
-    win_rate: 0.59
-    matches: 707
+    win_rate: 0.5925
+    matches: 731
     basis: community
   relic:
     name: Phantom Shell
     pick_rate: 0.32
     win_rate: 0.56
-    matches: 707
+    matches: 731
     basis: community
 - source: suggested
   archetype: core
@@ -249,14 +249,14 @@ builds:
     base: Selflessness
     upgrade: Heroism
     pick_rate: 0.32
-    win_rate: 0.59
-    matches: 707
+    win_rate: 0.5925
+    matches: 731
     basis: community
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.32
     win_rate: 0.56
-    matches: 707
+    matches: 731
     basis: community
 - source: suggested
   archetype: mana-stack

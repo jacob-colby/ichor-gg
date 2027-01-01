@@ -5,16 +5,16 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Nightstalker
-  aspect_pick_rate: 0.11
-  aspect_win_rate: 0.53
+  aspect_pick_rate: 0.12
+  aspect_win_rate: 0.54
   slot_order:
   - name: Tyrfing
-    pick_rate: 0.49
-    win_rate: 0.56
+    pick_rate: 0.48
+    win_rate: 0.57
     alternates:
     - name: Devourer's Gauntlet
       pick_rate: 0.28
-      win_rate: 0.54
+      win_rate: 0.55
     - name: Transcendence
       pick_rate: 0.05
       win_rate: 0.56
@@ -24,57 +24,57 @@ builds:
     alternates:
     - name: Dagger of Frenzy
       pick_rate: 0.19
-      win_rate: 0.56
+      win_rate: 0.57
     - name: Tyrfing
       pick_rate: 0.09
-      win_rate: 0.55
+      win_rate: 0.54
   - name: Dominance
     pick_rate: 0.15
-    win_rate: 0.53
+    win_rate: 0.54
     alternates:
     - name: Odysseus' Bow
       pick_rate: 0.22
       win_rate: 0.59
     - name: The Executioner
       pick_rate: 0.12
-      win_rate: 0.51
+      win_rate: 0.52
   - name: Silverbranch Bow
     pick_rate: 0.19
-    win_rate: 0.59
+    win_rate: 0.6
     alternates:
     - name: The Executioner
       pick_rate: 0.17
       win_rate: 0.59
     - name: Dominance
       pick_rate: 0.11
-      win_rate: 0.54
+      win_rate: 0.56
   - name: Qin's Blade
     pick_rate: 0.13
     win_rate: 0.59
     alternates:
     - name: Silverbranch Bow
       pick_rate: 0.18
-      win_rate: 0.59
+      win_rate: 0.6
     - name: The Executioner
       pick_rate: 0.1
       win_rate: 0.62
   - name: Manchu Bow
     pick_rate: 0.09
-    win_rate: 0.61
+    win_rate: 0.6
     alternates:
     - name: Qin's Blade
       pick_rate: 0.09
-      win_rate: 0.67
+      win_rate: 0.68
     - name: Hunter's Bow
       pick_rate: 0.06
       win_rate: 0.48
   community_starters:
   - name: Death's Embrace
-    pick_rate: 0.55
+    pick_rate: 0.54
     win_rate: 0.62
   - name: Death's Toll
-    pick_rate: 0.26
-    win_rate: 0.43
+    pick_rate: 0.25
+    win_rate: 0.42
   - name: Archmage's Gem
     pick_rate: 0.04
     win_rate: 0.62
@@ -84,47 +84,47 @@ builds:
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.34
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Agility Relic
-    pick_rate: 0.11
-    win_rate: 0.62
+    pick_rate: 0.1
+    win_rate: 0.63
   starter_sightings:
   - name: Death's Embrace
-    pick_rate: 0.55
+    pick_rate: 0.54
     win_rate: 0.62
   - name: Death's Toll
-    pick_rate: 0.26
-    win_rate: 0.43
+    pick_rate: 0.25
+    win_rate: 0.42
   - name: Archmage's Gem
     pick_rate: 0.04
     win_rate: 0.62
   - name: Sharpshooter's Arrow
     pick_rate: 0.04
-    win_rate: 0.53
+    win_rate: 0.55
   - name: Bluestone Brooch
     pick_rate: 0.02
-    win_rate: 0.59
+    win_rate: 0.6
   - name: Conduit Gem
     pick_rate: 0.02
-    win_rate: 0.46
+    win_rate: 0.47
   - name: Gilded Arrow
     pick_rate: 0.02
     win_rate: 0.32
   - name: Hunter's Cowl
     pick_rate: 0.02
-    win_rate: 0.59
+    win_rate: 0.61
   - name: Bluestone Pendant
     pick_rate: 0.01
-    win_rate: 0.45
+    win_rate: 0.5
   - name: Leather Cowl
     pick_rate: 0.01
     win_rate: 0.25
   - name: Pendulum of the Ages
     pick_rate: 0.01
-    win_rate: 0.59
+    win_rate: 0.61
   - name: Sands Of Time
     pick_rate: 0.008
-    win_rate: 0.14
+    win_rate: 0.13
   - name: Bumba's Golden Dagger
     pick_rate: 0.001
     win_rate: 0.0
@@ -143,40 +143,40 @@ builds:
     win_rate: 0.54
   - name: Aegis of Acceleration
     pick_rate: 0.34
-    win_rate: 0.52
+    win_rate: 0.53
   - name: Agility Relic
-    pick_rate: 0.11
-    win_rate: 0.62
+    pick_rate: 0.1
+    win_rate: 0.63
   - name: Phantom Shell
     pick_rate: 0.008
     win_rate: 0.71
   - name: Sundering Arc
-    pick_rate: 0.006
-    win_rate: 0.73
+    pick_rate: 0.007
+    win_rate: 0.75
   - name: Blink Rune
     pick_rate: 0.003
     win_rate: 0.8
   source_url: https://smitebrain.com/gods/xbalanque/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5461756373937677
-  god_matches_won: 964
-  god_matches_played: 1765
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5502471169686985
+  god_matches_won: 1002
+  god_matches_played: 1821
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.81
-    win_rate: 0.559
-    matches: 1430
+    pick_rate: 0.79
+    win_rate: 0.5567
+    matches: 1439
     basis: community
   relic:
     name: Purification Beads
     pick_rate: 0.53
     win_rate: 0.54
-    matches: 935
+    matches: 965
     basis: community
 - source: suggested
   archetype: core
@@ -213,25 +213,25 @@ builds:
     Tyrfing:
       total: 0.59
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.83
     Dagger of Frenzy:
-      total: 0.49
+      total: 0.5
       efficiency: 0.43
-      win: 0.56
+      win: 0.57
       pick: 0.26
       fit: 0.52
     Dominance:
       total: 0.51
       efficiency: 0.47
-      win: 0.53
+      win: 0.54
       pick: 0.23
       fit: 0.64
     Silverbranch Bow:
-      total: 0.5
+      total: 0.51
       efficiency: 0.41
-      win: 0.59
+      win: 0.6
       pick: 0.32
       fit: 0.52
     Qin's Blade:
@@ -255,15 +255,15 @@ builds:
   starter: &id001
     base: Death's Toll
     upgrade: Death's Embrace
-    pick_rate: 0.81
-    win_rate: 0.559
-    matches: 1430
+    pick_rate: 0.79
+    win_rate: 0.5567
+    matches: 1439
     basis: community
   relic: &id002
     name: Purification Beads
     pick_rate: 0.53
     win_rate: 0.54
-    matches: 935
+    matches: 965
     basis: community
 - source: suggested
   archetype: mana-stack
@@ -306,8 +306,8 @@ builds:
     Tyrfing:
       total: 0.55
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.53
     Transcendence:
       total: 0.46
@@ -318,13 +318,13 @@ builds:
     Dominance:
       total: 0.49
       efficiency: 0.47
-      win: 0.53
+      win: 0.54
       pick: 0.23
       fit: 0.5
     Silverbranch Bow:
-      total: 0.51
+      total: 0.52
       efficiency: 0.5
-      win: 0.59
+      win: 0.6
       pick: 0.32
       fit: 0.37
     Qin's Blade:
@@ -380,15 +380,15 @@ builds:
       pick: 0.0
       fit: 0.57
     Tyrfing:
-      total: 0.58
+      total: 0.59
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.79
     Dominance:
-      total: 0.5
+      total: 0.51
       efficiency: 0.47
-      win: 0.53
+      win: 0.54
       pick: 0.23
       fit: 0.6
     Qin's Blade:
@@ -463,8 +463,8 @@ builds:
     Tyrfing:
       total: 0.55
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.54
     Shield Splitter:
       total: 0.5
@@ -522,15 +522,15 @@ builds:
     Musashi''s Dual Swords.'
   slot_scores:
     Tyrfing:
-      total: 0.55
+      total: 0.56
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.58
     Dominance:
-      total: 0.48
+      total: 0.49
       efficiency: 0.47
-      win: 0.53
+      win: 0.54
       pick: 0.23
       fit: 0.46
     The Reaper:
@@ -548,7 +548,7 @@ builds:
     Silverbranch Bow:
       total: 0.56
       efficiency: 0.5
-      win: 0.59
+      win: 0.6
       pick: 0.32
       fit: 0.69
     Tekko-Kagi:
@@ -605,25 +605,25 @@ builds:
     Tyrfing:
       total: 0.58
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.75
     Dagger of Frenzy:
       total: 0.49
       efficiency: 0.43
-      win: 0.56
+      win: 0.57
       pick: 0.26
       fit: 0.49
     Dominance:
       total: 0.5
       efficiency: 0.47
-      win: 0.53
+      win: 0.54
       pick: 0.23
       fit: 0.55
     Silverbranch Bow:
       total: 0.5
       efficiency: 0.41
-      win: 0.59
+      win: 0.6
       pick: 0.32
       fit: 0.49
     Qin's Blade:
@@ -679,10 +679,10 @@ builds:
       pick: 0.0
       fit: 0.41
     Tyrfing:
-      total: 0.54
+      total: 0.55
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.52
     Hydra's Lament:
       total: 0.48
@@ -697,9 +697,9 @@ builds:
       pick: 0.0
       fit: 0.41
     Dominance:
-      total: 0.47
+      total: 0.48
       efficiency: 0.47
-      win: 0.53
+      win: 0.54
       pick: 0.23
       fit: 0.4
     Qin's Blade:
@@ -758,8 +758,8 @@ builds:
     Tyrfing:
       total: 0.54
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.49
     Death Metal:
       total: 0.52
@@ -770,7 +770,7 @@ builds:
     Silverbranch Bow:
       total: 0.52
       efficiency: 0.5
-      win: 0.59
+      win: 0.6
       pick: 0.32
       fit: 0.42
     Rod of Tahuti:
@@ -828,8 +828,8 @@ builds:
     Tyrfing:
       total: 0.56
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.6
     Death Metal:
       total: 0.53
@@ -840,13 +840,13 @@ builds:
     Dominance:
       total: 0.49
       efficiency: 0.47
-      win: 0.53
+      win: 0.54
       pick: 0.23
       fit: 0.48
     Silverbranch Bow:
       total: 0.53
       efficiency: 0.5
-      win: 0.59
+      win: 0.6
       pick: 0.32
       fit: 0.47
     Qin's Blade:
@@ -909,8 +909,8 @@ builds:
     Tyrfing:
       total: 0.59
       efficiency: 0.54
-      win: 0.56
-      pick: 0.49
+      win: 0.57
+      pick: 0.48
       fit: 0.83
     Lernaean Bow:
       total: 0.48
@@ -921,7 +921,7 @@ builds:
     Dominance:
       total: 0.51
       efficiency: 0.47
-      win: 0.53
+      win: 0.54
       pick: 0.23
       fit: 0.64
     Qin's Blade:

@@ -5,11 +5,11 @@ mode: Conquest
 builds:
 - source: community
   aspect: Aspect of the Rotund Jotunn
-  aspect_pick_rate: 0.08
-  aspect_win_rate: 0.51
+  aspect_pick_rate: 0.09
+  aspect_win_rate: 0.52
   slot_order:
   - name: Runeforged Hammer
-    pick_rate: 0.26
+    pick_rate: 0.25
     win_rate: 0.56
     alternates:
     - name: Shifter's Shield
@@ -17,24 +17,24 @@ builds:
       win_rate: 0.48
     - name: Gauntlet of Thebes
       pick_rate: 0.09
-      win_rate: 0.57
+      win_rate: 0.55
   - name: Shifter's Shield
     pick_rate: 0.14
-    win_rate: 0.54
+    win_rate: 0.55
     alternates:
     - name: Freya's Tears
       pick_rate: 0.1
-      win_rate: 0.54
+      win_rate: 0.53
     - name: Genji's Guard
       pick_rate: 0.09
-      win_rate: 0.49
+      win_rate: 0.5
   - name: Freya's Tears
     pick_rate: 0.23
     win_rate: 0.56
     alternates:
     - name: Genji's Guard
       pick_rate: 0.09
-      win_rate: 0.57
+      win_rate: 0.56
     - name: Brawler’s Beat Stick
       pick_rate: 0.08
       win_rate: 0.51
@@ -44,7 +44,7 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.12
-      win_rate: 0.56
+      win_rate: 0.55
     - name: Brawler’s Beat Stick
       pick_rate: 0.05
       win_rate: 0.63
@@ -54,10 +54,10 @@ builds:
     alternates:
     - name: Freya's Tears
       pick_rate: 0.07
-      win_rate: 0.52
+      win_rate: 0.54
     - name: Genji's Guard
       pick_rate: 0.03
-      win_rate: 0.61
+      win_rate: 0.62
   - name: Medal of Defense
     pick_rate: 0.04
     win_rate: 0.51
@@ -74,17 +74,17 @@ builds:
     win_rate: 0.48
   - name: Bumba's Hammer
     pick_rate: 0.23
-    win_rate: 0.59
+    win_rate: 0.6
   - name: Bluestone Pendant
-    pick_rate: 0.11
+    pick_rate: 0.12
     win_rate: 0.43
   community_relics:
-  - name: Sundering Arc
-    pick_rate: 0.3
-    win_rate: 0.55
   - name: Phantom Shell
     pick_rate: 0.29
     win_rate: 0.55
+  - name: Sundering Arc
+    pick_rate: 0.29
+    win_rate: 0.56
   - name: Blink Rune
     pick_rate: 0.16
     win_rate: 0.42
@@ -94,9 +94,9 @@ builds:
     win_rate: 0.48
   - name: Bumba's Hammer
     pick_rate: 0.23
-    win_rate: 0.59
+    win_rate: 0.6
   - name: Bluestone Pendant
-    pick_rate: 0.11
+    pick_rate: 0.12
     win_rate: 0.43
   - name: Selflessness
     pick_rate: 0.1
@@ -109,19 +109,19 @@ builds:
     win_rate: 0.65
   - name: Heroism
     pick_rate: 0.04
-    win_rate: 0.68
+    win_rate: 0.67
   - name: Warrior's Axe
     pick_rate: 0.04
     win_rate: 0.47
   - name: Sundering Axe
     pick_rate: 0.03
-    win_rate: 0.46
+    win_rate: 0.48
   - name: Conduit Gem
     pick_rate: 0.02
-    win_rate: 0.19
+    win_rate: 0.22
   - name: War Flag
     pick_rate: 0.02
-    win_rate: 0.37
+    win_rate: 0.38
   - name: War Banner
     pick_rate: 0.008
     win_rate: 0.5
@@ -144,12 +144,12 @@ builds:
     pick_rate: 0.001
     win_rate: 0.0
   relic_sightings:
-  - name: Sundering Arc
-    pick_rate: 0.3
-    win_rate: 0.55
   - name: Phantom Shell
     pick_rate: 0.29
     win_rate: 0.55
+  - name: Sundering Arc
+    pick_rate: 0.29
+    win_rate: 0.56
   - name: Blink Rune
     pick_rate: 0.16
     win_rate: 0.42
@@ -157,32 +157,32 @@ builds:
     pick_rate: 0.14
     win_rate: 0.52
   - name: Aegis of Acceleration
-    pick_rate: 0.09
-    win_rate: 0.53
+    pick_rate: 0.1
+    win_rate: 0.54
   - name: Agility Relic
     pick_rate: 0.02
-    win_rate: 0.75
+    win_rate: 0.71
   source_url: https://smitebrain.com/gods/cabrakan/
-  last_verified: '2026-12-31'
-  god_win_rate: 0.5267947421638018
-  god_matches_won: 521
-  god_matches_played: 989
+  last_verified: '2027-01-01'
+  god_win_rate: 0.5279138099902057
+  god_matches_won: 539
+  god_matches_played: 1021
   god_division: obsidian
   god_window_start: '2026-12-15'
-  god_window_end: '2026-12-31'
-  god_matches_analyzed: 28219
+  god_window_end: '2027-01-01'
+  god_matches_analyzed: 29107
   starter:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.49
-    win_rate: 0.5316
-    matches: 485
+    win_rate: 0.5363
+    matches: 500
     basis: community
   relic:
-    name: Sundering Arc
-    pick_rate: 0.3
+    name: Phantom Shell
+    pick_rate: 0.29
     win_rate: 0.55
-    matches: 297
+    matches: 296
     basis: community
 - source: suggested
   archetype: core
@@ -241,7 +241,7 @@ builds:
       total: 0.53
       efficiency: 0.56
       win: 0.56
-      pick: 0.26
+      pick: 0.25
       fit: 0.44
     Freya's Tears:
       total: 0.55
@@ -263,14 +263,14 @@ builds:
     base: Bumba's Cudgel
     upgrade: Bumba's Hammer
     pick_rate: 0.49
-    win_rate: 0.5316
-    matches: 485
+    win_rate: 0.5363
+    matches: 500
     basis: community
   relic: &id002
-    name: Sundering Arc
-    pick_rate: 0.3
+    name: Phantom Shell
+    pick_rate: 0.29
     win_rate: 0.55
-    matches: 297
+    matches: 296
     basis: community
 - source: suggested
   archetype: bruiser
@@ -292,8 +292,8 @@ builds:
     swap: Kinetic Cuirass — magical protection
     swap_item: Kinetic Cuirass
   - vs_tag: physical_heavy
-    swap: Hide of the Nemean Lion — physical protection
-    swap_item: Hide of the Nemean Lion
+    swap: Shifter's Shield — physical protection
+    swap_item: Shifter's Shield
   - vs_tag: sustain
     swap: Brawler’s Beat Stick — anti-heal
     swap_item: Brawler’s Beat Stick
@@ -329,7 +329,7 @@ builds:
       total: 0.54
       efficiency: 0.56
       win: 0.56
-      pick: 0.26
+      pick: 0.25
       fit: 0.5
     Freya's Tears:
       total: 0.54
@@ -403,10 +403,10 @@ builds:
       pick: 0.0
       fit: 0.43
     Runeforged Hammer:
-      total: 0.52
+      total: 0.51
       efficiency: 0.56
       win: 0.56
-      pick: 0.26
+      pick: 0.25
       fit: 0.36
     Freya's Tears:
       total: 0.54
@@ -637,7 +637,7 @@ builds:
       total: 0.52
       efficiency: 0.56
       win: 0.56
-      pick: 0.26
+      pick: 0.25
       fit: 0.42
     Freya's Tears:
       total: 0.54
@@ -715,7 +715,7 @@ builds:
       total: 0.52
       efficiency: 0.56
       win: 0.56
-      pick: 0.26
+      pick: 0.25
       fit: 0.38
     Freya's Tears:
       total: 0.53

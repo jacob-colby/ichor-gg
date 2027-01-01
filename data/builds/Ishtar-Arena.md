@@ -71,15 +71,15 @@ builds:
     base: Gilded Arrow
     upgrade: Sharpshooter's Arrow
     pick_rate: 0.6
-    win_rate: 0.5498
-    matches: 1253
+    win_rate: 0.5467
+    matches: 1298
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Purification Beads
     pick_rate: 0.57
     win_rate: 0.56
-    matches: 1191
+    matches: 1233
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,11 +611,11 @@ builds:
   swaps:
   - added: Deathbringer
     removed: Bloodforge
-    reason: Conquest community 64% win over 418 matches (vs 55% on this god), taking
+    reason: Conquest community 64% win over 433 matches (vs 56% on this god), taking
       the model's weakest slot from Bloodforge
   - added: Silverbranch Bow
     removed: Riptalon
-    reason: Conquest community 64% win over 292 matches (vs 55% on this god), taking
+    reason: Conquest community 63% win over 303 matches (vs 56% on this god), taking
       the model's weakest slot from Riptalon
   borrowed_from: Conquest
   starter: *id001

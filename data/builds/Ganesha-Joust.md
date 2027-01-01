@@ -72,14 +72,14 @@ builds:
     upgrade: Heroism
     pick_rate: 0.5
     win_rate: 0.5248
-    matches: 754
+    matches: 774
     basis: community
     borrowed_from: Conquest
   relic: &id002
     name: Phantom Shell
     pick_rate: 0.44
-    win_rate: 0.51
-    matches: 663
+    win_rate: 0.5
+    matches: 682
     basis: community
     borrowed_from: Conquest
 - source: suggested
@@ -611,7 +611,7 @@ builds:
   swaps:
   - added: Shell of Rebuke
     removed: Shifter's Shield
-    reason: Conquest community 66% win over 60 matches (vs 53% on this god), taking
+    reason: Conquest community 66% win over 62 matches (vs 52% on this god), taking
       the model's weakest slot from Shifter's Shield
   borrowed_from: Conquest
   starter: *id001
